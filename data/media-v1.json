@@ -1,9 +1,39 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-28T20:40:02.950361+00:00",
+  "source_snapshot_generated_at": "2026-11-28T21:40:03.025206+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:f5dd20eff4b224c8dc6b2a0c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AIエージェント",
+          "Muse"
+        ],
+        "url": "https://zenn.dev/soranote/articles/a5b30d0aeddd12",
+        "title": "Museを1週間使ってみた — 便利だったこと、微妙だったこと",
+        "author": "よる",
+        "published_at": "2026-11-28T21:32:48.088000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9298ff7efc0cafbedd634d27",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "データ分析",
+          "キャリア",
+          "Tableau",
+          "llm"
+        ],
+        "url": "https://zenn.dev/laiken/articles/20261129-still-human-analysis",
+        "title": "「まだ人間が分析してるの？」の背景: AIの傾きと、分析する仕事のゆくえ",
+        "author": "らいけん",
+        "published_at": "2026-11-28T21:20:56.782000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:8ef91bedb8a066410704b9e0",
         "source": "zenn",
@@ -58932,6 +58962,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:406187bc4fd4a5f7d230290d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "サプライチェーン攻撃",
+          "Python",
+          "イーサリアム",
+          "マルウェア"
+        ],
+        "url": "https://qiita.com/emi_ndk/items/bbce1f20c84d022daca8",
+        "title": "【緊急】903のGitHubリポジトリが「イーサリアムを読む」Pythonローダーに侵食された。pytestを実行しただけで環境変数・ブラウザパスワード・暗号資産が抜かれる",
+        "author": "emi_ndk",
+        "published_at": "2026-11-29T06:34:18+09:00",
+        "excerpt": "最近、よく知らないリポジトリをクローンしてpytestやnpm run devを実行したことがあるなら、今すぐこの記事を読んでください。 2026年11月24日、セキュリティ研究組織 SafeDep が、キャンペーン名「 PolinRider 」によるPythonローダーが375の公開GitHubリポジトリに仕込まれていると発表しました。28日にはTypeScript版ローダーでさらに528件が追加されています。 合計 903リポジトリ 。そしてPyPIもnpmのパッケージも、1つも関与していません。 結論から言うと 怪しい conftest.py を含むリポジトリで pytest を実行した、 utils パッケージのあるフォルダからアプリを起動した、改ざんされた vite.config.ts / next.config.ts を持つプロジェクトで npm run dev や npm run build を実行した場合、 あなたのマシンはイーサリアムのトランザクションからJavaScriptペイロードを取得してNode.jsで実行している可能性"
+      },
+      {
         "id": "qiita:728f5abd2f9fbe4ad47f2dce",
         "source": "qiita",
         "author_tags": [
@@ -79608,6 +79654,36 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:3ce4d35e7bc7f684a4aff6b8",
+        "source": "medium",
+        "author_tags": [
+          "hackerone",
+          "bug-bounty",
+          "amazon-web-services",
+          "amazon",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@godelian/the-mistake-that-exposed-thousands-of-private-documents-e19cf5368fcb",
+        "title": "The Mistake That Exposed Thousands of Private Documents",
+        "author": "godelian",
+        "published_at": "2026-11-28T21:35:38+00:00",
+        "excerpt": "The only truly secure system is one that is powered off, cast in a block of concrete and sealed in a lead-lined room with armed guards… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:252e7e0ec887a9614c89dd3e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "bug-bounty",
+          "tryhackme"
+        ],
+        "url": "https://medium.com/@ziy4d0x/tryhackme-whatisyourname-from-xss-to-full-account-takeover-3d50a2692f2b",
+        "title": "TryHackMe What’s Your Name: From XSS to Full Account Takeover",
+        "author": "Ziyad Walid [ziy4d0x]",
+        "published_at": "2026-11-28T21:19:00+00:00",
+        "excerpt": "Chaining Stored XSS and CSRF to Compromise Moderator and Admin Accounts Continue reading on Medium »"
+      },
       {
         "id": "medium:4a1d1450766355a2573b56c7",
         "source": "medium",
