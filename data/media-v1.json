@@ -1,9 +1,55 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-28T21:40:03.025206+00:00",
+  "source_snapshot_generated_at": "2026-11-28T22:40:02.726628+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b6a643414b362b578d239243",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "systemdesign",
+          "embeddings",
+          "vectorsearch",
+          "HNSW"
+        ],
+        "url": "https://zenn.dev/systemdesignsim/articles/how-search-skips-96-percent-of-vectors",
+        "title": "HNSWベクトル検索: 20,000本のうち96%をスキップする仕組み",
+        "author": "System Design Simple",
+        "published_at": "2026-11-28T22:25:45.539000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:16e6c26cffc549c38bb86881",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "NLP",
+          "specindicater"
+        ],
+        "url": "https://zenn.dev/yoshinn/articles/recall_oriented_understudy",
+        "title": "生成文章の類似性評価するROUGE-L",
+        "author": "yoshishinnze",
+        "published_at": "2026-11-28T22:02:26+00:00",
+        "excerpt": "LLMが生成した文章をお手本に、正確にお手本通りの文章を生成したいケースがあります。 これは間に余分な語があっても、私、読む、図書館で、のように文章の重要な語が思ったように並んでいてというケースで、語順の影響を受けやすい言語で特に重要です。 こんな時に生成文章の品質を評価する指標として ROUGE-L なる指標があります。 ROUGE-L（Recall-Oriented Understudy for Gisting Evaluation - Longest Common Subsequence）は、テキスト要約や機械翻訳などの自動評価に用いられる指標で、**最長共通部分列（LCS: Lo..."
+      },
+      {
+        "id": "zenn:f915578fcfdf4782473f1eea",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rust",
+          "自作言語",
+          "YAPC",
+          "カンファレンス"
+        ],
+        "url": "https://zenn.dev/kosei28/articles/yapc-tokyo-2026-yuzu",
+        "title": "YAPC に触発されて、一晩でプログラミング言語「Yuzu」を作った",
+        "author": "kosei28",
+        "published_at": "2026-11-28T22:00:06+00:00",
+        "excerpt": "YAPC::Tokyo 2026 の Day 1 に参加した夜、プログラミング言語を作りました。名前は Yuzu です。 気づけば Day 2 の朝になっていますが、ひとまず言語仕様のコア機能が一通り動くところまでたどり着きました。せっかくなので、熱が冷めないうちに記事にしておくことにしました。 きっかけは、Day 1 の夕方に聴いたDan Kogai さんのセッション「Do we need (any more) computer languages?」でした。 AI 時代に新しい言語は必要なのか、という問いかけから始まるトークでした。話の内容も面白かったのですが、何よりDan さん自身..."
+      },
       {
         "id": "zenn:f5dd20eff4b224c8dc6b2a0c",
         "source": "zenn",
@@ -58962,6 +59008,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:0bc1d6f93f8e5df274dcedfa",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "初心者",
+          "Security",
+          "個人情報",
+          "設計"
+        ],
+        "url": "https://qiita.com/maees/items/88681e74486a6b2b7f4b",
+        "title": "削除したはずの25万件が残っていた――削除の伝播と証明をJavaで確かめる",
+        "author": "maees",
+        "published_at": "2026-11-29T07:18:15+09:00",
+        "excerpt": "削除は、削除ボタンを押した場所だけで終わらない。四国電力が自社サービス上で削除した退会者データ約25万件は、委託先のプレイド側に残り、KARTEへの不正アクセスで流出した。データは本体・複製・検索索引・キャッシュ・バックアップ・委託先に写る。すべての写しが消え、委託先から完了の返答が戻って初めて「削除した」と言える。 関連記事： KARTE漏えい「最大1,400万件」の読み方――延べ・可能性・判別不能の3つ 11月26日に分かったこと 11月26日の各社の続報で、削除と残存の関係が具体的な数字で出た。 企業 公表内容 四国電力 自社サービス上で削除した退会者などのデータ約25万件がプレイド側に残り流出。11月16日公表分と合わせ累計約85万件。削除済み分は全体の29.4% ベルフェイス 第3報で重複を含む119,535件。うち削除操作後のデータ9,113件（7.6%）も残っていた ピーチ・アビエーション 2025年8月31日にKARTEの契約終了。削除されるはずのデータが1年以上残り、最大約944万件（延べ）が対象に。プレイドへ完全な消去と消去証"
+      },
+      {
+        "id": "qiita:ff7948612068336009131717",
+        "source": "qiita",
+        "author_tags": [
+          "codex",
+          "OpenAI",
+          "Security",
+          "apiキー",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/supportapp3/items/55f1db682b80365426ea",
+        "title": "Codex の対話画面に貼った API キーは ~/.codex/history.jsonl に平文で残る：codex delete 後も残り、history.persistence=none なら history.jsonl は作られなかった（Codex CLI 0.172.0で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-11-29T07:02:44+09:00",
+        "excerpt": "先に結論 Codex CLI の対話画面（ codex または codex 'プロンプト' ）に API キーを貼ったとき、それがどこに残るかを試しました（ダミーのキーで確認）。 操作 HOME 以下でキーの文字列が見つかった場所 対話画面に貼る（起動時の引数、または入力欄） ~/.codex/history.jsonl （1行が session_id ・ ts ・ text 。 text に平文）、 ~/.codex/session_index.jsonl （ thread_name にキーの先頭が入る）、 ~/.codex/sessions/年/月/日/rollout-*.jsonl 、 state_5.sqlite 、 thread_history_1.sqlite codex exec 'キー入りのプロンプト' rollout と SQLite には残る。 history.jsonl と session_index.jsonl は作られなかった codex delete --force <ID> rollout と session_ind"
+      },
+      {
         "id": "qiita:406187bc4fd4a5f7d230290d",
         "source": "qiita",
         "author_tags": [
@@ -79654,6 +79732,52 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:18cb8511179a7a4d765c6d5d",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "cybersecurity",
+          "tryhackme"
+        ],
+        "url": "https://medium.com/@ziy4d0x/tryhackme-hammer-from-password-reset-bypass-to-rce-c5fac87aa31d",
+        "title": "TryHackMe Hammer: From Password Reset Bypass to RCE",
+        "author": "Ziyad Walid [ziy4d0x]",
+        "published_at": "2026-11-28T22:05:16+00:00",
+        "excerpt": "Exploiting Password Reset Logic, Bypassing Rate Limits, and Abusing JWT Authentication Continue reading on Medium »"
+      },
+      {
+        "id": "medium:806999b05d1c1febfe8f6145",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "research",
+          "trezor",
+          "report",
+          "supply-chain-attack"
+        ],
+        "url": "https://medium.com/@iam.armanhaider/trezor-data-breach-how-a-third-party-supply-chain-attack-exposed-customer-data-eac58e5287dd",
+        "title": "Trezor Data Breach: How a Third-Party Supply Chain Attack Exposed Customer Data",
+        "author": "Arman Haider",
+        "published_at": "2026-11-28T21:57:47+00:00",
+        "excerpt": "Trezor is a hardware wallet manufacturer that develops physical devices designed to securely store cryptocurrency private keys. These… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:417ba57dc5ad4e4231f6bc80",
+        "source": "medium",
+        "author_tags": [
+          "declan-middleton",
+          "ethical-hacking",
+          "hacker",
+          "cybersecurity",
+          "cybersecurity-awareness"
+        ],
+        "url": "https://medium.com/@horizonink/declan-middleton-is-using-his-platform-to-inspire-faith-unity-and-a-generation-to-find-christ-ef09a10a31e8",
+        "title": "Declan Middleton Is Using His Platform to Inspire Faith, Unity, and a Generation to Find Christ",
+        "author": "Horizon Ink",
+        "published_at": "2026-11-28T21:50:05+00:00",
+        "excerpt": "New Zealand cybersecurity content creator Declan Middleton is pursuing a mission beyond technology, using his digital influence to share… Continue reading on Medium »"
+      },
       {
         "id": "medium:3ce4d35e7bc7f684a4aff6b8",
         "source": "medium",
