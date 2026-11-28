@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-11-28T20:09:51.086574+00:00",
-  "as_of": "2026-11-28T20:00:00+00:00",
+  "generated_at": "2026-11-28T21:09:41.631378+00:00",
+  "as_of": "2026-11-28T21:00:00+00:00",
   "catalog_count": 27545,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -667,36 +667,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.f5.com/labs/articles/ivanti-connect-secure-zero-day-cve-2026-104935-post-disclosure-scanning-confirmed",
-      "cves": [
-        "CVE-2026-104935"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-11-26T05:53:17.131647+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-5edf6f1f623ebec7195298c0",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:5edf6f1f623ebec7195298c0",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-11-26T05:11:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "F5 Labs",
-      "summary": "Sensor Intel Series: November 2026 CVE Trends",
-      "summary_excerpt": "Sensor Intel Series: November 2026 CVE Trends",
-      "threat_actors": [],
-      "title": "Ivanti Connect Secure Zero-Day CVE-2026-104935: Post-Disclosure Scanning Confirmed"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html",
       "cves": [
         "CVE-2026-132165",
@@ -914,6 +884,39 @@
       "summary_excerpt": "FFmpeg 9.0.2までのバージョンには、libavcodec/targa.cのtarga_decode_rle()関数に初期化されていないメモリ情報漏洩の脆弱性があります。この脆弱性はパケット長のチェックが欠如していることが原因です。攻撃者は切り詰められたRLE圧縮されたTGA画像を提供することで、デコードされたフレームにヒープバッファの残留データや初期化されていないスタックのバイトが複製されて含まれる可能性を引き起こすことができます。",
       "threat_actors": [],
       "title": "FFmpegにおける初期化されていないリソースの使用に関する脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/11/north-korea-linked-polinrider-poisons.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-11-27T00:23:11.167123+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-0574110d7d17666e48071c3c",
+      "primary_category": "supply_chain",
+      "public_article_id": "url:0574110d7d17666e48071c3c",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "supply_chain",
+          "label": "Supply Chain"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-11-27T00:13:41+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
+      "summary_excerpt": "The threat actors behind the PolinRider campaign have compromised over 7,600 GitHub repositories, in some cases planting a Python loader capable of delivering next-stage payloads, as evidence emerges that the activity may have started as far back as February 2025. \"These are real developers, not throwaway accounts,\" Apiiro researcher Shmulik Cohen said. \"6,541 of the 7,609 repos (86%) belong",
+      "threat_actors": [],
+      "title": "North Korea-Linked PolinRider Poisons Over 7,600 GitHub Repositories to Spread Malware"
     }
   ],
   "timeseries_status": {
@@ -947,19 +950,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-11-25T20:00:00+00:00",
-    "last_as_of": "2026-11-28T20:00:00+00:00",
+    "first_as_of": "2026-11-25T21:00:00+00:00",
+    "last_as_of": "2026-11-28T21:00:00+00:00",
     "unique_snapshots_used": 68,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-11-28T20:00:00+00:00",
-  "heat_as_of": "2026-11-28T20:00:00+00:00",
+  "news_as_of": "2026-11-28T21:00:00+00:00",
+  "heat_as_of": "2026-11-28T21:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 27545,
-  "last_published_at": "2026-11-29T05:10:03.432915+09:00",
-  "publication_slot_jst": "2026-11-29T05:00:00+09:00"
+  "last_published_at": "2026-11-29T06:09:54.119487+09:00",
+  "publication_slot_jst": "2026-11-29T06:00:00+09:00"
 }
