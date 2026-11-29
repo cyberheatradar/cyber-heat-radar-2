@@ -1,9 +1,55 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-29T08:40:03.100267+00:00",
+  "source_snapshot_generated_at": "2026-11-29T09:40:02.896257+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:05aed389739d68c47c0d6d2e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "コスト",
+          "料金",
+          "llm",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/tokenbenchlab/articles/6b4065cf54a263",
+        "title": "「トークン単価」を1タスクあたりに直すと見える、モデル選定の実コスト",
+        "author": "TokenBench",
+        "published_at": "2026-11-29T09:33:55.183000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f83defaacaecf07ae51c5e2c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Next.js",
+          "TypeScript",
+          "情報処理技術者試験",
+          "IPA"
+        ],
+        "url": "https://zenn.dev/agyry/articles/f833d7938b3680",
+        "title": "令和8年度IPA試験CBT化に備える記述・論文AI添削の設計知見（公式PDF照合・3,675小問回帰テスト・制限字数内リライト生成）",
+        "author": "上原 陵｜過去問AI Studio",
+        "published_at": "2026-11-29T09:05:26.638000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d54e03a0b048690faec58252",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ベンチマーク",
+          "llm"
+        ],
+        "url": "https://zenn.dev/tokenbenchlab/articles/e6812898e9f4c2",
+        "title": "公開ベンチマークのスコアが、あなたの意思決定に使えない5つの理由",
+        "author": "TokenBench",
+        "published_at": "2026-11-29T08:51:02.201000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:7518381c5d075254c918fd50",
         "source": "zenn",
@@ -59700,6 +59746,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:94475bd419f8565b2485e403",
+        "source": "qiita",
+        "author_tags": [
+          "サイバーセキュリティ",
+          "Security",
+          "セキュリティ対策",
+          "Webサービス",
+          "不正アクセス"
+        ],
+        "url": "https://qiita.com/quantumaisafeguard/items/1e91922883d0049af0a7",
+        "title": "Webサイト改ざん・不正アクセスの初動対応：証拠保全、侵入経路の特定、認証情報の入れ替え、再開前の確認 🚨",
+        "author": "quantumaisafeguard",
+        "published_at": "2026-11-29T18:39:26+09:00",
+        "excerpt": "この記事について Webサイトの改ざんや不正アクセスが疑われるときに、技術担当がサーバーの上で行う初動を、コマンドつきでまとめました。 揮発性の情報と証拠を残す（保全） 封じ込める 侵入の時期と経路を調べる（タイムライン、Webシェル、永続化） 認証情報を入れ替える 再開の前に確かめる 経営層・担当者向けの進め方（連絡、個人情報保護法の報告、お客さまへの告知）は、note の記事「サイトが改ざんされたかも、と思ったら」にまとめています。全体の考え方は、NIST SP 800-61 Rev.3（2025年4月）に沿っています。 この記事の要点 直す前に残す。揮発性の情報、ログ、ディスクのスナップショットを、変更の前に取る mtime と ctime を並べて、時刻の偽装と侵入の時期を絞る 認証情報は、メール → ドメイン → サーバー → CMS → 外部サービスの順に、別の端末から入れ替える 掃除して使い続けるより、侵入より前のきれいな状態から作り直す 前提と注意 対象は、自分たちが管理しているサーバーだけです。 侵害されたホストの上で作業すると"
+      },
+      {
+        "id": "qiita:9c01a6486abf675a086ff472",
+        "source": "qiita",
+        "author_tags": [
+          "WordPress",
+          "Security",
+          "セキュリティ対策",
+          "サイバーセキュリティ",
+          "AI"
+        ],
+        "url": "https://qiita.com/quantumaisafeguard/items/7383fede9d7f0e948d7f",
+        "title": "情報漏えいの入口を技術でふさぐ：テストデータの仮名化、S3/GCSの公開設定監査、CTログでの資産洗い出し、項目単位の暗号化🔐",
+        "author": "quantumaisafeguard",
+        "published_at": "2026-11-29T18:26:16+09:00",
+        "excerpt": "この記事について 個人情報の漏えいの入口のうち、エンジニアが手を動かしてふさげるものを5つ選び、確認のコマンドと直し方をまとめました。 テスト環境に置かれた本番データ（検出と仮名化） クラウドの保存場所の公開設定（S3／Cloud Storage） 長く使われていない認証情報（IAM のアクセスキー、サービスアカウントの鍵） 忘れられたホストと DNS（Certificate Transparency、ダングリング CNAME） 「盗まれても読めない」状態（項目単位の暗号化と鍵の分離） 背景となる統計と、個人情報保護法の報告義務の要点は、note の記事「顧客情報の漏えいは、どこから起きる？」にまとめています。ここでは手順に絞ります。 この記事の要点 テスト用のデータは、HMAC で決定的に仮名化し、置き換え漏れをスクリプトで検出する S3／Cloud Storage は、アカウント全体で公開を止め、例外だけを分ける 90日使われていない鍵を止め、CT ログと DNS で忘れられたホストを洗い出す 守りたい列は、アプリ側で暗号化して鍵を分ける（エ"
+      },
+      {
         "id": "qiita:f554923a58309114edb4b069",
         "source": "qiita",
         "author_tags": [
@@ -80715,6 +80793,20 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:cb24a1f79c011cb252be8c68",
+        "source": "medium",
+        "author_tags": [
+          "python",
+          "network-analyzer",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@jiviteshgd28/my-first-cybersecurity-project-building-a-network-analyzer-5e8b3e43eb71",
+        "title": "My First Cybersecurity Project: Building a Network Analyzer",
+        "author": "Jivitesh",
+        "published_at": "2026-11-29T08:35:16+00:00",
+        "excerpt": "I wanted to know how a network security system works as a whole, not only how to run one tool. It is easy to start a scanner or open a… Continue reading on Medium »"
+      },
       {
         "id": "medium:edf29f8940e71236a0fc2d6f",
         "source": "medium",
