@@ -1,9 +1,72 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-29T07:40:03.211473+00:00",
+  "source_snapshot_generated_at": "2026-11-29T08:40:03.100267+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:7518381c5d075254c918fd50",
+        "source": "zenn",
+        "author_tags": [
+          "PowerShell",
+          "Security",
+          "Microsoft Graph",
+          "Entra ID",
+          "conditionalaccess"
+        ],
+        "url": "https://zenn.dev/ksato_itlab/articles/ca-break-glass-exclusion-check",
+        "title": "条件付きアクセスで緊急用アカウントが除外されているかを、全ポリシーまとめて読み取りだけで確かめる（Graph PowerShell）",
+        "author": "ksato｜IT実務ラボ",
+        "published_at": "2026-11-29T08:36:34.725000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:405777a316ddd16c96b5bab2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "RAG",
+          "AnythingLLM"
+        ],
+        "url": "https://zenn.dev/flosslabs/articles/anythingllm-usage",
+        "title": "AnythingLLM 実践：RAG 精度を高めるワークスペース設計とチューニング",
+        "author": "FLOSSLABS",
+        "published_at": "2026-11-29T08:24:51.443000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c641406402c3d859d5935be1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "React",
+          "frontend",
+          "Model Context Protocol",
+          "a2ui"
+        ],
+        "url": "https://zenn.dev/ui_memo/articles/5cd27a6d83249f",
+        "title": "生成UIの3つの型：AG-UI・A2UI・MCP Apps を、同じ経費の申請で動かして比べるページを追加",
+        "author": "ui-memo",
+        "published_at": "2026-11-29T07:48:05.604000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c194d3a19c2dbf64c70705a9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "memory",
+          "llm",
+          "Agent",
+          "RAG"
+        ],
+        "url": "https://zenn.dev/nalt/articles/agent-memory-tax-design",
+        "title": "エージェントの長期記憶は要約するほど素のRAGに負ける。生ログ併用の2層設計",
+        "author": "nalt",
+        "published_at": "2026-11-29T07:44:39.765000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:abb2208389fa2211a5b69732",
         "source": "zenn",
@@ -59637,6 +59700,35 @@
     ],
     "qiita": [
       {
+        "id": "qiita:f554923a58309114edb4b069",
+        "source": "qiita",
+        "author_tags": [
+          "決済",
+          "fintech",
+          "API",
+          "Security",
+          "バックエンド"
+        ],
+        "url": "https://qiita.com/Payneteasy/items/6aad9bdf088189978034",
+        "title": "PCI DSS v4.0認証を取得した決済基盤を使うとき、実装側が確認すべきこと",
+        "author": "Payneteasy",
+        "published_at": "2026-11-29T17:19:05+09:00",
+        "excerpt": "本記事は Payneteasy ブログの記事 a-new-level-of-payment-security-successful-pci-dss-v40-certification-with-the-latest-standards をもとに、日本の開発者向けに書き下ろしたものです。 決済代行を選ぶとき、「PCI DSS認証済み」という一文だけで安心してしまうことがあります。ただ、実装を担当するエンジニアにとって重要なのは、認証のバージョンが何で、それが自分たちのコードや運用のどこに影響するかです。 Payneteasyは、最新基準であるPCI DSS v4.0の認証を取得したことを公表しています。この記事では、v4.0で何が変わったのかを一般的な仕組みとして整理し、決済APIを組み込む側が確認しておきたい点をまとめます。認証の細かい範囲(スコープ)は事業者ごとに異なるため、ここでは一般論として読んでください。 PCI DSS v4.0で何が変わったのか PCI DSSは、カード会員データを扱う事業者向けのセキュリティ基準です。v3.2.1から"
+      },
+      {
+        "id": "qiita:a96d35d81539c6edb69d0c4c",
+        "source": "qiita",
+        "author_tags": [
+          "初心者",
+          "Security"
+        ],
+        "url": "https://qiita.com/myaX/items/cfe56f21ae4e06900633",
+        "title": "情報セキュリティの3大要素とは？機密性・可用性・完全性を解説",
+        "author": "myaX",
+        "published_at": "2026-11-29T17:04:01+09:00",
+        "excerpt": "セキュリティの3大要素とは 情報セキュリティの基本要素は「機密性」「可用性」「完全性」の3つです。英語の頭文字を取り「CIA」と呼ばれ、この3要素をバランスよく保つことが重要です。 要素 意味 機密性 許可された人だけが情報にアクセスできること 可用性 必要なときに情報やシステムを利用できること 完全性 情報が正確で、不正に変更されていないこと 機密性（Confidentiality） 機密性とは、許可された人だけが情報にアクセスできる状態を保つことです。 例えば、顧客管理システムでは、権限を持つ担当者だけが顧客情報を閲覧できます。 代表的な対策は以下のとおりです。 パスワードや多要素認証 アクセス権限の設定 データの暗号化 これらにより、不正アクセスや情報漏えいを防ぎます。 可用性（Availability） 可用性とは、必要なときに情報やシステムを利用できる状態を保つことです。 例えば、ネットバンキングでは、障害発生時にもサービスを継続できる仕組みが求められます。 代表的な対策は以下のとおりです。 データのバックアップ サーバーや通信回線の冗"
+      },
+      {
         "id": "qiita:26f4d85627975f0a2ea578cc",
         "source": "qiita",
         "author_tags": [
@@ -59651,6 +59743,22 @@
         "author": "TechLab0821",
         "published_at": "2026-11-29T16:37:26+09:00",
         "excerpt": "Salesforceの権限まわりは、言葉が似ていて混乱しがちです。プロファイル、権限セット、組織の共有設定、共有ルール…。この記事では「誰が・何を・どこまで見られるか」を決める仕組みを4層に分解し、広げる方向にしか働かない、という大原則から整理します。 1. 大原則：権限は重ねるほど広がる Salesforceのアクセス制御は、基本的に「制限を土台にして、必要に応じて広げる」設計です。複数の仕組みが組み合わさったとき、多くの場合は広い方の結果になります。だから設計は「まず最小に閉じ、必要な分だけ開ける」順序で考えます。 2. 4層で理解する 層 決めること 主な設定 第1層 オブジェクト権限 そのオブジェクト自体を使えるか プロファイル、権限セット 第2層 項目レベルセキュリティ どの項目が見える・編集できるか プロファイル、権限セット 第3層 レコードの土台 レコード単位の見える範囲の初期値 組織の共有設定（非公開／公開など） 第4層 レコードを広げる仕組み 土台より広く見せる方法 ロール階層、共有ルール、手動共有 「ボタンやメニューが出ない」"
+      },
+      {
+        "id": "qiita:529e9e488ce35b8a6aa299d4",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "情報管理",
+          "初心者",
+          "情報漏洩対策"
+        ],
+        "url": "https://qiita.com/delta_net/items/4f84f6667b2f23a4635e",
+        "title": "AIに仕事の情報を入れるのは危険？",
+        "author": "delta_net",
+        "published_at": "2026-11-29T16:34:05+09:00",
+        "excerpt": "はじめに 「顧客情報をAIに入れるのは危険」という話をSNSで見かけて、仕事でAIを使うのをためらっている方は多いと思います。私自身も、AIが危険と言われる理由を調べたことがあります。 この記事では、私が実際に確認した順序と判断基準を共有します。「まず学習設定をオフにする」「情報の種類で判断を分ける」「設定とアカウント保護は別の話」という3点を中心に整理します。ChatGPTの学習設定をオフにする手順も示しますが、画面の表示は変わる可能性があるため、操作の考え方を理解したうえで公式ヘルプも合わせて確認してください。 1. 「AIは危険」という話の多くは、何と何が混ざっているか 私が確認して分かったのは、「危険」と言われる話の多くが、個人向けプランの話と法人向けプラン・APIの話を混ぜて語っている、ということです。 個人向けプラン（ChatGPTの無料プランや有料の個人向けプランなど）は、初期設定では入力した会話が将来のモデルの学習に使われる設定になっています。一方、ChatGPTの法人向けプランや、OpenAIのAPI（開発者向けの接続口）は、初"
       },
       {
         "id": "qiita:824bd3a7c101f6523932028f",
@@ -80607,6 +80715,49 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:edf29f8940e71236a0fc2d6f",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "cybersecurity",
+          "bug-bounty",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@sojitrahiren0/xss-via-base-tag-injection-bypassing-imperva-waf-b348a5226787",
+        "title": "XSS via Tag Injection — Bypassing Imperva WAF",
+        "author": "VOID",
+        "published_at": "2026-11-29T08:17:55+00:00",
+        "excerpt": "## Summary Continue reading on Medium »"
+      },
+      {
+        "id": "medium:8c6df9052eb42973cd56e634",
+        "source": "medium",
+        "author_tags": [
+          "incident-response",
+          "cybersecurity",
+          "govuk"
+        ],
+        "url": "https://lalatenduswain.medium.com/uk-confirms-dwp-cyberattack-as-benefit-portals-stay-offline-containment-lessons-for-public-5f17d515f904",
+        "title": "UK Confirms DWP Cyberattack as Benefit Portals Stay Offline: Containment Lessons for Public…",
+        "author": "Lalatendu Keshari Swain",
+        "published_at": "2026-11-29T08:17:08+00:00",
+        "excerpt": "How an unauthorised access attempt forced the Department for Work and Pensions to take online portals offline while keeping 2.5 million… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:8f89d0493c9f52119d841557",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "cybersecurity-awareness",
+          "otp-verification"
+        ],
+        "url": "https://medium.com/@lalitmangeshkar22/how-crores-vanished-without-a-single-otp-alert-and-what-it-means-for-digital-trust-00a222600458",
+        "title": "How Crores Vanished Without a Single OTP Alert And What It Means for Digital Trust",
+        "author": "Lalit Tech Savvy",
+        "published_at": "2026-11-29T08:01:28+00:00",
+        "excerpt": "Changing which bank holds your money does nothing if the security habits, alerts, and approval checks around that money stay broken. Continue reading on Medium »"
+      },
       {
         "id": "medium:72de955a9db7f832e873c3d6",
         "source": "medium",
