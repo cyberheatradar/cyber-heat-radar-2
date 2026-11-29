@@ -1,9 +1,85 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-29T01:40:02.637062+00:00",
+  "source_snapshot_generated_at": "2026-11-29T02:40:03.128197+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:22310af9fb0daabfc0de26c7",
+        "source": "zenn",
+        "author_tags": [
+          "Linux",
+          "Security",
+          "WAF"
+        ],
+        "url": "https://zenn.dev/aoi_sato8734/articles/safeline-how-to-block-automated-v-20261128-5d87849",
+        "title": "SafeLine WAF でこうかいサイトへのじどうスキャンをふせぐ：ログからはじめる 7 ステップ",
+        "author": "佐藤 葵8734",
+        "published_at": "2026-11-29T02:06:10.021000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c08eaa2867b64e6a8b573614",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "idea",
+          "AIエージェント",
+          "Muse"
+        ],
+        "url": "https://zenn.dev/felix8686/articles/f8679eb3a4e55d",
+        "title": "Museの招待コード「KQE65O」— 10億トークンの受け取り方と、私の実際の使い方",
+        "author": "Felix8686",
+        "published_at": "2026-11-29T02:03:25.917000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bf9cc2deaa2bf259b9c7f9e5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Cisco",
+          "自動化",
+          "Network",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/moko_nw/articles/ai-cml-network-troubleshooting",
+        "title": "AI に Cisco Modeling Labs を自律操作させ、ネットワーク障害の原因究明・問題解決を行う仕組み",
+        "author": "もー子",
+        "published_at": "2026-11-29T01:57:06.864000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4e960109ccf9907190ef72cc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "脆弱性",
+          "OpenAI",
+          "Anthropic"
+        ],
+        "url": "https://zenn.dev/leading_ai/articles/ai-labs-cyber-defense-japan-breach",
+        "title": "AIは、個人情報漏えいを防げるのか？──OpenAI・Anthropic・Googleが進める、AI時代のサイバーセキュリティ対策の最前線",
+        "author": "山内 怜史（Satoshi Yamauchi）",
+        "published_at": "2026-11-29T01:51:40.001000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d04289ef9e0194875682ed13",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "intellj",
+          "passwordmanagement",
+          "databaseconnection"
+        ],
+        "url": "https://zenn.dev/secula/articles/5aa1a14bc92cd5",
+        "title": "IntelliJ IDEAで設定しておきたいDatabase接続のセキュリティ対策",
+        "author": "secula",
+        "published_at": "2026-11-29T01:42:21.050000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:a6463a70e2dd1fca1c3c0406",
         "source": "zenn",
@@ -59162,6 +59238,36 @@
     ],
     "qiita": [
       {
+        "id": "qiita:ac91f4bb8814005b9108d40c",
+        "source": "qiita",
+        "author_tags": [
+          "waf",
+          "Security",
+          "Linux"
+        ],
+        "url": "https://qiita.com/Karinbiubiu/items/8cd79619ccd59b29712b",
+        "title": "SafeLine WAF でサプライチェーンインシデントのあとのこうげきをしらべる：チェックリストとトラブルシューティング",
+        "author": "Karinbiubiu",
+        "published_at": "2026-11-29T11:06:54+09:00",
+        "excerpt": "サプライチェーンインシデントで、あやしいパッケージやプラグイン、アップデートがみつかったとき、まずわけてかんがえたいことがあります。「なにがサーバーでうごいたか」と「そのあと、アプリケーションにどんなアクセスがあったか」です。 このきじでは、ふたつめのといを SafeLine WAF とほかのログでたしかめるための、チェックリストをつくります。SafeLine は、アプリケーションのまえでリバースプロキシとして HTTP/S トラフィックをフィルタリングし、モニタリングするセルフホストの WAF です。ウェブこうげきへのぼうぎょと、IP にもとづくレートリミットがドキュメントにあります。 ただし、ウェブアクセスのきろくだけでは、あやしいパッケージがじっこうされたか、クレデンシャルがぬすまれたかまではわかりません。WAF のきろくを、アプリケーション、にんしょう、デプロイ、ホストのしょうせきとつなげることが、このちょうさのポイントです。 1. ルーティングをかえるまえに、ログとじかんじくをそろえる サーバーのさいきどうや DNS のへんこうよりさき"
+      },
+      {
+        "id": "qiita:d5fe7c6fd2af7fb97ee715bc",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "個人情報",
+          "設計",
+          "Database",
+          "認可"
+        ],
+        "url": "https://qiita.com/receiptroller/items/d38371f01ab2a49f08cb",
+        "title": "トークンを持っているだけで通すなら、合鍵を配っているのと同じ",
+        "author": "receiptroller",
+        "published_at": "2026-11-29T10:56:59+09:00",
+        "excerpt": "「必要な項目だけ渡す」権限とトークンの設計 はじめに 連載の4回目です。 「漏れて困るデータは、最初から持たない」業務DBから個人情報を切り離す設計 メールアドレスのハッシュは匿名ではない DBを暗号化しても、DBを読める人には読める 前回は「暗号化が守るのは、鍵を使えない人からだけ。その先は認可の仕事」と書いて終わりました。今回はその先です。保管庫に預けた住所を、 誰に、どこまで渡すか 。 多くのシステムでは、ここが一番ゆるくなっています。 配送会社には、毎朝その日の出荷分の住所をCSVで送っている 連携先にはAPIキーを1本渡してあり、それで全顧客の情報が取れる 管理画面は、ログインさえすれば全員が全項目を見られる どれも「相手は認証済みだから」で済ませています。しかし、認証が答えているのは「あなたは誰か」だけです。「この注文の住所を、いま見てよいか」には、何も答えていません。 認証と認可は、別の質問 認証 ：あなたは誰か 認可 ：あなたは、これをしてよいか 住所を1件渡すかどうかを決めるには、「誰か」だけでは足りません。少なくとも、次の5つ"
+      },
+      {
         "id": "qiita:ea60236d277aca294f7377e0",
         "source": "qiita",
         "author_tags": [
@@ -79978,6 +80084,51 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:77e50f922455311123f0c67a",
+        "source": "medium",
+        "author_tags": [
+          "phishing",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@kithmigithara19/cybersecurity-foundations-04-cfd875d0ebfb",
+        "title": "Cybersecurity Foundations #04",
+        "author": "Kithmi Githara",
+        "published_at": "2026-11-29T02:31:01+00:00",
+        "excerpt": "Social Engineering & Phishing: How Attackers Exploit Human Psychology Continue reading on Medium »"
+      },
+      {
+        "id": "medium:582346f8d78d3cba0162caa7",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "cybersecurity",
+          "security-testing",
+          "infosec",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/penetration-testing-hub/the-scan-found-eleven-hostnames-the-authorisation-covered-one-0c8a56e0e396",
+        "title": "The Scan Found Eleven Hostnames. The Authorisation Covered One.",
+        "author": "Tanmay Joshi",
+        "published_at": "2026-11-29T02:05:22+00:00",
+        "excerpt": "Owning the domain isn’t the same as owning the server. How I read a scope before the first request, using one fictional SaaS and the… Continue reading on Penetration Testing Hub »"
+      },
+      {
+        "id": "medium:2e6f148f478c30092e4c0d12",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "careers",
+          "technology",
+          "ethical-hacking",
+          "hacking"
+        ],
+        "url": "https://medium.com/@yua.mikanana19/you-spent-10-years-in-cybersecurity-at-an-mnc-542e21d0b925",
+        "title": "You Spent 10 Years in Cybersecurity at an MNC.",
+        "author": "Yua Mikanana",
+        "published_at": "2026-11-29T02:00:24+00:00",
+        "excerpt": "Your salary increased. Your job title improved. Your technical skills quietly expired. And now HR wants to discuss organizational… Continue reading on Medium »"
+      },
       {
         "id": "medium:18cb8511179a7a4d765c6d5d",
         "source": "medium",
