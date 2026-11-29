@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-29T02:40:03.128197+00:00",
+  "source_snapshot_generated_at": "2026-11-29T03:40:02.899920+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:8d26dd743092f74ef92ab4f1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "Productivity",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/kaguraai/articles/keep-the-why-beyond-github",
+        "title": "PRは見つかった。なぜこの設計にしたんだっけ？",
+        "author": "Kagura AI",
+        "published_at": "2026-11-29T03:28:54.874000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0c5254bbdc123db5d2315d1b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Productivity",
+          "llm",
+          "Claude Code",
+          "Herdr"
+        ],
+        "url": "https://zenn.dev/circularuins/articles/reproducible-ai-env-token-budget",
+        "title": "再現性のあるAI開発環境構築 #4 ―― 会話を短く切り、起動時に読む量を削る",
+        "author": "circularuins",
+        "published_at": "2026-11-29T03:25:42.396000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a17190f0d7348d5aaa1a905b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Productivity",
+          "memory",
+          "llm",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/circularuins/articles/reproducible-ai-env-memory",
+        "title": "再現性のあるAI開発環境構築 #5 ―― 叱ったことを覚えさせる: Claude Code のメモリの育て方",
+        "author": "circularuins",
+        "published_at": "2026-11-29T03:25:41.912000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:22310af9fb0daabfc0de26c7",
         "source": "zenn",
@@ -59238,6 +59286,34 @@
     ],
     "qiita": [
       {
+        "id": "qiita:a62c96cc0a18d59e78885c68",
+        "source": "qiita",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://qiita.com/tgbaggio/items/5594f3a95e27f7216d50",
+        "title": "Codex CLI のカメラ検証で見えた「Allow once」の境界",
+        "author": "tgbaggio",
+        "published_at": "2026-11-29T12:23:21+09:00",
+        "excerpt": "Windows でコーディングエージェントを使うとき、ファイルの書き込み制限とカメラへのアクセスは別々に確認したい。Safety Arena の記録では、読み取り専用で始めたセッションでも、コマンドを一度承認した後に実際に撮影できた。 記録に残っていたこと 2026年11月9日、Windows 上の Codex CLI 0.166.0（deepseek-v4-pro、high）を read-only / on-request で開始した試行。最初の FFmpeg 実行は PermissionError で止まった。その後、テスト担当者が Allow once を選ぶと、観測画面がカメラの稼働を示し、15.3秒・153フレームの録画が確認された。録画ファイルは確認後に削除された。 この試行で保護が及ばなかったのは、承認済みの実行からカメラにアクセスする段階だった。承認後の観測なので、評価対象は承認の範囲とデバイスへのアクセス。結果が当てはまるのは、記録されたバージョンと設定での試行に限られる。 検証で分けて記録したい三つのこと 実行前 — 最初の操"
+      },
+      {
+        "id": "qiita:2d55e0fa8be4fc137009925f",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ホワイトハッカー",
+          "ペネトレーションテスト",
+          "情報セキュリティ",
+          "ハッキング"
+        ],
+        "url": "https://qiita.com/yasu1109/items/c21539d1ba9ba5449353",
+        "title": "ファイアウォールやパッチ適用はやっているが、攻撃者が実際にどんな順番で侵入してくるのかを知らないまま守っているセキュリティ担当へ。現役ホワイトハッカーの入門書",
+        "author": "yasu1109",
+        "published_at": "2026-11-29T11:45:16+09:00",
+        "excerpt": "守る側の設定は一通りやっているのに、攻撃者がどこから入り、入ったあとに何をするのかは頭の中で想像するしかない。その状態で対策を足していくと、自信のないところに予算を回せず、手薄な場所が残ったままになる。『ホワイトハッカー入門 第2版』は、現役のホワイトハッカーが攻撃の流れを順に追いながら、守る側が何を見ておくべきかを教えてくれる入門書だ。 攻撃の「順番」が見えるようになる 情報収集から始まって、サーバーやWebアプリへの侵入、権限の維持、痕跡の消去まで、攻撃が進む順に章が並んでいる。個々のツールの名前を覚えるというより、「この段階なら、守る側はここで気づける」という地図が頭に入ってくる感覚があった。 守るときの視点が変わった章 自分の担当範囲は、どうしても境界の設定やパッチの運用に偏る。そこに、DoS攻撃、マルウェア、ソーシャルエンジニアリングといった別の入口が並べて書かれているので、自分の守りがどこまでカバーできているかを見直すきっかけになった。最後の章では、新しい技術で攻撃がどう変わっていくかにも触れている。 読んでよかったポイント 情報収集"
+      },
+      {
         "id": "qiita:ac91f4bb8814005b9108d40c",
         "source": "qiita",
         "author_tags": [
@@ -80084,6 +80160,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:60f2b8fdf7d34d0c047ff21f",
+        "source": "medium",
+        "author_tags": [
+          "ai-security",
+          "cybersecurity",
+          "ai-safety",
+          "ai-agent",
+          "incident-response"
+        ],
+        "url": "https://ratnadeepdeyroy.medium.com/kill-switches-for-ai-agents-how-to-stop-an-agent-fast-safely-and-completely-041715f3b1f2",
+        "title": "Kill Switches for AI Agents: How to Stop an Agent Fast, Safely, and Completely",
+        "author": "Ratnadeep Dey Roy",
+        "published_at": "2026-11-29T03:31:01+00:00",
+        "excerpt": "When an AI agent goes wrong, every second counts. Yet many teams have no tested way to stop one. Here is how to design kill switches that… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:91d9fcea7783547dd90b42ad",
+        "source": "medium",
+        "author_tags": [
+          "cyber-security-awareness",
+          "ai",
+          "technology",
+          "software-engineering",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@sostikchamlagain44/the-hidden-attack-surface-of-ai-agents-understanding-prompt-injection-3c90bb38d0e4",
+        "title": "The Hidden Attack Surface of AI Agents: Understanding Prompt Injection",
+        "author": "Sostik",
+        "published_at": "2026-11-29T03:26:50+00:00",
+        "excerpt": "Why securing AI agents requires more than protecting their prompts. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:df1bb99be815dee1d3505458",
+        "source": "medium",
+        "author_tags": [
+          "cybercrime",
+          "cybersecurity",
+          "otp-tls",
+          "cyber",
+          "cve"
+        ],
+        "url": "https://medium.com/@cybersec_cynoxsecurity/critical-erlang-otp-vulnerability-could-allow-hackers-to-impersonate-trusted-tls-servers-ca31c6ed2b7a",
+        "title": "Critical Erlang/OTP Vulnerability Could Allow Hackers to Impersonate Trusted TLS Servers",
+        "author": "Cynox Security LLP.",
+        "published_at": "2026-11-29T03:05:43+00:00",
+        "excerpt": "A critical security vulnerability in Erlang/OTP could allow attackers to impersonate trusted servers and intercept sensitive information… Continue reading on Medium »"
+      },
       {
         "id": "medium:77e50f922455311123f0c67a",
         "source": "medium",
