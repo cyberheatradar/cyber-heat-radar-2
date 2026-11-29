@@ -1,9 +1,69 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-29T03:40:02.899920+00:00",
+  "source_snapshot_generated_at": "2026-11-29T04:40:02.740445+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:d30a606e188a5b3bb51f8388",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "password",
+          "nist",
+          "Cyber Security"
+        ],
+        "url": "https://zenn.dev/headwaters/articles/bafc4d1732d8a9",
+        "title": "【Zenn力執筆】#16 「ひらけゴマ」はいつ変えるべきか？ 「定期変更」が推奨されなくなった理由",
+        "author": "nanami",
+        "published_at": "2026-11-29T03:48:09.819000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:17a576e6a7f46a0b94fd5812",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Zettelkasten",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/koheiwada/articles/zettelkasten-semantic-search-not-needed",
+        "title": "Zettelkasten に意味検索を足すのを 4 回やめた ── Claude Code は grep で困っていなかった",
+        "author": "kohei",
+        "published_at": "2026-11-29T03:48:05.120000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:86d70d8e961f2ec8e0be8ff1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "refactoring",
+          "legacy",
+          "modernization"
+        ],
+        "url": "https://zenn.dev/soliperse/articles/efe62b86a3cd4e",
+        "title": "90万行の旧システムを2〜3人・3か月で作り直す——テンセントが「AIに旧コードを移植させなかった」理由と4つの門番",
+        "author": "soliperse",
+        "published_at": "2026-11-29T03:47:33.362000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e6bc3b21ef72009009764931",
+        "source": "zenn",
+        "author_tags": [
+          "個人開発",
+          "教育",
+          "Security",
+          "Google Apps Script",
+          "Google Forms"
+        ],
+        "url": "https://zenn.dev/yukidev25/articles/b4cfc808821815",
+        "title": "その Google フォーム、回答が見え見えかも。先生が配る前に自分で点検するスクリプトを作った",
+        "author": "Yuki_Dev",
+        "published_at": "2026-11-29T03:47:02.807000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:8d26dd743092f74ef92ab4f1",
         "source": "zenn",
@@ -59286,6 +59346,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:16bc95d3c008f6fd6719e45a",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "fintech",
+          "KYC",
+          "biometrics",
+          "frauddetection"
+        ],
+        "url": "https://qiita.com/biometric-vision/items/9745e8cff081e58d62a0",
+        "title": "カザフスタンの融資KYC要件を仕様として読む：生体認証のトリガー条件と「重複顧客」の未定義領域（技術メモ）",
+        "author": "biometric-vision",
+        "published_at": "2026-11-29T13:29:53+09:00",
+        "excerpt": "出典（ロシア語の原分析）: https://biometric.vision/ru/blog/odin-chelovek-pyat-zajmov-chto-kazahstanskie-pravila-uzhe-trebuyut-a-chto-ostavili-na-usmotrenie-kreditora 数値・条文は出典の範囲に限定しています。製品紹介ではなく、規制をシステム要件として読み解くためのメモです。 背景 規制要件をKYCフローに落とすとき、最初に決めるのは「どのイベントで、どの照合を必須にするか」です。カザフスタンでは2026年に生体認証のルールが整理されましたが、読み込むと「本人確認（1:1）」のトリガーは定義されている一方、「同一人物の重複登録」の検出は要件として定義されていないことがわかります。 要件1：銀行の初回登録（イベント駆動） 根拠：ARDFM理事会決議第99号・国立銀行理事会決議第72号の共同決議（司法省登録第39186号）、2026年7月12日施行。 第24項第4号：銀行のモバイルアプリおよび（または）インターネッ"
+      },
+      {
+        "id": "qiita:fc84b088d745278f54ed5c7e",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "個人情報漏えい",
+          "不正アクセス",
+          "マネックス証券",
+          "証券口座"
+        ],
+        "url": "https://qiita.com/homhom44/items/012725c48334c4d2c470",
+        "title": "マネックス証券の口座開設システムで不正アクセス、メールアドレス約112万件と本人確認書類画像が漏えい。自分は対象か【2026年11月29日時点】",
+        "author": "homhom44",
+        "published_at": "2026-11-29T12:52:17+09:00",
+        "excerpt": "マネックス証券は、2026年11月13日（第1報）と11月27日（第2報）に、外部委託先が運営・管理する一部の口座開設システムへの不正アクセスで、個人情報が漏えいしたと発表しました。第2報で件数が確定し、メールアドレスは1,125,501件、本人確認書類の画像データは462人分（1,592件）とされています。 漏えいしたのは、口座開設のために登録されたメールアドレスと、一部の人の本人確認書類の画像です。氏名、口座番号、ログインパスワード、取引パスワードは、対象のデータベースに含まれていないと発表されています 売買や残高を管理する基幹システムとは別の系統で、ログインや取引への影響は確認されていない、とされています 画像が漏えいした462人には、11月27日までに個別に通知したと発表されています。通知が来ていなければ、画像の漏えい対象ではないと考えられます。メールアドレスの対象者全員に個別連絡があるかは、発表からは分かりません この記事では、何が起きたか、何が漏れたか、自分が対象かをどう調べるかを整理します。実際に何をするかの手順は、末尾の記事に書き"
+      },
+      {
+        "id": "qiita:7e5e1a0eb4c36e79b20a1146",
+        "source": "qiita",
+        "author_tags": [
+          "AIエージェント",
+          "Security",
+          "監査ログ",
+          "Vault",
+          "MCP"
+        ],
+        "url": "https://qiita.com/VakeeshM/items/83ba122b5da6545480ba",
+        "title": "AIエージェントにシークレットを渡すとき、プロンプトに書かない。実行時注入とハッシュチェーン監査ログ",
+        "author": "VakeeshM",
+        "published_at": "2026-11-29T12:41:28+09:00",
+        "excerpt": "この記事は AI エージェントのセキュリティ Advent Calendar 2026 の記事です。 開示: 私(Vakeesh)は Sandscale のファウンディングメンバーです。中立なレビューではありません。書くのは sandscale.dev のドキュメントにあることだけで、できないことも最後に書きます。 エージェントとシークレットの、よくある事故 データベースのパスワードや API キーをエージェントに使わせたいとき、いちばん手軽なのはプロンプトに貼ることです。しかしプロンプトに入った値は、会話の履歴にもログにも残りますし、モデルに渡ります。 Sandscale の Vault は、これを避けるための仕組みです。実行は参照を渡すだけで、値は起動時に Vault が注入します。Vault は Free を含む全プランで使えます。 実行時注入の流れ 手順は Give a run a secret にあります。 1. シークレットを一度だけ保存する sandscale vault kv put --mount secret app/db p"
+      },
+      {
         "id": "qiita:a62c96cc0a18d59e78885c68",
         "source": "qiita",
         "author_tags": [
@@ -80160,6 +80268,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:f4dab3719903dd09612fb539",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "linux",
+          "cybersecurity-news",
+          "soc-analyst",
+          "vulnerability"
+        ],
+        "url": "https://medium.com/@siddhapuradhruv6/sshole-the-new-openssh-flaw-letting-attackers-into-passwordless-accounts-d9dd3b393da9",
+        "title": "SSHole: The New OpenSSH Flaw Letting Attackers Into Passwordless Accounts",
+        "author": "Dhruv Siddhapura",
+        "published_at": "2026-11-29T04:17:21+00:00",
+        "excerpt": "What CVE-2026–123158 is, who it affects, and how a SOC analyst would watch for it. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:878d293518766e632e128292",
+        "source": "medium",
+        "author_tags": [
+          "open-source",
+          "local-llm",
+          "hugging-face",
+          "ai",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@iamsupcat/scanning-hugging-face-gguf-models-for-malware-with-gguf-radar-without-running-them-ai-trend-f25f11cf7caa",
+        "title": "Scanning Hugging Face GGUF Models for Malware with gguf-radar, Without Running Them | AI Trend ·…",
+        "author": "HomoFuturus",
+        "published_at": "2026-11-29T04:10:24+00:00",
+        "excerpt": "Five malicious GGUF repos on Hugging Face were downloaded 2,428 times. I read the code of a new free scanner, ran it on every model on my… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:86acdbd558e90b642c0b140a",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "artificial-intelligence",
+          "machine-learning",
+          "open-source",
+          "sri-lanka"
+        ],
+        "url": "https://medium.com/@kdjayakody/the-ai-model-you-download-can-be-the-malware-b5352d2eeb4b",
+        "title": "The AI Model You Download Can Be the Malware",
+        "author": "KD Jayakody",
+        "published_at": "2026-11-29T03:53:01+00:00",
+        "excerpt": "Five poisoned models on Hugging Face show where the risk in local AI really hides, and the habits that keep open models worth using. Continue reading on Medium »"
+      },
       {
         "id": "medium:60f2b8fdf7d34d0c047ff21f",
         "source": "medium",
