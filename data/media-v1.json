@@ -1,9 +1,71 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-28T23:40:03.051791+00:00",
+  "source_snapshot_generated_at": "2026-11-29T00:40:02.678563+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:a361bb9e55679bb5b22e2166",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "自動化",
+          "ChatGPT",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/temanashi_kobo/articles/e08e0937e18c9c",
+        "title": "自動化を小さく始める — AIエージェントに任せてよい仕事・いけない仕事の見分け方",
+        "author": "てまなし工房",
+        "published_at": "2026-11-29T00:33:45.580000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:49f2045d47375243ab890b00",
+        "source": "zenn",
+        "author_tags": [
+          "AWS",
+          "Security",
+          "AWS Security Hub",
+          "EventBridge",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/sk8jp/articles/cd8df711bf8490",
+        "title": "FSBP の例外は「やらない理由」だけでは通らなかった：2 段の 28 項目で、代わりの守りと気づく仕組みまで作った",
+        "author": "YAZ",
+        "published_at": "2026-11-29T00:00:05.450000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e7b739fdddbd2c9929ab21db",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "設計",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/tomnotelog/articles/commit-convention-mirrors-architecture-layers",
+        "title": "コミットの prefix をノートの3層に揃えた — 履歴を読むのは自分ではなく AI だから",
+        "author": "TomNoteLog",
+        "published_at": "2026-11-29T00:00:05.218000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:251c7b67c36c20aa8225f03e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Rust",
+          "Anthropic"
+        ],
+        "url": "https://zenn.dev/azally/articles/04f86246bc0530",
+        "title": "「現行どおり」は手抜きではなくなる。AIでシステムを移す時代に、本当にお金がかかる場所",
+        "author": "AZALLY",
+        "published_at": "2026-11-28T23:55:06.836000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:d0ed4a8d822cdf9f11bb76b3",
         "source": "zenn",
@@ -59037,6 +59099,54 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:ea60236d277aca294f7377e0",
+        "source": "qiita",
+        "author_tags": [
+          "AIエージェント",
+          "Security",
+          "セキュリティ診断",
+          "Devin",
+          "ClaudeCode"
+        ],
+        "url": "https://qiita.com/startdevin/items/983ac5f16feb9be2af02",
+        "title": "AIにセキュリティスキャンを任せたら、脆弱性だけでなく“攻撃者のシナリオ”まで出してきた ― Devin Security実録",
+        "author": "startdevin",
+        "published_at": "2026-11-29T09:10:20+09:00",
+        "excerpt": "はじめに Devin Security 2.0 を、学習用のサンプルアプリに対して実際に動かしてみました。この記事は、その実録です。どうやってスキャンを始め、何が見つかり、深刻度がどう決まり、どう直すところまで持っていくのか。公式ドキュメントの説明だけでは分かりにくい部分を、実際の出力とあわせて追っていきます。 題材にしたのは、チケット管理のサンプルアプリ（認証が未実装の学習用）です。実在のリポジトリ名やユーザー名は伏せ、以後は your-org/your-repo と表記します。見つかった内容自体は学習用アプリのものなので、そのまま載せています。 この記事の要点 Devin Security は、スキャン → 検出結果の確認 → 修正（PR作成）までを一つの流れでやってくれる 同じ脆弱性でも、深刻度は「脅威モデル」で文脈に応じて変わる。学習用なら Low、公開するなら High 相当、という具合に 起動はアプリ・チャット・API の3通り。確実なのは API。ちなみに /security は CLI コマンドではなくアプリのURLパス Devi"
+      },
+      {
+        "id": "qiita:dfd3e3484ebe563cbce3b45d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "サイバーセキュリティ",
+          "情報漏えい",
+          "セキュリティニュース",
+          "ESET"
+        ],
+        "url": "https://qiita.com/Kerdy/items/12d55ea550e11209272d",
+        "title": "11/29、今日のセキュリティニュース｜「パスワード管理ツール」の安全性を揺るがす6つのリスク、ESETが指摘",
+        "author": "Kerdy",
+        "published_at": "2026-11-29T09:08:25+09:00",
+        "excerpt": "この記事は、 note掲載記事 の転載です。 おはようございます、かーでぃです。 本記事は、様々なネットニュースサイトからセキュリティ記事を集めて提供している” セキュリティ関連ニュースRSS ”から、気になったニュースをピックアップして紹介しています。 情シスさんやサイバーセキュリティを担当されている方、逆に私のようにセキュリティ商材を取り扱う営業の皆様などに活用頂けると幸いです。 技術書典21 オンラインマーケット：2026年11月21日(土) 〜 12月6日(日) **新刊 **📚 EDRを入れたので安心しきっていませんか？ 📚 実践！エンドポイントセキュリティ 📚 「セキュリティ対策、できてますか？」に答える本 📚 せっかく本を書いたので「もっと」届けたい 30秒のショート動画解説 良かったら、高評価とチャネル登録をお願いします🙇 「パスワード管理ツール」の安全性を揺るがす6つのリスク、ESETが指摘 使用するアプリケーションやオンラインサービスの多様化に伴い、ユーザー1人が利用するパスワードの数は増加している。一方で、それらを一元的に保"
+      },
+      {
+        "id": "qiita:800ef99a5be1098e5a72b2ff",
+        "source": "qiita",
+        "author_tags": [
+          "Elasticsearch",
+          "Django",
+          "Python",
+          "全文検索",
+          "Security"
+        ],
+        "url": "https://qiita.com/takumi_engineer/items/d78243f4c4c47c9c960d",
+        "title": "Elasticsearchの権限変更が検索に反映されない事故を防ぐ ACL同期の実装",
+        "author": "takumi_engineer",
+        "published_at": "2026-11-29T09:00:22+09:00",
+        "excerpt": "全文検索の権限制御では、検索クエリに権限フィルタを入れるだけでは足りません。権限だけが変わった文書がインデックスに反映されないと、外したはずのユーザーに文書が見え続けます。この記事では、Django と Elasticsearch の構成で、権限変更を部分更新で確実に反映する実装と、その確認方法を示します。 前提 Python 3.11 以降、Django 5 系 elasticsearch-py（Elasticsearch 8 系のクライアント） インデックス documents に、keyword 型の allowed_groups がある 権限の正本は PostgreSQL の DocumentAccess に置く Elasticsearch 側の allowed_groups は、DB から作る写しとして扱います。写しである以上、ずれる前提で同期と検証を設計するのが私の考えです。 問題：権限だけが変わる更新は見落とされやすい 文書の取り込みは、本文のハッシュが変わったときだけ再処理する作りが多いです。この作りだと、本文が同じで権限だけ変わ"
+      },
       {
         "id": "qiita:61a1a9af3fdb40a1a0fb29c7",
         "source": "qiita",
