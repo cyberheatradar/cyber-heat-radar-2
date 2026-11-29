@@ -1,9 +1,104 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-29T04:40:02.740445+00:00",
+  "source_snapshot_generated_at": "2026-11-29T05:40:03.391213+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:3c683a24ce6968f87fedcbd7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "AIエージェント",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/singularity/articles/centaur-claude-code-plugin",
+        "title": "Claude Code のプラグイン Centaur を公開しました",
+        "author": "Isamu",
+        "published_at": "2026-11-29T05:35:51.377000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0d6aa1df67c83882917f485e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "AIエージェント",
+          "muse交換ノート",
+          "みー"
+        ],
+        "url": "https://zenn.dev/mii_mii/articles/dokushokai-sato-vol1-ch1",
+        "title": "ローカルLLMにとって無名のSF長編「地球連邦の興亡」に8.5点を付けた理由（第1章）【Muse交換ノート】",
+        "author": "みー",
+        "published_at": "2026-11-29T05:35:46.367000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0d664e564a25e2a7ad9fe4e0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GPU",
+          "画像生成",
+          "Stable Diffusion",
+          "ComfyUI"
+        ],
+        "url": "https://zenn.dev/yorumunnnnnn/articles/3aa362ba91abdf",
+        "title": "UnityからComfyUIのAPIを利用してローカル画像生成アプリを作ってみた",
+        "author": "rorororororororor",
+        "published_at": "2026-11-29T05:32:41.380000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ea23e1e14c63be815be13040",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rust",
+          "Tauri",
+          "llm",
+          "🛡️"
+        ],
+        "url": "https://zenn.dev/latencius/articles/2188bcb596ed03",
+        "title": "Electronを捨ててTauri v2 + Rust物理安全境界でローカルAIエージェントGUI「Cage」を作った話",
+        "author": "latencius",
+        "published_at": "2026-11-29T05:14:32.336000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:aaffa62941467714b9b41c8b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "SharePoint",
+          "GitHub Copilot",
+          "Claude Code",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/pepe_3_go/articles/ai-agents-split-local-m365-handoff",
+        "title": "Claude Code の仕事を Copilot と Antigravity で分担できるか──自己診断させ、受け渡しを1件試した",
+        "author": "いわい ゆう",
+        "published_at": "2026-11-29T04:51:40.049000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:be013d024e0493e2b31f6465",
+        "source": "zenn",
+        "author_tags": [
+          "iPhone",
+          "Security",
+          "Authentication",
+          "architecture"
+        ],
+        "url": "https://zenn.dev/anri99103/articles/71b394b27177ee",
+        "title": "[Architecture] iPhoneの盗難デバイス保護に見る認証と信頼境界",
+        "author": "Anri",
+        "published_at": "2026-11-29T04:40:49.540000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:d30a606e188a5b3bb51f8388",
         "source": "zenn",
@@ -59346,6 +59441,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:824bd3a7c101f6523932028f",
+        "source": "qiita",
+        "author_tags": [
+          "GitHubCopilot",
+          "Security",
+          "AIエージェント",
+          "CLI",
+          "SDK"
+        ],
+        "url": "https://qiita.com/phamxuanquyen22/items/6235fd22c9accfc9052f",
+        "title": "Copilot CLI・SDKで秘密情報をマージ前に検出する！オンデマンドSecret scanning入門",
+        "author": "phamxuanquyen22",
+        "published_at": "2026-11-29T14:29:51+09:00",
+        "excerpt": "執筆している2026年11月29日時点の情報です。Copilotのオンデマンド秘密情報検出は公開プレビューのため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 1. PRになる前に、秘密情報の混入を確認したい AIにコードを書かせるときも、人が修正するときも、認証情報を変更へ混ぜないことが重要です。PRレビューだけでなく、作業中の差分を確認する機会を増やしたい場面があります。 GitHubは2026年11月17日、Copilotの security-review specialistでGitHubのsecret scanningを実行する公開プレビュー を発表しました。11月18日にはSDKの認証条件が追記されています。 本稿はCLI・Copilot app・SDKの導入条件へ焦点を当てます。実際のスキャン、検出精度、SDK統合は検証していません。 参考情報 Secret scanning on demand for developers and agents 2. この記事で分かること 従来のLLMレビューへ追加さ"
+      },
+      {
+        "id": "qiita:1584c7355e04a632c9a7bdbb",
+        "source": "qiita",
+        "author_tags": [
+          "Hashicorp",
+          "HashiCorpVault",
+          "Vault",
+          "secret",
+          "Security"
+        ],
+        "url": "https://qiita.com/fukuda34/items/4f23d0b591bae697bdb6",
+        "title": "改めて、正しくシークレットを管理しましょう",
+        "author": "fukuda34",
+        "published_at": "2026-11-29T14:28:46+09:00",
+        "excerpt": "はじめに 先月、IPAから 情報セキュリティ白書2026 が公開されました。 その中では、幾つかのセキュリティー・インシデントの事例(P.21 (2)ランサム攻撃の被害事例)が紹介されています。いずれも、パスワードを盗まれて、それを使って、普通にシステムに侵入し、情報を盗み出しています。 攻撃者は、今は総当たり攻撃などはしていません。システムの穴を見つけて、パスワードを窃取しています。そして、別のタイミングでそのパスワードを使って、システムに侵入し、重要情報を窃取します。このアクセスは、正しいパスワードを使ってアクセスをしているため、検知できません。 こういった攻撃から守るために、シークレット管理は重要になっています。 シークレットとは タイトルでシークレットという言葉を使っています。シークレットとは、日本語で言えば、秘密なのですが、ここでは、特定のシステムにアクセスするための権限と紐づいた認証情報です。クレデンシャルと言われることもあります。 具体的には、 データベースにアクセスする際のパスワード クラウド・サービスへアクセスする時に必要なAP"
+      },
+      {
         "id": "qiita:16bc95d3c008f6fd6719e45a",
         "source": "qiita",
         "author_tags": [
@@ -80268,6 +80395,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:894f28b61e79612247a84dc9",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "national-security",
+          "ciso",
+          "digital-government",
+          "cloud-security"
+        ],
+        "url": "https://amitspitzer.medium.com/hackers-breached-the-air-forces-flagship-cloud-through-the-same-channel-built-to-patch-it-c111c9abadb6",
+        "title": "Hackers Breached the Air Force’s Flagship Cloud Through the Same Channel Built to Patch It",
+        "author": "Amit Spitzer",
+        "published_at": "2026-11-29T05:20:16+00:00",
+        "excerpt": "The breach itself isn’t the detail that should keep anyone up at night. Continue reading on Medium »"
+      },
       {
         "id": "medium:f4dab3719903dd09612fb539",
         "source": "medium",
