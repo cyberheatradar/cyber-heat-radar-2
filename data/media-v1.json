@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-30T16:40:02.601459+00:00",
+  "source_snapshot_generated_at": "2026-11-30T17:40:02.733568+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:89f739852af212a2b2de7193",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "OpenAI",
+          "Claude",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/t_tokunaga/articles/2026-12-01-ai-model-stack-cost-breakdown-2026-11",
+        "title": "個人開発のAI利用構成（2026年11月）と2026年10月の利用額をAPI換算する",
+        "author": "TakumiTOKUNAGA",
+        "published_at": "2026-11-30T17:39:59.341000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:fd85bbb39871b41a690fcdc4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Claude",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kaminariume/articles/agent-environments-overview",
+        "title": "どの入口からでも、同じコンテキストとタスクを扱いたい。AIエージェントの環境の全体像",
+        "author": "kaminariume",
+        "published_at": "2026-11-30T17:01:46.291000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ddc0754a7f391fa14442c697",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "llm",
+          "Claude",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/novusedge/articles/168bfa61fb3309",
+        "title": "あなたのAIエージェントは怠けている",
+        "author": "NovusEdge",
+        "published_at": "2026-11-30T16:57:10.922000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e51e2763ac70f41fff5269d7",
         "source": "zenn",
@@ -62340,6 +62388,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:d00962000bd1687daa642510",
+        "source": "qiita",
+        "author_tags": [
+          "暗号",
+          "Security",
+          "耐量子暗号",
+          "RSA",
+          "量子コンピュータ"
+        ],
+        "url": "https://qiita.com/emi_ndk/items/2b78d0d4e03de04a9425",
+        "title": "【速報】「AIがRSA-2048を破った」は根拠ゼロ。ハッシュが示す本命は格子暗号、HTTPSとSSHの耐量子鍵交換が揺らぐ",
+        "author": "emi_ndk",
+        "published_at": "2026-12-01T02:17:23+09:00",
+        "excerpt": "「RSA-2048が破られたらしい」と聞いて鍵の総入れ替えを始めようとしているなら、手を止めてこの記事を読んでください。 2026年11月29日、 イーロン・マスク が「フロンティアAIラボがRSA-2048を破ったらしい」という投稿に「 I've heard this from a few people 」と返信し、噂は一晩で世界中に広がりました。 ところが翌30日、暗号学者の Nadim Kobeissi が「 その結果はRSAとは関係ない 」と明言し、論文タイトルの SHA3-256ハッシュ を公開しました。そのハッシュと一致するタイトル候補に含まれていたのは、RSAではなく「 module lattices 」と「 power-of-two cyclotomic rings 」でした。 これは、あなたのブラウザとSSHがいま使っている 耐量子暗号ML-KEMの数学的な土台 そのものです。 結論から言うと RSA-2048は破られていません。破られたなら証明は「2つの素因数を公開する」だけで済みますが、11月30日時点で誰も公開していません"
+      },
+      {
+        "id": "qiita:dc7a4ecf3ea14a5df255cd55",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "cloudflare",
+          "waf",
+          "Claude",
+          "Security"
+        ],
+        "url": "https://qiita.com/kou1046/items/e510a49470bbe8616261",
+        "title": "個人用途の MCP なら WAF で十分。MCP の前に門番を並べてみる",
+        "author": "kou1046",
+        "published_at": "2026-12-01T02:14:00+09:00",
+        "excerpt": "今日の問い 私は個人用途で公開するサービスを、これまで Cloudflare の WAF で守ってきたことが多いです。安いし、手軽だから。自分だけが使うようなものなら、認可まで作り込まなくても、これで困っていません。 公開した MCP サーバーも、同じやり方で守れるはずです。ただ、繋いでくるのはブラウザではなく、claude.ai や ChatGPT のような Web の AI クライアント。こちらが設定できるのは URL と、クライアントによってはリクエストにヘッダーがいくつか載せる、くらいです。 ふだん WAF に書いている守りを、claude.ai の前に1つずつ置いてみます。どこまで効くでしょうか。 TL;DR 個人用途の MCP なら、WAF に合言葉を1つ仕込めば十分。認可までは要らない。 ただ、置ける守りは繋いでくるクライアント次第。claude.ai だと URL とヘッダーくらい。 「誰か」を見るはずの Cloudflare Access ですら、 Authorization ヘッダーの合言葉1つで通る。 WAF が見るのは「通"
+      },
+      {
         "id": "qiita:35f1ea60ec1e5d3a9faf8837",
         "source": "qiita",
         "author_tags": [
@@ -84043,6 +84123,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:749d9064d49f6f8ceaa57117",
+        "source": "medium",
+        "author_tags": [
+          "cpanel",
+          "system-administration",
+          "email-security",
+          "cybersecurity",
+          "phishing"
+        ],
+        "url": "https://medium.com/@iamdaanial/phishing-in-the-inbox-cpanel-spam-threshold-set-to-10-24e397359575",
+        "title": "Phishing in the Inbox: cPanel Spam Threshold Set to 10",
+        "author": "Daanial Farrukh",
+        "published_at": "2026-11-30T17:14:38+00:00",
+        "excerpt": "A field story about a phishing email that SpamAssassin scored correctly and still delivered — the one number almost nobody checks — and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0e31c7a56de8bb60fe40704c",
+        "source": "medium",
+        "author_tags": [
+          "phishing",
+          "banking",
+          "cybersecurity",
+          "cyber-security-awareness",
+          "scam"
+        ],
+        "url": "https://medium.com/@christianaho169/that-your-account-has-been-suspended-text-could-empty-your-bank-account-89cb93e07c96",
+        "title": "That “Your Account Has Been Suspended” Text Could Empty Your Bank Account",
+        "author": "Christianah Olaitan",
+        "published_at": "2026-11-30T17:06:01+00:00",
+        "excerpt": "You get a text that looks like it’s from your bank. “Unusual activity detected. Your account has been suspended. Verify now to avoid… Continue reading on Medium »"
+      },
       {
         "id": "medium:3995e43a6a4dbc4cc6bbe947",
         "source": "medium",
