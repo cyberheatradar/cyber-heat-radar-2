@@ -1,9 +1,40 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-30T17:40:02.733568+00:00",
+  "source_snapshot_generated_at": "2026-11-30T18:40:02.728394+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:340dec9321a3482d2917be0c",
+        "source": "zenn",
+        "author_tags": [
+          "Google Cloud",
+          "Security",
+          "Identity Platform",
+          "Firebase Auth"
+        ],
+        "url": "https://zenn.dev/ytetsuro/articles/6f2047cc5c3c5c",
+        "title": "Identity Platformで何もロールを指定していないSAでも鍵ファイルがあればカスタムトークンが発行できる話",
+        "author": "ytetsuro",
+        "published_at": "2026-11-30T17:44:05+00:00",
+        "excerpt": "この記事は Optimind AdventCalendar 1日目の記事です。 Identity Platform / Firebase Authentication を利用しているプロジェクトでは、同一プロジェクトのサービスアカウント（SA）の鍵を入手すると、その SA に IAM ロールが付与されていなくても、任意のユーザーとしてログインできることが分かった。 信じられないかもしれないのでもう一度書く 例えロールが全く何も指定されていないSA であったとしても鍵ファイルがあればカスタムトークンは作れる。 ちなみにだが、これはGCPとしては仕様だという回答はサポートから貰っている。(P..."
+      },
+      {
+        "id": "zenn:212ade1ada7f1a49cbd96ce2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Notion",
+          "Claude",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kaminariume/articles/file-based-tasks-for-agents",
+        "title": "AIエージェントに任せる開発タスクを、フォルダとファイルで管理する",
+        "author": "kaminariume",
+        "published_at": "2026-11-30T17:40:36.186000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:89f739852af212a2b2de7193",
         "source": "zenn",
@@ -443,6 +474,16 @@
         "author": "FXハムラット",
         "published_at": "2026-11-30T12:44:27.189000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:7a146711c1fdd0e7d9b25b54",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/denden_ai/books/claude-code-safety-design",
+        "title": "Claude Code に任せる範囲を広げる安全設計 — 権限・hooks・戻し方の実践",
+        "author": "DENDEN",
+        "published_at": "2026-11-30T12:31:11+00:00",
+        "excerpt": "Claude Code にサーバー作業や複数セッションの並行作業まで任せるときの、止める仕組みと戻す仕組みをまとめた本です。権限ルール（allow / ask / deny）の書き方と落とし穴、PreToolUse の hook で危ないコマンドや大事なファイルへの書き込みを止める方法とそのテストの仕方、サーバー作業の手順化、複数セッションの事故の防ぎ方、/rewind・git・世代バックアップでの戻し方、設定の点検までを、手元で動きを確かめたコードと設定例つきで扱います。公式ドキュメントで仕様を確かめたうえで、どの層に何を置くかの判断を中心に書いています。最初の2章（考え方と権限ルール）は無料で読めます。"
       },
       {
         "id": "zenn:87aef7713adc42746a90bb70",
@@ -84123,6 +84164,102 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:9f4812445eccd6b30a0dadac",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "data-security",
+          "startup",
+          "small-business",
+          "software-development"
+        ],
+        "url": "https://medium.com/@hamza_67177/cybersecurity-basics-for-startups-a-practical-checklist-6d436bf683ca",
+        "title": "Cybersecurity Basics for Startups: A Practical Checklist",
+        "author": "RedPledge",
+        "published_at": "2026-11-30T18:14:21+00:00",
+        "excerpt": "The essential protections every small team can put in place without a security department or a big budget. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:31f05a1489e930fab46806f6",
+        "source": "medium",
+        "author_tags": [
+          "incident-response",
+          "digital-forensics",
+          "cybersecurity",
+          "ransomware",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@reblinecybersec/queens-public-library-ransomware-attack-lessons-for-enterprise-security-teams-7c0bb7100ad1",
+        "title": "Queens Public Library Ransomware Attack — Lessons for Enterprise Security Teams",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-11-30T18:08:39+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:720293265cb8062e4a3e2042",
+        "source": "medium",
+        "author_tags": [
+          "data-breach",
+          "infostealer",
+          "siber-guvenlik",
+          "cybersecurity",
+          "darkweb"
+        ],
+        "url": "https://medium.com/@ctoleak/i%CC%87%C5%9Fletmenizin-internete-a%C3%A7%C4%B1k-kap%C4%B1lar%C4%B1-attack-surface-management-nedir-b54945ea7606",
+        "title": "İşletmenizin internete açık kapıları: attack surface management nedir",
+        "author": "Ctoleak",
+        "published_at": "2026-11-30T18:08:10+00:00",
+        "excerpt": "Unutulmuş bir test sitesi, güncellenmemiş bir yönetim paneli ya da açık bırakılmış bir uzak bağlantı… Attack surface management… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e7baa73a1a8726e51fe61946",
+        "source": "medium",
+        "author_tags": [
+          "identity-security",
+          "cloud-security",
+          "azure",
+          "cybersecurity",
+          "aws"
+        ],
+        "url": "https://medium.com/@tiphics/how-one-stolen-password-becomes-a-cloud-breach-and-where-iam-stops-it-dc5769d67770",
+        "title": "How One Stolen Password Becomes a Cloud Breach (and Where IAM Stops It)",
+        "author": "Allen-N | Cloud Security Engineer",
+        "published_at": "2026-11-30T18:03:08+00:00",
+        "excerpt": "Part 2 of an occasional series on identity security. Part 1: Everyone Is a Cybersecurity Expert. So What Does Real Expertise Look Like? Continue reading on Medium »"
+      },
+      {
+        "id": "medium:bf14467f08ef4df85166f7b5",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "siber-guvenlik",
+          "infostealer",
+          "data-breach",
+          "darkweb"
+        ],
+        "url": "https://medium.com/@ctoleak/ara%C3%A7-ilan%C4%B1-servis-randevusu-sigorta-paneli-otomotivde-%C5%9Fifreler-nas%C4%B1l-%C3%A7al%C4%B1n%C4%B1yor-2b891f5a932c",
+        "title": "Araç ilanı, servis randevusu, sigorta paneli: otomotivde şifreler nasıl çalınıyor",
+        "author": "Ctoleak",
+        "published_at": "2026-11-30T18:01:42+00:00",
+        "excerpt": "Otomotiv sektörü de dijitalleşti. Bayilerin, servislerin ve ilan veren işletmelerin kullandığı panellere giriş şifreleri, infostealer adı… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a9ee9989310d8cf0d4bf6599",
+        "source": "medium",
+        "author_tags": [
+          "browser-exploitation",
+          "cve",
+          "chrome-security",
+          "cybersecurity",
+          "zero-day"
+        ],
+        "url": "https://medium.com/@reblinecybersec/google-chrome-zero-day-understanding-cve-2026-125350-ed04a2a0855c",
+        "title": "Google Chrome Zero-Day — Understanding CVE-2026–125350",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-11-30T18:01:14+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
       {
         "id": "medium:749d9064d49f6f8ceaa57117",
         "source": "medium",
