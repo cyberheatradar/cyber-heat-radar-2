@@ -1,9 +1,24 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-30T19:40:02.776104+00:00",
+  "source_snapshot_generated_at": "2026-11-30T20:40:02.743835+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:13b5f07025642a22b87b0326",
+        "source": "zenn",
+        "author_tags": [
+          "JavaScript",
+          "Security",
+          "CSP",
+          "Cloudflare Workers"
+        ],
+        "url": "https://zenn.dev/zeuslab/articles/9daa648d91aa31",
+        "title": "購入ボタンを押してもページを離れない決済の窓——Gumroad の overlay・CSP・Permissions-Policy",
+        "author": "ZEUS LAB",
+        "published_at": "2026-11-30T19:46:25.159000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:1c15740177a7e8375877f94a",
         "source": "zenn",
@@ -62445,6 +62460,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:aea41a809d15671554c1dcc7",
+        "source": "qiita",
+        "author_tags": [
+          "AIエージェント",
+          "システム設計",
+          "Security",
+          "FinOps",
+          "ガバナンス"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/d5e2174ec7b7b94965d0",
+        "title": "AIを導入するより、運用の型を先に置く——特定製品のガイドを、ベンダー中立に読む",
+        "author": "mhamadajp",
+        "published_at": "2026-12-01T05:21:45+09:00",
+        "excerpt": "営業と経理と開発で、AIの台帳が揃っていない たとえば、金曜の午後です。営業は顧客情報の分析に、部門で契約した生成AIを使っています。経理は別のAIで請求書を読みます。開発では、AIエージェントがソースコードを修正しています。どれも、その部門の仕事としては筋が通っています。 会社全体では、3つの問いが残ります。データはどこへ送られたか。誰の権限で処理したか。今月の費用はいくらか。人が画面を閉じていても、エージェントは処理を続けることがあります。従来の「誰がログインしているか」では、この3つは揃いません。 これは、クラウド普及期の シャドーIT と同じ種類の問題です。シャドーITは、情報システム部門の台帳にないサービスを、部門が独自に使うことです。AIの場合、そのサービスが人の操作なしに、別のシステムを動かせます。 マイクロソフトの『ITリーダーのための、確信を持ってAIをスケールさせるガイド』（英語名は The IT Leader’s Guide to Scaling AI with Confidence）は、この詰まりを指摘しています。資料自体"
+      },
+      {
+        "id": "qiita:a660be0ab3139fdf960492d0",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Anthropic",
+          "Security",
+          "apiキー",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/supportapp3/items/6154bbc7c830bc038502",
+        "title": "Claude Code に .env のキーを消させても、変更前の .env が ~/.claude/file-history に平文で残る：/exit 後も残り、fileCheckpointingEnabled=false なら作られなかった（Claude Code 2.1.332で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-01T05:19:30+09:00",
+        "excerpt": "先に結論 Claude Code に「 .env から API キーの値を消して」と頼み、Edit ツールで消してもらいました。 .env からは消えましたが、 変更前の .env がまるごと ~/.claude/file-history/<セッションID>/ に平文でコピーされていました （ダミーのキーで確認）。 /rewind で元に戻すためのチェックポイント（変更前のスナップショット）です。 試したこと ~/.claude/file-history 対話画面で Read → Edit（キーの行を空にする） 変更前の .env （キー入り）が @v1 として残った 。権限 -rw-r--r-- （今回の環境。umask 022） そのまま /exit @v1 は残り、変更後の @v2 が増えた Edit ではなく Write で .env 全体を書き直す 同じく @v1 にキー入り Bash（ sed -i ）で消させる 作られなかった settings.json に \"fileCheckpointingEnabled\": false 作られ"
+      },
+      {
+        "id": "qiita:141399b32f8b699143851135",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "reinvent",
+          "Security",
+          "サプライチェーン攻撃",
+          "npm"
+        ],
+        "url": "https://qiita.com/tadokoro88/items/5cfe27a0231befbd7dc9",
+        "title": "AI が提案したパッケージ、信じて大丈夫？多層防御で守るソフトウェアサプライチェーン【AWS re:Invent 2026】",
+        "author": "tadokoro88",
+        "published_at": "2026-12-01T04:58:02+09:00",
+        "excerpt": "AWS re:Invent 2026 でソフトウェアサプライチェーンセキュリティのワークショップに参加したので紹介します。 AI アシスタントが提案したパッケージを入れてビルドの認証情報を盗まれる攻撃を自分で実行し、それを止める防御を 1 層ずつ実装していく内容でした。 どの対策もそれだけでは破られる前提で、多層防御で守ることが重要であると実感しました。 1. 元ネタ Securing Your AI-Accelerated Software Supply Chain with AWS Well-Architected (SEC391) セッション説明 (原文) Modern software depends on open-source packages from npm, PyPI, and Maven. AI assistants pull them into your codebase faster than ever, sometimes suggesting packages that don’t exist or shouldn’t"
+      },
+      {
         "id": "qiita:8f4d1f4f14b84c17e108abe4",
         "source": "qiita",
         "author_tags": [
@@ -84193,6 +84256,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:7fd532cef5676f3faea041a5",
+        "source": "medium",
+        "author_tags": [
+          "logistics",
+          "ai",
+          "ai-agent",
+          "prompt-injection-attack",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@rrajbh/the-load-tender-that-talks-back-prompt-injection-risks-in-freight-5ac7c2bc69a8",
+        "title": "The Load Tender That Talks Back: Prompt Injection Risks in Freight",
+        "author": "Rajat Rajbhandari, PhD",
+        "published_at": "2026-11-30T20:09:15+00:00",
+        "excerpt": "Nov 30, 2026 · @rajat Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f983c394ba1cef431befd384",
+        "source": "medium",
+        "author_tags": [
+          "incident-response",
+          "logging",
+          "it-infrastructure",
+          "network-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@kazemmortazavi/sizing-centralized-firewall-logging-log-volume-retention-and-storage-in-practice-cfde4defd96c",
+        "title": "Sizing Centralized Firewall Logging: Log Volume, Retention and Storage in Practice",
+        "author": "Kazem Mortazavi",
+        "published_at": "2026-11-30T20:01:01+00:00",
+        "excerpt": "When teams plan centralized logging for their firewalls, the first number they reach for is usually the device count. Continue reading on Medium »"
+      },
       {
         "id": "medium:1a3f8c7e98837ca9d9b5d5b3",
         "source": "medium",
