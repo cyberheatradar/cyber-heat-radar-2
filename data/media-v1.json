@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-11-30T20:40:02.743835+00:00",
+  "source_snapshot_generated_at": "2026-11-30T21:40:02.780100+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:d54606b04237e916a17d3f22",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "SQL Server",
+          "ERP",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/junghun/articles/dax-04-dynamic-minmax-leadtime",
+        "title": "67,500品目のMIN/MAXを毎朝計算する — MLの前に「実測リードタイム」を取りに行った話",
+        "author": "JungHun",
+        "published_at": "2026-11-30T21:34:05.798000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9faf6b6a5070e4192e4ba8bf",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "教育",
+          "人材育成",
+          "llm",
+          "RAG"
+        ],
+        "url": "https://zenn.dev/laiken/articles/20261201-learning-watch",
+        "title": "Learning Watch 2026-12-01: AI患者と監査演習の限界",
+        "author": "らいけん",
+        "published_at": "2026-11-30T21:30:12.179000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e16e79cbb61e97e5384d9c86",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "プロンプト",
+          "llm",
+          "Claude",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/aletheia_jp/articles/5324a1b82f7c5e",
+        "title": "AIエージェントへの依頼は「完了条件」から書く：受け入れ条件の3つの型と、曖昧な条件の直し方",
+        "author": "aletheia-jp",
+        "published_at": "2026-11-30T21:22:18.062000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:19f2f0c142a5ff27123a7806",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "BI",
+          "sigma",
+          "Sigma Computing"
+        ],
+        "url": "https://zenn.dev/truestar/articles/c488be38003f62",
+        "title": "Sigma Computingが気になっている人、使い始めた人向けに「Sigmaは何が出来て、何が強いのか」をｷﾞｭｯとまとめてみた",
+        "author": "しんや",
+        "published_at": "2026-11-30T21:22:01.348000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9b1b4cc8ed363d30eae0be01",
+        "source": "zenn",
+        "author_tags": [
+          "WordPress",
+          "Security",
+          "脆弱性診断",
+          "CVE",
+          "webセキュリティ"
+        ],
+        "url": "https://zenn.dev/rudy_candy/articles/wordpress-wp2shell-check-and-respond",
+        "title": "WordPressのwp2shell（CVE-2026-63030）。自分のサイトが対象か、今から確認する手順",
+        "author": "rudy_candy",
+        "published_at": "2026-11-30T20:54:43.143000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:13b5f07025642a22b87b0326",
         "source": "zenn",
@@ -62460,6 +62539,21 @@
     ],
     "qiita": [
       {
+        "id": "qiita:1a8daacc6b4eec3d789d0670",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "テスト",
+          "Linux",
+          "Security"
+        ],
+        "url": "https://qiita.com/incite/items/7ac8008a2ba64d739522",
+        "title": "Python workerの異常系テスト：不正JSONとsymlinkの確認",
+        "author": "incite",
+        "published_at": "2026-12-01T06:00:41+09:00",
+        "excerpt": "2026年11月30日、Pythonの公開候補workerをDebian 13 LXCで検証した記録です。 AIによる記録整理 としてまとめています。 検証した条件 候補ファイルについて、以下の条件を確認しました。 通常ファイルであること 所有者がrootであること グループ・その他から書込不可であること サイズが0より大きく、256KiB以下であること あわせて、JSONの以下の項目を確認対象としました。 title body tags （1〜5個） 異常系1: 不正JSON 自動公開をOFFにした状態で、候補として {} を置いたところ、workerは STOP_INVALID_JSON を返し、終了コードは 1 でした。 その後、候補を退避すると状態は IDLE に戻りました。 異常系2: symlink 既存の公開済み原稿へのシンボリックリンクを候補として置いたところ、workerは STOP_INVALID_FILE を返し、終了コードは 1 でした。 リンクを解除すると、状態は IDLE に戻りました。 観点 この検証から読み取れるの"
+      },
+      {
         "id": "qiita:aea41a809d15671554c1dcc7",
         "source": "qiita",
         "author_tags": [
@@ -84256,6 +84350,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:b170ecabb6346ef57bd3122f",
+        "source": "medium",
+        "author_tags": [
+          "technology",
+          "artificial-intelligence",
+          "software-development",
+          "cybersecurity",
+          "information-security"
+        ],
+        "url": "https://medium.com/skillstuff/cybersecurity-firms-are-turning-away-hacking-victims-what-happens-next-87727915566a",
+        "title": "Cybersecurity Firms Are Turning Away Hacking Victims. What Happens Next?",
+        "author": "CodeTune",
+        "published_at": "2026-11-30T21:26:01+00:00",
+        "excerpt": "As cyberattacks accelerate, some incident-response teams are reaching capacity. The next cybersecurity challenge may be finding qualified… Continue reading on Skill Stuff »"
+      },
+      {
+        "id": "medium:036bef201c3542d609703294",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "infosec",
+          "cybersecurity",
+          "malware",
+          "threat-intelligence"
+        ],
+        "url": "https://medium.com/@fouadbehtaher/when-malware-asks-the-model-four-families-of-ai-integrated-malware-and-what-defenders-can-bc9fb3d0236d",
+        "title": "When Malware Asks the Model: Four Families of AI-Integrated Malware, and What Defenders Can…",
+        "author": "Fouad Beh Taher",
+        "published_at": "2026-11-30T21:06:25+00:00",
+        "excerpt": "The infostealer economy’s real bottleneck was never stealing data. It was deciding which victim is worth exploiting. That step is now… Continue reading on Medium »"
+      },
       {
         "id": "medium:7fd532cef5676f3faea041a5",
         "source": "medium",
