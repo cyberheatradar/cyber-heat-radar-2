@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-11-30T22:03:21.784855+00:00",
-  "as_of": "2026-11-30T22:00:00+00:00",
-  "catalog_count": 27685,
+  "generated_at": "2026-11-30T23:03:18.907562+00:00",
+  "as_of": "2026-11-30T23:00:00+00:00",
+  "catalog_count": 27686,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -290,36 +290,6 @@
   "hottest": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "cves": [
-        "CVE-2026-125812"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-01T01:37:04.102980+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-06e868b9b24844335d694e91",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:06e868b9b24844335d694e91",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-01T01:20:14+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "summary_excerpt": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
-      "threat_actors": [],
-      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-125160",
       "cves": [
         "CVE-2026-125160"
@@ -387,6 +357,36 @@
       "summary_excerpt": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login responses, forge an administrator session cookie, and execute arbitrary code via the server_code configuration feature.",
       "threat_actors": [],
       "title": "CVE-2026-61500: Rejetto HTTP File Server (HFS)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "cves": [
+        "CVE-2026-125812"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-01T01:37:04.102980+09:00",
+      "heat_score": 67.5,
+      "permalink_id": "article-url-06e868b9b24844335d694e91",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:06e868b9b24844335d694e91",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-01T01:20:14+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "summary_excerpt": "Hackers are actively exploiting a critical flaw, tracked as CVE-2026-125812, in the WP Rocket caching plugin that allows executing arbitrary PHP code on WordPress sites. [...]",
+      "threat_actors": [],
+      "title": "Hackers exploit critical WordPress WP Rocket flaw to breach sites"
     },
     {
       "ai_relevance": "none",
@@ -967,11 +967,11 @@
   },
   "ticker_items": [
     "【LATEST #1】パスキーでも防げない情報漏えいとは？ 楽天証券に学ぶ「テスト環境」と顧客保護",
-    "【HOTTEST #1 / Heat 75】Hackers exploit critical WordPress WP Rocket flaw to breach sites",
+    "【HOTTEST #1 / Heat 70.97】CVE-2026-125160: TYPO3 TYPO3 CMS",
     "【LATEST #2】Turnitin confirms student data exposed in education platform breach",
-    "【HOTTEST #2 / Heat 70.97】CVE-2026-125160: TYPO3 TYPO3 CMS",
+    "【HOTTEST #2 / Heat 70.97】CVE-2026-61500: Rejetto HTTP File Server (HFS)",
     "【LATEST #3】Malware devs weaponize tool that hinders AI-assisted reverse engineering",
-    "【HOTTEST #3 / Heat 70.97】CVE-2026-61500: Rejetto HTTP File Server (HFS)",
+    "【HOTTEST #3 / Heat 67.5】Hackers exploit critical WordPress WP Rocket flaw to breach sites",
     "【LATEST #4】German drugstore dm discloses Bazaarvoice customer data breach",
     "【HOTTEST #4 / Heat 67.5】CVE-2026-125958: N-able N-central Privilege Escalation via Unsigned Upgrade Packages",
     "【LATEST #5】通販サイトで79万人の情報漏洩、8年以上前のカード情報36万件も",
@@ -980,18 +980,18 @@
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
     "first_as_of": "2026-11-27T23:00:00+00:00",
-    "last_as_of": "2026-11-30T22:00:00+00:00",
-    "unique_snapshots_used": 47,
-    "span_hours": 71.0,
+    "last_as_of": "2026-11-30T23:00:00+00:00",
+    "unique_snapshots_used": 48,
+    "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-11-30T22:00:00+00:00",
-  "heat_as_of": "2026-11-30T22:00:00+00:00",
+  "news_as_of": "2026-11-30T23:00:00+00:00",
+  "heat_as_of": "2026-11-30T23:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 27685,
-  "last_published_at": "2026-12-01T07:03:33.418103+09:00",
-  "publication_slot_jst": "2026-12-01T07:00:00+09:00"
+  "news_catalog_count": 27686,
+  "last_published_at": "2026-12-01T08:03:29.515659+09:00",
+  "publication_slot_jst": "2026-12-01T08:00:00+09:00"
 }
