@@ -1,9 +1,52 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-01T15:40:03.287027+00:00",
+  "source_snapshot_generated_at": "2026-12-01T16:40:02.955014+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:8a2c89858b63d5781051bab9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Test",
+          "CI",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/tasukina/articles/claude-code-tests-passed-report-recheck",
+        "title": "Claude Code の「テストは通った」を、CI と同じ検査を全部流した結果と1行ずつ突き合わせる",
+        "author": "タスキーナ",
+        "published_at": "2026-12-01T16:29:59.818000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5803a7b0f594b1188ab34729",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm"
+        ],
+        "url": "https://zenn.dev/tkaliiho/articles/1ce6ad33fbb5a9",
+        "title": "HUNTER×HUNTERに学ぶLLMの拒否応答の無効化",
+        "author": "kariiho",
+        "published_at": "2026-12-01T16:20:55.656000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6a168b1563ea4f36cda655cb",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Cyber Security",
+          "Incident response"
+        ],
+        "url": "https://zenn.dev/siberai/articles/cd47bbde1c31a0",
+        "title": "Incident Response First 24 Hours: A Defensive Checklist",
+        "author": "SiberAI",
+        "published_at": "2026-12-01T16:14:18.477000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:871aed99d76266c1f169bd14",
         "source": "zenn",
@@ -64937,6 +64980,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:b1e7958923b13bcd79bb85fd",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "OAuth",
+          "Keycloak",
+          "Claude",
+          "Security"
+        ],
+        "url": "https://qiita.com/kou1046/items/10a8d9c818b1e66f02c4",
+        "title": "一番セキュアらしい静的登録、サボると認可コードが漏れた",
+        "author": "kou1046",
+        "published_at": "2026-12-02T01:37:27+09:00",
+        "excerpt": "今日の問い Day 3 で、claude.ai のカスタムコネクターの「OAuth クライアント」の3択を試しました。DCR を選んでも CIMD で来たり、その逆だったり。 ここまで、実際に MCP を作ってきましたが、ずっと DCR に任せてました。claude.ai が繋ぐたびに、自分で認可サーバーにクライアントを登録してくれる方式です。楽ですが、 Day 6 で見たとおり、再接続のたびにクライアントが1つずつ増えていきます。 では、残った1つ、「独自の OAuth クライアント」（静的登録）を使うとどうなるか。提供者が認可サーバーにクライアントを手で1つ作って、その ID を claude.ai に入れる。登録方式の中では、静的登録が一番単純で、一番セキュアに見えます。ただ、手で作るぶん、めんどうではあります。 一番セキュアらしい静的登録。でも、その手間を提供者がサボったら、どうなるでしょうか。 TL;DR 静的登録なら、クライアントは提供者が作った1つだけ。繋ぎ直しても増えず、DCR の登録窓口も閉じられる。 つらいのは MCP 提供者"
+      },
+      {
+        "id": "qiita:ab11ad0df4fa5763a8499216",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "LLM",
+          "AI",
+          "promptinjection"
+        ],
+        "url": "https://qiita.com/siberai/items/ce0c0f3170485374ca06",
+        "title": "Prompt Injection Defense Checklist for LLM Apps (Defensive Guide)",
+        "author": "siberai",
+        "published_at": "2026-12-02T01:10:30+09:00",
+        "excerpt": "Why prompt injection matters Large language model apps often mix trusted instructions with untrusted text such as web pages, emails or uploaded files. Prompt injection happens when that untrusted text changes the model's behaviour. This checklist focuses on defence, not attacks. Defensive checklist Treat model output as untrusted. Validate and escape it before it reaches a database, shell or browser. Least privilege for tools. Give the model only the tools and scopes a task n"
+      },
+      {
         "id": "qiita:198b8d558a4b20dfb3f32702",
         "source": "qiita",
         "author_tags": [
@@ -87404,6 +87478,86 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:69d4c5ca2d158c2a8cd30092",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "cybersecurity",
+          "red-team",
+          "artificial-intelligence",
+          "threat-intelligence"
+        ],
+        "url": "https://medium.com/@reblinecybersec/cisa-warns-about-agentic-offensive-frameworks-how-ai-is-changing-the-cyberattack-landscape-85bd62200e05",
+        "title": "CISA Warns About Agentic Offensive Frameworks: How AI Is Changing the Cyberattack Landscape",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-01T16:25:43+00:00",
+        "excerpt": "Inside ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI — and what penetration testers need to understand about autonomous cyber… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:14106b61778a06212ba758b4",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "cyber-insurance",
+          "grc",
+          "business",
+          "risk-management"
+        ],
+        "url": "https://medium.com/@christianaho169/why-some-cyber-insurance-claims-get-disputed-after-a-ransomware-attack-and-how-to-protect-yours-789ffd56675d",
+        "title": "Why Some Cyber Insurance Claims Get Disputed After a Ransomware Attack, and How to Protect Yours",
+        "author": "Christianah Olaitan",
+        "published_at": "2026-12-01T16:16:01+00:00",
+        "excerpt": "Many businesses buy cyber insurance and assume they’re covered if ransomware hits. Then they file a claim and find out it isn’t that… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6f3156851f39c007ca846733",
+        "source": "medium",
+        "author_tags": [
+          "dfir",
+          "incident-response",
+          "aoc2026",
+          "cybersecurity",
+          "tryhackme"
+        ],
+        "url": "https://vivek0x.medium.com/i-scanned-a-qr-code-and-compromised-a-whole-company-tryhackme-snowtrail-walkthrough-advent-of-e9c244ee648c",
+        "title": "I Scanned a QR Code and Compromised a Whole Company: TryHackMe Snowtrail Walkthrough (Advent of…",
+        "author": "Vivek Yadav",
+        "published_at": "2026-12-01T16:15:59+00:00",
+        "excerpt": "A spoiler-light walkthrough of the Snowtrail room, with what I learned about evidence handling, QR code attacks and IoT containment. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d167236823fc57bea265efc4",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "ssrf",
+          "silentn0va",
+          "cybersecurity",
+          "web-app-pentesting"
+        ],
+        "url": "https://medium.com/@SilentN0va/the-preview-button-that-let-me-walk-into-a-private-network-df7877a22244",
+        "title": "The “Preview” Button That Let Me Walk Into a Private Network",
+        "author": "Fady Basem Zaky",
+        "published_at": "2026-12-01T16:11:14+00:00",
+        "excerpt": "How an unauthenticated SSRF in a single JSON-preview endpoint quietly defeated an internal access-control wall — no login, no leaked… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b69997433aca26a906e6e631",
+        "source": "medium",
+        "author_tags": [
+          "social-engineering",
+          "python",
+          "phishing",
+          "online-safety",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@laibamufti24/how-cybercriminals-trick-people-into-sharing-personal-information-2666ed11b193",
+        "title": "How Cybercriminals Trick People Into Sharing Personal Information",
+        "author": "ByteCraft",
+        "published_at": "2026-12-01T16:05:30+00:00",
+        "excerpt": "Imagine receiving a message that says your bank account will be blocked in the next 10 minutes unless you verify your identity. Continue reading on Medium »"
+      },
       {
         "id": "medium:bb278e84909c53d36fd7f31b",
         "source": "medium",
