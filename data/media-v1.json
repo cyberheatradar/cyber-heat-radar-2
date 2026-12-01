@@ -1,6 +1,6 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-01T16:40:02.955014+00:00",
+  "source_snapshot_generated_at": "2026-12-01T17:40:03.156150+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
@@ -64980,6 +64980,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:7018f1a89d02be8e04dead16",
+        "source": "qiita",
+        "author_tags": [
+          "LLM",
+          "AI",
+          "Security",
+          "OSS",
+          "個人情報"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/228743897ca0a90cd5da",
+        "title": "LLM_SecurityProxy の keys: ルールを自作して、テストしてから使う",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-02T02:17:56+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の2日目の記事です。 はじめに LLM に渡す前に、秘密や個人情報をプレースホルダーに置き換えるローカルプロキシ LLM_SecurityProxy （以下 llmsp）を作っています。 前回の記事「 ログをLLMの読ませる前にやるといいかもしれないこと 」の最後で、 keys: ルールの自作とテストは次の記事で書くと予告しました。今回はその続きです。 扱うのは、 値の形だけでは判別できないもの です。顧客コードやテナント ID は、正規表現で書こうとしても C-00123 や acme-prod のようにただの文字列にしか見えません。何の値なのかを教えてくれるのは、隣にある項目名だけです。 keys: ルールは、その項目名で値をまるごとマスクします。 この記事の出力は、すべて手元で llmsp をビルドして実際に実行したものです。 ルールの3つの書き方 llmsp のルールは YAML のファイル（ruleset）に書きます。1つのルールには pattern ・ valu"
+      },
+      {
         "id": "qiita:b1e7958923b13bcd79bb85fd",
         "source": "qiita",
         "author_tags": [
@@ -87478,6 +87494,86 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:e4a311a5936f57f8ab2b287b",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "information-security",
+          "cybersecurity",
+          "web-security",
+          "hacking"
+        ],
+        "url": "https://medium.com/@bakarydiakite228/comment-un-path-traversal-ma-permis-de-remporter-2-500-en-bug-bounty-9ecf18e4ab68",
+        "title": "Comment un Path Traversal m’a permis de remporter 2 500 $ en Bug Bounty",
+        "author": "Cha0by3",
+        "published_at": "2026-12-01T17:28:00+00:00",
+        "excerpt": "Comment une investigation manuelle sur un serveur Express.js a permis de mettre en évidence une exposition non autorisée de fichiers de… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6b0878c969da16d523632687",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "grc",
+          "technology",
+          "starting-in-cybersecurity",
+          "thecyberpath"
+        ],
+        "url": "https://medium.com/@lromero11/the-cyber-path-i-built-a-map-for-the-sea-meet-the-szz-methodology-82b4840a7756",
+        "title": "The Cyber Path: I Built a Map for the Sea. Meet the SZZ Methodology",
+        "author": "Luis Gustavo Romero",
+        "published_at": "2026-12-01T17:09:28+00:00",
+        "excerpt": "By Luis Gustavo Romero Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ddc3555073548ebe88dfbe0d",
+        "source": "medium",
+        "author_tags": [
+          "online-safety",
+          "phishing",
+          "medium",
+          "cybersecurity",
+          "scam"
+        ],
+        "url": "https://medium.com/write-a-catalyst/scammers-are-now-posing-as-medium-staff-to-steal-bank-cards-4c5d9cea224a",
+        "title": "Scammers Are Now Posing as Medium Staff to Steal Bank Cards",
+        "author": "Joseph",
+        "published_at": "2026-12-01T17:05:27+00:00",
+        "excerpt": "Scammers who ran out of room on Facebook are now using Medium's response feature to pose as Medium staff. Continue reading on Write A Catalyst »"
+      },
+      {
+        "id": "medium:be4bc04b384c13bc66ebe951",
+        "source": "medium",
+        "author_tags": [
+          "seo",
+          "ai",
+          "artificial-intelligence",
+          "cybersecurity",
+          "marketing"
+        ],
+        "url": "https://tommy-landry.medium.com/new-research-finds-ai-platforms-accurately-represent-cybersecurity-company-positioning-only-60-of-6882443dc51a",
+        "title": "New Research Finds AI Platforms Accurately Represent Cybersecurity Company Positioning Only 60% of…",
+        "author": "Tommy Landry",
+        "published_at": "2026-12-01T17:05:25+00:00",
+        "excerpt": "Return On Now benchmark also reveals that AI platforms failed to reliably identify cybersecurity companies in 16% of responses Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ba8935a5cf56210b5f1ff6d0",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "data-governance",
+          "risk-management",
+          "cybersecurity",
+          "cloud-security"
+        ],
+        "url": "https://medium.com/@wsucougs02/you-secured-your-cloud-perimeter-do-you-actually-know-whats-inside-7bb395f488ab",
+        "title": "You Secured Your Cloud Perimeter—Do You Actually Know What’s Inside?",
+        "author": "Adam McQuery",
+        "published_at": "2026-12-01T17:04:53+00:00",
+        "excerpt": "Why checking the locks with CSPM is no longer enough — and how pairing it with data visibility turns cloud security into real business… Continue reading on Medium »"
+      },
       {
         "id": "medium:69d4c5ca2d158c2a8cd30092",
         "source": "medium",
