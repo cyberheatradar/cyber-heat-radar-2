@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-01T13:03:23.255219+00:00",
-  "as_of": "2026-12-01T13:00:00+00:00",
-  "catalog_count": 27975,
+  "generated_at": "2026-12-01T14:03:38.101227+00:00",
+  "as_of": "2026-12-01T14:00:00+00:00",
+  "catalog_count": 27979,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,128 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.securityweek.com/typo3-cms-vulnerability-exploited-in-attacks/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-01T22:37:14.142250+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-b6c20562134a873436dd504b",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:b6c20562134a873436dd504b",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-01T22:27:50+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "summary_excerpt": "It allows attackers to obtain the storage path for files uploaded through forms, potentially leading to XSS attacks. The post Typo3 CMS Vulnerability Exploited in Attacks appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "Typo3 CMS Vulnerability Exploited in Attacks"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.securityweek.com/amid-encryption-rumors-anthropic-reveals-ai-found-attack-on-pqc/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-01T22:37:14.324528+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-3529612f794a568d27b12cbb",
+      "primary_category": "ai_security",
+      "public_article_id": "url:3529612f794a568d27b12cbb",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-01T22:17:08+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
+      "summary_excerpt": "The AI-found quantum attack on the math behind ML-KEM and ML-DSA is theoretical, but cryptographers say it is a warning sign. The post Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-patch-critical-hfs-flaw-exploited-in-attacks-by-thursday/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-01T22:37:08.257102+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-fed00cf74f222417d6e250bc",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:fed00cf74f222417d6e250bc",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-01T22:08:08+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "summary_excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies on Monday to patch a critical Rejetto HFS (HTTP File Server) flaw that hackers are exploiting in the wild. [...]",
+      "threat_actors": [],
+      "title": "CISA orders federal agencies to patch HFS servers by Thursday"
+    },
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-01T22:22:52.047153+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-b852217eb127e54270f6d2fe",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:b852217eb127e54270f6d2fe",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        },
+        {
+          "color_family": "cyan",
+          "key": "ai",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-01T21:36:27+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+      "summary_excerpt": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions. Software supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+      "threat_actors": [],
+      "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/01/bazaarvoice-data-breach-dm/",
@@ -176,123 +298,6 @@
       "summary_excerpt": "Government orders three security reviews but offers no timeline for restoring online services",
       "threat_actors": [],
       "title": "UK ministers blame AI-assisted hackers for benefits system meltdown"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://blog.talosintelligence.com/the-times-they-are-a-changing-a-look-at-evolving-third-party-testing-in-the-agentic-ai-era/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-01T20:08:13.572833+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-272b2db1a27b5630ff556b2b",
-      "primary_category": "ai_security",
-      "public_article_id": "url:272b2db1a27b5630ff556b2b",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-01T20:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Cisco Talos Blog",
-      "summary": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
-      "summary_excerpt": "Third-party security product testing matters now more than ever. As capabilities develop and exploitation windows shrink, Talos proposes a future model for continuous independent assurance.",
-      "threat_actors": [],
-      "title": "The times, they are a-changing: A look at evolving third-party testing in the agentic AI era"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/critical-wordpress-wp-rocket-vulnerability-exploited-days-after-patching/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-01T20:08:30.313231+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-b381fb0862fa223044596817",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:b381fb0862fa223044596817",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-01T19:59:57+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
-      "summary_excerpt": "Insufficient validation allows attackers to cause a website to download a malicious payload, leading to unauthenticated code execution. The post Critical WordPress WP Rocket Vulnerability Exploited Days After Patching appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Critical WordPress WP Rocket Vulnerability Exploited Days After Patching"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-01T20:07:55.095474+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-33ee4ab8eb0b1185a9b5a176",
-      "primary_category": "ai_security",
-      "public_article_id": "url:33ee4ab8eb0b1185a9b5a176",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-01T19:47:28+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "summary_excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) warned on Monday that attackers are using AI tools to target federal agencies' networks. [...]",
-      "threat_actors": [],
-      "title": "CISA warns of hackers using AI tools to target federal agencies"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/01/canada-ai-cyberattack-nexcol-breach/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-01T20:08:16.989963+09:00",
-      "heat_score": 73.0,
-      "permalink_id": "article-url-5a1c8127e8464843753c8398",
-      "primary_category": "ai_security",
-      "public_article_id": "url:5a1c8127e8464843753c8398",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-01T19:29:55+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "Unauthorized activity has been detected inside Government of Canada networks over the past several weeks, and officials believe threat actors using AI-enabled tools are behind it. The Office of the Chief Information Officer (OCIO) disclosed the activity on Monday and warned that some public-facing government websites and services may be temporarily taken offline as a precaution while security patches are applied. On the same day, Foreign Affairs Minister Anita Anand confirmed that one federal system … More → The post Canada warns public websites could go offline after detecting AI-enabled cyberattack appeared first on Help Net Security .",
-      "summary_excerpt": "Unauthorized activity has been detected inside Government of Canada networks over the past several weeks, and officials believe threat actors using AI-enabled tools are behind it. The Office of the Chief Information Officer (OCIO) disclosed the activity on Monday and warned that some public-facing government websites and services may be temporarily taken offline as a precaution while security patches are applied. On the same day, Foreign Affairs Minister Anita Anand confirmed that one federal system … More → The post Canada warns public websites could go offline after detecting AI-enabled cybe",
-      "threat_actors": [],
-      "title": "Canada warns public websites could go offline after detecting AI-enabled cyberattack"
     }
   ],
   "hottest": [
@@ -599,361 +604,11 @@
     }
   ],
   "rising": [],
-  "persistent_hot": [
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-11-29T02:53:19.425117+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-0682af214998d4165c4dc3ca",
-      "primary_category": "incident",
-      "public_article_id": "url:0682af214998d4165c4dc3ca",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-11-29T02:45:59+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "summary_excerpt": "College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems. [...]",
-      "threat_actors": [],
-      "title": "College Board confirms data breach after unauthorized password changes"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-11-29T00:52:06.681759+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-f8b6c594d05d410830ab91be",
-      "primary_category": "incident",
-      "public_article_id": "url:f8b6c594d05d410830ab91be",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        },
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-11-29T00:32:49+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "summary_excerpt": "Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware. [...]",
-      "threat_actors": [],
-      "title": "Q-Dir and DesktopOK Windows utilities compromised to push Python RAT"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-129243",
-      "cves": [
-        "CVE-2026-120705",
-        "CVE-2026-129242",
-        "CVE-2026-129243",
-        "CVE-2026-129244",
-        "CVE-2026-129245"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-28T03:22:17.906936+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-015000a17fb151f8c4262682",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:015000a17fb151f8c4262682",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-27T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "summary_excerpt": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service parameter. This vulnerability can be chained with CVE-2026-129244, CVE-2026-120705, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "threat_actors": [],
-      "title": "CVE-2026-129243: OSGeo GeoServer"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133324",
-      "cves": [
-        "CVE-2026-133324"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-26T05:37:19.727443+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-12a00f724337ed94edd5aece",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:12a00f724337ed94edd5aece",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "summary_excerpt": "Mitel MiCollab contains a not failing securely vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated attacker to bypass authentication controls and perform unauthorized actions.",
-      "threat_actors": [],
-      "title": "CVE-2026-133324: Mitel MiCollab"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133275",
-      "cves": [
-        "CVE-2026-133275"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-26T05:37:19.717798+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-152234196de34478e34f6aba",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:152234196de34478e34f6aba",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-      "summary_excerpt": "Mitel MiCollab contains an unrestricted upload of file with dangerous type vulnerability in the Audio, Web and Video Conferencing (AWV) component due to insufficient file type validation that could allow an unauthenticated attacker to upload arbitrary files.",
-      "threat_actors": [],
-      "title": "CVE-2026-133275: Mitel MiCollab"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136716",
-      "cves": [
-        "CVE-2026-136716"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-28T03:22:17.894085+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-50d5c0c3fbac38eca58a7dd6",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:50d5c0c3fbac38eca58a7dd6",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-27T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "summary_excerpt": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual or incomplete installation states.",
-      "threat_actors": [],
-      "title": "CVE-2026-136716: Drupal Core"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133469",
-      "cves": [
-        "CVE-2026-133469"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-26T05:37:19.766898+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-56d4956df088ea85595843d6",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:56d4956df088ea85595843d6",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-      "summary_excerpt": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted authentication token containing an empty JSON object.",
-      "threat_actors": [],
-      "title": "CVE-2026-133469: Vates Xen Orchestra"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133303",
-      "cves": [
-        "CVE-2026-133303"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-26T05:37:19.699826+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-5b1bcd61190e0bd6e95dc0e7",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:5b1bcd61190e0bd6e95dc0e7",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-      "summary_excerpt": "Mitel MiCollab contains an XML injection vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary commands using pre-staged malicious content.",
-      "threat_actors": [],
-      "title": "CVE-2026-133303: Mitel MiCollab"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120705",
-      "cves": [
-        "CVE-2026-120705",
-        "CVE-2026-129242",
-        "CVE-2026-129243",
-        "CVE-2026-129244",
-        "CVE-2026-129245"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-28T03:22:17.916799+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-72e49feff0d8b5106923cde2",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:72e49feff0d8b5106923cde2",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-27T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "summary_excerpt": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a crafted ID parameter in the WFS 2.0 GetFeatureById stored query. This vulnerability can be chained with CVE-2026-129244, CVE-2026-129243, CVE-2026-129245, and CVE-2026-129242 to achieve unauthenticated remote code execution on an affected GeoServer instance.",
-      "threat_actors": [],
-      "title": "CVE-2026-120705: OSGeo GeoServer"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-133323",
-      "cves": [
-        "CVE-2026-133323"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-11-26T05:37:19.689922+09:00",
-      "heat_score": 39.42,
-      "permalink_id": "article-url-8cbde579a23008c223e3d89e",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:8cbde579a23008c223e3d89e",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-11-25T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-      "summary_excerpt": "Mitel MiCollab contains an improper neutralization of special elements used in an OS command (OS command injection) vulnerability in its Audio, Web, and Video Conferencing (AWV) component that could allow an unauthenticated attacker to execute arbitrary system commands.",
-      "threat_actors": [],
-      "title": "CVE-2026-133323: Mitel MiCollab"
-    }
-  ],
+  "persistent_hot": [],
   "timeseries_status": {
     "rising": "disabled",
-    "persistent_hot": "ready",
-    "reason": null,
+    "persistent_hot": "insufficient_history",
+    "reason": "observed_snapshot_span_insufficient",
     "required": {
       "rising": {
         "min_samples": 2,
@@ -968,32 +623,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
+    "【LATEST #1】Typo3 CMS Vulnerability Exploited in Attacks",
     "【HOTTEST #1 / Heat 73】Canada warns public websites could go offline after detecting AI-enabled cyberattack",
-    "【LATEST #2】サイバー攻撃で受講者の個人情報が流出 - NHK文化センター",
+    "【LATEST #2】Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC",
     "【HOTTEST #2 / Heat 67.5】Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
-    "【LATEST #3】React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation",
+    "【LATEST #3】CISA orders federal agencies to patch HFS servers by Thursday",
     "【HOTTEST #3 / Heat 67.5】Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
-    "【LATEST #4】Boomi Autopilot gives AI agents a live map of enterprise data flows",
+    "【LATEST #4】Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
     "【HOTTEST #4 / Heat 67.5】注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起  (公開)",
-    "【LATEST #5】Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline",
+    "【LATEST #5】Hackers grab dm shoppers’ personal data through Bazaarvoice breach",
     "【HOTTEST #5 / Heat 67.5】Movable TypeにおけるOSコマンドインジェクションの脆弱性"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-11-28T13:00:00+00:00",
-    "last_as_of": "2026-12-01T13:00:00+00:00",
+    "first_as_of": "2026-11-28T14:00:00+00:00",
+    "last_as_of": "2026-12-01T14:00:00+00:00",
     "unique_snapshots_used": 48,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-01T13:00:00+00:00",
-  "heat_as_of": "2026-12-01T13:00:00+00:00",
+  "news_as_of": "2026-12-01T14:00:00+00:00",
+  "heat_as_of": "2026-12-01T14:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 27975,
-  "last_published_at": "2026-12-01T22:03:34.229032+09:00",
-  "publication_slot_jst": "2026-12-01T22:00:00+09:00"
+  "news_catalog_count": 27979,
+  "last_published_at": "2026-12-01T23:03:49.918325+09:00",
+  "publication_slot_jst": "2026-12-01T23:00:00+09:00"
 }
