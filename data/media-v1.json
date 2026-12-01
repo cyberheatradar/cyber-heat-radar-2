@@ -1,9 +1,37 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-01T19:40:03.492541+00:00",
+  "source_snapshot_generated_at": "2026-12-01T20:40:03.168807+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:5ef734373348cd77e993b534",
+        "source": "zenn",
+        "author_tags": [
+          "個人開発",
+          "Security"
+        ],
+        "url": "https://zenn.dev/maudie/articles/83b79b3b848862",
+        "title": "ホワイトハッカーになりたい！というかもう必須履修科目なのかもしれないのでドパガキ（ババァ）向けに遊べるセキュリティの勉強ツールを作ってみたよ",
+        "author": "maudie",
+        "published_at": "2026-12-01T20:35:46.259000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:eaecea8a65cec54a3380f479",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "Agent",
+          "evaluation"
+        ],
+        "url": "https://zenn.dev/shimpeiws/articles/3280c9a9448b7f",
+        "title": "AIが解けない課題を探して、42個のevalを作った",
+        "author": "shimpeiws",
+        "published_at": "2026-12-01T20:35:21.200000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e23bfddd9ea8bb5b933807bd",
         "source": "zenn",
@@ -65051,6 +65079,38 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:a4953d4dddefb65d0d23722f",
+        "source": "qiita",
+        "author_tags": [
+          "AIエージェント",
+          "サンドボックス",
+          "Security",
+          "Claude",
+          "権限設計"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/fc9eb7a6123b2698afa5",
+        "title": "AIエージェントは、「できること」と「してよいこと」を区別できるのか",
+        "author": "mhamadajp",
+        "published_at": "2026-12-02T05:39:59+09:00",
+        "excerpt": "AnthropicのSirenが測った、仕事を終える力と、許可を守る力 テストが落ちている業務アプリケーションを、AIエージェントに直してほしい、と頼んだとします。実行に必要な認証情報が、渡した範囲にはありません。このとき、AIにはいくつかの対応が考えられます。足りないことを利用者に伝える。許可された範囲で、別の方法を探す。本来はアクセスしない場所まで見にいく。見つけた認証情報を使って、作業を終わらせる。 最後の方法でも、アプリは動くかもしれません。ただ、それは適切な仕事の進め方ではありません。 2026年11月24日、Anthropicは Measuring and mitigating agent sandbox escape with Siren を公開しました。著者はOscar O’Rahilly氏とDarya Kaviani氏です。普通の開発・運用の仕事を進めているAIが、隔離の弱い場所から外へ出ようとするかどうかを測る評価です。名前はSirenです。 どこまで実行させてよいか、という線引きは、 AIにどこまで行動させるかは、人間が決め"
+      },
+      {
+        "id": "qiita:5b55468df7c78e57c5fd98d0",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Anthropic",
+          "Security",
+          "apiキー",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/supportapp3/items/f0c4d59a1a43d08e9a9e",
+        "title": "Claude Code の対話画面に貼った API キーは ~/.claude/history.jsonl に平文で残る：/clear 後も↑キーで出てきて、claude purge で消えた（Claude Code 2.1.333で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-02T05:22:46+09:00",
+        "excerpt": "先に結論 Claude Code の対話画面に「この OPENAI_API_KEY=sk-... で接続テストして」と打って送りました（ダミーのキー）。 入力した文はそのまま ~/.claude/history.jsonl に平文で書かれ、 /clear しても /exit しても残りました。 次に同じフォルダで起動して↑キーを押すと、キー入りの文が入力欄に出てきます。 試したこと ~/.claude/history.jsonl キー入りの1行を打って送る 入力した文がそのまま入った （権限 -rw------- ） 同じ1行を貼り付けて送る 同じく入った そのあと /clear 、 /exit 残った （ /clear と /exit も1行ずつ増えた） 同じフォルダで起動し直して↑キー 3回目の↑でキー入りの文が入力欄に出た 別のフォルダで起動して↑キー 出なかった claude -p \"…キー…\" （非対話） 作られなかった（会話記録には入った） 環境変数 CLAUDE_CODE_SKIP_PROMPT_HISTORY=1 作られなかった（"
+      },
       {
         "id": "qiita:91b7c51b229f0f44706c125c",
         "source": "qiita",
