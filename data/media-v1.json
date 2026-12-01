@@ -1,6 +1,6 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-01T18:40:03.075495+00:00",
+  "source_snapshot_generated_at": "2026-12-01T19:40:03.492541+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
@@ -65052,6 +65052,51 @@
     ],
     "qiita": [
       {
+        "id": "qiita:91b7c51b229f0f44706c125c",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ニュース"
+        ],
+        "url": "https://qiita.com/pitopito/items/1833893226c7d353f52a",
+        "title": "2026/12/2主にITとかセキュリティの記事",
+        "author": "pitopito",
+        "published_at": "2026-12-02T04:31:50+09:00",
+        "excerpt": "Jenkinsの11プラグインに21件の脆弱性、任意コード実行や機密情報漏洩の恐れ-サンドボックス回避などを修正（CVE-2026-136834～136854）(11/30) https://rocket-boys.co.jp/security-measures-lab/jenkins-21-plugin-vulnerabilities-202611/ JuniperのSession Smart Conductorの重大な脆弱性（CVE-2026-103406）を悪用するサイバー攻撃を確認 CVSS 9.8、認証不要でroot権限のコマンド実行(11/30) https://rocket-boys.co.jp/security-measures-lab/juniper_session_smart_conductor_cve-2026-103406_exploited_2026/ 相次ぐサイバー攻撃や不正アクセスによる情報漏洩──これからのサステナブル経営に欠かせない、情報セキュリティの新常識【リスク編】(11/30) https://cstati"
+      },
+      {
+        "id": "qiita:d5333afc37b4f7fdf9078b2a",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "サイバーセキュリティ",
+          "Webサービス",
+          "AI",
+          "セキュリティ対策"
+        ],
+        "url": "https://qiita.com/quantumaisafeguard/items/bfc8711afecb31d2c06c",
+        "title": "はじめまして、量子AIセーフガードです。AIの時代の「一歩先の安全」を、すべての会社に。",
+        "author": "quantumaisafeguard",
+        "published_at": "2026-12-02T03:48:14+09:00",
+        "excerpt": "守りたいのは、お客さまとの「信頼」です はじめまして。量子AIセーフガード（Quantum AI Safeguard）です。 私たちは、AIによるサイバー攻撃から、企業が預かる顧客データを守るためのセキュリティサービスを提供しています。この note では、話題になったセキュリティの出来事を、経営と現場の言葉で、できるだけわかりやすくお伝えしていきます。 最初の投稿として、私たちが何者で、なぜこの仕事をしていて、ここで何を書いていくのかを、少しだけお話しさせてください。 AIは、守る側だけの道具ではなくなりました 2026年10月、Webサイトの土台として世界中で使われている「PHP」に、重大な欠陥が見つかりました。「PHP2Shell」と呼ばれるこの欠陥を見つけたセキュリティ企業は、AIを使うことで、複数のサイトに合わせた攻撃の方法を数時間で作れるようになったと公表しています。国内でも、多くの企業や団体が、予防のためにWebサイトを一時的に止めました。 AIは、守る側の仕事を大きく助けてくれます。けれど同じ道具は、攻める側の手にもあります。欠陥"
+      },
+      {
+        "id": "qiita:1520f3282e941e86aa04648e",
+        "source": "qiita",
+        "author_tags": [
+          "WebAuthn",
+          "Security",
+          "パスキー",
+          "authentication",
+          "MFA"
+        ],
+        "url": "https://qiita.com/quantumaisafeguard/items/db252049c7ab26b00a9c",
+        "title": "SMS・TOTPの認証リスクとWebAuthnによる対策",
+        "author": "quantumaisafeguard",
+        "published_at": "2026-12-02T03:44:10+09:00",
+        "excerpt": "2026年12月2日時点の公表情報にもとづいています。 SMS のワンタイムパスワードや、認証アプリの TOTP を入れれば「多要素認証は対応済み」。そう考えられがちですが、2025年に日本で相次いだ証券口座の乗っ取りでは、 多要素認証を入れていても突破される 手口が問題になりました。金融庁と日本証券業協会は、ログイン・出金などで「フィッシングに耐性のある多要素認証」を必須にしています。 この記事では、SMS・TOTP がなぜ破られるのかをプロトコルの観点で整理し、WebAuthn（パスキー）がどこでそれを防いでいるのかを、サーバー側の検証コードで確かめます。 SMS・TOTP が破られる仕組み リアルタイムの中継（AiTM） SMS・TOTP は、どちらも「 人が値を読み、入力する 」方式です。値そのものに、どのサイトに向けたものかという情報は入っていません。 コードの有効期限が30秒でも、中継は自動で行えるので間に合います。 SMS に固有の弱点 SIM スワップ・番号ポータビリティの悪用で、SMS が攻撃者に届く 通信網の上で暗号化されてい"
+      },
+      {
         "id": "qiita:7018f1a89d02be8e04dead16",
         "source": "qiita",
         "author_tags": [
@@ -87566,6 +87611,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:c4bfd17667a969b5ba2e2fd1",
+        "source": "medium",
+        "author_tags": [
+          "hackerone",
+          "bug-bounty",
+          "cybersecurity",
+          "vulnerability",
+          "bug-bounty-writeup"
+        ],
+        "url": "https://medium.com/@swarooppatil3125/how-i-got-burp-suite-professional-for-free-through-hackerone-you-can-get-it-too-8553ebca8475",
+        "title": "How I Got Burp Suite Professional for FREE Through HackerOne — You Can Get It Too!",
+        "author": "Swarooppatil",
+        "published_at": "2026-12-01T19:26:49+00:00",
+        "excerpt": "Full Vedio Tutorial Link, Please Subscribe If You like My content And want see more : https://youtu.be/PFZcT4QtAQY Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6257c434d484e725650ed61d",
+        "source": "medium",
+        "author_tags": [
+          "incident-response",
+          "infosec",
+          "cybersecurity",
+          "threat-hunting",
+          "threat-intelligence"
+        ],
+        "url": "https://medium.com/@brent.hachey/hunting-by-behavior-when-the-names-have-changed-e6a74106acbc",
+        "title": "Hunting by Behavior When the Names Have Changed",
+        "author": "Brent Hachey",
+        "published_at": "2026-12-01T19:25:41+00:00",
+        "excerpt": "A planned hunt for a rebranded SoftEther VPN bridge, written to show how the data is used and how the hunt is reported Continue reading on Medium »"
+      },
+      {
+        "id": "medium:44af236e45c7e2bdd799cd26",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "data-breach",
+          "hacking",
+          "information-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@viehgroup/ai-cyberattacks-are-all-over-the-news-theyre-still-getting-in-through-the-same-old-doors-8387472da181",
+        "title": "AI Cyberattacks Are All Over the News. They’re Still Getting In Through the Same Old Doors.",
+        "author": "VIEH Group",
+        "published_at": "2026-12-01T18:46:14+00:00",
+        "excerpt": "The FBI, Canada, the UK and the College Board all blamed AI-enabled attacks in the same week. Continue reading on Medium »"
+      },
       {
         "id": "medium:4f1467caa73a85f419aad7e2",
         "source": "medium",
