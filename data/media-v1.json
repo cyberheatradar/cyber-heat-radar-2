@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-02T05:40:03.053080+00:00",
+  "source_snapshot_generated_at": "2026-12-02T06:40:03.251577+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:bbea596543cbc198e41fd8a2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Security",
+          "llm",
+          "RAG"
+        ],
+        "url": "https://zenn.dev/atopos/articles/ai-memory-revocation-derived-data",
+        "title": "権限を取り消した後、AIの要約とキャッシュは使えるのか？――小さなコードで境界を考える",
+        "author": "AtoposDB",
+        "published_at": "2026-12-02T06:19:38.182000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:afb72a06acb31cf18d671643",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Database",
+          "llm",
+          "RAG",
+          "LangGraph"
+        ],
+        "url": "https://zenn.dev/atopos/articles/ai-memory-history-evaluation",
+        "title": "AIメモリの「履歴対応」をどう比較するか：5つの質問と公開ドキュメントの読み方",
+        "author": "AtoposDB",
+        "published_at": "2026-12-02T06:19:37.520000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:02721ddd1b78b520d1ec0af2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "LaTeX",
+          "Claude",
+          "simulink",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/hutian000/articles/1e66933b568810",
+        "title": "Claudeのスキルは1つに詰め込まない：ブロック線図→TikZ→Simulinkを5つに分けた設計メモ",
+        "author": "ふくろう先輩",
+        "published_at": "2026-12-02T06:12:31.060000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d16f573a5035c2a6018c8605",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "React Native",
+          "Expo",
+          "EAS",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/tellernovel_inc/articles/expo-eas-2026",
+        "title": "【2026年版】ExpoとEASをつかったモバイルアプリ開発",
+        "author": "kazutoyo@TellerNovel",
+        "published_at": "2026-12-02T05:48:42.082000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5667fcfee87aa5dc461aae3a",
+        "source": "zenn",
+        "author_tags": [
+          "初心者",
+          "Security",
+          "OAuth",
+          "認証"
+        ],
+        "url": "https://zenn.dev/kotanpolin/articles/web-security-19-refresh-token",
+        "title": "リフレッシュトークン：中高生に説明するつもりで書く技術・セキュリティ",
+        "author": "コタ",
+        "published_at": "2026-12-02T05:43:03+00:00",
+        "excerpt": "リフレッシュトークンは、新しいアクセストークンを受け取るための大切な情報。 短い有効期限とログインの便利さを両立できるが、盗まれると更新を続けられる危険がある。 保存場所・使い回しへの対策・失効の仕組みまで、まとめて設計する。 放課後の図書室で、短い時間だけ使える入室券を配るとします。時間が切れるたびに、入学時の書類から本人確認をやり直すのは大変です。 そこで、受付だけで使える「更新用の引換券」を渡しておきます。入室券の時間が切れても、受付で確認を受ければ、新しい入室券を受け取れます。 Webの仕組みに置き換えると、入室券がアクセストークン、引換券がリフレッシュトークンです。アクセストー..."
+      },
       {
         "id": "zenn:a64a2d511193f5577a44f5fa",
         "source": "zenn",
@@ -65945,6 +66024,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:0d214adc659428f1b6051bc3",
+        "source": "qiita",
+        "author_tags": [
+          "Quarkus",
+          "SBOM",
+          "trivy",
+          "Security",
+          "CycloneDX"
+        ],
+        "url": "https://qiita.com/autonomura/items/6f780465558990bea3b8",
+        "title": "QuarkusのCycloneDX Extensionで生成したSBOMをTrivyでスキャンしてみた",
+        "author": "autonomura",
+        "published_at": "2026-12-02T15:26:38+09:00",
+        "excerpt": "以前、QuarkusのCycloneDX Extensionを利用したSBOMの生成方法についてまとめました。 今回は実際に生成したSBOMを使って、Trivyで脆弱性をスキャンしてみました。 また、Trivy自体にもSBOMを生成する機能があるので、Quarkusで生成した場合と何が違うのかについても確認してみました。 検証環境 macOS IBM Enterprise Build of Quarkus 3.40.1 Trivy 0.76.2 サンプルアプリケーションは前回の記事で使用したものをそのまま利用します。 Quarkusで生成したSBOMをスキャンする まずはサンプルアプリケーションを取得し、ビルドします。 git clone git@github.com:nomutaku-cloud/quarkus-cyclonedx-sbom.git cd quarkus-cyclonedx-sbom mvn clean package -DskipTests target ディレクトリー配下に生成された quarkus-run-cycloned"
+      },
+      {
+        "id": "qiita:b208c94bffb55abd204b2ee2",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "IAM",
+          "kms",
+          "Security",
+          "Python"
+        ],
+        "url": "https://qiita.com/chikara_inohara/items/83b35be1efddb66a19cc",
+        "title": "【AWS IAM】最小権限ポリシーを「手書きしない」：Policy Sentryで生成してParliamentでLint（KMSの落とし穴つき）",
+        "author": "chikara_inohara",
+        "published_at": "2026-12-02T15:08:58+09:00",
+        "excerpt": "はじめに 最近、仕事で IAMのセキュリティ是正 をやっていて、 \"Action\": \"s3:*\" , \"Resource\": \"*\" みたいなポリシーをめちゃくちゃ見ます。 「最小権限にしましょう」は誰でも言えるけど、実際に手で書くと どのアクションが必要か調べるのがしんどい 書いたあと本当に最小か自信がない typo してても terraform apply までは気づかない …となりがちです。 そこで今回は ポリシーを手書きしない ための2つのツールを試してみました。 ツール 役割 Policy Sentry 「どのリソースを read / write したいか」から最小権限ポリシーを 生成 Parliament できたポリシーを Lint （typo・ * の使いすぎ・リソース不一致を検出） どちらも AWSアカウントなしでオフライン実行できる ので、手元で気軽に試せます。 この記事のスクショは全部、手元の Linux で実際にコマンドを叩いた結果です。ARN やアカウントID（111122223333）はダミーです。 この記事でやること"
+      },
+      {
         "id": "qiita:2d27b41cf4e3b2e88e5c4ac1",
         "source": "qiita",
         "author_tags": [
@@ -88818,6 +88929,111 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:2986124a0239cfcc10bd760a",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "threat-hunting",
+          "kql",
+          "threat-detection",
+          "detection-engineering"
+        ],
+        "url": "https://medium.com/@st0pp3r/implementing-a-damerau-levenshtein-distance-function-in-kql-85a7df0e7b66",
+        "title": "Implementing a Damerau-Levenshtein Distance Function in KQL",
+        "author": "Stamatis Chatzimangou",
+        "published_at": "2026-12-02T06:31:01+00:00",
+        "excerpt": "In our previous blog post, Implementing a Levenshtein Distance Function in KQL, we went through the Levenshtein Distance algorithm… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:00ed8104edfe69e68d71dc78",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "supply-chain-security",
+          "data-breach",
+          "software-development",
+          "technology"
+        ],
+        "url": "https://medium.com/activated-thinker/sap-confirms-a-breach-the-scary-part-isnt-the-data-bc04f2f71c2e",
+        "title": "SAP Confirms a Breach. The Scary Part Isn’t the Data.",
+        "author": "Hartarto",
+        "published_at": "2026-12-02T06:30:05+00:00",
+        "excerpt": "A stolen digital “key card,” a frozen GitHub, and one question SAP still hasn’t answered: is the code you’re running really theirs? Continue reading on Activated Thinker »"
+      },
+      {
+        "id": "medium:3e2ff14cb4f74d5ed20af9c8",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "phishing",
+          "cyberattack",
+          "darkweb"
+        ],
+        "url": "https://medium.com/@baddireddisrivishnu143/from-a-rap-beef-to-a-cyberattack-my-first-hands-on-cybersecurity-investigation-with-kc7-f210e159c097",
+        "title": "From a Rap Beef to a Cyberattack: My First Hands-On Cybersecurity Investigation with KC7",
+        "author": "Baddireddisrivishnu",
+        "published_at": "2026-12-02T06:19:51+00:00",
+        "excerpt": "How I investigated phishing, account takeover, suspicious logins, and data theft using KQL Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ef7fd258795f94692d9aff25",
+        "source": "medium",
+        "author_tags": [
+          "advancedcybersecurity",
+          "cloud-security",
+          "threat-intelligence",
+          "cybersecurity",
+          "threat-detection"
+        ],
+        "url": "https://medium.com/@preethipreethi6779/advanced-cybersecurity-understanding-threat-detection-zero-trust-and-modern-security-strategies-77e30b1f10fe",
+        "title": "Advanced Cybersecurity: Understanding Threat Detection, Zero Trust and Modern Security Strategies",
+        "author": "Preethi M",
+        "published_at": "2026-12-02T06:17:16+00:00",
+        "excerpt": "The rapid expansion of cloud computing, artificial intelligence, connected devices and enterprise applications has fundamentally changed… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f60134ef180ee3fff90e8bec",
+        "source": "medium",
+        "author_tags": [
+          "pentesting",
+          "cybersecurity",
+          "cyber-security-awareness",
+          "cyberattack",
+          "vulnerability"
+        ],
+        "url": "https://medium.com/@taraonsecurity/how-many-of-your-scanners-findings-can-an-attacker-actually-exploit-1f24629aae1b",
+        "title": "How Many of Your Scanner’s Findings Can an Attacker Actually Exploit?",
+        "author": "Tara Maheshwari",
+        "published_at": "2026-12-02T06:15:49+00:00",
+        "excerpt": "Security teams are buried in findings, and the number that matters most is usually the one nobody has measured. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:2574cad65f2e6692c15b956e",
+        "source": "medium",
+        "author_tags": [
+          "branding",
+          "cybersecurity",
+          "logo-design"
+        ],
+        "url": "https://medium.com/@bakibillahgd/safewal-cybersecurity-logo-design-brand-identity-466bf5bd7a71",
+        "title": "SAFEWAL — Cybersecurity Logo Design & Brand Identity",
+        "author": "Md Bakibillah",
+        "published_at": "2026-12-02T06:14:39+00:00",
+        "excerpt": "In the digital world, security is essential for protecting information, systems, and online environments. SAFEWAL is a cybersecurity brand… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a4be116d08cfc8b81a77b104",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@qnayds14/start-your-cybersecurity-career-with-the-right-training-32dc36dddf49",
+        "title": "Start Your Cybersecurity Career with the Right Training",
+        "author": "QNAYDS | AI & Cybersecurity Academy",
+        "published_at": "2026-12-02T06:10:18+00:00",
+        "excerpt": "As digital technology continues to grow, cybersecurity has become one of the most important fields in today’s world. Businesses… Continue reading on Medium »"
+      },
       {
         "id": "medium:299418ffc3d202cf46bd7a32",
         "source": "medium",
