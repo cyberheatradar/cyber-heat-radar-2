@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-02T16:40:03.122732+00:00",
+  "source_snapshot_generated_at": "2026-12-02T17:40:02.998738+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b9f4a38a94e8e649da6c1b18",
+        "source": "zenn",
+        "author_tags": [
+          "MySQL",
+          "Security",
+          "DB",
+          "Test",
+          "個人情報"
+        ],
+        "url": "https://zenn.dev/orectic/articles/masked-dev-copy-what-remains-judgment",
+        "title": "氏名と連絡先を伏せた開発用の複製に、何が残っていたか",
+        "author": "今井政和",
+        "published_at": "2026-12-02T17:04:06.572000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:094d32233b622b553681d87e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rust",
+          "ゲーム開発",
+          "個人開発",
+          "ポートフォリオ"
+        ],
+        "url": "https://zenn.dev/daiki0322/articles/cf83c7df247d5a",
+        "title": "PyTorch不要！好きなゲームエンジンにコピペ数十行で組み込める超軽量な神経進化エンジン『evo-brain』をRustで作った",
+        "author": "うどん。daiki",
+        "published_at": "2026-12-02T16:44:15.878000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:2e26dab81cc4f9ef796dcab9",
         "source": "zenn",
@@ -67006,6 +67038,21 @@
     ],
     "qiita": [
       {
+        "id": "qiita:dde672685338e85da6031377",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "OAuth",
+          "Claude",
+          "Security"
+        ],
+        "url": "https://qiita.com/kou1046/items/79512439bb847d7b16b8",
+        "title": "DCR の非推奨は伊達じゃない。攻撃者の気持ちになって腹落ちする",
+        "author": "kou1046",
+        "published_at": "2026-12-03T01:51:41+09:00",
+        "excerpt": "今日の問い Day 4 からずっと、claude.ai は DCR で自分を認可サーバーに登録してきました。繋ぐたびに、 /register を叩いてクライアントを作ってもらう方式です。この窓口は、 トークンもなしに誰でも叩けて、送られてくるのは全部、相手の自己申告です 。認可サーバーには、登録しに来たのが何者かを確かめる手段がありません（ RFC 7591 §5 ）。 Day 11 では、提供者が redirect_uri をワイルドカードにサボると、無関係な人の認可コードが漏れました。でも、あれは提供者のミスが前提でした。DCR だと、話が変わります。 攻撃者が、自分でクライアントを登録できます 。ミスを待たなくても、正規の窓口から、自分で穴を開けられる。 /register を開けておくと、攻撃者はどこまでやれるのでしょうか。 今日は攻撃者になって、無防備な DCR の窓口から、どこまで持っていけるかを確かめます。 TL;DR DCR は、クライアント登録用のエンドポイントを公開して、クライアントに自分で登録してもらう方式。 その窓口はトー"
+      },
+      {
         "id": "qiita:f6ad8a255a09f70f7b518643",
         "source": "qiita",
         "author_tags": [
@@ -90133,6 +90180,37 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:552031f213a39ecf29e20071",
+        "source": "medium",
+        "author_tags": [
+          "portswigger",
+          "xss-attack",
+          "web-security",
+          "infosec",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@razajavaid2004/portswigger-lab-dom-xss-in-document-write-sink-using-source-location-search-dfc2a5a42ef5",
+        "title": "PortSwigger Lab: DOM XSS in document.write Sink Using Source location.search",
+        "author": "Muhammad Raza",
+        "published_at": "2026-12-02T17:26:01+00:00",
+        "excerpt": "Difficulty: Apprentice Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e1f210de3bd4cfabccd29c12",
+        "source": "medium",
+        "author_tags": [
+          "application-security",
+          "cybersecurity",
+          "business-logic",
+          "bug-bounty"
+        ],
+        "url": "https://medium.com/@neh_7/voucher-reuse-vulnerability-how-a-single-promotional-qr-code-could-credit-multiple-wallets-03222fea52d2",
+        "title": "Voucher Reuse Vulnerability: How a Single Promotional QR Code Could Credit Multiple Wallets",
+        "author": "Sneha Choudhary",
+        "published_at": "2026-12-02T17:24:00+00:00",
+        "excerpt": "An Application Security perspective on QR-based voucher redemption, replay attacks, and business logic vulnerabilities. Continue reading on Medium »"
+      },
       {
         "id": "medium:b8e6f02db411b37711ebe4bc",
         "source": "medium",
