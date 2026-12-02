@@ -58320,7 +58320,7 @@
 <div>
 <div class="eyebrow">CYBER HEAT RADAR</div>
 <h1>QIITA</h1>
-<p class="view-description">セキュリティ関連記事（1487件）</p>
+<p class="view-description">セキュリティ関連記事（1488件）</p>
 </div>
 <div class="article-heading-actions">
 <div class="article-layout-bar" aria-label="記事表示方法">
@@ -58329,6 +58329,19 @@
 </div></div></div>
 </div>
 <div class="article-list m4-native-list">
+<article class="article-card m4-native-card" id="qiita-ece21fd09442d022e6613fd8">
+<div class="card-topline">
+<div class="tag-list"><span class="m4-native-source-tag">ClaudeCode</span><span class="m4-native-source-tag">Anthropic</span><span class="m4-native-source-tag">Security</span><span class="m4-native-source-tag">apiキー</span><span class="m4-native-source-tag">AIエージェント</span></div>
+<div class="share-actions">
+<button type="button" class="share-button share-action" data-media-copy="./?view=qiita#qiita-ece21fd09442d022e6613fd8">COPY</button>
+<a class="share-button share-action" href="https://x.com/intent/tweet?text=Claude%20Code%20%E3%81%AE%20%2Fheapdump%20%E3%81%8C%E6%9B%B8%E3%81%8D%E5%87%BA%E3%81%99%20.heapsnapshot%20%E3%81%AB%E3%81%AF%E3%80%81%E8%B2%BC%E3%81%A3%E3%81%9F%20API%20%E3%82%AD%E3%83%BC%E3%82%82%E7%92%B0%E5%A2%83%E5%A4%89%E6%95%B0%E3%81%AE%E3%82%AD%E3%83%BC%E3%82%82%20MCP%20%E3%81%AE%E3%83%98%E3%83%83%E3%83%80%E3%83%BC%E3%82%82%E5%B9%B3%E6%96%87%E3%81%A7%E5%85%A5%E3%82%8B%EF%BC%9A%2Fexit%20%E5%BE%8C%E3%82%82%E6%AE%8B%E3%82%8A%E3%80%81claude%20purge%20%E3%81%A7%E3%82%82%E6%B6%88%E3%81%88%E3%81%AA%E3%81%8B%E3%81%A3%E3%81%9F%EF%BC%88Claude%20Code%202.1.334%E3%81%A7%E7%A2%BA%E8%AA%8D%EF%BC%89&amp;url=https%3A%2F%2Fqiita.com%2Fsupportapp3%2Fitems%2Fe13d1dff5a2dabd09ef8" target="_blank" rel="noopener noreferrer" title="Xで手動共有">𝕏</a>
+<button type="button" class="share-button share-action" data-media-share="./?view=qiita#qiita-ece21fd09442d022e6613fd8" data-share-title="Claude Code の /heapdump が書き出す .heapsnapshot には、貼った API キーも環境変数のキーも MCP のヘッダーも平文で入る：/exit 後も残り、claude purge でも消えなかった（Claude Code 2.1.334で確認）">SHARE</button>
+</div>
+</div>
+<h2 class="article-title"><a href="https://qiita.com/supportapp3/items/e13d1dff5a2dabd09ef8" target="_blank" rel="noopener noreferrer">Claude Code の /heapdump が書き出す .heapsnapshot には、貼った API キーも環境変数のキーも MCP のヘッダーも平文で入る：/exit 後も残り、claude purge でも消えなかった（Claude Code 2.1.334で確認）</a></h2>
+<p class="summary-excerpt">先に結論 Claude Code のメモリ調査用コマンド /heapdump を、キー入りの文を送ったあとに実行しました（キーはすべてダミー）。 書き出された &lt;session-id&gt;.heapsnapshot には、対話画面に打ったキー、環境変数 ANTHROPIC_API_KEY 、ツールで読ませた .env の値、 .mcp.json の Authorization ヘッダーが、どれも平文で入っていました。 ファイルは /exit 後も残り、 claude purge でも消えませんでした。 試したこと 結果 /heapdump の書き出し先 ~/Desktop があればそこ、無ければ ~ 直下（Linux） .heapsnapshot の中身 打ったキー・ ANTHROPIC_API_KEY ・ .env の値・MCP のヘッダーが すべて入った 同時にできる -diagnostics.json 4つのダミーキーはどれも入っていなかった /exit のあと 残った （権限 -rw------- 、約34MB） claude purge &lt;</p><div class="metadata-row"><span>Source: QIITA</span> <span>Published: 2026/12/03 05:26 JST</span> <span>Author: supportapp3</span></div>
+</article>
+
 <article class="article-card m4-native-card" id="qiita-0b39f5f5e9fa9d9445c0762c">
 <div class="card-topline">
 <div class="tag-list"><span class="m4-native-source-tag">Security</span><span class="m4-native-source-tag">ニュース</span></div>
@@ -111587,7 +111600,7 @@
 
 <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
-<script src="./assets/app.js?chr2v=6065560be3b67c2c" defer></script>
+<script src="./assets/app.js?chr2v=2671d68d0b73f1c7" defer></script>
 
   <script src="./assets/fe22-overview.js"></script>
 <script src="./assets/media-native.js" defer></script>

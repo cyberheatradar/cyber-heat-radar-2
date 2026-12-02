@@ -1,6 +1,6 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-02T19:40:03.101519+00:00",
+  "source_snapshot_generated_at": "2026-12-02T20:40:02.981765+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
@@ -67148,6 +67148,22 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:ece21fd09442d022e6613fd8",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Anthropic",
+          "Security",
+          "apiキー",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/supportapp3/items/e13d1dff5a2dabd09ef8",
+        "title": "Claude Code の /heapdump が書き出す .heapsnapshot には、貼った API キーも環境変数のキーも MCP のヘッダーも平文で入る：/exit 後も残り、claude purge でも消えなかった（Claude Code 2.1.334で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-03T05:26:00+09:00",
+        "excerpt": "先に結論 Claude Code のメモリ調査用コマンド /heapdump を、キー入りの文を送ったあとに実行しました（キーはすべてダミー）。 書き出された <session-id>.heapsnapshot には、対話画面に打ったキー、環境変数 ANTHROPIC_API_KEY 、ツールで読ませた .env の値、 .mcp.json の Authorization ヘッダーが、どれも平文で入っていました。 ファイルは /exit 後も残り、 claude purge でも消えませんでした。 試したこと 結果 /heapdump の書き出し先 ~/Desktop があればそこ、無ければ ~ 直下（Linux） .heapsnapshot の中身 打ったキー・ ANTHROPIC_API_KEY ・ .env の値・MCP のヘッダーが すべて入った 同時にできる -diagnostics.json 4つのダミーキーはどれも入っていなかった /exit のあと 残った （権限 -rw------- 、約34MB） claude purge <"
+      },
       {
         "id": "qiita:0b39f5f5e9fa9d9445c0762c",
         "source": "qiita",
