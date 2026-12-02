@@ -1,9 +1,55 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-02T06:40:03.251577+00:00",
+  "source_snapshot_generated_at": "2026-12-02T07:40:03.080886+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:d90f4b5a15ec271f5aa62bc5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "translation",
+          "paper",
+          "research",
+          "openalex"
+        ],
+        "url": "https://zenn.dev/equalang/articles/698d7452cfe68f",
+        "title": "OpenAlex・Semantic Scholar・PubMed Centralの違いとオープンアクセス論文を対訳で精読する方法",
+        "author": "Equalang",
+        "published_at": "2026-12-02T07:16:05.541000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:474f17551af900e27c73cbec",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Tech",
+          "DX",
+          "製造業",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/retrieva_tech/articles/e8188074fed653",
+        "title": "「勝手に送らない・推測で埋めない」製造業AIの設計：Claude for Manufacturing の17スキルの調査と動作検証",
+        "author": "KS@Retrieva",
+        "published_at": "2026-12-02T06:55:45.146000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:80b55096ca791c7599d3fbec",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GPU",
+          "llm"
+        ],
+        "url": "https://zenn.dev/currnya/articles/strata-home-pc",
+        "title": "Strata を自宅で使う PC の選び方――RTX 3060 と借用サーバーの V100 SXM2 の実測",
+        "author": "星猫くるる",
+        "published_at": "2026-12-02T06:42:46.529000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:bbea596543cbc198e41fd8a2",
         "source": "zenn",
@@ -66024,6 +66070,70 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e8c89eb980ac6d6531933009",
+        "source": "qiita",
+        "author_tags": [
+          "container",
+          "ECS",
+          "Fargate",
+          "Security",
+          "AWS"
+        ],
+        "url": "https://qiita.com/yutaka_kozuka/items/0de7002f2c4204329755",
+        "title": "ちょっとめんどくさいコンテナセキュリティ対策（ECS Fargate）",
+        "author": "yutaka_kozuka",
+        "published_at": "2026-12-02T16:25:52+09:00",
+        "excerpt": "はじめに コンテナのセキュリティ強化というと、よく挙げられる基本は次の2つです。 ルートファイルシステムをread onlyにする rootユーザーでは実行しない AWSのSecurity Hub（CSPM）でも、Foundational Security Best Practices標準の中で、ECSタスク定義に対してそのままチェック項目として存在します（ECS.5、ECS.20）。 今回、ECS Fargate上でnginxをコンテナとして開発する中で、これらの指摘を実際に対応しました。意外と躓く箇所があったので、その過程をまとめます。 構成概要 対象の構成はシンプルです。 変更前: クライアント → NLB(443) → TargetGroup(443) → コンテナ(443, root) コンポーネント 役割 NLB クライアントからの通信を受けてECSタスクへ転送 ECS Fargate（nginx） リバースプロキシ NLBのが外部からの通信を受け、ECSタスクへ転送するという構成です。 ファイルシステムのRead Only化（ECS"
+      },
+      {
+        "id": "qiita:38739b95dfecbce30695e1f3",
+        "source": "qiita",
+        "author_tags": [
+          "okta",
+          "Security",
+          "Node.js",
+          "RBAC",
+          "自動化"
+        ],
+        "url": "https://qiita.com/Jun__o/items/9221f69daf32d329a71b",
+        "title": "【11月Okta公式ブログまとめ】Workflows履歴管理・RBACとNode.js脆弱性対応 他",
+        "author": "Jun__o",
+        "published_at": "2026-12-02T16:19:33+09:00",
+        "excerpt": "Oktaでウェブマーケティングを担当しているJunoです。弊社が運営するウェブサイトokta.comでは、製品だけでなく、アイデンティティ管理、サイバーセキュリティ業界情報、AI、脅威インテリジェンスなどに関するブログを数多く公開しております。Qiitaでは、過去1ヶ月で公開された日本語記事の概要をAIを活用してまとめ、記事として配信しています。 今回は、アイデンティティ基盤の自動化を推進するIT管理者や、Node.js環境で認証認可システムを開発するエンジニアに向けて、11月に公開されたOkta Workflowsのガバナンス強化機能2選とセキュリティリリースの解説を取り上げます。 🕒 Okta Workflowsのフローのバージョン管理：エンタープライズオートメーションのガバナンスを強化 ミッションクリティカルな業務の自動化において、設定ミスによるデプロビジョニング不全やダウンタイムを防ぐには変更履歴の可視化が不可欠です。 早期アクセス（EA）として導入されたフローのバージョン管理機能により、すべての変更履歴が30日間ネイティブで自動保存され"
+      },
+      {
+        "id": "qiita:7f3022997010e066ae634606",
+        "source": "qiita",
+        "author_tags": [
+          "Microsoft365Copilot",
+          "MCP",
+          "生成AI",
+          "業務効率化",
+          "Security"
+        ],
+        "url": "https://qiita.com/phamxuanquyen22/items/ab9e294a944efc1a5070",
+        "title": "Copilotで外部サービスのデータを作成・更新・削除！Federated connectorsの承認と権限を整理",
+        "author": "phamxuanquyen22",
+        "published_at": "2026-12-02T16:08:53+09:00",
+        "excerpt": "執筆している2026年12月2日時点の情報です。Microsoft 365 Copilotのコネクターは更新が速い機能のため、最新情報は必ず公開情報（本記事末尾の参考リンク）もあわせてご確認ください。 本稿は公式の公開情報を整理したものです。外部サービスへの接続、操作承認、書き込み、監査の実機検証は行っていません。業務例、プロンプト例、評価手順は筆者の提案です。 1. 調べた後の「転記」まで、Copilotに任せられるか 問い合わせメールを読み、関連情報を調べ、最後に別のサービスを開いてチケットを登録する。AIで情報収集が速くなっても、この最後の転記が残ることがあります。 2026年12月1日付のMicrosoft 365 Copilotリリースノートには、 Federated Copilot connectorsによる外部サービスのコンテンツ作成・更新・削除 が掲載されました。 ただし、すべてのコネクターが書き込みに対応するわけではありません。また「操作のたびに必ず承認画面が出る」と考えるのも正確ではありません。本稿では、便利さだけでなく、この"
+      },
+      {
+        "id": "qiita:3f4d129e417e51544bfd925d",
+        "source": "qiita",
+        "author_tags": [
+          "SRE",
+          "AI",
+          "生成AI",
+          "MCP",
+          "Security"
+        ],
+        "url": "https://qiita.com/ASTRA_HB/items/9acacfee4831968ba299",
+        "title": "AIに「危ない操作」をさせない仕組み――カギとチェックの門番（実行制御と信頼境界）",
+        "author": "ASTRA_HB",
+        "published_at": "2026-12-02T15:58:27+09:00",
+        "excerpt": "第3回では、AIに「原因を調べる」「直し方の案を作る」といった作業を手伝ってもらうコツをお話ししました。 では、そこから一歩進んで、「AIが実際に本番環境のスイッチを押す（操作を実行する）」ときはどうすればよいでしょうか？ たとえば、AIが「このサーバーを再起動すれば直りそう！」と提案したとき、そのまま実行してしまえば、もしAIが勘違いしていた場合にアプリ全体が止まってしまうかもしれません。 今回は、連載（全7回）のなかでも特に大事な「AIに危ない操作をさせないための仕組み（実行制御と信頼境界）」を、わかりやすく見ていきます。 1. 「AIと道具をつなぐ窓口」と「実際の門番」は分ける AIエージェントが外部の道具やシステムを使うときの仕組みのひとつに、MCP（Model Context Protocol：エムシーピー）があります。2026年7月28日公開の仕様（ 2026-07-28 ）では、プロトコルレベルのセッション管理が廃止され、各リクエストが処理に必要な情報を持つステートレスな方式に変更されました（※通信プロトコル層がステートレスになって"
+      },
+      {
         "id": "qiita:0d214adc659428f1b6051bc3",
         "source": "qiita",
         "author_tags": [
@@ -88929,6 +89039,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:632fc80b2add6772a4f81f1b",
+        "source": "medium",
+        "author_tags": [
+          "vulnerability",
+          "cybersecurity",
+          "infosec",
+          "linux",
+          "embedded-systems"
+        ],
+        "url": "https://medium.com/@saroyan.zorayr/usb2shell-a-usb-stick-that-gets-root-and-what-to-check-in-5-minutes-cb75ab918b03",
+        "title": "usb2shell: a USB stick that gets root, and what to check in 5 minutes",
+        "author": "Saroyan Zorayr",
+        "published_at": "2026-12-02T07:22:24+00:00",
+        "excerpt": "CVE-2026-98232 turns the kernel’s automatic USB scan into root on Linux 6.5+. What broke, who is exposed, and the commands to check your… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4d6745741f540fd5e85530e6",
+        "source": "medium",
+        "author_tags": [
+          "cyber-threat",
+          "enterprise-cybersecurity",
+          "cybersecurity",
+          "cybersecurity-service",
+          "connectivityservices"
+        ],
+        "url": "https://liquidtech.medium.com/building-cyber-resilience-preparing-businesses-for-an-evolving-threat-landscape-51877c34401e",
+        "title": "Building Cyber Resilience: Preparing Businesses for an Evolving Threat Landscape",
+        "author": "Liquid Intelligent Technologies",
+        "published_at": "2026-12-02T07:19:06+00:00",
+        "excerpt": "The growing sophistication of cyberattacks has changed how organisations need to approach digital security. Traditional security measures… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a8dd5721b86a82339b8d0ac4",
+        "source": "medium",
+        "author_tags": [
+          "cyberattack",
+          "cybersecurity",
+          "cybercrime",
+          "react",
+          "cyber-security-awareness"
+        ],
+        "url": "https://aladeloye.medium.com/react2keys-how-hackers-turned-a-react-vulnerability-into-a-credential-harvesting-operation-ea085e03215f",
+        "title": "React2Keys: How Hackers Turned a React Vulnerability Into a Credential-Harvesting Operation…",
+        "author": "Joshua Aladeloye",
+        "published_at": "2026-12-02T07:14:09+00:00",
+        "excerpt": "An automated cyberattack exploiting a critical React vulnerability has reportedly stolen more than 50,000 credentials, exposing how one… Continue reading on Medium »"
+      },
       {
         "id": "medium:2986124a0239cfcc10bd760a",
         "source": "medium",
