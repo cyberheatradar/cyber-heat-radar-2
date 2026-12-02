@@ -1,9 +1,86 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-02T04:40:03.197121+00:00",
+  "source_snapshot_generated_at": "2026-12-02T05:40:03.053080+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:a64a2d511193f5577a44f5fa",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Snowflake",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/assisuto_mihara/articles/360134aa0b3f11",
+        "title": "AIエージェント専用のユーザータイプ SERVICE_AGENT について",
+        "author": "アシスト 三原",
+        "published_at": "2026-12-02T05:17:11.670000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2e9d07c95db001162dc0de8a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kaminariume/articles/file-lock-for-multiple-agents",
+        "title": "複数のAIエージェントが同じタスクを触らないための、ファイルだけのロック",
+        "author": "kaminariume",
+        "published_at": "2026-12-02T05:02:19.576000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b09b0c3390090aabbc235f48",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Cloudflare",
+          "Model Context Protocol",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/mochiai/articles/0e560008ee2d13",
+        "title": "自作MCPサーバーをClaude Securityで全体スキャンしたら、差分レビューで出なかった指摘が9件出た",
+        "author": "Mochi",
+        "published_at": "2026-12-02T04:58:33.285000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:37053dc22fcd6f634c5e57ab",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "Claude Code",
+          "Codex",
+          "Herdr"
+        ],
+        "url": "https://zenn.dev/miraizuk/articles/048d88f11f94c8",
+        "title": "3 層ループで作る 1 人ソフトウェアファクトリー：2 か月 1,093 本の PR を回したマルチエージェント開発",
+        "author": "Kenichi Yoshida",
+        "published_at": "2026-12-02T04:49:49.315000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:15f66d503a268863b194090d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "llm",
+          "プロンプトエンジニアリング",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/anit/articles/c3904022b0dc1e",
+        "title": "別AIへの引き継ぎはなぜうまくいかないのか｜実測から作った引き継ぎスキル",
+        "author": "AnIT",
+        "published_at": "2026-12-02T04:41:30.226000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e153b36d6c9c599d89e1f5bf",
         "source": "zenn",
@@ -67223,6 +67300,22 @@
         "excerpt": "運用で困ること ― 検索、問い合わせ対応、住所訂正、削除、バックアップ はじめに 連載の最終回です。 「漏れて困るデータは、最初から持たない」業務DBから個人情報を切り離す設計 メールアドレスのハッシュは匿名ではない DBを暗号化しても、DBを読める人には読める トークンを持っているだけで通すなら、合鍵を配っているのと同じ ここまでの4回で、設計はひととおりそろいました。業務DBには代理IDだけを置き、住所は暗号化して保管庫に預け、渡すときは注文ごとの許可を確認する。 図に描くときれいです。しかし、この設計を現場に持っていくと、最初に返ってくるのはこういう声です。 「住所で注文を検索できないんですけど」 「お客様から電話が来たとき、画面に住所が出ないと確認できません」 「住所を間違えたと言われたら、どこを直せばいいんですか」 第1回で、これを「この設計が現場で嫌われるいちばんの理由」と書きました。最終回は、その話です。 個人情報を切り離したあとの運用で、何が難しくなり、どう折り合いをつけるか 。5つの場面を順に見ていきます。 先に結論を書くと、ど"
       },
       {
+        "id": "qiita:1ab46a68e6801ebef1edc2c5",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "SBOM",
+          "GitHubActions",
+          "脆弱性",
+          "初心者"
+        ],
+        "url": "https://qiita.com/y_kameoka/items/fdd3e5ad056d8668c839",
+        "title": "安心して年末年始を休むための仕込み ── SBOMと脆弱性チェックを50行で自動化する",
+        "author": "y_kameoka",
+        "published_at": "2026-11-30T14:21:58+09:00",
+        "excerpt": "この記事は Neural Group Advent Calendar 2026 の 3 日目の記事です。 はじめに ここ2か月ほど、セキュリティインシデントのニュースがとても多いと感じていませんか？ ニュースを見るたびに「うちは大丈夫かな」と思いつつ、何をどう確認すればいいのか分からない…。この記事は、そんなモヤモヤを抱えているエンジニアの方に向けて書きました。セキュリティの専門知識がなくても大丈夫です。 これから年末年始の長期休暇を控えていますが、休み中は何か起きても検知や対応が遅れやすくなります。休暇前に自動チェックの仕組みを入れておけば、休み明けの対応もスムーズになります。 この記事では、次の3つを紹介します。 最近のインシデントに共通する「問い」は何か その問いに答えるための道具「SBOM」と「脆弱性データベース」とは何か それを 約50行のPythonスクリプト で実際に試し、自動で動かし続ける方法 先に結論をお伝えすると、やっていることは意外なほどシンプルです。 「自分のソフトウェアに入っている部品の一覧」を作り、「脆弱性が見つかった"
+      },
+      {
         "id": "qiita:ea72ddee433c118f7e8d17df",
         "source": "qiita",
         "author_tags": [
@@ -88725,6 +88818,52 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:299418ffc3d202cf46bd7a32",
+        "source": "medium",
+        "author_tags": [
+          "automation",
+          "ethical-hacking",
+          "bug-bounty",
+          "cybersecurity",
+          "artificial-intelligence"
+        ],
+        "url": "https://medium.com/@TheHarikishan/is-manual-bug-bounty-still-worth-it-331efd4cc3e6",
+        "title": "Is Manual Bug Bounty Still Worth It?",
+        "author": "Harikishan",
+        "published_at": "2026-12-02T05:18:01+00:00",
+        "excerpt": "By Harikishan Sharma Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0d8a30c667e248b5edd77558",
+        "source": "medium",
+        "author_tags": [
+          "tutedude",
+          "cybersecurity",
+          "certificate-of-completion"
+        ],
+        "url": "https://medium.com/@mansivekariya001/my-first-step-into-cybersecurity-what-i-learned-beyond-the-course-7d2a6e652461",
+        "title": "My First Step into Cybersecurity: What I Learned Beyond the Course",
+        "author": "Mansi Vekariya",
+        "published_at": "2026-12-02T04:58:18+00:00",
+        "excerpt": "Cybersecurity is a field that I was interested in exploring, but starting from the beginning was not as simple as I initially thought. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:8176c09a53058e11f891cafa",
+        "source": "medium",
+        "author_tags": [
+          "application-security",
+          "bug-bounty",
+          "aviation-security",
+          "cybersecurity",
+          "sql-injection"
+        ],
+        "url": "https://masimshahzad.medium.com/tsa-sql-injection-fake-crew-could-skip-security-b4c649b83ca0",
+        "title": "TSA SQL Injection: Fake Crew Could Skip Security",
+        "author": "Muhammad Asim Shahzad",
+        "published_at": "2026-12-02T04:49:52+00:00",
+        "excerpt": "Continue reading on Medium »"
+      },
       {
         "id": "medium:3e45e0f6bfc227839f9c6e63",
         "source": "medium",
