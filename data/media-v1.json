@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-02T22:40:03.157011+00:00",
+  "source_snapshot_generated_at": "2026-12-02T23:40:02.798140+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:1bf38568271a2cb32a99ed65",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Linux",
+          "Python",
+          "architecture",
+          "systemd"
+        ],
+        "url": "https://zenn.dev/df_blogger/articles/multi-agent-context-isolation-systemd-empire",
+        "title": "1人の万能AIに何でもやらせるとバカになる——Linux systemd×コンテキスト分離の自律分業設計",
+        "author": "D.F.Blogger",
+        "published_at": "2026-12-02T23:24:14.201000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:015912b8e00998cf2e21a005",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "identity",
+          "OIDC",
+          "SCIM",
+          "ssf"
+        ],
+        "url": "https://zenn.dev/oidfj/articles/scim-ssf-opc-comparison",
+        "title": "OpenID Provider Commands は SCIM や SSF と何が違うのか",
+        "author": "nbifrye",
+        "published_at": "2026-12-02T23:07:52.992000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:8cf08c2d01ecf3f40e378899",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Electron",
+          "JavaScript",
+          "SQL",
+          "Database"
+        ],
+        "url": "https://zenn.dev/hapick8350/articles/4d3959b4dba9b2",
+        "title": "AIにDBを触らせる前に作った3つの安全装置 ― 危険度判定・影響行数・実行前バックアップ",
+        "author": "Jongmin Lee",
+        "published_at": "2026-12-02T22:45:21.817000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:416d9bc0099e45f0321d1687",
         "source": "zenn",
@@ -67337,6 +67385,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:4f3aeb0261727571245edcac",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "個人情報漏えい",
+          "不正アクセス",
+          "富国生命",
+          "生命保険"
+        ],
+        "url": "https://qiita.com/homhom44/items/854657cad363da9fcdef",
+        "title": "富国生命のお客さまマイページに不正アクセス、約52万人の個人情報が漏えいした可能性。口座情報も対象。自分は対象か【2026年12月3日時点】",
+        "author": "homhom44",
+        "published_at": "2026-12-03T08:04:28+09:00",
+        "excerpt": "富国生命保険相互会社は、2026年12月2日、同社の「フコク生命お客さまマイページ」で第三者による不正アクセスが発生し、お客さまの個人情報が漏えいしたことを確認したと発表しました。対象となる可能性があるお客さまは約52万人です。 発表では漏えいを「確認した」としていますが、対象となる情報の詳細と規模は調査中で、約52万人は「可能性がある」人数です マイページを利用していないお客さまの情報も、漏えいの対象になる可能性があるとされています 本件に起因すると考えられる個人情報の不正利用等は、現時点で確認されていないとされています この記事では、何が起きたか、どんな情報が対象になり得るか、自分が対象かをどう考えるかを整理します。実際にやることの手順は、末尾の記事に書きました。 何が起きたか（富国生命の発表） 2026年12月1日付と12月2日付のお知らせによると、経緯は次のとおりです。 12月1日、マイページで通常とは異なる大量のアクセスを検知しました 調査の結果、第三者による不正アクセスが行われ、お客さまの個人情報が漏えいしたことを確認しました 不正ア"
+      },
+      {
+        "id": "qiita:d0330b3baf5e48ef004a8ded",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "AIエージェント",
+          "Security",
+          "Cisco",
+          "アドベントカレンダー2026"
+        ],
+        "url": "https://qiita.com/yasunakamura/items/38bae247594a4e334296",
+        "title": "Claude Codeの外部送信、どこで止める？ HookとProject Quarryで模擬検証",
+        "author": "yasunakamura",
+        "published_at": "2026-12-03T07:50:15+09:00",
+        "excerpt": "この記事は、シスコシステムズ合同会社の有志による Cisco Systems Japan Advent Calendar 2026 のシリーズ1・12月3日の記事です。 前日（12月2日）の記事はこちらです。 シリーズ1： Catalyst 9300のBGP EVPN VXLANをTerraformで構築する シリーズ2 ： IOS XEのVRF内BGP再広告でNEXT_HOPはどう変わる？CSR1000v 17.03.04aとC8000VをCMLで比較 顧客のリポジトリで、Claude Codeに「この変更をレビューして」と頼む。作業中に見覚えのないサーバーへコードを送ろうとしたら、ちょっとゾッとしますよね。 この記事では、AIエージェントの操作履歴を調べるProject Quarryを紹介します。Claude CodeのHookと組み合わせて、依頼にない送信を実行前に止める方法を試しました。 Project Quarryはエージェントの操作履歴を調べる Project Quarry は、AIエージェント向けのオープンソースの検知エンジンです。"
+      },
+      {
         "id": "qiita:dd723fb7132477957f390f12",
         "source": "qiita",
         "author_tags": [
@@ -68596,6 +68676,22 @@
         "author": "kou1046",
         "published_at": "2026-12-01T02:14:00+09:00",
         "excerpt": "今日の問い 私は個人用途で公開するサービスを、これまで Cloudflare の WAF で守ってきたことが多いです。安いし、手軽だから。自分だけが使うようなものなら、認可まで作り込まなくても、これで困っていません。 公開した MCP サーバーも、同じやり方で守れるはずです。ただ、繋いでくるのはブラウザではなく、claude.ai や ChatGPT のような Web の AI クライアント。こちらが設定できるのは URL と、クライアントによってはリクエストにヘッダーがいくつか載せる、くらいです。 ふだん WAF に書いている守りを、claude.ai の前に1つずつ置いてみます。どこまで効くでしょうか。 TL;DR 個人用途の MCP なら、WAF に合言葉を1つ仕込めば十分。認可までは要らない。 ただ、置ける守りは繋いでくるクライアント次第。claude.ai だと URL とヘッダーくらい。 「誰か」を見るはずの Cloudflare Access ですら、 Authorization ヘッダーの合言葉1つで通る。 WAF が見るのは「通"
+      },
+      {
+        "id": "qiita:6267700851b2548713980963",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "IAM",
+          "AccessAnalyzer",
+          "Security",
+          "awscli"
+        ],
+        "url": "https://qiita.com/bizyutyu/items/7a9902c1c30dc6b70cab",
+        "title": "IAM Access Analyzerのポリシー検証で4種類の指摘をわざと全部出してみた",
+        "author": "bizyutyu",
+        "published_at": "2026-12-01T02:00:41+09:00",
+        "excerpt": "こんにちは。Supership株式会社の @bizyutyu です。 AWS IAM Access Analyzer（以下、Access Analyzer）の ポリシー検証 という機能を、手元で一通り試したので、記録を兼ねて記事にしました。 この記事は Supershipグループ Advent Calendar 2026 の３日目の記事です。 TL;DR IAM Access Analyzerの ポリシー検証 は無料で、IAMポリシーの書き方の誤りや危ないパターンを 4種類 に分けて指摘してくれる ポリシーの 種類や付けるリソース を正しく伝えないと、そのリソースに固有の間違いは見逃される 0件でも安全とは限らない 。見ているのは書き方で、実際に誰がアクセスできるかまでは判定しない きっかけ 最近IaCリポジトリに触れる機会があり、IAMの権限設計について考えるようになりました。 その中で、ポリシーがJSONとして正しく書けていても、それが安全な書き方なのかを判断しきれない場面がありました。 AWSにはIAMポリシーを分析するAccess Ana"
       },
       {
         "id": "qiita:35f1ea60ec1e5d3a9faf8837",
@@ -90663,6 +90759,35 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:afa1aca87b4c1fbe5ea9e5d7",
+        "source": "medium",
+        "author_tags": [
+          "cybercrime",
+          "cybersecurity",
+          "data-breach",
+          "ransomware"
+        ],
+        "url": "https://medium.com/@ll8976/the-gentlemen-unmask-qilin-ransomware-rivals-40a1d4be53bd",
+        "title": "The Gentlemen Unmask Qilin Ransomware Rivals",
+        "author": "Matt",
+        "published_at": "2026-12-02T23:26:10+00:00",
+        "excerpt": "Welcome back to the ransomware series! Today, we’re turning the spotlight on a brewing ransomware drama between The Gentlemen and Qilin… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:90d492c52de65f303b11ad58",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "threat-hunting",
+          "soc"
+        ],
+        "url": "https://medium.com/@bayrakmeliksah17/sigma-kurallar%C4%B1-mant%C4%B1%C4%9F%C4%B1-ve-uygulamal%C4%B1-tespit-geli%C5%9Ftirme-ae5a18dff87b",
+        "title": "Sigma Kuralları, Mantığı ve Uygulamalı Tespit Geliştirme",
+        "author": "Meliksah Bayrak",
+        "published_at": "2026-12-02T22:52:59+00:00",
+        "excerpt": "Giriş Continue reading on Medium »"
+      },
       {
         "id": "medium:1e91daef8e7cbf0d778724b8",
         "source": "medium",
