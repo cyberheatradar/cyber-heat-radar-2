@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-03T17:04:06.302025+00:00",
-  "as_of": "2026-12-03T17:00:00+00:00",
-  "catalog_count": 28804,
+  "generated_at": "2026-12-03T18:04:07.292692+00:00",
+  "as_of": "2026-12-03T18:00:00+00:00",
+  "catalog_count": 28813,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,182 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/rotterdam-port-cyberattack-data",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T02:53:01.340509+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-3a38bde4fefa12ea32c925f5",
+      "primary_category": "other",
+      "public_article_id": "url:3a38bde4fefa12ea32c925f5",
+      "public_tags": [],
+      "published_at": "2026-12-04T02:45:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+      "summary_excerpt": "The Port of Rotterdam said it recently suffered a cyberattack that gave hackers access to the personal information of its employees.",
+      "threat_actors": [],
+      "title": "Port of Rotterdam investigating theft of employee data"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T02:53:00.494004+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-5aaea9ffd02216e8fb2c685f",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:5aaea9ffd02216e8fb2c685f",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-04T02:43:10+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+      "summary_excerpt": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action. The one requirement is network access to the controller's online services, the interface used to program and manage it. Thirteen of the 26 affected products have a fixed version",
+      "threat_actors": [],
+      "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T02:53:00.631753+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-1d02f67ec82dda9c3bf058f5",
+      "primary_category": "supply_chain",
+      "public_article_id": "url:1d02f67ec82dda9c3bf058f5",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "supply_chain",
+          "label": "Supply Chain"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-04T02:24:41+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+      "summary_excerpt": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload. The campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
+      "threat_actors": [],
+      "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T02:53:00.733738+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-1ebd568fd76e0e9ce2ce9c84",
+      "primary_category": "ai_security",
+      "public_article_id": "url:1ebd568fd76e0e9ce2ce9c84",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "mcp",
+          "label": "MCP"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-04T02:04:49+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+      "summary_excerpt": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week. The servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
+      "threat_actors": [],
+      "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T02:23:07.967123+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-2e6e6acf792e0293486cef51",
+      "primary_category": "ransomware",
+      "public_article_id": "url:2e6e6acf792e0293486cef51",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-04T01:51:28+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+      "summary_excerpt": "The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom. The post Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T02:23:08.399856+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-622589079e57581648f99031",
+      "primary_category": "cryptography",
+      "public_article_id": "url:622589079e57581648f99031",
+      "public_tags": [],
+      "published_at": "2026-12-04T01:33:38+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Register Security",
+      "summary": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
+      "summary_excerpt": "Expert calms infosec's jets after a series of advisories and comments sent industry into panic mode",
+      "threat_actors": [],
+      "title": "CTO at UK cyber-agency: There IS an undisclosed issue with current cryptography, but no immediate threat"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://therecord.media/france-cyberattack-bred-breach",
@@ -68,6 +244,34 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://www.cybersecuritydive.com/news/uk-ransomware-payments-ban-public-sector-critical-infrastructure/876283/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T02:07:59.646232+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-450aaa0dba0959f01dbcbda0",
+      "primary_category": "ransomware",
+      "public_article_id": "url:450aaa0dba0959f01dbcbda0",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-04T00:47:02+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Cybersecurity Dive",
+      "summary": "The government will also require mandatory reporting of attacks for large and medium-sized businesses.",
+      "summary_excerpt": "The government will also require mandatory reporting of attacks for large and medium-sized businesses.",
+      "threat_actors": [],
+      "title": "UK to enact ransomware payments ban for public sector and critical infrastructure"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/",
       "cves": [],
       "document_form": "single_story",
@@ -93,214 +297,6 @@
       "summary_excerpt": "The electronics manufacturer said the incident will have no material impact on operations or finances.",
       "threat_actors": [],
       "title": "Foxconn confirms cyberattack following threat actor breach claim"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.rapid7.com/blog/post/ai-attacker-behavior-cyber-risk-look-ahead-2027-predictions-webinar/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-04T01:08:42.920829+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-1316f1623fd3d1703c6d6fce",
-      "primary_category": "ai_security",
-      "public_article_id": "url:1316f1623fd3d1703c6d6fce",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-04T00:23:40+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Rapid7 Blog",
-      "summary": "Who is accountable when an AI agent acts on its own? How do you investigate an attack that uses legitimate accounts and shared tools? When new vulnerabilities surface faster than teams can assess them, where should you intervene first? Rapid7’s annual Security Predictions webinar returns on December 10 to take on those questions and set out what they mean for 2027 planning. Our panel brings together expertise in threat intelligence, emerging technology, business strategy, and geopolitical risk, and will discuss the forces influencing cybersecurity. Register for Rapid7’s 2027 Security Predictions webinar. Exploring the pressures shaping cybersecurity in 2027 As organizations explore more autonomous uses of AI, the conversation is widening to include the responsibilities that come with giving technology greater access and authority. Alongside its potential to improve security operations, AI raises questions about how organizations oversee its actions, understand its limits, and manage the consequences when something goes wrong. Its influence on the speed and economics of cybercrime adds another dimension to those decisions. Changes in attacker behavior also challenge familiar ways of understanding threats. Shared tools, legitimate accounts, and overlapping techniques can complicate the picture, particularly when criminal activity, espionage, and geopolitical interests intersect. Meanwhile, faster vulnerability discovery puts further pressure on organizations to understand their environments and decide where intervention will make the greatest difference. These broad themes will frame a discussion grounded in research and experience, with room to examine uncertainty and challenge assumptions. As our recent review of the 2026 predictions shows, looking carefully at the evidence includes recognizing where a convincing argument needs qualification. Bringing research, technology, and business perspectives together Christiaan Beek, Vice President of Rapid7 Intelligence, has more than 20 years of experience across cybersecurity research, intelligence gathering, and data science. He leads Rapid7’s strategic intelligence research, gathering, correlating, and visualizing threat data, developing research techniques, and publishing findings. Before joining Rapid7, he led strategic intelligence research at Trellix/McAfee, and he contributes to the MITRE ATT&CK framework, Rapid7’s AttackerKB, and other open-source frameworks. Rik Ferguson, Vice President of Security Intelligence at Rapid7, brings more than three decades of experience in technology, exploring how it reshapes society, business, and government, and the criminal opportunities that emerge along the way. He conducts original research and represents Rapid7 internationally through conferences, media commentary, and customer conversations. A founding Special Advisor to Europol’s European Cybercrime Centre, Rik joins our predictions conversation for the first time this year. Sabeen Malik, Vice President of Global Government Affairs and Public Policy at Rapid7, leads the company’s government relations activities and global corporate, regulatory, and government relations strategies. Her background spans the public and private sectors, including roles at Thumbtack, Google, and the United States Department of State, where she served as a senior technology policy advisor. Her expertise covers the digital economy, technology policy, and emerging technology trends. Together, their backgrounds connect the detail of threat research with the wider conditions shaping technology adoption and business risk, giving the discussion a breadth that reflects the decisions security leaders face. The conversation will be hosted by cybersecurity journalist Dan Raywood, whose career includes more than 17 years covering the industry for publications such as SC Magazine and Infosecurity Magazine. A former analyst at 451 Research and chair of the OT Security Forum, Dan brings a journalist’s perspective and extensive experience exploring security issues with industry experts. Join Dan, Rik, Christiaan, and Sabeen on December 10 to explore Rapid7’s outlook for 2027 and consider what the year ahead could mean for your security priorities. Save your place at the webinar .",
-      "summary_excerpt": "Who is accountable when an AI agent acts on its own? How do you investigate an attack that uses legitimate accounts and shared tools? When new vulnerabilities surface faster than teams can assess them, where should you intervene first? Rapid7’s annual Security Predictions webinar returns on December 10 to take on those questions and set out what they mean for 2027 planning. Our panel brings together expertise in threat intelligence, emerging technology, business strategy, and geopolitical risk, and will discuss the forces influencing cybersecurity. Register for Rapid7’s 2027 Security Predictio",
-      "threat_actors": [],
-      "title": "AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://therecord.media/uk-cryptography-cyber-encryption",
-      "cves": [],
-      "document_form": "research",
-      "first_seen_at": "2026-12-04T00:22:33.919462+09:00",
-      "heat_score": 40.5,
-      "permalink_id": "article-url-b3ffa72191ff7f963ea3d10d",
-      "primary_category": "cryptography",
-      "public_article_id": "url:b3ffa72191ff7f963ea3d10d",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-04T00:15:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-      "summary_excerpt": "Britain’s National Cyber Security Centre said that a new threat to encryption affects algorithms “currently in use” and is independent from the theoretical attack on next-generation cryptography Anthropic warned about this week.",
-      "threat_actors": [],
-      "title": "UK cyber agency confirms new encryption threat, separate from Anthropic research"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-04T00:22:29.362396+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-456662bd5057a8ec2a154584",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:456662bd5057a8ec2a154584",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-04T00:01:11+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "summary_excerpt": "ClickFix is no longer just a script download. See how attackers use it for malvertising lures, lateral movement, and RATS, and how to break the chain. [...]",
-      "threat_actors": [],
-      "title": "How Attackers Are Adapting ClickFix Into Longer Attack Chains"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
-      "cves": [
-        "CVE-2026-136858"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-03T23:53:53.261078+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-1bb9248d2db7a03528bf4da6",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:1bb9248d2db7a03528bf4da6",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-03T23:44:24+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains’ continuous integration and continuous delivery (CI/CD) server, i.e., the software that automatically builds, tests, packages and often deploys an organization’s code every time … More → The post Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858) appeared first on Help Net Security .",
-      "summary_excerpt": "JetBrains has fixed a critical authentication bypass vulnerability (CVE-2026-136858) in TeamCity On-Premises that allows unauthenticated attackers to impersonate legitimate build agents. Successful exploitation could allow them to intercept builds, access the secrets passed to them, and tamper with build results and artifacts, the company warned on Wednesday. About TeamCity TeamCity is JetBrains’ continuous integration and continuous delivery (CI/CD) server, i.e., the software that automatically builds, tests, packages and often deploys an organization’s code every time … More → The post Criti",
-      "threat_actors": [],
-      "title": "Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-03T23:54:19.150837+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-d2818c67a841696938b43bd1",
-      "primary_category": "ransomware",
-      "public_article_id": "url:d2818c67a841696938b43bd1",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-03T23:44:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Register Security",
-      "summary": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
-      "summary_excerpt": "Critical infrastructure operators also face ban, alongside mandatory attack reporting for medium-sized and large businesses",
-      "threat_actors": [],
-      "title": "UK tells public services to stop paying the ransomware racket"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-03T23:22:09.440705+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-967ac4629daa9d6473c6b99c",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:967ac4629daa9d6473c6b99c",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-03T23:14:17+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "summary_excerpt": "Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations. [...]",
-      "threat_actors": [],
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-03T23:54:18.206243+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-9065187bebf123cfbc2bddeb",
-      "primary_category": "other",
-      "public_article_id": "url:9065187bebf123cfbc2bddeb",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-03T23:13:09+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "summary_excerpt": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. \"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-      "threat_actors": [],
-      "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension"
     }
   ],
   "hottest": [
@@ -924,32 +920,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Cyberattack on French bank BRED exposes customer data, disrupts transactions",
+    "【LATEST #1】Port of Rotterdam investigating theft of employee data",
     "【HOTTEST #1 / Heat 75】Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
-    "【LATEST #2】GitHub History Exposes Two Years of Chinese Espionage Orders",
+    "【LATEST #2】Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
     "【HOTTEST #2 / Heat 67.5】Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-    "【LATEST #3】Foxconn confirms cyberattack following threat actor breach claim",
+    "【LATEST #3】8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
     "【HOTTEST #3 / Heat 67.5】ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability",
-    "【LATEST #4】AI, Attacker Behavior, And Cyber Risk: A Look Ahead To Our 2027 Predictions Webinar",
+    "【LATEST #4】Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
     "【HOTTEST #4 / Heat 67.5】ZDI-26-1171: AOMEI Cyber Backup username SQL Injection Authentication Bypass Vulnerability",
-    "【LATEST #5】UK cyber agency confirms new encryption threat, separate from Anthropic research",
+    "【LATEST #5】Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt",
     "【HOTTEST #5 / Heat 67.5】ZDI-26-1170: AOMEI Cyber Backup explorer Directory Traversal Information Disclosure Vulnerability"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-11-30T17:00:00+00:00",
-    "last_as_of": "2026-12-03T17:00:00+00:00",
+    "first_as_of": "2026-11-30T18:00:00+00:00",
+    "last_as_of": "2026-12-03T18:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-03T17:00:00+00:00",
-  "heat_as_of": "2026-12-03T17:00:00+00:00",
+  "news_as_of": "2026-12-03T18:00:00+00:00",
+  "heat_as_of": "2026-12-03T18:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 28804,
-  "last_published_at": "2026-12-04T02:04:20.011290+09:00",
-  "publication_slot_jst": "2026-12-04T02:00:00+09:00"
+  "news_catalog_count": 28813,
+  "last_published_at": "2026-12-04T03:04:20.790346+09:00",
+  "publication_slot_jst": "2026-12-04T03:00:00+09:00"
 }
