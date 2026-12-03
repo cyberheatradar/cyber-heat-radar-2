@@ -1,9 +1,102 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-03T10:40:03.580713+00:00",
+  "source_snapshot_generated_at": "2026-12-03T11:40:03.388661+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:2ffe59e0b3949b1aab23eda5",
+        "source": "zenn",
+        "author_tags": [
+          "個人開発",
+          "Game",
+          "Security",
+          "SoC"
+        ],
+        "url": "https://zenn.dev/maudie/articles/9174ff8ed4811e",
+        "title": "深夜2時。攻撃を、見抜け。ブラウザゲーム「防衛戦 SOC NIGHT SHIFT」",
+        "author": "maudie",
+        "published_at": "2026-12-03T11:39:54.399000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a675fa0f7c64e4f161914f23",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "codereview",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/qzailabs/articles/claude-code-codex-same-task-blind-review",
+        "title": "Claude Code と Codex に同じ実装を書かせて比べた。6件とも1回目のレビューで直す所が出た",
+        "author": "Qz AI Labs",
+        "published_at": "2026-12-03T11:32:19.949000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:74ee91f45555fcc2c54d5e1d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "PowerShell",
+          "Test",
+          "CI",
+          "WPF"
+        ],
+        "url": "https://zenn.dev/loach/articles/ai-gui-test-async-queue",
+        "title": "AI駆動開発でGUIテストの完了を待つことをやめる ― 非同期テストキューの設計",
+        "author": "loach",
+        "published_at": "2026-12-03T11:31:51.475000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:482142b8f8369bdf97bd70bf",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "paper",
+          "research",
+          "llm",
+          "peerreview"
+        ],
+        "url": "https://zenn.dev/papercheck_note/articles/82a0886770d5d8",
+        "title": "査読レポートにAIを使うとどこまで検出されるか？Nature Communications実査読25件の検証論文メモ",
+        "author": "papercheck_notes",
+        "published_at": "2026-12-03T11:03:17.445000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:81082e3d4f78817cfcbeb8a5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "PDF",
+          "翻訳",
+          "arXiv",
+          "llm"
+        ],
+        "url": "https://zenn.dev/swelzh/articles/02a4bb5c97364d",
+        "title": "英語の2段組み論文PDFを数式崩さず読む5手法を比較（DeepL・没入型翻訳・DeepTranslate）",
+        "author": "swelzh",
+        "published_at": "2026-12-03T10:47:42.492000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9016de847b618bf21ba50041",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "VPN",
+          "NordVPN"
+        ],
+        "url": "https://zenn.dev/kenta_secnote/articles/9a2738edf457f2",
+        "title": "NordVPN アカウント 削除の手順｜解約との違い、消える範囲、先に済ませること【2026年】",
+        "author": "Kenta Sato",
+        "published_at": "2026-12-03T10:43:32.502000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:b1eef5ffe3f51e1ed0594413",
         "source": "zenn",
@@ -68713,6 +68806,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:75262567a464db934082e542",
+        "source": "qiita",
+        "author_tags": [
+          "暗号",
+          "Security",
+          "耐量子暗号",
+          "Anthropic",
+          "OpenAI"
+        ],
+        "url": "https://qiita.com/emi_ndk/items/dd2710b0617cf8831dfc",
+        "title": "【速報】Anthropic・OpenAIら8社が異例の共同声明。SSH・TLS・VPNの耐量子化が「今すぐ」の宿題に",
+        "author": "emi_ndk",
+        "published_at": "2026-12-03T20:16:33+09:00",
+        "excerpt": "あなたのサーバーやVPNがまだRSAや楕円曲線だけで鍵交換しているなら、今すぐこの記事を読んでください。 2026年12月2日、 Amazon・Anthropic・Apple・Cloudflare・Google・Microsoft・OpenAI・Oracle の8社が、耐量子暗号（PQC）への移行に関する 共同声明 を出しました。同じ日に、米国のONCD・NSA・CISAも共同声明を出しています。その中身は「 米国のAI企業が、現在使われている一部の暗号の安全性に影響する発見を開示した 」というものでした。 普段は真っ向から競合している8社が、 たった2文の声明 に名前を並べたのです。 その裏には、Claudeが 出力1,400万トークン、人間の入力なし で見つけた計算量理論の結果と、 541ページ・Lean 89万行 の格子暗号論文がありました。 結論から言うと 今回の発見で、 今日あなたの通信が復号されるわけではありません。 Anthropicが公開した量子アルゴリズムはML-KEMの土台（module lattice）を漸近的に攻撃するもの"
+      },
+      {
         "id": "qiita:ec5c11205560a546ccba44c5",
         "source": "qiita",
         "author_tags": [
@@ -92416,6 +92525,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:a9011f300b47d26e72d122bd",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "ethical-hacking",
+          "cybersecurity",
+          "python",
+          "web-security"
+        ],
+        "url": "https://kd-200.medium.com/no-49-on-the-page-your-ssti-is-still-there-edb363583142",
+        "title": "No 49 On The Page? Your SSTI Is Still There",
+        "author": "Nitin yadav",
+        "published_at": "2026-12-03T11:31:01+00:00",
+        "excerpt": "A blind SSTI lab, a polyglot that finds template parsing, and the boolean error oracle that proves injection without any output. Continue reading on Medium »"
+      },
       {
         "id": "medium:132fa3112723fbc5ba7ca684",
         "source": "medium",
