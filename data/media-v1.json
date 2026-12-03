@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-03T12:40:04.471937+00:00",
+  "source_snapshot_generated_at": "2026-12-03T13:40:03.708854+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:da28e99acb8e4a21a97d1e84",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "チャットボット",
+          "llm",
+          "ローカル LLM"
+        ],
+        "url": "https://zenn.dev/okinoakari/articles/40cfa6c18053a8",
+        "title": "画面の中の相棒",
+        "author": "沖の灯り",
+        "published_at": "2026-12-03T13:35:44.557000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:021220ebd342ecb2e6947db2",
+        "source": "zenn",
+        "author_tags": [
+          "Rust",
+          "Security",
+          "iframe",
+          "Tauri"
+        ],
+        "url": "https://zenn.dev/devlog/articles/c7339c1fb7b3eb",
+        "title": "Tauriの権限は「呼んだフレームのURL」で判定される",
+        "author": "Sato Kotaro",
+        "published_at": "2026-12-03T13:29:27.640000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d486c39afb358f145ba52a9b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "エンジニア",
+          "初心者向け",
+          "Microsoft",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/syoshida07/articles/f3d0bf51aa10d3",
+        "title": "AIに仕事を任せるほど、人間の責任は重くなる。 そして仕事は楽にならない・・",
+        "author": "satoshi yoshida - 思考アトリエの遊び場",
+        "published_at": "2026-12-03T13:24:16.319000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a96f91f10511dcf513dc149c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "機械学習",
+          "NVIDIA",
+          "GPU",
+          "llm"
+        ],
+        "url": "https://zenn.dev/fx_hamrat/articles/4e2dc04befd16a",
+        "title": "【AIとシンギュラリティ⑥】AIがAIを作る時代。「再帰的自己改善」はもう始まりかけている",
+        "author": "FXハムラット",
+        "published_at": "2026-12-03T13:16:47.169000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c7ba5b72bb3ebda0878e120b",
+        "source": "zenn",
+        "author_tags": [
+          "nginx",
+          "Security",
+          "TLS",
+          "SSL",
+          "certificate"
+        ],
+        "url": "https://zenn.dev/nakayumc0278/articles/86cf093911cb62",
+        "title": "全IPの証明書をまとめて確かめる SSL チェッカーを作った話",
+        "author": "nakayumc0278",
+        "published_at": "2026-12-03T12:42:02.586000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:ed4b71a22fa5126246bcda03",
         "source": "zenn",
@@ -68930,6 +69009,49 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:34f9a1fb187276ac788cd445",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "npm",
+          "owasp",
+          "GitHubActions"
+        ],
+        "url": "https://qiita.com/like-mountain/items/59110e82c434ce628701",
+        "title": "npm audit で critical が出た。古い依存ライブラリに「自動で気づく」しくみを考えた",
+        "author": "like-mountain",
+        "published_at": "2026-12-03T22:01:16+09:00",
+        "excerpt": "はじめに セキュリティの勉強で、わざと脆弱性を入れた学習用アプリを、手元の Docker で動かして触ってみました。 その中で、 依存ライブラリの問題 について、自分の理解をまとめます。 自分のコードが正しくても、使っているライブラリに欠陥があれば、そこから攻撃されます。 ※ この記事の内容は、手元の学習用アプリだけで試したものです。 試したこと：npm audit docker compose exec backend npm audit 部分 意味 docker compose exec 動いている Docker の箱（コンテナ）の中で、命令を実行する backend どの箱か。サーバー（API）の箱 npm audit 使っているライブラリに、知られた欠陥がないか調べる ライブラリは backend の箱の中に入っているので、 実際に動いている箱の中 で調べます。 結果 3 vulnerabilities (1 moderate, 1 high, 1 critical) ライブラリ 深刻度 見つかった欠陥の数 npm の提案 @hono/n"
+      },
+      {
+        "id": "qiita:2e9f22e03cf7486ce252453f",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "SSRF",
+          "owasp"
+        ],
+        "url": "https://qiita.com/like-mountain/items/a301e58e808133463ffa",
+        "title": "SSRF を手元のアプリで試して、「出口の制御」が大事だとわかった話",
+        "author": "like-mountain",
+        "published_at": "2026-12-03T21:51:46+09:00",
+        "excerpt": "はじめに セキュリティの勉強で、わざと脆弱性を入れた学習用アプリを、手元の Docker で動かして触ってみました。 SSRF について、自分の理解をまとめます。 ※ この記事の内容は、手元の学習用アプリだけで試したものです。実在のサービスや他人のシステムで、同じことを試してはいけません。 SSRF とは Server-Side Request Forgery （サーバー側リクエスト偽造）。 一言でいうと、 サーバーを「使い走り」にして、自分では入れない場所の中身を取ってこさせる攻撃 です。 ことば 意味 Server-Side（サーバー側） お願いを出すのは、攻撃者ではなくサーバー Request（リクエスト） 「これをちょうだい」というお願い Forgery（偽造） 本当は攻撃者のお願いなのに、サーバーのお願いに見せかける OWASP Top 10 の最新版では、「アクセス制御の不備（Broken Access Control）」と同じグループに入っています。 たとえるなら、会社の受付の人に「社長室の金庫の中身を取ってきて」と頼むようなもので"
+      },
+      {
+        "id": "qiita:7a121e6b640818ccf1c1eb33",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "CORS",
+          "owasp"
+        ],
+        "url": "https://qiita.com/like-mountain/items/f3d645e6def61712d04e",
+        "title": "CORS の「オウム返し」設定は何がまずいのか、手元のアプリで確かめた",
+        "author": "like-mountain",
+        "published_at": "2026-12-03T21:42:51+09:00",
+        "excerpt": "はじめに セキュリティの勉強で、わざと脆弱性を入れた学習用アプリを、手元の Docker で動かして触ってみました。 その中で、 CORS の設定ミス について、自分の理解をまとめます。 ※ この記事の内容は、手元の学習用アプリだけで試したものです。実在のサービスや他人のシステムで、同じことを試してはいけません。 CORS とは Cross-Origin Resource Sharing （オリジン間リソース共有）の略です。 ことば 意味 Cross-Origin ちがうサイト（オリジン）をまたいで Resource データ Sharing 共有する（読ませる） 本来ブラウザは、 ほかのサイトのデータを、勝手に読めないように守って いる CORS は、その守りを「 このサイトだけは読んでいいよ 」とゆるめる設定 Origin（オリジン）＝ どのサイトから来たか、という 名乗り オリジンとは 「どのサイトか」を表すもので、次の3つが 全部同じ なら、同じオリジンです。 http://localhost:5173 ─┬─ ────┬──── ─┬─ "
+      },
       {
         "id": "qiita:067c3ab41b0b400621048aec",
         "source": "qiita",
