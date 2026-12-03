@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-03T19:40:02.749871+00:00",
+  "source_snapshot_generated_at": "2026-12-03T20:40:02.814908+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:502f916a73575267f172db52",
+        "source": "zenn",
+        "author_tags": [
+          "Web",
+          "Security",
+          "cookie",
+          "privacy",
+          "GDPR"
+        ],
+        "url": "https://zenn.dev/nativeconvert/articles/17b790632ec4a7",
+        "title": "オンライン変換ツールのトラッカーとCookie、31サイトを調査",
+        "author": "NativeConvert",
+        "published_at": "2026-12-03T20:06:57.007000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:c186ce33baa2623711d0f4d9",
         "source": "zenn",
@@ -69473,6 +69489,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:b463d03ae0aea0c26ea86c6a",
+        "source": "qiita",
+        "author_tags": [
+          "暗号",
+          "耐量子暗号",
+          "格子暗号",
+          "量子コンピューター",
+          "Security"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/5825d053e8708f354fd4",
+        "title": "AIは暗号技術の前提を変え始めたのか",
+        "author": "mhamadajp",
+        "published_at": "2026-12-04T05:24:47+09:00",
+        "excerpt": "Anthropicの格子暗号研究から考える、破られたものと、まだ破られていないもの 2026年11月29日、Xである投稿が広がりました。最先端のAIの研究所が、2048ビットのRSAを破ったかもしれない、という内容です。RSAは、通信や電子署名で長く使われてきた公開鍵暗号です。イーロン・マスク氏がその投稿に返信し、 Fortune は、このやり取りが「RSAが破られた」という噂として広まった、と報じています。 翌30日にAnthropicが公開した論文は、RSAについてのものではありません。格子暗号に関する4本です。格子暗号は、将来の量子コンピューターに備える耐量子暗号で、広く使われる予定の数学的な土台です。 12月1日、英国の国家サイバーセキュリティセンター（NCSC）は声明を出しました。理論としては重要です。ただし、標準になっているML-KEMとML-DSAを、今すぐ危険にする結果ではない。組織への助言も変えない、という内容です。声明は NCSC statement on recent post-quantum cryptography re"
+      },
+      {
+        "id": "qiita:a12a9e3017036969a59100da",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "codex",
+          "Security",
+          "apiキー",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/supportapp3/items/a5fbadf7996a54da2ad9",
+        "title": "Claude Code・Codex CLI の手元保存先13か所を1コマンドで点検する一覧：ダミーキーは11か所に平文で入り、purge・delete・logout 後も4か所に残った（Claude Code 2.1.335 / Codex CLI 0.173.0で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-04T05:22:37+09:00",
+        "excerpt": "先に結論 これまでの記事で1か所ずつ調べてきた「Claude Code と Codex CLI が API キーを平文で残す場所」を1つの表にまとめ、全部を1回で点検するコマンドを作りました。今日の最新版（ Claude Code 2.1.335 / Codex CLI 0.173.0 ）で、ダミーキーを使って1つの HOME で全部を起こし直し、もう一度確かめています。 13か所を点検し、ダミーキーを入れた直後は 11か所で見つかりました （入らなかったのは Claude Code の shell-snapshots と、 mcp remove 前の ~/.claude/backups ） 付属の消し方（ claude mcp remove ・ claude purge ・ codex delete ・ codex mcp remove ・ codex logout ）を全部実行したあとも、 4か所に残りました ： ~/.claude/backups 、 *.heapsnapshot 、 ~/.codex/*.sqlite* 、 ~/.code"
+      },
+      {
         "id": "qiita:af4f0ee042ecd6e4d0e5d9d3",
         "source": "qiita",
         "author_tags": [
@@ -93296,6 +93344,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:045c1dc8ff2cadad43a467d3",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "quantum-computing",
+          "cryptography",
+          "cybersecurity",
+          "information-security"
+        ],
+        "url": "https://medium.com/@Commoness/ai-quantum-computing-and-encryption-what-the-nsas-new-warning-means-for-cybersecurity-d1a20a6382ce",
+        "title": "AI, Quantum Computing, and Encryption: What the NSA’s New Warning Means for Cybersecurity",
+        "author": "The Commoness",
+        "published_at": "2026-12-03T20:08:21+00:00",
+        "excerpt": "Frontier AI models have helped solve difficult math problems. Here’s what the government actually said — and what blue teams can do now. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:837f877d9d7c129f1d02e332",
+        "source": "medium",
+        "author_tags": [
+          "ctf",
+          "social-engineering",
+          "cybersecurity",
+          "tryhackme",
+          "phishing"
+        ],
+        "url": "https://medium.com/@tddetrick826/advent-of-cyber-day-3-be4ff5257dc0",
+        "title": "Advent of Cyber Day 3",
+        "author": "Tyler Detrick",
+        "published_at": "2026-12-03T20:08:00+00:00",
+        "excerpt": "Advent of Cyber opens with a fictional town where everyone vanishes overnight. The cause isn’t malware or a breach. It’s one email… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5da5377c8fa11b8297cb74fb",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "aws",
+          "terraform",
+          "cloud-security",
+          "identity-management"
+        ],
+        "url": "https://medium.com/@samiashafique/how-i-replaced-a-shared-aws-root-login-with-11-named-users-and-what-broke-9b26aab1a73e",
+        "title": "How I Replaced a Shared AWS Root Login With 11 Named Users, and What Broke",
+        "author": "Samiashafique",
+        "published_at": "2026-12-03T19:59:23+00:00",
+        "excerpt": "Least privilege and traceability with IAM Identity Center and Terraform Continue reading on Medium »"
+      },
+      {
+        "id": "medium:97cbfc0454f690d3b45d6484",
+        "source": "medium",
+        "author_tags": [
+          "phishing",
+          "cybersecurity",
+          "osint",
+          "threat-intelligence",
+          "reverse-engineering"
+        ],
+        "url": "https://touficbatache.medium.com/uncovering-a-large-scale-phishing-campaign-infrastructure-79e421e5a1ea",
+        "title": "Uncovering a large-scale phishing campaign infrastructure",
+        "author": "Toufic Batache",
+        "published_at": "2026-12-03T19:44:56+00:00",
+        "excerpt": "On November 24, I came across a conversation in which someone had shared three links. Although they pointed to completely different… Continue reading on Medium »"
+      },
       {
         "id": "medium:8ecc2fb2ce9ac9f862e84c23",
         "source": "medium",
