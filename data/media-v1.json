@@ -1,9 +1,72 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-03T17:40:03.177556+00:00",
+  "source_snapshot_generated_at": "2026-12-03T18:40:02.929178+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:d5c8ae3e147ef8338e27804c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "pytest",
+          "testing",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/tasukina/articles/claude-code-red-test-before-fix",
+        "title": "Claude Code に直させる前に、落ちるテストを先に書かせて、赤の出力を報告に写させる",
+        "author": "タスキーナ",
+        "published_at": "2026-12-03T18:08:11.515000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3375b0840a99aa1793526219",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "llm",
+          "Ollama",
+          "GGUF",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/mt4110/articles/ai-agent-prompt-injection-local-llm",
+        "title": "一次情報どおり攻撃側に回って、AIエージェントへの指示注入をローカルLLMで実証してみた",
+        "author": "mt4110",
+        "published_at": "2026-12-03T18:06:27.383000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9d2c6efc2ac8e7b6f3e85cc3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kaminariume/articles/hook-to-check-stale-summary",
+        "title": "規則に書いてもAIエージェントが忘れることを、フックで確かめる",
+        "author": "kaminariume",
+        "published_at": "2026-12-03T17:52:23.852000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e9525fc834dcc186cd74b02f",
+        "source": "zenn",
+        "author_tags": [
+          "JavaScript",
+          "Security",
+          "Cloudflare",
+          "JWT",
+          "Cloudflare Workers"
+        ],
+        "url": "https://zenn.dev/cosmoships/articles/cloudflare-access-worker-jwt",
+        "title": "Cloudflare Access の後ろの Worker でも JWT を検証する",
+        "author": "cosmoship研究所",
+        "published_at": "2026-12-03T17:49:10+00:00",
+        "excerpt": "自分用の運営ダッシュボードを Cloudflare Workers に置き、Cloudflare Access（無料プラン、メールに届くワンタイムPIN）で本人だけが入れるようにした。そのうえで Worker の中でも Access のログイン証明（JWT）を検証している。検証は WebCrypto だけで書いて66行、ライブラリは入れていない。テストは10件で、改ざん・期限切れ・別の AUD・alg: none がすべて 403 になる。 ログインの仕組みを自分で作らずに、個人の管理画面を0円で守りたい人向けに、検証のコード・テストの作り方・設定で塞いだ経路を書く。 Access の後..."
+      },
       {
         "id": "zenn:97aafaa47ee12f49bff84283",
         "source": "zenn",
@@ -93189,6 +93252,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:78485e97e91da07fa909e942",
+        "source": "medium",
+        "author_tags": [
+          "0day",
+          "cybersecurity",
+          "freebsd",
+          "linux",
+          "vulnerability"
+        ],
+        "url": "https://medium.com/@oh-tee/cve-2026-127761-how-a-logout-could-delete-any-file-on-freebsd-546d67e701cf",
+        "title": "CVE-2026–127761: How a Logout Could Delete Any File on FreeBSD",
+        "author": "OhTea",
+        "published_at": "2026-12-03T18:32:53+00:00",
+        "excerpt": "A symlink race in pam_xdg let any local user make root delete arbitrary directories. It sat in the default login configuration of every… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ea20fcec70126f6482ed9a38",
+        "source": "medium",
+        "author_tags": [
+          "snort",
+          "wazuh",
+          "cybersecurity",
+          "network-security",
+          "id"
+        ],
+        "url": "https://faisalcyberx.medium.com/snort-ids-integration-with-wazuh-siem-4b88321ea3d2",
+        "title": "Snort IDS Integration with Wazuh SIEM",
+        "author": "Faisal CyberX",
+        "published_at": "2026-12-03T18:31:14+00:00",
+        "excerpt": "Objectives Continue reading on Medium »"
+      },
+      {
+        "id": "medium:96e378ebc8a5c2295843ca2d",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "jenkins",
+          "application-security",
+          "vulnerability",
+          "devops"
+        ],
+        "url": "https://medium.com/codex/ask-nvd-for-jenkins-and-you-get-303-cves-its-plugins-have-1-532-that-dont-come-back-e6cfc8777bd0",
+        "title": "Ask NVD for Jenkins and you get 303 CVEs. Its plugins have 1,532 that don’t come back",
+        "author": "Muhammad Azhar",
+        "published_at": "2026-12-03T18:23:59+00:00",
+        "excerpt": "NVD files every Jenkins plugin bug under the plugin’s own product name, and only 9 of 1,541 also name Jenkins. Continue reading on CodeX »"
+      },
+      {
+        "id": "medium:84c57b88dfb98acd93e7f361",
+        "source": "medium",
+        "author_tags": [
+          "tryhackme",
+          "advent-of-cyber-2026",
+          "phishing",
+          "tryhackme-walkthrough",
+          "cybersecurity"
+        ],
+        "url": "https://touqeerpathan.medium.com/gone-phishing-tryhackme-advent-of-cyber-2026-day-3-walkthrough-5b2d9b883e1e",
+        "title": "Gone Phishing | TryHackMe Advent of Cyber 2026 Day 3 Walkthrough",
+        "author": "CipherNode",
+        "published_at": "2026-12-03T18:17:44+00:00",
+        "excerpt": "A beginner-friendly walkthrough of phishing attacks, social engineering, and email threat detection. Continue reading on Medium »"
+      },
       {
         "id": "medium:a3bc14007164a3a6ad11c502",
         "source": "medium",
