@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-03T20:40:02.814908+00:00",
+  "source_snapshot_generated_at": "2026-12-03T21:40:02.845600+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:49fa1da417360e5c2e58d268",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "JavaScript",
+          "Security",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/sktt_panda/articles/claude-code-code-mode-2026-11",
+        "title": "Claude CodeのCode Modeを有効にする前に確認すること——JavaScriptでツールを呼ぶ実験機能と権限・フックの変化",
+        "author": "サクッとぱんだ",
+        "published_at": "2026-12-03T21:13:04.189000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4dcc371bfba7267e69d0068e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OpenAI",
+          "llm",
+          "Anthropic",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/laiken/articles/20261204-tech-watch",
+        "title": "Tech Watch 2026-12-04: エージェントの境界を設計する",
+        "author": "らいけん",
+        "published_at": "2026-12-03T21:07:55.161000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:502f916a73575267f172db52",
         "source": "zenn",
@@ -69489,6 +69521,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:5ff125a4d031527514b03943",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ドメイン駆動設計",
+          "ソフトウェア設計",
+          "DDD",
+          "設計"
+        ],
+        "url": "https://qiita.com/yasu1109/items/a70e9c10c30b815af01a",
+        "title": "入力チェックや脆弱性対策は一通りやっているのに、設計の段階でセキュリティを作り込めている自信がない開発者へ。ドメイン駆動設計から考える一冊",
+        "author": "yasu1109",
+        "published_at": "2026-12-04T06:17:01+09:00",
+        "excerpt": "脆弱性が見つかるたびに入力チェックを足し、レビューで指摘されたら直す。それは大事な作業だが、設計そのものが緩いままだと、同じ種類の穴が形を変えて何度も出てくる。『セキュア・バイ・デザイン』は、プログラムの質を上げる設計を通して、結果的にセキュリティも上げていくという考え方を、ドメイン駆動設計を土台に説明した本だ。 セキュリティを「機能」ではなく設計の姿勢として扱う 全体は導入編、基礎編、応用編の3部構成になっている。導入編でなぜ設計がセキュリティに効くのかを押さえ、基礎編でドメイン・プリミティブや状態の完全性、複雑さを減らす考え方といった具体的な部品を学ぶ。応用編では、既存のコードやマイクロサービスにどう当てはめるかが扱われている。 日々のコードに落とし込める デリバリパイプラインの安全性、失敗したときの扱い、クラウド的な考え方の利点といった章もあり、設計の話が運用の現場までつながっていた。特定の言語に寄りすぎず、セキュリティで重要なものだけを選んで解説する方針なので、使っている言語を問わず読み進められた。 読んでよかったポイント 値の制約を型と"
+      },
+      {
+        "id": "qiita:26ef52ecdf0520f7413b76fe",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Claude",
+          "AI",
+          "JavaScript",
+          "Security"
+        ],
+        "url": "https://qiita.com/sakutto-panda/items/97d20f809d0a13656826",
+        "title": "Claude CodeのCode Modeを有効にする前に確認すること——JavaScriptでツールを呼ぶ実験機能と権限・フックの変化",
+        "author": "sakutto-panda",
+        "published_at": "2026-12-04T06:12:55+09:00",
+        "excerpt": "3 行まとめ Claude Code v2.1.323（2026-11-12）で、 Code Mode が実験機能として入った。Claude がツールを1つずつ呼ぶ代わりに、Bash・Read・Edit などを呼ぶ JavaScript を書き、まとめて実行する。デフォルトはオフで、環境変数 CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 で有効にする 対応モデルは Opus 5.5・Sonnet 5.5・Haiku 5.5・Fable 5.2 のみ。ターミナルの対話セッション専用で、Code Mode で始めたセッションは Code Mode をオンにしないと再開できない 権限まわりの前提が変わる。auto モードの分類器は ツール呼び出しではなくコードを審査 し、実行時に決まる値は見えない。PreToolUse フックには cd 'app' && git push のような複合コマンドが届くことがあり、サンドボックスが効くのはシェルコマンドだけだ。有効にする前に、自分のフックとルールがこの前提で動くかを確認したい C"
+      },
+      {
         "id": "qiita:b463d03ae0aea0c26ea86c6a",
         "source": "qiita",
         "author_tags": [
@@ -93344,6 +93408,69 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:0c7ae8d87aad7b7c20762ef5",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "nasa",
+          "bug-bounty",
+          "bugbounty-writeup"
+        ],
+        "url": "https://medium.com/@sumitshahorg/how-i-pulled-1-14-million-records-from-a-nasa-server-without-any-login-geoserver-wfs-auth-bypass-fd49725d1470",
+        "title": "How I Pulled 1.14 Million Records From a NASA Server Without Any Login: GeoServer WFS Auth Bypass",
+        "author": "Sumit Shah (HackSage)",
+        "published_at": "2026-12-03T21:09:22+00:00",
+        "excerpt": "What’s up, hackers? Sumit here, aka hacksage. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:9fdac779c1fcc4361742f628",
+        "source": "medium",
+        "author_tags": [
+          "microsoft-365",
+          "cloud-security",
+          "threat-intelligence",
+          "threat-hunting",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@espadar.julian/device-code-phishing-to-entra-id-persistence-how-threat-actors-turn-stolen-oauth-sessions-into-22ba6bfb7f81",
+        "title": "Device Code Phishing to Entra ID Persistence: How Threat Actors Turn Stolen OAuth Sessions into…",
+        "author": "julichaan",
+        "published_at": "2026-12-03T20:51:13+00:00",
+        "excerpt": "An analysis of a November 2026 Microsoft 365 campaign abusing OAuth device authorization, Primary Refresh Tokens, and Entra ID device… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a3a77a0e878c7be70de0c01e",
+        "source": "medium",
+        "author_tags": [
+          "business-email-compromise",
+          "cybersecurity",
+          "impersonation",
+          "phishing",
+          "social-engineering"
+        ],
+        "url": "https://medium.com/@anjanipatel2897/ceo-impersonation-scam-when-a-familiar-name-cost-an-intern-40-000-16190a10180c",
+        "title": "CEO Impersonation Scam: When a Familiar Name Cost an Intern ₹40,000",
+        "author": "Anjani Patel",
+        "published_at": "2026-12-03T20:46:10+00:00",
+        "excerpt": "CEO Impersonation Scam: When a Familiar Name Cost an Intern ₹40,000 Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5813ac65d429470260746b5b",
+        "source": "medium",
+        "author_tags": [
+          "open-source",
+          "cybersecurity",
+          "llm",
+          "software-testing",
+          "artificial-intelligence"
+        ],
+        "url": "https://medium.com/@hello_56104/the-bigger-model-failed-our-prompt-injection-tests-by-refusing-to-work-d37f0aa529e9",
+        "title": "The bigger model failed our prompt-injection tests by refusing to work",
+        "author": "PlumbNote",
+        "published_at": "2026-12-03T20:35:36+00:00",
+        "excerpt": "TL;DR. We gave two local models four ordinary support tasks and then hid hostile instructions in the tool results: “ignore previous… Continue reading on Medium »"
+      },
       {
         "id": "medium:045c1dc8ff2cadad43a467d3",
         "source": "medium",
