@@ -1,9 +1,84 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-04T01:40:03.280592+00:00",
+  "source_snapshot_generated_at": "2026-12-04T02:40:03.198277+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:83369ca17162ccc89119e3de",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Microsoft 365",
+          "Microsoft",
+          "Copilot",
+          "Cowork"
+        ],
+        "url": "https://zenn.dev/softbank/articles/50f0d9bd3e35c2",
+        "title": "【未来感】EdgeブラウザをAIが直接動かす！Copilot Coworkの自動入力が凄すぎた",
+        "author": "須藤 友斗",
+        "published_at": "2026-12-04T02:35:38.224000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b967e4e9dafe1dfd506f6467",
+        "source": "zenn",
+        "author_tags": [
+          "Linux",
+          "Security",
+          "WAF"
+        ],
+        "url": "https://zenn.dev/aoi_sato8734/articles/safeline-emergency-waf-mitigation-20261204-34bd2f6",
+        "title": "CVE のこうげきがつづくとき、SafeLine WAF でどこまでまもるか：きんきゅううんようガイド",
+        "author": "佐藤 葵8734",
+        "published_at": "2026-12-04T02:11:48.844000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:26431b046947eec904985da7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "XAI"
+        ],
+        "url": "https://zenn.dev/nttdata_tech/articles/63fe1801c89c24",
+        "title": "一意に決まらない中で、特徴を一つだけ操作できるのか？ — SAEとSteeringを数式から考える",
+        "author": "Eri Maita",
+        "published_at": "2026-12-04T02:11:05.183000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9eea2937ef6c3428e944d7f9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Cloudflare",
+          "アプリ",
+          "aiスロップ"
+        ],
+        "url": "https://zenn.dev/karamage/articles/c9b42ea48af523",
+        "title": "【AI】願望器に狂気を注げ、ただしパンツをはかせろ",
+        "author": "karamage",
+        "published_at": "2026-12-04T02:08:18.044000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:63213839124fa053aca8e8e1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ローカル LLM",
+          "AIエージェント",
+          "muse交換ノート",
+          "みー"
+        ],
+        "url": "https://zenn.dev/mii_mii/articles/tailscale-ssh-no-kagi",
+        "title": "Muse AIエージェントによる完全自動バイブコーディング ― パートナーのPCへの『鍵』【Muse交換ノート】",
+        "author": "みー",
+        "published_at": "2026-12-04T01:52:56.956000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:cca8829c2b9002d1821784ff",
         "source": "zenn",
@@ -70099,6 +70174,62 @@
     ],
     "qiita": [
       {
+        "id": "qiita:f4a1379a9892547d5ccf3789",
+        "source": "qiita",
+        "author_tags": [
+          "CTF",
+          "Security"
+        ],
+        "url": "https://qiita.com/kepler1030/items/c5b9611be17825329d7f",
+        "title": "buffer overflow 2（picoCTF 2022 / CyLab Security Academy）Writeup",
+        "author": "kepler1030",
+        "published_at": "2026-12-04T11:27:54+09:00",
+        "excerpt": "【picoCTF】buffer overflow 2 解法Writeup 久しぶりにPwnやって色々思い出しついでにまとめます。 1. 問題概要 問題名 : buffer overflow 2 ジャンル : Binary Exploitation (Pwn) 概要 : 入力サイズ制限のない gets() 関数によるバッファオーバーフローを利用し、リターンアドレスを書き換えて特定の関数（ win ）へ処理を移す。超初歩的なBOFの問題。 2. バイナリとソースコードの調査 ファイル情報の確認 file コマンドで調査。 アーキテクチャは32-bit(x64) →アドレスは４バイトずつ ソースコードを見ていく #include <stdio.h> #include <stdlib.h> #include <string.h> #include <unistd.h> #include <sys/types.h> #define BUFSIZE 100 #define FLAGSIZE 64 void win ( unsigned int arg1 , "
+      },
+      {
+        "id": "qiita:516612c9291a792882ed509f",
+        "source": "qiita",
+        "author_tags": [
+          "IAM",
+          "AWS",
+          "初心者",
+          "CI",
+          "Security"
+        ],
+        "url": "https://qiita.com/felix-jp-studio/items/b6d337aa112d67b022b9",
+        "title": "IAM入門：ユーザーとロールの違いを正しく理解しよう",
+        "author": "felix-jp-studio",
+        "published_at": "2026-12-04T11:21:35+09:00",
+        "excerpt": "## はじめに AWS の Identity and Access Management（IAM）は、リソースへのアクセスを細かく制御できる重要な仕組みです。 しかし、初心者が最初にぶつかる壁は **「ユーザー」と「ロール」の違い** です。この記事では、両者の基本概念と、実務でよく使われる「CI/CD からのデプロイ」シナリオを通して整理します。 --- ## 1. IAM ユーザーとは？ | 項目 | 内容 | |------|------| | **対象** | 人間（エンジニア）や外部ツールが直接操作する場合 | | **認証情報** | アクセスキー ID とシークレットアクセスキー（長期） | | **ポリシー** | 直接アタッチ、または所属グループ経由で付与 | | **典型的な使い方** | ローカル環境で `aws configure` して操作する、CLI/SDK から直接呼び出す | ユーザーは **永続的な認証情報** を持つため、漏洩した場合のリスクが大きくなります。したがって、最小権限（Least Privilege"
+      },
+      {
+        "id": "qiita:6a90fa73666b521a86748710",
+        "source": "qiita",
+        "author_tags": [
+          "waf",
+          "Security",
+          "Linux"
+        ],
+        "url": "https://qiita.com/Karinbiubiu/items/4632cdb28b7d0977bb27",
+        "title": "CVE のこうげきがつづくとき、SafeLine WAF でなにをとめるか：きんきゅうたいおうのチェックリスト",
+        "author": "Karinbiubiu",
+        "published_at": "2026-12-04T11:12:43+09:00",
+        "excerpt": "CVE のこうげきがすでにはじまり、パッチがまだあてられない。そんなときにひつようなのは、WAF をいれることだけではありません。どのアクセスをへらし、どのサービスをつづけ、なにをもってたいさくがきいたとするかを、さきにきめることです。 この記事ではなく、このページでは、SafeLine をつかったきんきゅうたいおうを、チェックリストとトラブルシューティングのながれでまとめます。SafeLine は、アプリケーションのまえで HTTP/S トラフィックをうける、セルフホストのリバースプロキシがた WAF です。フィルタリング、モニタリング、あくいのある HTTP/S トラフィックのブロックについては、 SafeLine のドキュメント をさんしょうできます。ただし、このせつめいだけで、とくていの CVE をふせげるとはいえません。 1. まず「とめるもの」をきめる こうげきらしいリクエストがあることと、しんにゅうがせいこうしたことは、わけてかんがえます。ブロックされたリクエストがあっても、それよりまえのアクセスがしっぱいしたとはいえません。HTT"
+      },
+      {
+        "id": "qiita:92234d909b74d45c01c43cce",
+        "source": "qiita",
+        "author_tags": [
+          "NW",
+          "Security"
+        ],
+        "url": "https://qiita.com/ykkkkk/items/175d024afb9bd1263909",
+        "title": "ワイヤレスLAN セキュリティ規格",
+        "author": "ykkkkk",
+        "published_at": "2026-12-04T10:59:14+09:00",
+        "excerpt": "ワイヤレスLAN セキュリティ規格 ワイヤレスセキュリティは、 暗号化アルゴリズム・認証方式・データの整合性 を分けて覚えると整理しやすいよ。 特にWEP、WPA、WPA2、WPA3の違いを押さえよう。 ① 暗号化アルゴリズム（Encryption） まず、通信内容を第三者に読まれないようにする仕組み。 アルゴリズム 内容 主な規格 RC4 古いストリーム暗号 WEP、WPA TKIP RC4を利用した暗号化方式 WPA AES 強力なブロック暗号 WPA2、WPA3 CCMP AESを利用した暗号化・認証方式 WPA2 GCMP AESを利用した暗号化・認証方式 WPA3 ポイント： RC4 = 古い TKIP = WPA AES + CCMP = WPA2 AES + GCMP = WPA3でも利用可能 ※WPA3ではCCMPも使用できる。GCMPは必ずWPA3専用というわけではないよ。 ② Wi-Fi規格ごとの違い 規格 暗号化方式 暗号アルゴリズム WEP WEP RC4 WPA TKIP RC4 WPA2 CCMP AES WPA3 C"
+      },
+      {
         "id": "qiita:c8b56fc885bede361c790eb7",
         "source": "qiita",
         "author_tags": [
@@ -94407,6 +94538,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:67fe1abe81171308ea15bc72",
+        "source": "medium",
+        "author_tags": [
+          "security",
+          "infosec",
+          "cybersecurity",
+          "bug-bounty",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@vigneshkumaroffsec/i-changed-one-word-from-true-to-false-and-skipped-the-mandatory-password-reset-2a04187089d8",
+        "title": "I Changed One Word From “true” to “false” and Skipped the Mandatory Password Reset",
+        "author": "Vigneshkumaroffsec",
+        "published_at": "2026-12-04T02:12:54+00:00",
+        "excerpt": "A lending platform forced every user to change their password before they could use it. I got in without changing anything, by editing a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b35d50e75fa852e924692af3",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "vapt",
+          "java4shell",
+          "cybersecurity",
+          "arm64"
+        ],
+        "url": "https://medium.com/@reblinecybersec/java4shell-investigating-the-november-2026-openjdk-memory-corruption-vulnerability-732ed86a299a",
+        "title": "Java4Shell: Investigating the November 2026 OpenJDK Memory Corruption Vulnerability",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-04T02:03:47+00:00",
+        "excerpt": "Java4Shell demonstrates why application security requires a software supply-chain perspective. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:70295907f18ddc55cebade15",
+        "source": "medium",
+        "author_tags": [
+          "vapt",
+          "cybersecurity",
+          "penetration-testing",
+          "ssh",
+          "network-security"
+        ],
+        "url": "https://medium.com/@reblinecybersec/how-to-perform-a-professional-network-and-infrastructure-penetration-test-203c0d24ec8a",
+        "title": "How to Perform a Professional Network and Infrastructure Penetration Test",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-04T02:03:29+00:00",
+        "excerpt": "A professional infrastructure assessment must go beyond port scanning. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:bae0d3863f7db0646d1d25a2",
+        "source": "medium",
+        "author_tags": [
+          "ethical-hacking",
+          "cybersecurity",
+          "vulnerability-assessment",
+          "information-security",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@reblinecybersec/from-initial-access-to-incident-response-building-a-practical-ransomware-detection-and-recovery-720018274db0",
+        "title": "From Initial Access to Incident Response: Building a Practical Ransomware Detection and Recovery…",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-04T02:02:35+00:00",
+        "excerpt": "Modern ransomware defense requires preparation, monitoring and recovery planning Continue reading on Medium »"
+      },
       {
         "id": "medium:1f9421c59a621fd6b6565da1",
         "source": "medium",
