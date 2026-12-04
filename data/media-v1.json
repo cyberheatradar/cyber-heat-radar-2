@@ -1,9 +1,56 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-04T15:40:08.520237+00:00",
+  "source_snapshot_generated_at": "2026-12-04T16:40:03.455144+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:fc401f623cc47f7d0b6e02ce",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "知識",
+          "抽象",
+          "記憶",
+          "具体"
+        ],
+        "url": "https://zenn.dev/pdfractal/articles/c76da8e905e48d",
+        "title": "AI時代に覚えるべきこととは何か？",
+        "author": "pdfractal",
+        "published_at": "2026-12-04T16:38:20.615000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d4f8533270d7fae3d866c9eb",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "iOS",
+          "Swift",
+          "個人開発",
+          "Apple Watch"
+        ],
+        "url": "https://zenn.dev/ronnie_hey/articles/a0e3a3d0a70cee",
+        "title": "音声をクラウドに上げない：Apple Watch 全日録音＋iPhone 完全オフライン文字起こしアプリの設計メモ",
+        "author": "ロニー（Ronnie）",
+        "published_at": "2026-12-04T16:32:07.088000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c8a0b911ecddeeac9cf817e8",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "E2E テスト",
+          "E2E",
+          "自動テスト"
+        ],
+        "url": "https://zenn.dev/ubie_dev/articles/ec5badae9082af",
+        "title": "Claude Code のサブスクリプションで e2e を動かす",
+        "author": "tsuemura",
+        "published_at": "2026-12-04T15:53:37.691000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:efec2801bf6540b0a528f344",
         "source": "zenn",
@@ -71821,6 +71868,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:4855fe4c02ab7a86dfe688a2",
+        "source": "qiita",
+        "author_tags": [
+          "ランサムウェア",
+          "Security",
+          "バックアップ",
+          "インフラ",
+          "仮想化"
+        ],
+        "url": "https://qiita.com/kvmdrai/items/14cbe6d92b7f81f3fe9b",
+        "title": "数字で見るランサムウェア：2025年は過去最多、2026年はそれを上回る",
+        "author": "kvmdrai",
+        "published_at": "2026-12-05T01:25:53+09:00",
+        "excerpt": "2025年はランサムウェアの被害が過去最多となった年でした。そして2026年は、第3四半期までの集計ですでにそれを上回るペースで推移しています。主要な調査会社のトラッキングデータと被害組織への調査結果を、1つにまとめました。 被害を受けた組織の数 もっともわかりやすい公開指標は、ランサムウェアグループが自らのデータリークサイトで公表した被害組織の数です。Check Point Research は70以上のリークサイトを四半期ごとに集計しています。 四半期 公表された被害組織 四半期 公表された被害組織 2025年 Q1 2,285 2026年 Q1 2,122 2025年 Q2 1,607 2026年 Q2 2,139 2025年 Q3 1,592 2026年 Q3 2,830 2025年 Q4 2,416 4四半期を合計すると、 2025年は 7,900 件 です。2026年は1〜9月の時点で 7,091 件 に達しており、2025年の同じ9か月と比べて 29% 増 です。2026年第3四半期は、四半期として過去最多を記録しました。 グループ"
+      },
+      {
+        "id": "qiita:1bb1a7a0b2ea7f1f1e630fa7",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "bedrock",
+          "Security",
+          "生成AI",
+          "チャットボット"
+        ],
+        "url": "https://qiita.com/orangist/items/7f1eca68bc63335e0fab",
+        "title": "【トラブルシューティング】Bedrock Guardrails が守れない場所 ― ツール結果から入り込むプロンプトインジェクションにどう備えたか",
+        "author": "orangist",
+        "published_at": "2026-12-05T01:09:30+09:00",
+        "excerpt": "3 行でいうと 前提 : 利用者の質問に、本人のデータを調べて答える生成 AI の問い合わせ窓口を、Amazon BedrockのConverse APIとtool useで作った。守りとして Bedrock Guardrails も入れた。 気づき : 公式ドキュメントを読むと、Converse API で tool use を使うとき、Guardrails は ツール結果・ツール定義・モデルが作るツール引数を評価しない 。つまり、ツール結果から入り込む 間接プロンプトインジェクションは Guardrails の守備範囲外 だった。 対策と学び : 「レート制限 → 入力ガード → ツール設計 → 出力ガード」と Guardrails を、 どの層が何を担うか で設計し直した。あわせて、守りすぎて普通の質問を止める問題と、タイムアウトしても Bedrock の呼び出しが止まらない問題も見つかった。 こんな人に読んでほしい Bedrock Guardrails を入れたから、プロンプトインジェクション対策は済んだと思っている 生成 AI に to"
+      },
+      {
+        "id": "qiita:63b6cd7d419aff8a29b5419f",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "静的解析",
+          "SAST",
+          "脆弱性"
+        ],
+        "url": "https://qiita.com/minagishl/items/2b1938f1d0f77fdfa020",
+        "title": "静的解析ツールを開発してみて感じたこと",
+        "author": "minagishl",
+        "published_at": "2026-12-05T00:40:56+09:00",
+        "excerpt": "はじめに こんにちは、みなぎし（ @minagishl ）です！ この記事は、Qiita Advent Calendar 2026 セキュリティの 5 日目の記事です 最近、自分はソースコードから脆弱性を検出するセキュリティツールの開発を行っています もう何番煎じなのかわからないくらい既に多くのツールが存在している分野なのですが、「自分でも実装してみたい！」と思い、色々と調べながら開発を進めています 実際に開発してみると想像していた以上に考えることが多く、脆弱性を検出することだけでなく、脆弱性ではないものを検出しないようにすることの難しさも感じています 今回はそんなセキュリティツールの開発を行っていく中で学んだことや、個人的に感じたことなどについて書きたいと思います！ 静的解析について プログラムを実際に実行せずにソースコードなどを解析する手法を静的解析（Static Analysis）といいます その中でもアプリケーションのセキュリティ上の問題を検出することを目的としたものは SAST（Static Application Security T"
+      },
+      {
         "id": "qiita:9a1a0d0236a697ea4e083a0c",
         "source": "qiita",
         "author_tags": [
@@ -96595,6 +96689,64 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:210679e10c90efe394c9e2be",
+        "source": "medium",
+        "author_tags": [
+          "cyber-threat-detection",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@sweenijareddy14/cybersecurity-protecting-the-digital-world-87033505dee8",
+        "title": "Cybersecurity: Protecting the Digital World",
+        "author": "sweenijareddy14",
+        "published_at": "2026-12-04T16:16:12+00:00",
+        "excerpt": "Architecture, Threat Detection and Data Protection. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:72482219c738e62d89967961",
+        "source": "medium",
+        "author_tags": [
+          "tryhackme",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@shardnetshadow/tryhackme-advent-of-cyber-2026-day-3-gone-phishing-one-email-one-empty-town-walkthrough-94ddc91952c6",
+        "title": "TryHackMe Advent of Cyber 2026 Day 3: Gone Phishing — One Email. One Empty Town. Walkthrough",
+        "author": "ShardNet Shadow",
+        "published_at": "2026-12-04T16:15:22+00:00",
+        "excerpt": "Room completed: 100% | Difficulty: Easy | Time: ~30 min Continue reading on Medium »"
+      },
+      {
+        "id": "medium:080d2416b144576351d0508b",
+        "source": "medium",
+        "author_tags": [
+          "privacy",
+          "cybersecurity",
+          "business",
+          "ai",
+          "doordash"
+        ],
+        "url": "https://inclinq.medium.com/doordash-was-already-using-ai-for-cybersecurity-then-attackers-used-ai-to-breach-its-systems-073fcd04ae66",
+        "title": "DoorDash Was Already Using AI for Cybersecurity. Then Attackers Used AI to Breach Its Systems.",
+        "author": "inclinq_Founder",
+        "published_at": "2026-12-04T16:03:32+00:00",
+        "excerpt": "December 4, 2026 Continue reading on Medium »"
+      },
+      {
+        "id": "medium:cedf77c90d545ababcf18626",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ctf",
+          "infosec",
+          "ctf-writeup",
+          "terminal"
+        ],
+        "url": "https://eva-georgieva.medium.com/your-ctf-writeups-are-boring-heres-how-to-make-them-hire-worthy-d841c1edadac",
+        "title": "Your CTF writeups are boring. Here’s how to make them hire-worthy.",
+        "author": "h@shtalk",
+        "published_at": "2026-12-04T16:01:03+00:00",
+        "excerpt": "A hiring manager doesn’t care that you ran nmap. They care how you think when the box doesn’t cooperate. Continue reading on Medium »"
+      },
       {
         "id": "medium:c35204daaa32c07a0f6f0345",
         "source": "medium",
