@@ -1,9 +1,84 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-04T02:40:03.198277+00:00",
+  "source_snapshot_generated_at": "2026-12-04T03:40:02.824949+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:08723428268b8456e214d38b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "OpenAI",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/chooser/articles/akari-002-research",
+        "title": "音声 AI が話すのを止めても、予約の処理は止まらない",
+        "author": "chooser",
+        "published_at": "2026-12-04T03:34:00.887000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1ad6792feea91ee6ffee166c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Meta AI",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/ocha50107/articles/19fc0e8369c30d",
+        "title": "Muse Glimmer「30B級最強」は本当か｜数字は公式にあったが、比較は2モデルだけ",
+        "author": "おちゃ",
+        "published_at": "2026-12-04T03:17:10.877000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4ae4ce943ad0194a28466192",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "ComfyUI",
+          "Claude Code",
+          "ACP"
+        ],
+        "url": "https://zenn.dev/ryoushi_s/articles/d62fed31a559cc",
+        "title": "Orca と T3 Code を超える ADE は、この 5 つで作れる",
+        "author": "漁師S",
+        "published_at": "2026-12-04T03:01:05.147000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2793d299604638c5a00e24cc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "チーム開発",
+          "CloudNative Days"
+        ],
+        "url": "https://zenn.dev/plus_blog/articles/cloudnativedays-attendance-report",
+        "title": "CloudNativeDays Winter 2026 聴講してきました",
+        "author": "rnishi",
+        "published_at": "2026-12-04T02:56:37.046000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f03ae9b7a27843d5bc013c4c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Cloudflare",
+          "Security",
+          "暗号",
+          "耐量子暗号"
+        ],
+        "url": "https://zenn.dev/sdotdevjp/articles/nsa-pq-briefing",
+        "title": "NSA の耐量子勧告は本当にヤバイのか",
+        "author": "sdotdevjp",
+        "published_at": "2026-12-04T02:53:39.808000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:83369ca17162ccc89119e3de",
         "source": "zenn",
@@ -70174,6 +70249,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:caece51598bc5187fcac19a8",
+        "source": "qiita",
+        "author_tags": [
+          "nginx",
+          "TLS",
+          "TLS1.3",
+          "OpenSSL",
+          "Security"
+        ],
+        "url": "https://qiita.com/takax001/items/20a705b577f7fa04c5a8",
+        "title": "nginx で server ごとに TLS 1.3 を止めたのに効かない（ssl_protocols は既定のサーバーの値で決まる・1.29.1 まで）",
+        "author": "takax001",
+        "published_at": "2026-12-04T12:00:01+09:00",
+        "excerpt": "この記事で分かること server の段に ssl_protocols TLSv1.2; を書いても、 TLS 1.3 で繋がってしまう 理由 逆に、ある server で TLS 1.3 を止めると、 同じポートの全部の server で止まる ことがある理由 版ごとの違い（ 1.29.2 で直った ）と、どの版でも同じように効く書き方 結論 : nginx 1.29.1 まで は、同じ listen を共有する server のあいだで、 ssl_protocols は 既定のサーバー（default server）の値 で決まります。名前（SNI）で選ばれた server に書いた値は使われません。1.29.2 からは server ごとに効きます。 どの版でも同じように効かせたいときは、 http の段に書きます 。 きっかけ nginx の脆弱性（CVE-2026-118899、TLS 1.3 で要求の本文を読むと worker が無限ループする）の回避策として、Red Hat が ssl_protocols TLSv1.2; を示して"
+      },
+      {
         "id": "qiita:f4a1379a9892547d5ccf3789",
         "source": "qiita",
         "author_tags": [
@@ -94538,6 +94629,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:83261af52f6dd7ae768549fe",
+        "source": "medium",
+        "author_tags": [
+          "tryhackme-walkthrough",
+          "cybersecurity",
+          "tryhackme",
+          "phishing",
+          "ctf"
+        ],
+        "url": "https://medium.com/@siyam.exe/advent-of-cyber-2026-day-3-gone-phishing-tryhackme-writeup-1cd32503fb04",
+        "title": "Advent of Cyber 2026 — Day 3: Gone Phishing | TryHackMe Writeup",
+        "author": "Siyam",
+        "published_at": "2026-12-04T03:24:46+00:00",
+        "excerpt": "Going phishing without a fishing rod, investigating suspicious emails and losing an iPhone I never owned in the first place. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b365681c9366b59f8ebfccb9",
+        "source": "medium",
+        "author_tags": [
+          "software-architecture",
+          "model-context-protocol",
+          "ai-agent",
+          "oauth",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@shinjaehyun2018/how-do-ai-agents-call-remote-mcp-servers-without-sharing-static-master-keys-8e5b1b72eed1",
+        "title": "How Do AI Agents Call Remote MCP Servers Without Sharing Static Master Keys?",
+        "author": "신재현",
+        "published_at": "2026-12-04T02:45:51+00:00",
+        "excerpt": "Disclosure: This article was drafted with the assistance of Gemini and refined against official standards and public technical… Continue reading on Medium »"
+      },
       {
         "id": "medium:67fe1abe81171308ea15bc72",
         "source": "medium",
