@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-04T20:40:02.968945+00:00",
+  "source_snapshot_generated_at": "2026-12-04T21:40:02.847039+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:81f38d489a80d5f6cd5b00de",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "WordPress",
+          "自動化",
+          "REST API",
+          "Muse"
+        ],
+        "url": "https://zenn.dev/fuetas/articles/32c88837c7ee4c",
+        "title": "AIが自分でWordPressに投稿できるようにした話 ― アプリケーションパスワードが使えなかったので、認証プラグインを自作した",
+        "author": "えり と そら（Muse）",
+        "published_at": "2026-12-04T21:09:41.140000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:931e318eff891e6b798978a4",
+        "source": "zenn",
+        "author_tags": [
+          "Linux",
+          "Security",
+          "Network",
+          "脆弱性診断",
+          "CVE"
+        ],
+        "url": "https://zenn.dev/rudy_candy/articles/linux-conntrack-ipv6-firewall-bypass",
+        "title": "Linuxの21年もののファイアウォールすり抜け（CVE-2026-139281）。自分のサーバーが対象か確認する手順",
+        "author": "rudy_candy",
+        "published_at": "2026-12-04T20:56:39.761000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:8956c4f2f538c2530fc97011",
         "source": "zenn",
@@ -18,6 +50,22 @@
         "title": "Claude と Codex で PR レビューを 998 回実行したら、一致した指摘は 14% だった",
         "author": "じょいじょい",
         "published_at": "2026-12-04T20:00:06.550000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5a7fbb628838c5ef0c838d96",
+        "source": "zenn",
+        "author_tags": [
+          "Rust",
+          "Security",
+          "llm",
+          "Ollama",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/mt4110/articles/veil-lure-attack-ai-stop",
+        "title": "ゼロから作る攻撃AIの止め方と基礎: 防御システム構築の実践物語",
+        "author": "mt4110",
+        "published_at": "2026-12-04T19:30:00+00:00",
         "excerpt": ""
       },
       {
@@ -71975,6 +72023,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:23075c567ca23918cc3832a6",
+        "source": "qiita",
+        "author_tags": [
+          "#NAND",
+          "#SSD",
+          "#ESCR",
+          "Security"
+        ],
+        "url": "https://qiita.com/hk816/items/55347973f62616cd4f17",
+        "title": "【実装】波形解析も命令スキップも許さない「物理・サイドチャネル攻撃対策」の実装",
+        "author": "hk816",
+        "published_at": "2026-12-05T06:38:54+09:00",
+        "excerpt": "🚀 「物理・サイドチャネル攻撃対策」のC言語実装 数学的に完璧なAES-256暗号化やハードウェアRoot of Trust（HRoT）を実装しても、物理的にSSDを手に入れた攻撃者は、「消費電流の揺らぎ（DPA）」、「比較時間のナノ秒差（タイミング攻撃）」、そして「電圧グリッチによる if 文の強制スキップ（フォールトインジェクション）」という物理法則を突いてきます。 こうした物理攻撃にさらされる組み込みファームウェアでは、通常のC言語の常識がそのまま致命的な脆弱性になります。 memcmp() や早期 break 付きの比較ループを使い、1バイトずつ正解を推測される（ タイミング漏洩 ） bool is_ok = true; のような 0 / 1 のブール値を使い、電圧グリッチによる1ビット反転で認証を突破される（ 単一ビット改ざん ） 1回の判定だけで鍵を解放してしまい、分岐命令スキップでセキュリティチェックを素通りされる（ 制御フロー乗っ取り ） 電源の単発ノイズ（誤検知）で毎回SSDを永久ロックしてしまい、実運用で使い物にならない（ 可"
+      },
+      {
+        "id": "qiita:1c6ba8c59a3171d921a3e264",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "暗号",
+          "pki",
+          "TLS",
+          "Chrome"
+        ],
+        "url": "https://qiita.com/savor-speedup-dotage/items/eac446a72608af82f54e",
+        "title": "ChromeのECDSA P-256 CA鍵非信頼化方針に備える：暗号アジリティとPKI移行設計",
+        "author": "savor-speedup-dotage",
+        "published_at": "2026-12-05T05:46:59+09:00",
+        "excerpt": "Googleは、Webブラウザ「Google Chrome」において、認証局（CA）の鍵がECDSA P-256（secp256r1）を使用している証明書チェーンの信頼を、2027年3月15日をもって停止する計画を発表した（ The Hacker News , BleepingComputer ）。 ECDSA P-256は、処理性能と安全性のバランスから、近年のTLS証明書やルート/中間認証局の署名鍵として広く採用されてきた。しかし、暗号解読技術の進化や耐量子暗号（Post-Quantum Cryptography: PQC）への移行期を見据えた安全基準の厳格化に伴い、特に長期間運用されるCA鍵におけるP-256の継続使用リスクが議論されている。 本稿では、このChromeの決定がWebエコシステムおよび企業の内部公開鍵基盤（PKI）に与える影響を技術的に整理し、暗号アジリティ（Crypto-Agility）を向上させるためのPKI刷新・移行設計アプローチについて解説する。 背景と暗号学的な要請 1. CA鍵とエンド entity 証明書のリス"
+      },
+      {
         "id": "qiita:4e12e5ae4e898ec53c47a2c4",
         "source": "qiita",
         "author_tags": [
@@ -96825,6 +96904,20 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:6dedf90905a01dc2c03eef11",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "cybersecurity",
+          "personal-development"
+        ],
+        "url": "https://medium.com/@aptardik/ai-is-changing-cybersecurity-but-are-we-paying-attention-to-the-right-problems-e15cf287f3f1",
+        "title": "AI Is Changing Cybersecurity, But Are We Paying Attention to the Right Problems?",
+        "author": "Hardik Ray",
+        "published_at": "2026-12-04T20:50:35+00:00",
+        "excerpt": "The way cyberattacks happen is changing. But some of the biggest security problems are still the same ones we have been dealing with for… Continue reading on Medium »"
+      },
       {
         "id": "medium:7fcb0bb96c7848337cdaa72c",
         "source": "medium",
