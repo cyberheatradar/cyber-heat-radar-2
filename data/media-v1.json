@@ -1,9 +1,116 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-04T04:40:03.224621+00:00",
+  "source_snapshot_generated_at": "2026-12-04T05:40:02.940299+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:98f84ee0eb74f28568951b7c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "Rust",
+          "formalverification"
+        ],
+        "url": "https://zenn.dev/mochiai/articles/9c2bdd7a1bd05d",
+        "title": "レビューする対象がコードから「意図」に移る、GitHub Next の PDD Kit（証明駆動開発）",
+        "author": "Mochi",
+        "published_at": "2026-12-04T05:35:53.505000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:49f555a11573ba265b47029f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "Advent calendar",
+          "phishing"
+        ],
+        "url": "https://zenn.dev/canly/articles/ai-changed-cyber-attacks-2026",
+        "title": "AIが変えたサイバー攻撃と、私たちが気をつけたいこと",
+        "author": "__GenGeroGeee",
+        "published_at": "2026-12-04T05:32:36.712000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4e6be4902709531916ec0b29",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "AIエージェント",
+          "仕様駆動開発"
+        ],
+        "url": "https://zenn.dev/futoka/articles/ai-soul-not-instructions",
+        "title": "AIに渡すのは、指示じゃなく「魂」だった",
+        "author": "Futoshi Okazaki",
+        "published_at": "2026-12-04T05:09:50.771000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:cc4232a967f179a3f1ee1f97",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Android",
+          "devlog"
+        ],
+        "url": "https://zenn.dev/ryoitabashi/articles/2026-12-04-dev-ja",
+        "title": "第36話 ロールで組むレビューと競争実装――担当・承認・停止の境界",
+        "author": "RYO ITABASHI",
+        "published_at": "2026-12-04T04:54:02.991000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4d6e73b26b2ab2b333425c0b",
+        "source": "zenn",
+        "author_tags": [
+          ".NET",
+          "AI",
+          "C#",
+          "Unity",
+          "スロップ"
+        ],
+        "url": "https://zenn.dev/sator_imaging/articles/7b030c16bbeb38",
+        "title": "UTF-8 型の実装",
+        "author": "サトー™ @sator_imaging",
+        "published_at": "2026-12-04T04:41:15.500000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:25435527fa84ba8658919464",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "llm",
+          "Agent",
+          "ilang"
+        ],
+        "url": "https://zenn.dev/gospel/articles/ilang-fv5-validator-and-empirical-gaps",
+        "title": "LLMの「判断」をPythonコードに分離する：f_v5実装と公開反例4件の検証",
+        "author": "Gospel",
+        "published_at": "2026-12-04T04:40:48.270000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:47bd20c0ecc7839258a52b9a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "llm",
+          "Agent",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/gospel/articles/claude-code-forgets-rules-structural-fix",
+        "title": "Claude Codeがルールを忘れる原因と構造的対策：決定論ゲート＋永続メモリ設計",
+        "author": "Gospel",
+        "published_at": "2026-12-04T04:40:47.640000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f7182dd34208dba74277e166",
         "source": "zenn",
@@ -70360,6 +70467,70 @@
     ],
     "qiita": [
       {
+        "id": "qiita:728c9b46101dff731279ae56",
+        "source": "qiita",
+        "author_tags": [
+          "pqc",
+          "暗号",
+          "Security",
+          "TLS",
+          "JWT"
+        ],
+        "url": "https://qiita.com/TechU_Engineering/items/65b4d097224be9f917da",
+        "title": "PQC移行は、なぜ暗号ライブラリの更新だけでは終わらないのか？",
+        "author": "TechU_Engineering",
+        "published_at": "2026-12-04T14:20:08+09:00",
+        "excerpt": "はじめに 「AIがRSA-2048を破ったらしい」。2026年11月末、こんな噂がSNSで広がりました。11月29日（米国時間）には、イーロン・マスク氏もこの噂に「何人かから聞いた」と反応しています。 ただ、噂で名前が挙がっていたAnthropicが翌日公開した研究は、RSAではなく格子暗号（次世代の暗号ML-KEM・ML-DSAの土台）についてのもので、ML-KEM・ML-DSAで実際に使われるパラメータでは実用的ではないと著者自身が書いています。 ところが12月2日（米国時間）、米国の国家サイバー長官室（ONCD）とNSA、CISAが共同声明を出しました。米国のAI企業から「現在使われている一部の暗号の安全性に影響する発見」の報告を受けたとし、差し迫った広範な脅威ではないとしつつ、速やかな更新を求める内容です（どの暗号かは書かれていません）。その夜、CloudflareのCEOマシュー・プリンス氏はXに「無視しないでください。過小評価しないでください」と書き、数時間後には「もう終わりだというわけではない。ただ、これはもう訓練ではない」と続けま"
+      },
+      {
+        "id": "qiita:71c1ead2452fb5071b43ff62",
+        "source": "qiita",
+        "author_tags": [
+          "GitHubActions",
+          "サプライチェーン攻撃",
+          "Security",
+          "GithubCLI",
+          "セキュリティ対策"
+        ],
+        "url": "https://qiita.com/Cafebabe_TimeLapse/items/5ea3c63335f2690d4985",
+        "title": "実践解説 GitHub Actions workflow lockfiles | サプライチェーン対策を始めるたった2行のコマンド",
+        "author": "Cafebabe_TimeLapse",
+        "published_at": "2026-12-04T14:05:55+09:00",
+        "excerpt": "TL;DR 最新の gh をインストールして、以下の２コマンドを打って下さい。 # ロック拡張機能をインストール gh extension install github/gh-actions-lock # AI Coding Agent 向けのスキルをインストール gh skill install github/gh-actions-lock これができれば、この本文を読むよりまず、 AI Coding Agent と相談して、 Action のバージョンをロックしてください。 この機能の背景や概要、運用の細かい点について気になる方のために、この記事を記載します。 イントロ: Github Actions workflow lockfile がようやく GA 今年、GitHub Actions にようやく lockfile が導入されました。昨今のサプライチェーン攻撃の嵐を考えると、是非導入すべきものです。 Github Actions workflow lockfile の機能は、2026/10/28 に一般提供となりました。これによって Gi"
+      },
+      {
+        "id": "qiita:3841cdfc8a534ce9b46fa2e7",
+        "source": "qiita",
+        "author_tags": [
+          "Terraform",
+          "IaC",
+          "AIエージェント",
+          "生成AI",
+          "Security"
+        ],
+        "url": "https://qiita.com/ASTRA_HB/items/2076f5d01ac54f870c4b",
+        "title": "AIが生成したTerraformを安全に本番適用する――Plan検証・機密性管理・状態整合性のパイプライン設計",
+        "author": "ASTRA_HB",
+        "published_at": "2026-12-04T13:57:46+09:00",
+        "excerpt": "はじめに 本連載『AI協奏時代のSREとインフラアーキテクチャ』の第4回では、AIエージェントに本番環境を操作させる際の汎用的な実行制御モデルとして、 推論と認可・実行の完全分離 、 署名付き実行許可（Signed Execution Permit） 、 TOCTOU対策 、そしてリスクベースのHuman-in-the-Loop（HITL）を整理しました。 第5回となる今回は、この制御思想をインフラ構成管理の中核である Terraform（IaC） の変更ライフサイクルへ具体的に適用します。 AIエージェントやコーディングアシスタントにTerraformコード（HCL）を生成・修正させる活用は急速に広がっています。しかし、 「AIが構文的に正しいHCLを生成できること」と「その変更を本番インフラへ安全に適用できること」の間には、Terraform特有の技術的ギャップ が存在します。 terraform plan で出力される Saved Planファイル（ tfplan ）やそのJSON出力には機密情報が含まれ得る ため、汎用的なデータと同じ感覚"
+      },
+      {
+        "id": "qiita:138128a93c58a99e639fd257",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "RSA",
+          "ECC",
+          "暗号技術",
+          "耐量子暗号"
+        ],
+        "url": "https://qiita.com/gtakairo/items/0c0b6fa44df643dd3717",
+        "title": "RSAと楕円曲線暗号（ECC）の違いを理解する ― AIによる暗号解読騒動と耐量子暗号",
+        "author": "gtakairo",
+        "published_at": "2026-12-04T13:40:23+09:00",
+        "excerpt": "はじめに HTTPSやSSH、電子署名などで利用されるRSAと楕円曲線暗号（ECC）。 2026年11月末から、AIによる暗号解析の研究成果を巡り、RSAやECCの安全性にも注目が集まっている。 この記事では、両者の数学的な仕組み、鍵長の違い、耐量子暗号への移行について簡単に整理する。ニュースは2026年12月4日時点の公開情報に基づく。 1. RSAとは RSAは、開発者であるRivest、Shamir、Adlemanの頭文字を取った公開鍵暗号方式だ。 その安全性は、巨大な整数の素因数分解が困難であることと深く関係している。 例えば、以下の掛け算は簡単に計算できる。 $$ 61 \\times 53 = 3233 $$ しかし、3233という結果だけから元の素数を求めるには、逆方向の計算が必要になる。 実際のRSAでは非常に大きな素数を使う。RSA-2048の場合、通常は2つの大きな素数の積である法（modulus）のビット長が2048ビットになる。 この法を効率的に素因数分解できれば、公開鍵から秘密鍵を導出できる。 なお、素因数分解ができればR"
+      },
+      {
         "id": "qiita:ae99e5e314b8b99f16028d6b",
         "source": "qiita",
         "author_tags": [
@@ -94787,6 +94958,52 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:7822493e66488ae23e72491a",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "awareness",
+          "education"
+        ],
+        "url": "https://medium.com/@fabinaqnayds/why-cybersecurity-skills-are-becoming-essential-in-the-digital-world-ee4cded38045",
+        "title": "Why Cybersecurity Skills Are Becoming Essential in the Digital World",
+        "author": "QNAYDS CYBER SECURITY ACADEMY",
+        "published_at": "2026-12-04T05:26:48+00:00",
+        "excerpt": "Technology has transformed the way people communicate, study, work and manage their daily activities. From online banking and digital… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c9bc85adb64a426e8ebf1ce7",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "data-security",
+          "aws",
+          "cloud-security",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@reblinecybersec/aws-database-and-cloud-security-path-traversal-ssrf-and-query-injection-risks-6e593704cc25",
+        "title": "AWS Database and Cloud Security: Path Traversal, SSRF and Query Injection Risks",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-04T05:14:36+00:00",
+        "excerpt": "A cloud penetration test should follow the data and trust boundaries across the entire environment Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f097e23168bba851ae9d39e8",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "cve",
+          "cert-eu",
+          "ai",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@reblinecybersec/ai-assisted-cyber-operations-what-cert-eus-november-2026-threat-intelligence-means-for-red-teams-cef326a9bd16",
+        "title": "AI-Assisted Cyber Operations: What CERT-EU’s November 2026 Threat Intelligence Means for Red Teams",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-04T05:14:22+00:00",
+        "excerpt": "The future of penetration testing requires human security judgment combined with carefully controlled automation Continue reading on Medium »"
+      },
       {
         "id": "medium:6187a4fffa640c7454ccb952",
         "source": "medium",
