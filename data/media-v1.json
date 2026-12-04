@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-04T00:40:03.170239+00:00",
+  "source_snapshot_generated_at": "2026-12-04T01:40:03.280592+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:cca8829c2b9002d1821784ff",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "Bedrock",
+          "Perplexity",
+          "ssrf"
+        ],
+        "url": "https://zenn.dev/shun_producer/articles/cairn-perplexity-ai-attacker",
+        "title": "Cairnを読む — 自律型AIハッキングエージェントがPerplexityを襲った2週間",
+        "author": "シュンク堂",
+        "published_at": "2026-12-04T01:39:04.937000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b2fc557939cfff1719c5760f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Slack",
+          "llm",
+          "RAG",
+          "BullMQ"
+        ],
+        "url": "https://zenn.dev/pri_system_dev/articles/internal-manual-reindex-diff-notify",
+        "title": "社内マニュアルの AI 検索で、改訂の再インデックスと差分通知を行う設計",
+        "author": "ヨシー",
+        "published_at": "2026-12-04T01:38:30.969000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7ac542c90891acc74f3fceb6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "AIエージェント",
+          "aigovernance",
+          "aiassurance"
+        ],
+        "url": "https://zenn.dev/dantarg/articles/ai-assurance-01-global-landscape",
+        "title": "AIアシュアランスとは何か――AI保証の世界市場とEU AI Act、AWS Assurance",
+        "author": "小野 昭久",
+        "published_at": "2026-12-04T01:27:29.676000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:414db1084f359cd099c42938",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OpenAI",
+          "Agent",
+          "enterprise"
+        ],
+        "url": "https://zenn.dev/_flux/articles/openai-founder-day-tokyo-2026",
+        "title": "OpenAI Founder Day Tokyo：新機能と実装",
+        "author": "Edwin Li",
+        "published_at": "2026-12-04T01:02:25.745000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a7825e38742eb4039737502f",
+        "source": "zenn",
+        "author_tags": [
+          "C#",
+          "Windows",
+          "Security",
+          "EDR",
+          "etw"
+        ],
+        "url": "https://zenn.dev/mojabes_sec/articles/windows-network-monitoring-04-detection-rules",
+        "title": "Windows のネットワーク監視を自作する — 第4回：検知ルール3つと誤検知との闘い",
+        "author": "mojabes｜しくみを検証するセキュリティコンサル",
+        "published_at": "2026-12-04T01:00:08.278000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:552f3833e198f0b57a1d1f01",
         "source": "zenn",
@@ -70020,6 +70099,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:c8b56fc885bede361c790eb7",
+        "source": "qiita",
+        "author_tags": [
+          "cloudflare",
+          "CloudflareWorkers",
+          "独自ドメイン",
+          "メール転送",
+          "Security"
+        ],
+        "url": "https://qiita.com/ishizakahiroshi/items/ad6fa21a6f8c4c208820",
+        "title": "Cloudflare Email Routing と Worker で、独自ドメイン宛てのメールを複数の受信箱へ同時に転送する",
+        "author": "ishizakahiroshi",
+        "published_at": "2026-12-04T10:39:41+09:00",
+        "excerpt": "先に、結論を3行で書きます。 Cloudflare Email Routing の catch-all を Worker に向け、 message.forward() を受信箱の数だけ呼ぶと、1通のメールを複数の受信箱へ同時に渡せます。 通常の転送ルールは、1つの宛先につき届け先が1つだけです。複数に渡すには Worker が要ります。 全部の転送に失敗したときは setReject() ではなく例外を投げます。 setReject() は恒久エラーで返るので、送り主が再送してくれません。 銀行やサービスの確認コードが1つの受信箱にしか届かないと、その受信箱に入れなくなった日に手続きが止まります。登録するのは自分のドメインの住所にして、届いたメールを会社の違う複数の受信箱へ渡すようにしました。 考えた経緯は前の記事に書いています。 Googleは使い続けたい。でも、生活の単一障害点にはしたくない 全体の流れ 送り主 → 自分のドメイン（Cloudflare Email Routing） └ catch-all → Worker ├ forward"
+      },
+      {
+        "id": "qiita:fb37d2e50746152a3107c3f1",
+        "source": "qiita",
+        "author_tags": [
+          "JavaScript",
+          "PDF",
+          "pdfjs",
+          "Security",
+          "ブラウザ"
+        ],
+        "url": "https://qiita.com/mgventures/items/56c6db4d649a652a8909",
+        "title": "file:// 直開き＆外部通信ゼロ（CSP connect-src 'none'）で pdf.js と日本語CMapを完全オフライン動作させる実装パターン",
+        "author": "mgventures",
+        "published_at": "2026-12-04T10:35:10+09:00",
+        "excerpt": "銀行明細や給与明細、契約書などの機密 PDF を扱うブラウザツールを作るとき、 「サーバーへ一切アップロードせず、単一の HTML ファイルを file:// でダブルクリックするだけで完全オフライン動作させたい」 という要件がよくあります。 ところが、定番の Mozilla pdfjs-dist をそのままローカル HTML へ組み込むと、ほぼ確実に次の 2つのエラー で詰まります。 pdf.worker.min.js の読み込みが file:// オリジン制限（CORS）で失敗する 日本語フォント非埋め込み PDF を開いた瞬間、 cmaps/*.bcmap を外部 fetch しようとして失敗（文字化け／空文字になる） さらにセキュリティ保証のため <meta http-equiv=\"Content-Security-Policy\" content=\"... connect-src 'none'\"> を入れると、外部 CDN からの CMap 取得も完全に遮断されます。 本記事では、 pdfjs-dist （クラシックビルド 3.11.17"
+      },
+      {
+        "id": "qiita:950490dc6f6142d4719aca03",
+        "source": "qiita",
+        "author_tags": [
+          "oci",
+          "aidp",
+          "権限管理",
+          "Security",
+          "Spark"
+        ],
+        "url": "https://qiita.com/engchina/items/67abab76856f69840813",
+        "title": "【Oracle AI Data Platform #28】Roles で「読むだけ」の役割を作る：権限は表の側で付ける",
+        "author": "engchina",
+        "published_at": "2026-12-04T10:32:49+09:00",
+        "excerpt": "初めに 前回の記事 では、Oracle AI Data Platform（以下 AIDP）の Audit logs で、Agent の SQL・ジョブ・AI Registry の操作を追いました。 この連載では、AIDP を管理者（AI_DATA_PLATFORM_ADMIN）1 人で操作してきました。でも、業務で使うなら「営業の分析担当には、出荷の進み具合の表を 読むだけ 許す」のように、人によって触れる範囲を分けたくなります。 AIDP の左のメニューには Roles があり、役割（ロール）を作って、表などに権限を付けられます。今回は、検証用の役割を 1 つ作り、表に SELECT だけを付けて、画面と SQL の両方から見え方を確かめました。メンバー（人）は足していません。 画面と結果は 2026 年 11 月 29 日時点 、OCI の大阪リージョン（ap-osaka-1）で確認したものです。データは合成データです。人名は塗りつぶしています。 先に結論 確かめたこと 結果 最初からある役割 AI_DATA_PLATFORM_ADMIN ・"
+      },
+      {
         "id": "qiita:81a0defa171f0f04ca9f2b5f",
         "source": "qiita",
         "author_tags": [
@@ -94280,6 +94407,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:1f9421c59a621fd6b6565da1",
+        "source": "medium",
+        "author_tags": [
+          "vulnerability-research",
+          "open-source-security",
+          "cybersecurity",
+          "c-programming",
+          "cve"
+        ],
+        "url": "https://medium.com/@harshrajsinghania/three-vulnerabilities-i-found-while-auditing-openjpegs-openjpip-implementation-8b15ee66946e",
+        "title": "Three Vulnerabilities I Found While Auditing OpenJPEG’s OpenJPIP Implementation",
+        "author": "Harsh Raj Singhania",
+        "published_at": "2026-12-04T01:19:57+00:00",
+        "excerpt": "By Harsh Raj Singhania Second-year B.Tech Cybersecurity student | Independent Security Researcher | 30+ CVE credits Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a7c9aea5f4cb97f6943350f6",
+        "source": "medium",
+        "author_tags": [
+          "cyberattack",
+          "malware",
+          "cybercrime",
+          "hacker",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@cybersec_cynoxsecurity/critical-screenconnect-vulnerability-allows-hackers-to-silently-execute-malware-on-msp-technicians-d4653a159195",
+        "title": "Critical ScreenConnect Vulnerability Allows Hackers to Silently Execute Malware on MSP Technicians’…",
+        "author": "Cynox Security LLP.",
+        "published_at": "2026-12-04T01:07:21+00:00",
+        "excerpt": "Critical security flaw in ConnectWise ScreenConnect is being actively exploited, allowing attackers to execute malicious files on managed… Continue reading on Medium »"
+      },
       {
         "id": "medium:852f2fdd683f01b7363fd02c",
         "source": "medium",
