@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-04T19:40:03.130466+00:00",
+  "source_snapshot_generated_at": "2026-12-04T20:40:02.968945+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:8956c4f2f538c2530fc97011",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "codereview",
+          "llm",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/u_zero/articles/25555b57829e60",
+        "title": "Claude と Codex で PR レビューを 998 回実行したら、一致した指摘は 14% だった",
+        "author": "じょいじょい",
+        "published_at": "2026-12-04T20:00:06.550000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:b664df2dae56a91896332ad6",
         "source": "zenn",
@@ -71958,6 +71974,35 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:4e12e5ae4e898ec53c47a2c4",
+        "source": "qiita",
+        "author_tags": [
+          "codex",
+          "Security",
+          "apiキー",
+          "AIエージェント",
+          "Linux"
+        ],
+        "url": "https://qiita.com/supportapp3/items/afe91cd882e72f5a77ad",
+        "title": "Codex CLI の対話画面を閉じても裏の app-server デーモンが残り、起動時の API キーを持ち続ける：キーを外して開き直しても新しい shell_snapshot に古いキーが入った（Codex CLI 0.174.0で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-05T05:24:28+09:00",
+        "excerpt": "先に結論 Codex CLI の対話画面（ codex ）を閉じても、裏で起動した app-server デーモンが動き続け、起動したときの環境変数（API キーを含む）をそのまま持ち続けます 。今日の最新版 Codex CLI 0.174.0 で、ダミーキーを使って確かめました。 codex を開くと codex app-server --listen unix:// と codex app-server daemon pid-update-loop の2つが別に起動し、Ctrl+C で閉じたあとも残った（151秒まで見張って生きていた） その2つの /proc/<pid>/environ に、起動時に export していたダミーの PARENT_API_KEY が入っていた キーを外した端末から codex を開き直しても、同じデーモンが使い回され、新しいセッションの ~/.codex/shell_snapshots に古いキー（ declare -x PARENT_API_KEY=… ）が入った 以前の記事で「理由未確認」とした「 she"
+      },
+      {
+        "id": "qiita:3bc85f936d1432d65dd9326e",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ニュース"
+        ],
+        "url": "https://qiita.com/pitopito/items/bd128bcd88e3453f71c8",
+        "title": "2026/12/5主にITとかセキュリティの記事",
+        "author": "pitopito",
+        "published_at": "2026-12-05T05:23:38+09:00",
+        "excerpt": "真のソブリンAI実現に向けた論点及び日本企業に残された競争機会(12/2) https://www.jri.co.jp/column/opinion/detail/17161/ 31秒で失敗を修正 考えながらランサムを仕掛けるAI攻撃者の実態(12/3) https://news.yahoo.co.jp/articles/9aa99dce319075949173af4cd57b47ed4110dce5 Windows Server 2016の延長サポートが1月に終了、Chromeは脆弱性修正――今朝の情シスニュース(12/3) https://techtarget.itmedia.co.jp/tt/article/2612/03/2000003659/ Microsoft、AI支援のISP攻撃で3台のピアサーバーを13分で侵害した詳細を明らかに(12/2) https://news.lavx.hu/ja/article/microsoft-ai-shien-no-isp-kogeki-de-3-dai-no-piasaba-o-13-fun-de"
+      },
       {
         "id": "qiita:4855fe4c02ab7a86dfe688a2",
         "source": "qiita",
