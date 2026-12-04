@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-04T00:04:11.352161+00:00",
-  "as_of": "2026-12-04T00:00:00+00:00",
+  "generated_at": "2026-12-04T01:04:16.879364+00:00",
+  "as_of": "2026-12-04T01:00:00+00:00",
   "catalog_count": 28850,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -232,41 +232,6 @@
     }
   ],
   "hottest": [
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887",
-      "cves": [
-        "CVE-2026-87887"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-04T03:38:03.328565+09:00",
-      "heat_score": 70.97,
-      "permalink_id": "article-url-705467703261bc35099d1c59",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:705467703261bc35099d1c59",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "summary_excerpt": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "threat_actors": [],
-      "title": "CVE-2026-87887: Acronis Acronis Backup"
-    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/03/teamcity-vulnerability-cve-2026-136858-fixed/",
@@ -546,6 +511,36 @@
       "summary_excerpt": "This vulnerability allows remote attackers to create arbitrary files on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-101353.",
       "threat_actors": [],
       "title": "ZDI-26-1174: LibreOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
+      "cves": [
+        "CVE-2026-101351"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T05:53:03.290819+09:00",
+      "heat_score": 67.5,
+      "permalink_id": "article-url-02fb861a9afbd8829f9ec274",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:02fb861a9afbd8829f9ec274",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-03T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-101351.",
+      "summary_excerpt": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of LibreOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-101351.",
+      "threat_actors": [],
+      "title": "ZDI-26-1173: LibreOffice PICT Image Parsing Uninitialized Memory Information Disclosure Vulnerability"
     }
   ],
   "rising": [],
@@ -875,31 +870,31 @@
   },
   "ticker_items": [
     "【LATEST #1】Acronisのバックアップ製品に脆弱性 - 標的型攻撃で悪用も",
-    "【HOTTEST #1 / Heat 70.97】CVE-2026-87887: Acronis Acronis Backup",
+    "【HOTTEST #1 / Heat 67.5】Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
     "【LATEST #2】イードのECシステム「marble ASP」に不正アクセス、クレジットカード情報流出の可能性",
-    "【HOTTEST #2 / Heat 67.5】Critical TeamCity flaw lets unauthenticated attackers pose as build agents, grab secrets (CVE-2026-136858)",
+    "【HOTTEST #2 / Heat 67.5】CISA Adds One Known Exploited Vulnerability to Catalog",
     "【LATEST #3】日本アムウェイ会員向けサイト「amwaylive」に不正アクセス",
-    "【HOTTEST #3 / Heat 67.5】CISA Adds One Known Exploited Vulnerability to Catalog",
+    "【HOTTEST #3 / Heat 67.5】Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
     "【LATEST #4】共立美容外科ホームページに不正アクセス、問い合わせ・予約フォームから連絡した2,736名の個人情報が漏えい",
-    "【HOTTEST #4 / Heat 67.5】Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
+    "【HOTTEST #4 / Heat 67.5】ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability",
     "【LATEST #5】NECネッツエスアイ委託先が運用する「SpeeCAN RAIDEN」への不正アクセス、漏えい調査・安全確認経て宮崎県国富町で再開へ",
-    "【HOTTEST #5 / Heat 67.5】ZDI-26-1179: LibreOffice PDF File Parsing Integer Overflow Remote Code Execution Vulnerability"
+    "【HOTTEST #5 / Heat 67.5】ZDI-26-1178: LibreOffice HWP File Parsing Out-Of-Bounds Read Information Disclosure Vulnerability"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-01T00:00:00+00:00",
-    "last_as_of": "2026-12-04T00:00:00+00:00",
+    "first_as_of": "2026-12-01T01:00:00+00:00",
+    "last_as_of": "2026-12-04T01:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-04T00:00:00+00:00",
-  "heat_as_of": "2026-12-04T00:00:00+00:00",
+  "news_as_of": "2026-12-04T01:00:00+00:00",
+  "heat_as_of": "2026-12-04T01:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 28850,
-  "last_published_at": "2026-12-04T09:04:24.904677+09:00",
-  "publication_slot_jst": "2026-12-04T09:00:00+09:00"
+  "last_published_at": "2026-12-04T10:04:30.910930+09:00",
+  "publication_slot_jst": "2026-12-04T10:00:00+09:00"
 }
