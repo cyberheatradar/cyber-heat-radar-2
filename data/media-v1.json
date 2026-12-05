@@ -1,9 +1,86 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T05:40:03.060198+00:00",
+  "source_snapshot_generated_at": "2026-12-05T06:40:03.133470+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:ed130eaa76704dfc1345601b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/mt_yutto/articles/b3e6504ed88b58",
+        "title": "1つの質問を13のAIに聞く実験・第2弾:AIチーム編成とオーケストレーション【実験編: 同じ質問を13に投げた。到達と条件の記録】",
+        "author": "Mt-yutto",
+        "published_at": "2026-12-05T06:24:26.831000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a98f588de57fc434bc2707c4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Electron",
+          "debugger",
+          "dap",
+          "llm"
+        ],
+        "url": "https://zenn.dev/hapick8350/articles/b7b19ce1789ceb",
+        "title": "AIに渡すデバッガーツールをどう設計したか ― 16言語をDAPで束ね「次に止まるまで待つ」",
+        "author": "Jongmin Lee",
+        "published_at": "2026-12-05T06:20:09.867000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5912ae2ba1fcde2f0f198c0b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "機械学習",
+          "個人開発",
+          "llm"
+        ],
+        "url": "https://zenn.dev/emilia_lab/articles/surface-laptop-ultra-hybrid-lm",
+        "title": "もしSurface Laptop Ultraを手に入れたら、私のハイブリッドLMの実験台にする",
+        "author": "エミリアラボ",
+        "published_at": "2026-12-05T06:19:08.339000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bd07360f7d966f629b000c66",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "macOS",
+          "Apple silicon",
+          "生成 AI",
+          "MLX"
+        ],
+        "url": "https://zenn.dev/phosphene/articles/0b6d0c156f8903",
+        "title": "16GBのMacでも27GBの動画拡散モデルをスワップ地獄なしで動かす：Apple Silicon MLXのSSDブロックストリーミング",
+        "author": "Phosphene (Mr Bizarro)",
+        "published_at": "2026-12-05T06:07:15.072000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:8b19e8c0d49511ede47c0a87",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/soremo/articles/2dc9291bf4a525",
+        "title": "1人の会社を AI に回させている仕組みの全体像 — 担当19体・戻せるかどうかの決まり・安全装置",
+        "author": "SOREMOパートナーズ",
+        "published_at": "2026-12-05T06:00:31.415000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:10f08e0482c830b983dd4627",
         "source": "zenn",
@@ -72803,6 +72880,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e16a6fe16c6be772953d1332",
+        "source": "qiita",
+        "author_tags": [
+          "zod",
+          "TypeScript",
+          "ClaudeCode",
+          "AIエージェント",
+          "Security"
+        ],
+        "url": "https://qiita.com/fair_fennel1981/items/3f266a0489affc378723",
+        "title": "【第4章】捏造と漏洩をコードでも防ぐ: 状態機械 CLI・zod の出典必須スキーマ・秘密情報スキャン",
+        "author": "fair_fennel1981",
+        "published_at": "2026-12-05T15:27:50+09:00",
+        "excerpt": "はじめに 第1章 では、Claude Code の Subagent 5人に Qiita 記事を調査から検証まで進めさせ、 承認と投稿は人間（オーナー）だけ にした仕組みの全体像を紹介しました。 第2章 は、AI が承認・投稿のコマンドを実行しようとしたら止める PreToolUse フック、 前回（第3章） は、承認した本文のハッシュと一致したときだけ GitHub Actions が Qiita に投稿する仕組みでした。 第4章は、その土台にあるデータの決まりです。記事の状態を決まった順にしか進めない 状態機械の CLI 、市場データに出典を必須にする zod のスキーマ 、Git に秘密情報を入れないための 秘密情報スキャン の3つを書きます。 この記事で分かること 記事の状態遷移を「表＋ガード関数＋実行者（actor）」で書き、AI に禁止の行き先を作る方法 zod で「出典・取得日時（タイムゾーン付き）がない市場データ」「根拠のない推定値」を通さないスキーマの書き方と、試せる最小例 値を表示しない秘密情報スキャンと、そのテストでの偽のキ"
+      },
+      {
         "id": "qiita:9615103142c8a6be8717825a",
         "source": "qiita",
         "author_tags": [
@@ -98044,6 +98137,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:175eeb5174d251bebbac782f",
+        "source": "medium",
+        "author_tags": [
+          "quantum-computing",
+          "cryptography",
+          "ai-security",
+          "artificial-intelligence",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@Msumyansafdar/ai-is-challenging-the-future-of-encryption-are-we-ready-for-the-next-cybersecurity-shift-3d1023a8f94d",
+        "title": "AI Is Challenging the Future of Encryption: Are We Ready for the Next Cybersecurity Shift?",
+        "author": "M Sumyan Safdar",
+        "published_at": "2026-12-05T06:28:18+00:00",
+        "excerpt": "Recent warnings from the NSA and major technology companies reveal why the future of digital security may depend on how quickly we rethink… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4d6d6719d2edb16ff8e357f4",
+        "source": "medium",
+        "author_tags": [
+          "threat-intelligence",
+          "ransomware",
+          "cybersecurity",
+          "incident-response",
+          "infosec"
+        ],
+        "url": "https://medium.com/@carloswataru/5-min-security-advisory-10-holiday-lockdown-defending-skeleton-crew-operations-against-a2be5159173e",
+        "title": "[5-Min Security Advisory] #10: Holiday Lockdown: Defending Skeleton-Crew Operations Against…",
+        "author": "5-Min Security Advisory",
+        "published_at": "2026-12-05T05:57:12+00:00",
+        "excerpt": "# [5-Min Security Advisory] #10: Holiday Lockdown: Defending Skeleton-Crew Operations Against Autonomous Ransomware & AI Bots Continue reading on Medium »"
+      },
+      {
+        "id": "medium:223990ec82695f072349db6f",
+        "source": "medium",
+        "author_tags": [
+          "devsecops",
+          "software-architecture",
+          "engineering-leadership",
+          "software-supply-chain",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@muthukumar-m/the-malware-came-with-a-receipt-ee97f99ac9ff",
+        "title": "The Malware Came With a Receipt",
+        "author": "Muthu Kumar M",
+        "published_at": "2026-12-05T05:53:27+00:00",
+        "excerpt": "Three November package compromises shipped through the projects’ own release pipelines, signed and attested. Continue reading on Medium »"
+      },
       {
         "id": "medium:a435a2dda3b03835b8448ba2",
         "source": "medium",
