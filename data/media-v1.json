@@ -1,9 +1,86 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T09:40:03.230930+00:00",
+  "source_snapshot_generated_at": "2026-12-05T10:40:03.066011+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:6e95fb8ef44148981de95201",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OpenAI",
+          "llm",
+          "Anthropic"
+        ],
+        "url": "https://zenn.dev/decisionary/articles/62f0713f9aa404",
+        "title": "同じAIモデルでも廃止日が90日ズレる：8プラットフォームの公式終了日を追跡するカレンダー",
+        "author": "Seoksoo Ko｜Decisionary",
+        "published_at": "2026-12-05T10:38:15.321000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b9ada4bfb0f22d825173de87",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "API",
+          "llm",
+          "agents"
+        ],
+        "url": "https://zenn.dev/aman179102/articles/ai_agent_structured_json_groq-2026",
+        "title": "LLMから確実にJSON構造化出力を引き出すフォールバック設計",
+        "author": "Aman Kumar",
+        "published_at": "2026-12-05T10:06:56+00:00",
+        "excerpt": "近年、LLM（Large Language Model）を活用したデータ生成は多くの業務で不可欠になっています。 しかし、実際にプロダクションで運用する際には以下のような課題が頻繁に発生します。 これらを解決するために、JSONスキーマ検証、レートリミットバックオフ、決定的フォールバックを組み合わせたパイプライン設計が求められます。 以下のような構成で、LLMから確実にJSONを取得し、障害時に安全にフォールバックできるようにします。 JSON Schema Validation pydantic（Python）やzod（TypeScript）でスキーマを定義し、必ず検証を通過するように..."
+      },
+      {
+        "id": "zenn:2f0b8d37ed8063c48826c6f0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub Actions",
+          "CI",
+          "codereview",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/knwg_s05/articles/f6ed1b50b59357",
+        "title": "ブランチ保護なしの非公開リポジトリで、AIエージェントに承認なし自動マージを任せる安全設計",
+        "author": "knwg-s05",
+        "published_at": "2026-12-05T10:00:05+00:00",
+        "excerpt": "個人の非公開リポジトリを1つ用意し、仕様書からIssue作成、実装、コードレビュー、CI、マージまでを人の承認なしで回す実験をしました。 ところが、GitHubの無料プランの非公開リポジトリではブランチ保護（Branch Protection）が使えず、APIが403を返しました。 この記事では、ブランチ保護が使えない前提で代わりに組んだ3層の安全装置と、敵対的レビューで見つかったCIの穴、fine-grained tokenでつまずいた点をまとめます。 オーケストレーションにはOrcaのbot機能を使いました。 大事にしたのは「書く側」「レビューする側」「マージを判定する側」を別の窓と..."
+      },
+      {
+        "id": "zenn:c9e7001aa519d35866b8e73d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "FFmpeg",
+          "Muse",
+          "voisona"
+        ],
+        "url": "https://zenn.dev/fxxkintoshstd/articles/bd6f7f2b7249ba",
+        "title": "Museにゲーム画面を見せてリアルタイム実況してもらったら楽しすぎた",
+        "author": "FxxkinToshStudio",
+        "published_at": "2026-12-05T09:59:23+00:00",
+        "excerpt": "この記事は Qiita に投稿した記事の転載です。元記事: AIアシスタントに、ゲームの画面をリアルタイムで見てもらい、声で実況・相槌をしてもらいながら一緒に遊びたい。 ゲーム: 原神（Windows PC） 人間はスマホから音声入力で話しかける Muse は画面を見て、PC のスピーカーから音声合成で返す 今日これを実際に構築して、原神のストーリーを数時間一緒に進めたところまでいけたので、その仕組みと、途中で踏んだ罠をまとめます。 なお、この記事は「読んだ人が、そのまま自分の AI アシスタントに渡して、同じ環境を構築させる」ことも想定して書いています。記事の最後に、AI 向けの詳細な..."
+      },
+      {
+        "id": "zenn:9f576ccfd344cb95493b2838",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/deveric_ai/articles/81cc3456a2c8cb",
+        "title": "Claude Code と Codex でコードをレビューし合う方法：手動から TaroBird ADE まで 4 つの進め方",
+        "author": "Eric",
+        "published_at": "2026-12-05T09:54:42+00:00",
+        "excerpt": "Claude Code と Codex でコードをレビューし合う方法は、いくつかあります。Claude Code と Codex 相互レビューで決めることは、どの方法でも同じです。誰が書くか、誰がレビューするか、差分をどう渡すか、何回で打ち切るかの 4 点です。 違いは、差分と指摘を運ぶ手間をどこまで自動にするかにあります。この記事は 2026 年 12 月 5 日時点の公式ドキュメントとリポジトリの記載をもとに、手動、Git の worktree、公式プラグイン、セルフホスト型の TaroBird ADE を並べて比べます。 書く側が変更を作る。 差分を取り出す。 レビュー側に渡す。フ..."
+      },
       {
         "id": "zenn:8d0862436785fce7026d6248",
         "source": "zenn",
@@ -145,6 +222,16 @@
         "excerpt": ""
       },
       {
+        "id": "zenn:47553edd999718032a62ae19",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/tsumugi1031/books/ddbb86b41213d2",
+        "title": "そのまま使える形で返ってくる AIへの頼み方",
+        "author": "tsumugi",
+        "published_at": "2026-12-05T08:34:29+00:00",
+        "excerpt": "AIに頼んでも『なんとなく違う』答えが返ってくる――原因はAIの性能ではなく、頼み方の解像度不足です。本書では、頼む前に決める4要素（対象・形・材料・確認）を軸に、調べものと文章の下書きを『そのまま使える形』で受け取るための手順と型をまとめました。専門用語は使わず、明日の仕事にそのまま使える依頼文テンプレートも収録しています。第2章まで無料で読めます。"
+      },
+      {
         "id": "zenn:5c8a4201dd086f79bd48ce90",
         "source": "zenn",
         "author_tags": [
@@ -221,6 +308,16 @@
         "author": "jellyfish",
         "published_at": "2026-12-05T07:42:24.423000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:4e5750373474dfeaefb45cbb",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/satokokit/books/ai-denshi-kousaku",
+        "title": "AI と作る電子工作 ― 基板を設計して、検品して、売るまで",
+        "author": "さとこ",
+        "published_at": "2026-12-05T07:37:16+00:00",
+        "excerpt": "Claude Code と一緒に FM 音源ボードの回路図・基板・ファームウェア・書き込みページを作り、手はんだで組んで検品し、販売するまでの記録。AI がどこでまちがえたか、人が何を確かめたかを、失敗も含めて書きます。"
       },
       {
         "id": "zenn:2281ecf14174e6ce032304c2",
@@ -98529,6 +98626,118 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:d5b636677472f53b1b83b9bd",
+        "source": "medium",
+        "author_tags": [
+          "infosec",
+          "technology",
+          "tech",
+          "cybersecurity",
+          "ai"
+        ],
+        "url": "https://motasemhamdan.medium.com/is-there-any-good-news-in-cybersecurity-right-now-44f17e7bec71",
+        "title": "Is there any good news in cybersecurity right now?",
+        "author": "Motasem Hamdan",
+        "published_at": "2026-12-05T10:34:45+00:00",
+        "excerpt": "If you are in cyber security, then I know you may have been in a downward mental spiral over the AI hype and the steady stream of breach… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b3f29fa53eb4e49ad1685291",
+        "source": "medium",
+        "author_tags": [
+          "siem",
+          "cybersecurity",
+          "docker",
+          "wazuh",
+          "information-security"
+        ],
+        "url": "https://medium.com/@julen.sistemas/how-to-monitor-a-docker-server-and-its-containers-with-wazuh-b355aafcbba5",
+        "title": "How to Monitor a Docker Server and Its Containers with Wazuh",
+        "author": "AI Security",
+        "published_at": "2026-12-05T10:31:01+00:00",
+        "excerpt": "Step-by-step technical guide: configure Wazuh to monitor the Docker host and its containers. Docker Listener, container logs, FIM, real… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e772254c0f7322ed24133cc6",
+        "source": "medium",
+        "author_tags": [
+          "saas",
+          "api-security",
+          "cybersecurity",
+          "penetration-testing",
+          "vendor-risk-management"
+        ],
+        "url": "https://medium.com/penetration-testing-hub/the-reviewer-asked-whether-your-pentest-covered-the-api-the-report-says-one-hostname-b2c392919d5a",
+        "title": "The Reviewer Asked Whether Your Pentest Covered the API. The Report Says One Hostname.",
+        "author": "Mira Veldkamp",
+        "published_at": "2026-12-05T10:29:29+00:00",
+        "excerpt": "A buyer’s security team wants to know if the test included the parts their data will pass through. Continue reading on Penetration Testing Hub »"
+      },
+      {
+        "id": "medium:87855a103e7362642cb350ce",
+        "source": "medium",
+        "author_tags": [
+          "blue-team",
+          "cybersecurity",
+          "appsec",
+          "vulnerability",
+          "drupal"
+        ],
+        "url": "https://medium.com/@krishnaprasadt2801/fail2install-cve-2026-132165-drupals-pre-auth-installer-rce-explained-3cdc8b94a5ee",
+        "title": "Fail2Install (CVE-2026–132165): Drupal’s Pre-Auth Installer RCE Explained",
+        "author": "KRISHNAPRASAD T",
+        "published_at": "2026-12-05T10:23:43+00:00",
+        "excerpt": "After writing about PHP2Shell and Java4Shell, I wanted to look at a different kind of critical bug. Both of those were deep runtime memory… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:35998aa23b2a7e63ac2b1adf",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity-careers",
+          "in-delhi",
+          "delhi-ncr",
+          "cybersecurity",
+          "cybersecurity-training"
+        ],
+        "url": "https://medium.com/@hunanekhan9/cyber-security-course-in-delhi-82056711452e",
+        "title": "Cyber Security Course in Delhi",
+        "author": "Hunanekhan",
+        "published_at": "2026-12-05T10:23:05+00:00",
+        "excerpt": "The digital world is growing rapidly, and businesses, organisations and individuals are becoming increasingly dependent on technology… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:86d4dbb9af5e0eda2d2aa6ec",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "python-programming",
+          "technology",
+          "information-security",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@vdksaikiran08/5-practical-cybersecurity-projects-students-should-try-to-build-job-ready-skills-in-2027-b26a7c9af4f9",
+        "title": "5 Practical Cybersecurity Projects Students Should Try to Build Job-Ready Skills in 2027",
+        "author": "Vdksaikiran",
+        "published_at": "2026-12-05T10:17:25+00:00",
+        "excerpt": "Cybersecurity is becoming an important part of the IT industry as businesses increasingly depend on digital platforms, cloud applications… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:46f7f6fa70cc74c2518d715b",
+        "source": "medium",
+        "author_tags": [
+          "linux",
+          "learning-in-public",
+          "information-security",
+          "sql",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@lakhaniramya2108/the-ring-of-keys-what-13-hands-on-labs-taught-me-about-linux-and-sql-for-cybersecurity-8a2e24a0e31c",
+        "title": "The Ring of Keys: What 13 Hands-On Labs Taught Me About Linux and SQL for Cybersecurity",
+        "author": "Ramya Lakhani",
+        "published_at": "2026-12-05T10:15:31+00:00",
+        "excerpt": "Chapter 4 of my cybersecurity journey: learning to speak to the machine, deciding who holds which key, and asking a database exactly the… Continue reading on Medium »"
+      },
       {
         "id": "medium:c2b7ecee4a044ecfb6fd809e",
         "source": "medium",
