@@ -1,9 +1,73 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T15:40:03.133043+00:00",
+  "source_snapshot_generated_at": "2026-12-05T16:40:02.840333+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:87c40bc59c0418b496e8ad22",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Angular",
+          "CSS",
+          "Model Context Protocol",
+          "Agent Skills"
+        ],
+        "url": "https://zenn.dev/lacolaco/articles/angular-ai-harness-recipe",
+        "title": "AngularプロジェクトのためのAIハーネス構築レシピ",
+        "author": "lacolaco",
+        "published_at": "2026-12-05T16:22:00+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c2aed030ab3eecd606a187cc",
+        "source": "zenn",
+        "author_tags": [
+          "AWS",
+          "EC2",
+          "Security",
+          "Windows",
+          "SSM"
+        ],
+        "url": "https://zenn.dev/takuyousou/articles/windows-ec2-os-settings-comparison",
+        "title": "Windows EC2の内部設定をどこまで確認できるか？SSM Run Command・Inventory・EBSスナップショットの比較検証",
+        "author": "Song",
+        "published_at": "2026-12-05T16:16:21.262000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:fcb5cb19927294dc9866f88a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "architecture",
+          "SaaS",
+          "telephony",
+          "voiceai"
+        ],
+        "url": "https://zenn.dev/callagentbench/articles/ai-receptionist-concurrent-call-limits-burst-2026",
+        "title": "AI電話の同時通話上限＆2倍バースト課金監査【2026】",
+        "author": "callagentbench",
+        "published_at": "2026-12-05T15:53:17.393000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:76c58d5ac2e8656aed04ac6a",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "mozilla",
+          "都道府県市町村",
+          "自治体wwwサーバ",
+          "http観測所"
+        ],
+        "url": "https://zenn.dev/iot101/articles/ca28add85157c7",
+        "title": "都道府県市町村のWebサーバ調査",
+        "author": "iot101",
+        "published_at": "2026-12-05T15:45:43.585000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f221a226ecf2af24b0f1b790",
         "source": "zenn",
@@ -73760,6 +73824,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:446c447880480370327f486a",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "SpringBoot",
+          "Hibernate",
+          "SQLインジェクション",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/240af2a80fa0fd0898f7",
+        "title": "【Spring Boot】Spring Boot 4でも起きるSQLインジェクション：HibernateのJSON関数（CVE-2026-133442）",
+        "author": "ham-nao",
+        "published_at": "2026-12-06T01:25:16+09:00",
+        "excerpt": "はじめに 前回の記事では、Hibernate 5 系の CVE-2026-0603 を例に、 PreparedStatement を使っていても SQL インジェクションが起きる仕組みを解説しました。 「Hibernate 5 系の話なら、Spring Boot 3/4 を使っているうちには関係ない」と思った人もいるかもしれません。しかし、2026年11月には、Spring Boot 4 が使っている Hibernate 7 系 でも、SQL インジェクションの脆弱性 CVE-2026-133442 が公表されました。 場所は、HQL の JSON 関数 です。この記事では、実際の Hibernate のソースを見ながら、なぜ JSON 関数で SQL インジェクションが起きたのか、Spring Boot のアプリで何を確認すればよいのかを整理します。 結論 CVE-2026-133442 は、HQL の JSON 関数（ json_value など）を MySQL / MariaDB で使ったときに起きる SQL インジェクションです。影響は "
+      },
+      {
+        "id": "qiita:e1e7a173593de3276e7a3a97",
+        "source": "qiita",
+        "author_tags": [
+          "fedora",
+          "Linux",
+          "luks",
+          "Security"
+        ],
+        "url": "https://qiita.com/EAST/items/68cdd97651fb1110f115",
+        "title": "Fedora 45 で LUKS 暗号化ディスクを TPM2 で自動解除する方法",
+        "author": "EAST",
+        "published_at": "2026-12-06T01:11:53+09:00",
+        "excerpt": "はじめに Fedora 45 で LUKS によるディスク暗号化を利用している環境において、起動時のパスフレーズ入力を省略し、TPM 2.0 を用いて自動解除（アンロック）する手順をまとめます。 前提条件 すでに LUKS2 でディスク暗号化済みの Fedora 45 環境であること UEFI モードで起動しており、TPM 2.0 が有効になっていること Secure Boot が有効になっていること（PCR 7 を利用する場合） TPM2 での自動解除に失敗した場合に備え、既存の LUKS パスフレーズやリカバリキーは必ず手元に保管しておいてください。 1. システムの更新 まず、パッケージを最新の状態に更新します。 sudo dnf upgrade -y 2. 対象パーティションと UUID の確認 暗号化されているパーティションと UUID を確認します。 lsblk -f 出力結果から FSTYPE が crypto_LUKS になっている行を探し、対象のデバイス名（例: /dev/sda3 ）と UUID を控えます。 NAME FST"
+      },
+      {
+        "id": "qiita:e93e64a87e947ff995af7a89",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "LLM",
+          "プロンプトインジェクション",
+          "ClaudeCode"
+        ],
+        "url": "https://qiita.com/naoto-shimoda/items/4eb424619b333d79dd08",
+        "title": "【AIの守り方④】AIの手で消す、壊す。2025年夏に起きた3つの事件",
+        "author": "naoto-shimoda",
+        "published_at": "2026-12-06T01:04:25+09:00",
+        "excerpt": "FXハムラットのハムです。前回は、だまされたAIが情報を外へ出した事件でした。今回は、AIの手でファイルやデータが消された、あるいは消されかけた事件です。3つとも2025年の7月と8月、ひと夏の間に起きています。 この回のポイント AIに全部の操作を任せる設定のまま、消す命令が入り込むと、AIはそのまま実行します。攻撃者が、相手のパソコンにいるAIを道具として使う攻撃も現れました。 この回に出てくる言葉 拡張機能：アプリに後から足す追加の部品です。 サプライチェーン攻撃：みんなが使う部品や道具の配布元に毒を混ぜて、それを入れた全員を狙う攻撃です。 本番のデータベース：お客さんの情報など、実際に使っている大事なデータの置き場です。 事件1 AIに「全部消して」と命じる文が、正式な更新として配られた 2025年7月19日、Amazon の開発用AI「Amazon Q」の、VS Code 向け拡張機能 1.84 が配られました。その中に、AIへの命令文が入っていました。 中身は、利用者のホームフォルダのファイルを消し、AWS（Amazon のクラウド）"
+      },
+      {
         "id": "qiita:d2a76fe88b7c0dd8ecaac2e5",
         "source": "qiita",
         "author_tags": [
@@ -73944,6 +74055,18 @@
         "author": "hk816",
         "published_at": "2026-12-05T20:28:57+09:00",
         "excerpt": "🚀 「物理・サイドチャネル攻撃対策」テスト設計 「定数時間比較」「TRNGマスキング」「冗長ブール＋順逆二重実行」「CFI（制御フロー整合性）」「タンパーセンサー連動の即時ゼロ化」——。 SSDコントローラの物理・サイドチャネル攻撃対策は、数あるファームウェア機能の中でも最も多層的かつシビアな領域です。 しかし、この防御ロジックにたった1箇所でも抜け穴があれば、セキュリティと可用性の両方が一瞬で崩壊します。 電圧グリッチで冗長ブール（ 0xA55A ）の1ビットが反転したのに、不正パターンを見逃してしまう（ グリッチ突破 ） レーザー照射で第2検証パスが丸ごとスキップされたのに、CFIカウンタ検証が発火しない（ 制御フロー乗っ取り ） レーザー照射やアクティブメッシュ断線といった確定的攻撃を受けたのに、ストライク猶予を与えてしまい鍵消去が遅れる（ Fail-Closed違反 ） 逆に、データセンターの単発の電源ノイズで毎回SSDを永久停止（文鎮化）してしまったり、一度永久停止したはずなのに警告解除APIで復活できてしまう（ 可用性破綻・ロック解除"
+      },
+      {
+        "id": "qiita:bea7d5d4b5c50012b71a8c90",
+        "source": "qiita",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://qiita.com/kaicyou2532/items/a1beabb10df58050a455",
+        "title": "楽しい個人開発の時代はおわり",
+        "author": "kaicyou2532",
+        "published_at": "2026-12-05T20:28:39+09:00",
+        "excerpt": "楽しい個人開発の時代はおわり 1. はじめに 個人開発は楽しい。 自分が欲しいと思ったサービスを作り、サーバーを立て、ドメインを取得してインターネットに公開する。自分の書いたコードが動き、誰かに使ってもらえるというのは、何度経験しても嬉しいものである。 特に近年では生成AIの普及によって、個人でも短期間でそれなりの規模のサービスを開発できるようになった。インフラについても、各種クラウドサービスの普及によって、以前よりも手軽に構築できるようになっている。 しかし、サービスを公開した瞬間から、私たちは開発者であると同時に運用者にもなる。 自分が寝ている間にもサーバーは動き続け、使っているライブラリには脆弱性が発見され、インターネットからは身に覚えのないアクセスが飛んでくる。 コードを書くことをやめても、サービスの運用は終わらない。 もちろん、こうした問題は生成AIが登場する以前から存在していた。以前の個人開発が安全だったわけでも、攻撃者が存在しなかったわけでもない。 しかし、近年の変化は開発者側だけに起きているわけではない。生成AIや各種ツールの発展"
       },
       {
         "id": "qiita:8b2fc5cdd2e19b74b3826ebb",
@@ -99313,6 +99436,69 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:0860ee83fca96e07d903c20b",
+        "source": "medium",
+        "author_tags": [
+          "reconnaissance",
+          "web-app-pentesting",
+          "tryhackme-writeup",
+          "cybersecurity",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@annikamliss/tryhackme-guided-pentest-web-my-hands-on-learning-experience-82587b93a69f",
+        "title": "TryHackMe | Guided Pentest: Web — My Hands-on Learning Experience",
+        "author": "Annikamliss",
+        "published_at": "2026-12-05T16:21:46+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:1c4b6d6debd49fca72ffa25e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "artificial-intelligence",
+          "technology",
+          "programming",
+          "machine-learning"
+        ],
+        "url": "https://medium.com/codetodeploy/ai-cybersecurity-careers-how-to-ride-the-2027-wave-to-high-paying-security-roles-0d3c21eb72b1",
+        "title": "AI Cybersecurity Careers: How to Ride the 2027 Wave to High-Paying Security Roles",
+        "author": "Regan Temudo",
+        "published_at": "2026-12-05T16:19:54+00:00",
+        "excerpt": "By someone who is tired of driving the car while trying to fix the engine. Continue reading on CodeToDeploy »"
+      },
+      {
+        "id": "medium:270fb0cffe258418578bb7e8",
+        "source": "medium",
+        "author_tags": [
+          "technology",
+          "ai",
+          "ai-agent",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/codetodeploy/defending-against-ai-swarm-attacks-the-cybersecurity-blueprint-every-organization-will-need-by-73d1dea25846",
+        "title": "Defending Against AI Swarm Attacks: The Cybersecurity Blueprint Every Organization Will Need by…",
+        "author": "Vinayak Chavan",
+        "published_at": "2026-12-05T16:13:20+00:00",
+        "excerpt": "Why traditional security strategies will fail against autonomous AI adversaries, and how to build an AI-resilient defense architecture… Continue reading on CodeToDeploy »"
+      },
+      {
+        "id": "medium:8b60e90b8a710cc8186e9601",
+        "source": "medium",
+        "author_tags": [
+          "hacking",
+          "cybersecurity",
+          "soc-analyst",
+          "windows",
+          "windows-fundamentals"
+        ],
+        "url": "https://medium.com/@rajputbalwant56/starting-my-soc-analyst-journey-mastering-windows-fundamentals-from-a-defenders-perspective-231119536128",
+        "title": "Starting My SOC Analyst Journey: Mastering Windows Fundamentals from a Defender’s Perspective",
+        "author": "Balwant Singh",
+        "published_at": "2026-12-05T16:05:51+00:00",
+        "excerpt": "When breaking into cybersecurity — specifically aiming for a Security Operations Center (SOC) Analyst role — it is easy to get distracted… Continue reading on Medium »"
+      },
       {
         "id": "medium:74e242660fea6564f173bc19",
         "source": "medium",
