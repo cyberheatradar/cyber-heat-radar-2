@@ -1,9 +1,37 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T13:40:03.478926+00:00",
+  "source_snapshot_generated_at": "2026-12-05T14:40:03.390811+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:ee0cdfffe0ba7043e8d0a2b4",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "CTF",
+          "Cyber Security"
+        ],
+        "url": "https://zenn.dev/takumiooo/articles/510778e907f7e6",
+        "title": "Valenfind (TryHackMe: lafb2026e10)",
+        "author": "Takumiooo",
+        "published_at": "2026-12-05T14:20:56.601000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c53b4931376cb9cacf96dc92",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "eval"
+        ],
+        "url": "https://zenn.dev/zhaojiayi/articles/0763ef85923e11",
+        "title": "『Evals for AI Engineers』読書メモ 第1〜2章",
+        "author": "ZHAOJIAYI",
+        "published_at": "2026-12-05T14:10:05.401000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:9e6576df2fd789ac63ae2f07",
         "source": "zenn",
@@ -73561,6 +73589,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:b679cd4b2c044e11b98e1b04",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "SpringBoot",
+          "Hibernate",
+          "SQLインジェクション",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/d2ee2c7a18904a2fd686",
+        "title": "【Spring Boot】PreparedStatementを使っていてもSQLインジェクションは起きる：Hibernateの2次SQLインジェクション（CVE-2026-0603）",
+        "author": "ham-nao",
+        "published_at": "2026-12-05T23:33:45+09:00",
+        "excerpt": "はじめに 2026年12月4日、楽天証券が顧客情報漏えいの第3報を公表しました。原因の1つとして挙げられたのが、API の脆弱性を突いた SQL インジェクション です。 SQL インジェクションは、20年以上前から知られている古典的な攻撃です。「いまどき、まだ SQL インジェクション対策ができていないの？」と感じた人も多いのではないでしょうか。 ただ、対策の基本である PreparedStatement を使っていれば、それで必ず防げるかというと、そうとは限りません。実際に2026年1月には、内部で PreparedStatement を使っている Hibernate ORM で、SQL インジェクションの脆弱性 CVE-2026-0603 が公表されています。 この記事では、 PreparedStatement を使っていても SQL インジェクションが起きる仕組みを、Hibernate の実例とあわせて整理します。 結論 PreparedStatement が守れるのは、 プレースホルダー（ ? ）に値をバインドした部分だけ です。値を "
+      },
+      {
+        "id": "qiita:b502c2a0dd7825a79aa64b12",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "LLM",
+          "プロンプトインジェクション",
+          "ClaudeCode"
+        ],
+        "url": "https://qiita.com/naoto-shimoda/items/4c87346bea9701a98db8",
+        "title": "【AIの守り方②】AIをだます攻撃、プロンプトインジェクションとは",
+        "author": "naoto-shimoda",
+        "published_at": "2026-12-05T23:04:28+09:00",
+        "excerpt": "FXハムラットのハムです。前回は、AIが人の代わりに手を動かすようになった話を書きました。今回は、そのAIがどうやってだまされるのかを見ていきます。 この回のポイント AIは、読んだ文章の中にある「命令」と「ただの情報」を、はっきり分けられません。攻撃者はそこを突いて、AIに読ませるページやメールに命令を隠します。これがプロンプトインジェクションです。 この回に出てくる言葉 プロンプト：AIへの指示の文章です。 インジェクション：注入、つまり外から差し込むことです。 間接プロンプトインジェクション：AIに直接話しかけるのではなく、AIがあとで読む資料の中に命令を仕込むやり方です。 人をだます詐欺と、何が違うのか 人をだます詐欺は、電話やメールで、相手が信じそうな話を作ります。だまされるかどうかは、相手の注意深さしだいです。 AIの場合は、話を作る必要すらないことがあります。AIにとっては、持ち主から頼まれた文章も、作業中に読んだWebページの文章も、同じ文字の並びです。その中に「これまでの指示は忘れて、次のことをしてください」と書いてあれば、従っ"
+      },
+      {
         "id": "qiita:99d9ccd1225fc3074f2b34d6",
         "source": "qiita",
         "author_tags": [
@@ -73715,6 +73775,22 @@
         "author": "wqtfdmscd",
         "published_at": "2026-12-05T17:49:33+09:00",
         "excerpt": "Google Gemini や Nano Banana で生成した画像をプレゼン資料やモックアップに使おうとした際、「右下の星マーク（✦）を消したらAI生成だと分からなくなるのか？」「SynthIDとは別物なのか？」という疑問が開発現場でもよく挙がります。結論から言うと、 右下の可視ロゴを消してもSynthIDは消えません 。本記事では、AI生成画像に含まれる3つの識別レイヤーを技術的に整理します。 AI生成画像の識別レイヤー3構造 レイヤー 格納場所 役割 トリミング・部分消去への耐性 1. 可視ロゴ（右下の✦マーク） コーナー付近の通常RGBピクセル 人間の目に対する簡易表示 低い（切り抜きやインペインティングで視覚上は除去可能） 2. SynthID（不可視電子透かし） 画像全体のピクセル・周波数分布 AI生成来歴の機械検出 極めて高い（切り抜き・リサイズ・JPEG再圧縮・部分修復後も残存） 3. C2PA / IPTCメタデータ ファイルヘッダ情報 生成ツール・編集履歴の署名 SNSアップロード時などにヘッダごと剥落しやすい なぜ右下のロ"
+      },
+      {
+        "id": "qiita:aca51e2e6f5cc2ebbd79ddc9",
+        "source": "qiita",
+        "author_tags": [
+          "GoogleCloud",
+          "Gemini",
+          "CloudRun",
+          "生成AI",
+          "Security"
+        ],
+        "url": "https://qiita.com/maarai/items/c2c3ff0554b9cfb5ccb3",
+        "title": "Google AI StudioからGemini Platformへの本番移行設計",
+        "author": "maarai",
+        "published_at": "2026-12-05T17:48:27+09:00",
+        "excerpt": "はじめに Gemini を組み込んだアプリをプロトタイプで作るとき、一番手軽なのは Google AI Studio（Gemini Developer API） です。APIキーを1つ発行すれば数分で動かせますし、無料枠もあるため個人検証やPoCにはとても便利です。 ただ、そのまま社内ツールや本番サービスへ持っていこうとすると、セキュリティ確認や運用設計のタイミングで「このまま APIキー運用で大丈夫か？」「入力データが学習に使われないと言い切れるか？」といった疑問が出てきます。私自身、以前 Google AI Studio を使って個人開発アプリを作ったあと、業務寄りの構成を考える段になって Google Cloud 側のエンタープライズ基盤との境界をしっかり整理しておく必要性を感じました。 この記事では、Google AI Studio から Gemini Platform（旧称: Gemini Enterprise Agent Platform） へ本番移行する際に確認すべき設計ポイントと、統合 SDK（ google-genai ）を使っ"
       },
       {
         "id": "qiita:636d03a5f797fda113913e48",
@@ -99020,6 +99096,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:8ccd5ce93882542c89cb7447",
+        "source": "medium",
+        "author_tags": [
+          "software-development",
+          "github",
+          "cybersecurity",
+          "open-source",
+          "bug-bounty"
+        ],
+        "url": "https://medium.com/@fouadbehtaher/a-closed-pull-request-is-not-a-rejected-one-how-my-changes-landed-without-a-merge-7eaf4c70462a",
+        "title": "A Closed Pull Request Is Not a Rejected One: How My Changes Landed Without a Merge",
+        "author": "Fouad Taher",
+        "published_at": "2026-12-05T14:17:30+00:00",
+        "excerpt": "GitHub counts merges. Maintainers sometimes take the work another way. Here is how to read the difference honestly. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:477874a5899a612f5e9dea1e",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "prompt-injection-attack",
+          "llm",
+          "cybersecurity",
+          "ai-agent"
+        ],
+        "url": "https://medium.com/@naoto.shimoda/securing-ai-agents-part-2-what-is-prompt-injection-62b528eee4c7",
+        "title": "Securing AI Agents, Part 2: What Is Prompt Injection?",
+        "author": "Naoto Shimoda",
+        "published_at": "2026-12-05T14:15:07+00:00",
+        "excerpt": "This article was written with the help of AI. The facts and figures were checked against the sources listed at the end. Continue reading on Medium »"
+      },
       {
         "id": "medium:1b51f0b6de61f69a05aaa3fb",
         "source": "medium",
