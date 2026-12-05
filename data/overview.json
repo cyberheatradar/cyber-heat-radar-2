@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-05T21:04:28.795688+00:00",
-  "as_of": "2026-12-05T21:00:00+00:00",
+  "generated_at": "2026-12-05T22:04:28.856853+00:00",
+  "as_of": "2026-12-05T22:00:00+00:00",
   "catalog_count": 29309,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -215,7 +215,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-05T07:08:23.322427+09:00",
-      "heat_score": 58.5,
+      "heat_score": 46.8,
       "permalink_id": "article-url-2fe91a352c37e6905e1cc882",
       "primary_category": "threat_campaign",
       "public_article_id": "url:2fe91a352c37e6905e1cc882",
@@ -248,7 +248,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-05T07:22:48.139256+09:00",
-      "heat_score": 40.5,
+      "heat_score": 32.4,
       "permalink_id": "article-url-a11752c4a6108d1f6435f656",
       "primary_category": "cryptography",
       "public_article_id": "url:a11752c4a6108d1f6435f656",
@@ -386,39 +386,6 @@
       "summary_excerpt": "Hackers have stolen names, dates of birth, addresses and more from a Woolworths database holding up to 14 million Everyday Rewards members' details. Read more in my article on the Hot for Security blog.",
       "threat_actors": [],
       "title": "Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-05T07:08:23.322427+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-2fe91a352c37e6905e1cc882",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:2fe91a352c37e6905e1cc882",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        },
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-05T06:56:42+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "summary_excerpt": "The official website of computer accessory manufacturer G.SKILL has been hacked, and threat actors have modified software download links to distribute malware that acts as a backdoor on Windows devices. [...]",
-      "threat_actors": [],
-      "title": "G.SKILL website hacked to distribute malware in software downloads"
     },
     {
       "ai_relevance": "none",
@@ -626,6 +593,36 @@
       "summary_excerpt": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-80325 Ping Identity PingIDM Incorrect Permission Assignment for Critical Resource Vulnerability CVE-2026-80326 Ping Identity PingIDM Improper Preservation of Permissions Vulnerability CVE-2026-139934 Microsoft Azure API Management Incorrect Authorization Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: ",
       "threat_actors": [],
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+      "cves": [
+        "CVE-2026-87887"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T20:08:28.158900+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-da7766e48d721cff2b877ab1",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:da7766e48d721cff2b877ab1",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-04T19:56:23+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887) appeared first on Help Net Security .",
+      "summary_excerpt": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acroni",
+      "threat_actors": [],
+      "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)"
     }
   ],
   "rising": [],
@@ -971,25 +968,25 @@
     "【LATEST #3】Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
     "【HOTTEST #3 / Heat 58.5】Data breach at Woolworths may be Australia’s biggest ever – up to 14 million customers exposed",
     "【LATEST #4】The State of Cybersecurity in the Age of AI",
-    "【HOTTEST #4 / Heat 58.5】G.SKILL website hacked to distribute malware in software downloads",
+    "【HOTTEST #4 / Heat 56.77】CVE-2026-139934: Microsoft Azure API Management (APIM)",
     "【LATEST #5】Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks",
-    "【HOTTEST #5 / Heat 56.77】CVE-2026-139934: Microsoft Azure API Management (APIM)"
+    "【HOTTEST #5 / Heat 56.77】CVE-2026-80325: Ping Identity PingIDM"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-02T21:00:00+00:00",
-    "last_as_of": "2026-12-05T21:00:00+00:00",
+    "first_as_of": "2026-12-02T22:00:00+00:00",
+    "last_as_of": "2026-12-05T22:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-05T21:00:00+00:00",
-  "heat_as_of": "2026-12-05T21:00:00+00:00",
+  "news_as_of": "2026-12-05T22:00:00+00:00",
+  "heat_as_of": "2026-12-05T22:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 29309,
-  "last_published_at": "2026-12-06T06:04:43.026998+09:00",
-  "publication_slot_jst": "2026-12-06T06:00:00+09:00"
+  "last_published_at": "2026-12-06T07:04:42.763864+09:00",
+  "publication_slot_jst": "2026-12-06T07:00:00+09:00"
 }

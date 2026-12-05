@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T20:40:02.715984+00:00",
+  "source_snapshot_generated_at": "2026-12-05T21:40:03.010851+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:d7c0f0a0db1767d6708597a5",
+        "source": "zenn",
+        "author_tags": [
+          "SSH",
+          "Security",
+          "TLS",
+          "Tailscale",
+          "PQC"
+        ],
+        "url": "https://zenn.dev/kentaro36/articles/home-lab-pqc",
+        "title": "自宅ラボの耐量子化、どこまでできた？ SSH・Tailscale・TLSを別々に確かめた",
+        "author": "SeaOtter 🦦(Kentaro Mori)",
+        "published_at": "2026-12-05T21:25:08.287000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4ffa9abd486dcfdc0b9cce7d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Laravel",
+          "OSS",
+          "Model Context Protocol",
+          "llm"
+        ],
+        "url": "https://zenn.dev/meshu/articles/a75aeb3da0f655",
+        "title": "5大AIに「既出と被るな」とMCP活用案を継ぎ足しリレーさせた結果。llms.txt挙動と各AIの性格が浮き彫りに",
+        "author": "MESHu Office",
+        "published_at": "2026-12-05T21:17:17.703000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7d702fea2c7f1a9e04192281",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "Claude",
+          "Gemini",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/yamadatt/articles/20261206-my-ai-usage-2026-12",
+        "title": "最近のわたくし的AI事情：Geminiを使うようになってきた",
+        "author": "yamadatt",
+        "published_at": "2026-12-05T21:00:05.297000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:5b712071475a587626835eaf",
         "source": "zenn",
@@ -73928,6 +73976,38 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:25d604439957a4697c272b96",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "LLM",
+          "プロンプトインジェクション",
+          "ClaudeCode"
+        ],
+        "url": "https://qiita.com/naoto-shimoda/items/a9572ee8b831ff98e5d4",
+        "title": "【AIの守り方⑨】今日からできるAIの守り。設定を見直す8つのこと",
+        "author": "naoto-shimoda",
+        "published_at": "2026-12-06T06:05:39+09:00",
+        "excerpt": "FXハムラットのハムです。前回は、出口で見張るという考え方を書きました。今回は、今日から自分でできることをまとめます。どれも、③と④の事件で実際に穴になったところです。 この回のポイント AIに渡す力を小さくし、秘密を近くに置かず、確認なしの設定を常用しない。これだけで、事件の多くは被害がずっと小さくなります。 この回に出てくる言葉 権限：そのアカウントやプログラムが、何をしてよいかの範囲です。 バックアップ：大事なデータの写しを、別の場所に取っておくことです。 今日から見直せる8つ。上の4つは個人でもすぐできます。下の4つは、会社で使うなら特に大事です。 1. AIを管理者の権限で動かさない AIエージェントは、起動した人の権限で動きます。管理者で動かせば、AIもパソコン全体を触れます。ふだんのアカウントで動かし、AIに任せる作業は専用のフォルダの中だけにします。 2. 秘密をAIの作業場所に置かない パスワードやAPIの鍵を書いたファイル（.env など）が、AIの作業フォルダにあると、AIはそれを読めます。s1ngularity では、まさ"
+      },
+      {
+        "id": "qiita:8d29ee818cb0647ed793c0c6",
+        "source": "qiita",
+        "author_tags": [
+          "PL-900",
+          "PowerPlatform",
+          "Security",
+          "資格",
+          "RBAC"
+        ],
+        "url": "https://qiita.com/chihineko/items/4c5028d97c5158b9ee01",
+        "title": "【PL-900】Power Platformの環境とセキュリティモデルについて整理する",
+        "author": "chihineko",
+        "published_at": "2026-12-06T05:58:36+09:00",
+        "excerpt": "0. はじめに PL-900の学習内容を整理するため、Microsoft Power Platformの管理とガバナンスについてまとめました。 1. 環境とは？ Power Platformの環境とは、アプリやフロー、データなどを管理するためのスペースです。 環境ごとにリソースやアクセス権限を管理できるため、開発・テスト・本番運用など、用途に応じて使い分けることができます。 また、環境はMicrosoft Entraテナントの下に作成され、地理的な場所にも関連付けられます。 環境を分けることで、開発中のアプリと実際に業務で使用するアプリを分離し、安全に管理できます。 1-1. 環境の種類 Power Platformには、主に次のような環境があります。 環境の種類 説明 運用環境 組織での恒久的な業務に使用する環境 既定の環境 各テナントに自動的に作成され、テナント内のユーザーが共有する環境 サンドボックス環境 開発やテストなど、運用以外の用途に使用する環境 試用環境 短期間のテストなどに使用する一時的な環境 開発者環境 開発者による個人利用を目"
+      },
       {
         "id": "qiita:81a54ee2c8427e37d568af60",
         "source": "qiita",
