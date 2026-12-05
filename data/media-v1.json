@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T19:40:02.658084+00:00",
+  "source_snapshot_generated_at": "2026-12-05T20:40:02.715984+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:5b712071475a587626835eaf",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Security",
+          "image",
+          "c2pa"
+        ],
+        "url": "https://zenn.dev/gospel/articles/c2pa-png-itxt-provenance-verify",
+        "title": "AI画像のC2PA来歴をPythonで確認する：iTXtと署名順序の落とし穴",
+        "author": "Gospel",
+        "published_at": "2026-12-05T20:07:34.325000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:3a528531b51be696b966bfc8",
         "source": "zenn",
@@ -73913,6 +73929,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:81a54ee2c8427e37d568af60",
+        "source": "qiita",
+        "author_tags": [
+          "codex",
+          "Security",
+          "apiキー",
+          "AIエージェント",
+          "Linux"
+        ],
+        "url": "https://qiita.com/supportapp3/items/6644fb8ae783eb1dfd75",
+        "title": "Codex CLI の notify は打った文を JSON ごとコマンド引数で渡す：貼った API キーが通知中は別ユーザーの ps に見え、shell_environment_policy も効かなかった（Codex CLI 0.174.0で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-06T05:26:02+09:00",
+        "excerpt": "先に結論 Codex CLI の notify （ ~/.codex/config.toml に書くと、Codex が返答を終えるたびに外部コマンドを呼ぶ設定）は、 通知の JSON をコマンドの最後の引数として渡します 。その JSON の input-messages には 自分が打った文がそのまま入る ので、プロンプトに API キーを貼ると、通知コマンドが動いている間は 別ユーザーの ps からもキーが見えました 。今日の最新版 Codex CLI 0.174.0 で、ダミーキーを使って確かめました。 notify = [\"/bin/bash\", \"…/notify_slow.sh\"] （8秒待つだけのダミー）で返答させると、別ユーザー nobody の ps に {\"type\":\"agent-turn-complete\",…,\"input-messages\":[\"この OPENAI_API_KEY=sk-dummy-PASTED-… で接続テストして\"],…} が全文で出た。 /proc/<pid>/cmdline からも読めた cod"
+      },
+      {
+        "id": "qiita:d38ea7954c278d2cf7e3aec0",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "LLM",
+          "プロンプトインジェクション",
+          "ClaudeCode"
+        ],
+        "url": "https://qiita.com/naoto-shimoda/items/3814d84f4ab84ccc12e4",
+        "title": "【AIの守り方⑧】ウイルス対策ソフトでは足りない理由。入口ではなく出口で見張る",
+        "author": "naoto-shimoda",
+        "published_at": "2026-12-06T05:05:34+09:00",
+        "excerpt": "FXハムラットのハムです。前回は被害の数字を見ました。今回は、ウイルス対策ソフトやファイアウォールを入れていても、AIの攻撃を止めにくい理由と、どこで守ればいいのかを書きます。ここが、この連載の考え方のまん中です。 この回のポイント だまされたAIは、正規の道具を、持ち主の権限で使います。だから怪しいものを探す今までの守りに引っかかりません。AIに読ませるもの（入口）をすべてきれいにするのも無理です。守るなら、AIが実際に手を動かす場所（出口）です。 この回に出てくる言葉 入口：AIが読むもの。Webページ、メール、資料、プログラムの説明書など。 出口：AIがすること。コマンドの実行、ファイルの書き込みや削除、外への送信など。 今までの守りが、AIの攻撃に合わない4つの理由 1つ目は、ウイルス対策ソフトです。悪いプログラムの形やふるまいを見て止めます。ところが、だまされたAIが使うのは、パソコンに最初から入っているコマンドや、開発でふつうに使う道具です。悪いプログラムのファイルは、どこにもありません。 2つ目は、ファイアウォールです。外との通信を"
+      },
+      {
         "id": "qiita:2da8f77723d953615183b9d2",
         "source": "qiita",
         "author_tags": [
@@ -99618,6 +99666,19 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:7844d65ecede2aee1e0870b1",
+        "source": "medium",
+        "author_tags": [
+          "phishing",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@graphicMeat/you-are-reading-web-addresses-from-the-wrong-end-c9338d93b106",
+        "title": "You Are Reading Web Addresses From the Wrong End",
+        "author": "Rokas Ambrazevicius",
+        "published_at": "2026-12-05T20:11:01+00:00",
+        "excerpt": "One small habit that exposes most scam links in seconds. Continue reading on Medium »"
+      },
       {
         "id": "medium:40adf61529566d0787170e40",
         "source": "medium",
