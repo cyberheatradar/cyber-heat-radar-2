@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-05T09:04:48.917846+00:00",
-  "as_of": "2026-12-05T09:00:00+00:00",
+  "generated_at": "2026-12-05T10:04:32.694831+00:00",
+  "as_of": "2026-12-05T10:00:00+00:00",
   "catalog_count": 29302,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -683,6 +683,41 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "cves": [
+        "CVE-2026-137330"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-03T18:37:43.119739+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-56f63d45e10ca98b79df925e",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:56f63d45e10ca98b79df925e",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "red",
+          "key": "poc_available",
+          "label": "PoC"
+        }
+      ],
+      "published_at": "2026-12-03T18:33:45+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+      "summary_excerpt": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
+      "threat_actors": [],
+      "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://www.rapid7.com/blog/post/ve-calendar-forgery-and-stored-xss-in-zimbra-part-2/",
       "cves": [
         "CVE-2026-137843",
@@ -852,28 +887,6 @@
       "summary_excerpt": "Windows DHCPサーバーの解放後使用の脆弱性により、未承認の攻撃者がネットワーク経由でコードを実行できる可能性があります。",
       "threat_actors": [],
       "title": "マイクロソフトのMicrosoft Windows Server 2016等の複数製品における解放済みメモリの使用に関する脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-045875.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-03T17:38:46.468793+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-03dfa86c1a7971e7fd080229",
-      "primary_category": "other",
-      "public_article_id": "url:03dfa86c1a7971e7fd080229",
-      "public_tags": [],
-      "published_at": "2026-12-03T12:09:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "Oracle GoldenGateの脆弱性（コンポーネント：管理クライアント実行可能ファイル）があります。影響を受けるサポート対象バージョンは23.4から23.26.2.0.0までです。悪用が困難なこの脆弱性によって、HTTP経由でネットワークアクセスを持つ高権限の攻撃者がOracle GoldenGateを侵害する可能性があります。この脆弱性を攻撃されると、重要なデータへの不正アクセスやOracle GoldenGateでアクセス可能なすべてのデータに完全にアクセスされることがあります。CVSS 3.1基本スコアは4.4（機密性への影響）です。CVSSベクターは(CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N)となっています。",
-      "summary_excerpt": "Oracle GoldenGateの脆弱性（コンポーネント：管理クライアント実行可能ファイル）があります。影響を受けるサポート対象バージョンは23.4から23.26.2.0.0までです。悪用が困難なこの脆弱性によって、HTTP経由でネットワークアクセスを持つ高権限の攻撃者がOracle GoldenGateを侵害する可能性があります。この脆弱性を攻撃されると、重要なデータへの不正アクセスやOracle GoldenGateでアクセス可能なすべてのデータに完全にアクセスされることがあります。CVSS 3.1基本スコアは4.4（機密性への影響）です。CVSSベクターは(CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N)となっています。",
-      "threat_actors": [],
-      "title": "オラクルのOracle GoldenGateにおけるアクセス制御に関する脆弱性"
     }
   ],
   "timeseries_status": {
@@ -907,19 +920,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-02T09:00:00+00:00",
-    "last_as_of": "2026-12-05T09:00:00+00:00",
+    "first_as_of": "2026-12-02T10:00:00+00:00",
+    "last_as_of": "2026-12-05T10:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-05T09:00:00+00:00",
-  "heat_as_of": "2026-12-05T09:00:00+00:00",
+  "news_as_of": "2026-12-05T10:00:00+00:00",
+  "heat_as_of": "2026-12-05T10:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 29302,
-  "last_published_at": "2026-12-05T18:05:04.893265+09:00",
-  "publication_slot_jst": "2026-12-05T18:00:00+09:00"
+  "last_published_at": "2026-12-05T19:04:48.127903+09:00",
+  "publication_slot_jst": "2026-12-05T19:00:00+09:00"
 }
