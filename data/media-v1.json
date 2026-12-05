@@ -1,9 +1,103 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T07:40:03.274666+00:00",
+  "source_snapshot_generated_at": "2026-12-05T08:40:02.972335+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:abbe165c5c62895075eb1863",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Game",
+          "ChatGPT",
+          "llm",
+          "itchio"
+        ],
+        "url": "https://zenn.dev/mkryo59/articles/ai-mama-park-prologue",
+        "title": "ChatGPTにコードを貼って遊ぶ謎解きゲームを作って、itch.ioで公開した",
+        "author": "cooky",
+        "published_at": "2026-12-05T08:36:11.730000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5c8a4201dd086f79bd48ce90",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "SoC",
+          "Microsoft Defender",
+          "Incident response",
+          "Microsoft Sentinel"
+        ],
+        "url": "https://zenn.dev/microsoft/articles/defender-case-management-07-checklist",
+        "title": "Microsoft Defender のケース管理に切り替える前に確認すること 連載のまとめ",
+        "author": "Naoki Abe",
+        "published_at": "2026-12-05T08:13:12.181000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:267bc2cc977f76d097f694d2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "コードレビュー",
+          "Claude",
+          "AIエージェント",
+          "Loop engineering"
+        ],
+        "url": "https://zenn.dev/karamage/articles/9448158b5e898f",
+        "title": "PRレビューのダブルミートプロキシ問題",
+        "author": "karamage",
+        "published_at": "2026-12-05T08:02:32.099000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2664cce7c502104c46b2dab5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Test",
+          "QA",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/sdb_blog/articles/ooba-blog-010",
+        "title": "今年AIにいちばん言ったセリフ、たぶん「敵対的検証して」",
+        "author": "おおば",
+        "published_at": "2026-12-05T08:00:05.162000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a6d09384d112f235bae53314",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Snowflake",
+          "Databricks",
+          "オントロジー"
+        ],
+        "url": "https://zenn.dev/truestar/articles/c783a689717cac",
+        "title": "オントロジーをカレーで理解してみた",
+        "author": "yusuke",
+        "published_at": "2026-12-05T07:47:59.535000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a5918cc1973da2d00ca0c21d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "traceability",
+          "ADR",
+          "requirements",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/edash_tech_blog/articles/06c33f0ca9baf6",
+        "title": "ドキュメントと実装の乖離を防ぐ〜温故知新トレーサビリティマトリクス〜",
+        "author": "jellyfish",
+        "published_at": "2026-12-05T07:42:24.423000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:2281ecf14174e6ce032304c2",
         "source": "zenn",
@@ -72992,6 +73086,36 @@
     ],
     "qiita": [
       {
+        "id": "qiita:636d03a5f797fda113913e48",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "IAM",
+          "Security",
+          "初心者",
+          "Cloud"
+        ],
+        "url": "https://qiita.com/TechLab0821/items/0180c597a9324321e93a",
+        "title": "ポリシーの読み方｜Effect・Action・Resourceを分解して理解する",
+        "author": "TechLab0821",
+        "published_at": "2026-12-05T17:17:55+09:00",
+        "excerpt": "AWSの権限エラーに当たるたびに、ポリシーのJSONを眺めて止まってしまう人向けの記事です。この記事ではIAMポリシーの基本構造を3要素に分解し、「このポリシーは何を許可しているのか」を自分で読めるようになることを目指します。資格学習でも実務でも効く基礎です。 IAMとは AWS Identity and Access Management（IAM）は、「誰が（認証）」「何をできるか（認可）」を管理するサービスです。ユーザー、グループ、ロールといった「主体」に対して、ポリシーというルール文書を付けることで権限を決めます。 大原則は2つです。 デフォルトは拒否 ：明示的に許可されていない操作はできない 明示的な拒否が最優先 ：DenyがあればAllowより優先される ポリシーの読み方：3要素 ポリシーは「ステートメント」の集まりで、各ステートメントは主に次の要素でできています。 要素 意味 例 Effect 許可か拒否か Allow / Deny Action 対象の操作 s3:GetObject など Resource 対象のリソース 特定のバケ"
+      },
+      {
+        "id": "qiita:26d3fa97770ae76e54353669",
+        "source": "qiita",
+        "author_tags": [
+          "GitHub",
+          "Security",
+          "個人開発"
+        ],
+        "url": "https://qiita.com/skyblueao77/items/13f7a45466a44c6b0dff",
+        "title": "GitHubアカウント凍結から1年。723 Contributions・117 PRsを積み上げて「AIに振り回される側」を卒業した話",
+        "author": "skyblueao77",
+        "published_at": "2026-12-05T16:45:13+09:00",
+        "excerpt": "はじめに：1年前のあの日と、現在の数字 ちょうど1年前の2025年12月、私はQiitaにこんな質問・報告を投稿しました。 【解決】GitHubアカウント凍結の原因が特定できました - Qiita 当時はGitHubを触り始めたばかりの初心者で、AI（Copilot Chat Agent）が生成した「GitHub Actionsを使って外部サーバーへ継続的に rsync する設定」の中身を理解しないまま実行してしまい、規約違反の自動検知によってアカウントが凍結されました。 幸いにもGitHubサポートへ事情を説明した結果、「悪意のない過失」としてアカウント削除とユーザー名の即時再利用という再チャレンジの機会をいただき、ゼロから再スタートを切ることができました。 あれから約1年。現在の私のコントリビューション状況を gh api で取得した結果がこちらです。 { \"commits\" : 366 , \"issues\" : 22 , \"private_contributions\" : 203 , \"prs\" : 117 , \"reviews\" : 2 "
+      },
+      {
         "id": "qiita:ebb6f78e54c319582681a1c7",
         "source": "qiita",
         "author_tags": [
@@ -98265,6 +98389,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:4d77d8653a96e40d3d638e8c",
+        "source": "medium",
+        "author_tags": [
+          "sql-injection",
+          "cybersecurity",
+          "web-security",
+          "ethical-hacking",
+          "information-security"
+        ],
+        "url": "https://medium.com/@harsha.securitywriteups/sql-injection-authentication-bypass-exploiting-login-functionality-524bde3b40d2",
+        "title": "SQL Injection Authentication Bypass: Exploiting Login Functionality",
+        "author": "Harsha Vardhan Reddy",
+        "published_at": "2026-12-05T08:25:05+00:00",
+        "excerpt": "A practical analysis of how SQL injection in a login form can bypass authentication by manipulating the application’s SQL query. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:43584199d57645e4a90c33a4",
+        "source": "medium",
+        "author_tags": [
+          "greenville",
+          "c",
+          "company",
+          "best",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@elboscoes/best-cybersecurity-companies-in-greenville-sc-5-local-security-providers-bd1bcb0110d0",
+        "title": "Best Cybersecurity Companies in Greenville, SC: 5 Local Security Providers",
+        "author": "Elboscoes",
+        "published_at": "2026-12-05T08:24:46+00:00",
+        "excerpt": "Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a2fc2040367a77ee1b082e97",
+        "source": "medium",
+        "author_tags": [
+          "comptia-certifications",
+          "cisco",
+          "zerotrust-security",
+          "comptia",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@learnifysolutions9/what-is-zero-trust-security-a-beginners-guide-to-modern-cybersecurity-3d81f93de77e",
+        "title": "What Is Zero Trust Security? A Beginner’s Guide to Modern Cybersecurity",
+        "author": "Learnifysolutions",
+        "published_at": "2026-12-05T08:02:50+00:00",
+        "excerpt": "Cybersecurity threats are becoming more sophisticated, and traditional security approaches are no longer sufficient to protect modern… Continue reading on Medium »"
+      },
       {
         "id": "medium:15bb2303b3c25d81b6f7379d",
         "source": "medium",
