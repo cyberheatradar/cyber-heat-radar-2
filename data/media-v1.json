@@ -1,9 +1,117 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T03:40:03.138978+00:00",
+  "source_snapshot_generated_at": "2026-12-05T04:40:03.229473+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:2a67f8fa79cda8a4fd76c1df",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "歌謡"
+        ],
+        "url": "https://zenn.dev/aqiu/articles/28a500e0b06878",
+        "title": "AI昭和歌謡はなぜ耳に残る？『私の名を呼んで』から考える、懐かしさの正体",
+        "author": "aqiu",
+        "published_at": "2026-12-05T04:35:05.060000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3b5146970d7faa185f354afc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TDD",
+          "llm",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/pirakansa/articles/93f63dcfe3b928",
+        "title": "AIエージェント時代に開発プロセスを再考する — SuperpowersとTDDの費用対効果",
+        "author": "pirakansa",
+        "published_at": "2026-12-05T04:31:25.302000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:31694bac4bdaa8a00c4d8ac4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "運用",
+          "AIエージェント",
+          "Claude Code",
+          "ai開発自動化実践"
+        ],
+        "url": "https://zenn.dev/shotawatanabe/articles/ai-agent-session-reset-ops",
+        "title": "137M tokens溶かした失敗から作った、定期セッションリセットと日次PdM運用｜AI開発自動化実践 第2回",
+        "author": "Shota Watanabe",
+        "published_at": "2026-12-05T04:17:32.770000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0c2a5485372501023f5d3009",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "プロンプトエンジニアリング",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/promptoptimizer/articles/9588d6e41ae0c3",
+        "title": "タスクから構造化プロンプトの初稿を作るときに分けるべきこと",
+        "author": "Prompt Optimizer",
+        "published_at": "2026-12-05T04:17:12.255000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:19f3a9194129be13f54aa077",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "Lean 4",
+          "形式検証",
+          "aiassurance"
+        ],
+        "url": "https://zenn.dev/dantarg/articles/ai-assurance-02-formal-verification",
+        "title": "AIの安全性は数学で保証できるのか――Lean 4・AWS・AnthropicとAIアシュアランス",
+        "author": "小野 昭久",
+        "published_at": "2026-12-05T04:07:34.863000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:8cacbaec7f8a6b607491138c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "opensource",
+          "Cloudflare Workers",
+          "promptengineering"
+        ],
+        "url": "https://zenn.dev/novaframelabs/articles/19d1dc481dd849",
+        "title": "単一パス音画同時生成モデル MAGI-2 の6層プロンプト設計と Cloudflare Workers 非同期ジョブ基盤",
+        "author": "NovaFrame Labs",
+        "published_at": "2026-12-05T03:52:23.892000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4b8d94680d76dac29f30995c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "paper",
+          "research",
+          "arXiv",
+          "openalex"
+        ],
+        "url": "https://zenn.dev/equalang/articles/44c7fa880a57e9",
+        "title": "CS・AI開発者のための2022〜2026年論文入手ルート：OpenAlex・Unpaywall・arXivと対訳PDF精読法",
+        "author": "Equalang",
+        "published_at": "2026-12-05T03:43:07.214000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:a88cabffbbe9f080da2d8c25",
         "source": "zenn",
@@ -72664,6 +72772,86 @@
     ],
     "qiita": [
       {
+        "id": "qiita:fe247b40a6f8b27fa93ab009",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "API設計",
+          "Go",
+          "ClaudeCode",
+          "Security"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/c49c7bf12d16356fe078",
+        "title": "エージェントが失敗から立ち直れる API にする ― devhub の承認とエラーの設計",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-05T13:26:29+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の8日目の記事です。 はじめに 昨日紹介した devhub は、ローカル開発の道具を集めたダッシュボードです。最初から、coding agent に操作させることも想定して、 /ai-api という入口を用意していました。 ところが、実際に agent に叩かせてみると、うまくいきませんでした。失敗したときに、 次に何をすればいいのかが一切返っていなかった からです。 この記事では、そこから直した5つのことを書きます。元になった判断は、リポジトリの docs/root/0005 に残しています。 前提: 書き込みは人の承認を待つ まず devhub の前提です。 /ai-api の読み取り（GET）はそのまま通りますが、 書き込みは、ダッシュボードで人がボタンを押すまでブロックします 。ポートの kill や環境の起動を、agent だけで完了させないためです。 /ai-api には、ほかにもいくつかの条件があります。 同じマシンから接続する（devhub は 127.0."
+      },
+      {
+        "id": "qiita:59188e31b230934841117ab6",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "GitHubActions",
+          "ClaudeCode",
+          "脆弱性診断",
+          "個人開発"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/d6ae3ec0c12de0ff1b78",
+        "title": "自分の全リポジトリを定期診断してみた ― 公開の診断キットと非公開の運用リポジトリ",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-05T13:03:21+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の6日目の記事です。 はじめに 昨日の記事で、LLM に小さな判断だけを渡す脆弱性診断の仕組み VA を紹介しました。 今日はその運用編です。10月下旬から、自分の GitHub の15リポジトリを VA で定期的に診断しています。どういう構成で回しているか、何が見つかってどう直したかを書きます。 先に断っておくと、見つかった脆弱性の具体的な中身（どこをどう突けば何ができるか）は書きません。直した PR のタイトルと傾向までにします。 2つのリポジトリに分ける VA は public のリポジトリです。一方で、診断の結果には、対象のリポジトリ名、パス、コードの断片、まだ直していない脆弱性が含まれます。これは public には置けません。 そこで、リポジトリを2つに分けました。 VA（upstream） 運用リポジトリ（VA_imohiyoko） 公開範囲 public private 中身 手法、プロンプト、チェックリスト、スクリプト、雛形 VA 一式 ＋ operato"
+      },
+      {
+        "id": "qiita:c7a07910c9d5339be568a574",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "LLM",
+          "ClaudeCode",
+          "Python",
+          "脆弱性診断"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/785a9666606b11590fc6",
+        "title": "Haiku クラスでも回る脆弱性診断 ― LLM に渡すのは「小さな判断」だけにする",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-05T12:54:14+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の5日目の記事です。 はじめに 自分のリポジトリを、LLM で定期的に脆弱性診断しています。そのための共通基盤が VA（Vulnerability Assessment kit for coding agents） です。 最初は「リポジトリを渡して、脆弱性を探して」と大きなモデルに丸投げしていました。これには問題が3つありました。 結果が毎回違う。 前回との比較ができない コストが読めない。 リポジトリが大きいと、どこまで読むかがモデル任せになる 見落としが分からない。 何を読んで、何を読まなかったのかが残らない そこで方針を逆にしました。 LLM には判断が必要な小さな仕事だけを渡し、それ以外はスクリプトで決定的に行う。 目標は「Haiku クラスの軽いモデルでも動き、CI で回せること」です。 全体の流れ target ──▶ plan ─▶ summarize ─▶ review ─▶ triage ─▶ report ─▶ retrospective (scrip"
+      },
+      {
+        "id": "qiita:688937da2bc61bbb79022abb",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "sandbox",
+          "ClaudeCode",
+          "Linux"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/f9627b469a6b66c970fb",
+        "title": "coding agent のサンドボックスを調べてみた ― OpenShell・Kubernetes・Docker・sandbox-exec・bwrap",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-05T12:52:03+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の4日目の記事です。 はじめに 昨日の記事では、coding agent を namespace という箱に入れて、認証情報を持たせずに動かす nsctl を紹介しました。 今日はその「箱」の話です。agent を閉じ込めるサンドボックスにはいくつも選択肢があります。最初は NVIDIA の OpenShell を選び、同じ日のうちに OS 標準の軽いサンドボックスに方針を変えました。何を比べて、何を捨てたのかを書きます。 調べた内容と判断は、リポジトリの ADR（ 0001 、 0002 ）にも残してあります。OpenShell については v0.1.9（2026-11-23 時点）のドキュメントで確認した内容です。 何から守りたいのか 方式を比べる前に、守りたいものを決めました。 agent が 認証情報を読めない こと agent が 許していない宛先に通信できない こと agent が 許していない場所に書き込めない こと（ ~/.ssh などは読めないこと） 強制"
+      },
+      {
+        "id": "qiita:f8ac8d70bf3d2ea9baa72824",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "ClaudeCode",
+          "Go",
+          "OSS"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/331985e79e0ff276c42f",
+        "title": "coding agent に認証情報を持たせない ― namespace で閉じ込める nsctl",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-05T12:47:25+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の3日目の記事です。 はじめに Claude Code や Codex CLI を動かすとき、API キーや GitHub のトークンを環境変数で渡していませんか。私はずっとそうしていました。 でも agent は、自分の環境変数を読めます。 env を叩けば見えますし、ファイルに書き出すことも、どこかに送ることもできます。プロンプトインジェクションで「この値を外に送れ」と言われたら、それを止める仕組みは agent の判断しかありません。 そこで、 agent 自身には認証情報を一切持たせず、できることを agent の外側で決める 仕組みを作りました。 imohiyoko/agent の nsctl です。 この記事では、その考え方と使い方を書きます。サンドボックスの方式をどう選んだかは、明日の記事で詳しく書きます。 考え方: namespace に入れて、外側で強制する nsctl では、agent を namespace という箱に入れます。namespace ごと"
+      },
+      {
         "id": "qiita:738a2eabd22f385906204e88",
         "source": "qiita",
         "author_tags": [
@@ -97809,6 +97997,84 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:bd717ea58ca0d209d9b4b746",
+        "source": "medium",
+        "author_tags": [
+          "malware",
+          "cybersecurity",
+          "machine-learning"
+        ],
+        "url": "https://jampanikomal.medium.com/my-malware-model-was-99-accurate-and-called-half-of-open-source-software-a-virus-c9f2038c7161",
+        "title": "My malware model was 99% accurate and called half of open-source software a virus",
+        "author": "JAMPANI KOMAL",
+        "published_at": "2026-12-05T04:26:01+00:00",
+        "excerpt": "Post 7 of a series where I tell the honest version of the security tools I’ve built: what I first thought, what I actually shipped, and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:dfdd50965a5abf82dddf04a3",
+        "source": "medium",
+        "author_tags": [
+          "phishing",
+          "digital-literacy",
+          "cybersecurity",
+          "internet-safety",
+          "korea"
+        ],
+        "url": "https://medium.com/@jins5677/link-moeum-safety-how-to-use-korean-link-collection-sites-without-falling-for-phishing-an-e054cb63a154",
+        "title": "Link-moeum Safety: How to Use Korean Link Collection Sites Without Falling for Phishing, an…",
+        "author": "with UniverSe",
+        "published_at": "2026-12-05T04:23:58+00:00",
+        "excerpt": "Address lists 2 of 5 · click safely · 2026–12–07 Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a500e49a283ed3355a27959b",
+        "source": "medium",
+        "author_tags": [
+          "firewall",
+          "soc-analyst",
+          "network-security",
+          "cybersecurity",
+          "ids-ips"
+        ],
+        "url": "https://medium.com/@assem1272004/understanding-firewalls-ids-and-ips-2d5873d95b4d",
+        "title": "Understanding Firewalls, IDS, and IPS:",
+        "author": "Assem",
+        "published_at": "2026-12-05T04:22:51+00:00",
+        "excerpt": "1. Introduction to Network Security Continue reading on Medium »"
+      },
+      {
+        "id": "medium:75cfa312ef4088dc80aa3ac8",
+        "source": "medium",
+        "author_tags": [
+          "technology",
+          "cybersecurity",
+          "ai",
+          "artificial-intelligence",
+          "security"
+        ],
+        "url": "https://medium.com/@gauravshanker0206/ai-is-creating-a-new-cybersecurity-crisis-who-will-protect-us-abd3e03e443d",
+        "title": "AI Is Creating a New Cybersecurity Crisis. Who Will Protect Us?",
+        "author": "Unfiltered Gaurav",
+        "published_at": "2026-12-05T04:05:32+00:00",
+        "excerpt": "Artificial intelligence is changing how hackers attack, how companies defend themselves, and how digital security works. The next… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f26db846e4fa7ece375c72b2",
+        "source": "medium",
+        "author_tags": [
+          "security",
+          "blue-team",
+          "infosec",
+          "information-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@boughedaouiAbdelkaderElaziz/iam-in-practice-authentication-authorization-accounting-and-mfa-on-linux-cysa-lab-bc44e7033d5d",
+        "title": "IAM in Practice: Authentication, Authorization, Accounting, and MFA on Linux (CySA+ Lab)",
+        "author": "Boughedaoui Abdelkader Elazize",
+        "published_at": "2026-12-05T04:03:32+00:00",
+        "excerpt": "I built the AAA framework from scratch with SSH logins, file permissions, auditd, and Google Authenticator Continue reading on Medium »"
+      },
       {
         "id": "medium:f253f2d0e6727c165b1eb1d7",
         "source": "medium",
