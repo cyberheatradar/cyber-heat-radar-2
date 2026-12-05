@@ -1,9 +1,84 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T10:40:03.066011+00:00",
+  "source_snapshot_generated_at": "2026-12-05T11:40:02.931325+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b9c405674c5cb9b9aeaa7273",
+        "source": "zenn",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://zenn.dev/x86cat/articles/ea6d4daeeb3979",
+        "title": "ラボ:ファイルパスのトラバーサル、パス開始の検証⑥",
+        "author": "x86cat",
+        "published_at": "2026-12-05T11:33:24.764000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:daaf4a7744c9fa4d82849374",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Model Context Protocol",
+          "Gemini",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/warifu_dev/articles/c31756ecab2d57",
+        "title": "「AIコーディングはgrepで十分」は本当か？KVキャッシュ＆ツール定義コスト込みで実エージェントA/B計測してみた",
+        "author": "Warifu.dev",
+        "published_at": "2026-12-05T11:18:14.352000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:cc7b98a9b38aec702d385f43",
+        "source": "zenn",
+        "author_tags": [
+          "Node.js",
+          "GitHub Actions",
+          "CLI",
+          "Security",
+          "env"
+        ],
+        "url": "https://zenn.dev/guihakka/articles/envdiff-compare-env-files",
+        "title": "値を一切表示せずに .env ファイルを比較する CLI「envdiff」を作りました",
+        "author": "dontshowyourdude",
+        "published_at": "2026-12-05T11:05:08.407000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:8fc40a22530574287db25e3c",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "cryptography",
+          "math",
+          "RSA"
+        ],
+        "url": "https://zenn.dev/mittysan/articles/rsa-why-keys-are-safe",
+        "title": "公開鍵から秘密鍵を作れないのはなぜ？ 素因数分解の時間を計ってみた",
+        "author": "mittysan",
+        "published_at": "2026-12-05T11:00:59.125000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:387e84b37287c08686f6dcd9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C++",
+          "embedded",
+          "FreeRTOS",
+          "tinyml"
+        ],
+        "url": "https://zenn.dev/esperanza/articles/auto-20261204-031228",
+        "title": "MCU環境でTinyMLを動かす：INT8量子化とFreeRTOSタスク設計のリアル",
+        "author": "Esperanza",
+        "published_at": "2026-12-05T10:42:12.706000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:6e95fb8ef44148981de95201",
         "source": "zenn",
@@ -73307,6 +73382,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:f7db5681e819d87962c9f7d4",
+        "source": "qiita",
+        "author_tags": [
+          "#NAND",
+          "#SSD",
+          "#ESTR",
+          "Security"
+        ],
+        "url": "https://qiita.com/hk816/items/34e40bc596f7333f5e7c",
+        "title": "【検査】電圧グリッチもCFIスキップもノイズ誤検知もテストで防ぐ「物理・サイドチャネル攻撃対策」テスト設計",
+        "author": "hk816",
+        "published_at": "2026-12-05T20:28:57+09:00",
+        "excerpt": "🚀 「物理・サイドチャネル攻撃対策」テスト設計 「定数時間比較」「TRNGマスキング」「冗長ブール＋順逆二重実行」「CFI（制御フロー整合性）」「タンパーセンサー連動の即時ゼロ化」——。 SSDコントローラの物理・サイドチャネル攻撃対策は、数あるファームウェア機能の中でも最も多層的かつシビアな領域です。 しかし、この防御ロジックにたった1箇所でも抜け穴があれば、セキュリティと可用性の両方が一瞬で崩壊します。 電圧グリッチで冗長ブール（ 0xA55A ）の1ビットが反転したのに、不正パターンを見逃してしまう（ グリッチ突破 ） レーザー照射で第2検証パスが丸ごとスキップされたのに、CFIカウンタ検証が発火しない（ 制御フロー乗っ取り ） レーザー照射やアクティブメッシュ断線といった確定的攻撃を受けたのに、ストライク猶予を与えてしまい鍵消去が遅れる（ Fail-Closed違反 ） 逆に、データセンターの単発の電源ノイズで毎回SSDを永久停止（文鎮化）してしまったり、一度永久停止したはずなのに警告解除APIで復活できてしまう（ 可用性破綻・ロック解除"
+      },
+      {
+        "id": "qiita:8b2fc5cdd2e19b74b3826ebb",
+        "source": "qiita",
+        "author_tags": [
+          "SQLインジェクション",
+          "Security",
+          "テスト",
+          "品質管理",
+          "AI"
+        ],
+        "url": "https://qiita.com/kaistation/items/6471a1d09cb579d99f86",
+        "title": "SQLインジェクションのテストを若手に任せきりでいいのか",
+        "author": "kaistation",
+        "published_at": "2026-12-05T20:19:13+09:00",
+        "excerpt": "はじめに 楽天証券の情報漏えいについて、12月4日の第3報で原因が公表されましたね。内容はざっくり以下の通り。 場所 ：本番公開前のステージング環境 入口 ：WAFを通らない経路が塞がれていなかった 手口 ：APIの脆弱性をSQLインジェクションで突かれた （ お客様情報漏えいに関する経緯と今後の対応について（第3報） ） ニュースを見て最初に思ったのは「いや、テストしてないのか？？」でした。 SQLインジェクションなんて、基本的なテストで見つけられるんじゃないの？と思いました。 まあ、テストしてないわけはないんですよね。金融機関だし。知らないですけど。 とかいいつつ、自分がやってきたテストを思い返してみると、思い当たることがいくつか出てきちゃったんですよね。正直みなさんありますよね？？未遂も含めればあると思うんですよ。 せっかくなので、それを書いておこうと思います。 なお、この記事では人間が行うテストの話をメインにします。 SQLiテストのアンチパターン これまで見てきたSQLiのテストで、「これテストケースがダメじゃない？」と思うパターンがい"
+      },
+      {
+        "id": "qiita:3e9498bf1f4b081142854b6c",
+        "source": "qiita",
+        "author_tags": [
+          "Node.js",
+          "Security",
+          "CLI",
+          "dotenv",
+          "GitHubActions"
+        ],
+        "url": "https://qiita.com/Guihakka2/items/68c0c57e8abc10973bf5",
+        "title": "値を一切表示せずに .env ファイルを比較する CLI「envdiff」",
+        "author": "Guihakka2",
+        "published_at": "2026-12-05T19:51:53+09:00",
+        "excerpt": "TL;DR diff .env.staging .env.production は、パスワードや API キーをターミナルにそのまま出してしまう キー名だけ で差分を見せる CLI「envdiff」を作りました npx @guihakka2/envdiff ですぐ試せます。依存ゼロ・オフライン動作 なぜ作ったのか 「本番だけ動かない」原因を調べたら、 .env.production に REDIS_URL が抜けていた。よくある話です。 diff を打てば一瞬でわかりますが、そのとき 秘密情報がターミナルに表示されます 。CI のログ、スクリーンショット、Pull Request に貼った瞬間に漏洩です。 使い方 インストール不要です。 ターミナル npx @guihakka2/envdiff # フォルダ内の .env* をすべて比較 npx @guihakka2/envdiff .env.staging .env.production # 2 つを指定して比較 npx @guihakka2/envdiff --scan . # コードが読むキ"
+      },
+      {
         "id": "qiita:9ed16ca8fcd24ce05f4979c8",
         "source": "qiita",
         "author_tags": [
@@ -98626,6 +98748,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:6b51c5a38fdf85aa50717fe4",
+        "source": "medium",
+        "author_tags": [
+          "cloud-security",
+          "cybersecurity",
+          "bug-bounty",
+          "ethical-hacking",
+          "infosec"
+        ],
+        "url": "https://kd-200.medium.com/the-redirect-loop-that-makes-blind-ssrf-talk-6f4ad777aaed",
+        "title": "The Redirect Loop That Makes Blind SSRF Talk",
+        "author": "Nitin yadav",
+        "published_at": "2026-12-05T11:31:01+00:00",
+        "excerpt": "A three-piece lab for the redirect-loop SSRF technique, a harness you can reuse from your VPS, and how to prove impact without touching… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:311aa6ae7fb833b10b01b74c",
+        "source": "medium",
+        "author_tags": [
+          "xss-attack",
+          "ethical-hacking",
+          "web-security",
+          "bug-bounty",
+          "cybersecurity"
+        ],
+        "url": "https://zarxhnebula.medium.com/how-i-found-my-first-bug-and-landed-in-the-us-geological-survey-hall-of-fame-f1c57ea0f09d",
+        "title": "How I Found my First Bug and Landed in the US Geological Survey Hall of Fame",
+        "author": "ZarxhNebula",
+        "published_at": "2026-12-05T11:13:34+00:00",
+        "excerpt": "woah woah woah Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6e6937b5f46cb2442e8a5452",
+        "source": "medium",
+        "author_tags": [
+          "personal-growth",
+          "cybersecurity",
+          "career-change",
+          "artificial-intelligence",
+          "learning-in-public"
+        ],
+        "url": "https://medium.com/@peteshegs/the-laptop-is-back-so-is-the-journey-my-first-steps-into-ai-cybersecurity-and-governance-ebe246264665",
+        "title": "The Laptop Is Back. So Is the Journey: My First Steps into AI Cybersecurity and Governance",
+        "author": "Peter Segun",
+        "published_at": "2026-12-05T10:59:29+00:00",
+        "excerpt": "After months of interruptions, uncertainty, and exploring different career paths, I’m finally back at my laptop. Continue reading on Medium »"
+      },
       {
         "id": "medium:d5b636677472f53b1b83b9bd",
         "source": "medium",
