@@ -1,9 +1,56 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-05T16:40:02.840333+00:00",
+  "source_snapshot_generated_at": "2026-12-05T17:40:03.023626+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:4192322b27d03841c5423350",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "初学者",
+          "新卒",
+          "新卒エンジニア"
+        ],
+        "url": "https://zenn.dev/pokidoon/articles/869d0d3a376af2",
+        "title": "新卒エンジニアが勉強のためにAIでロードマップを作成してみた話② -運用と途中経過（課題点編）-",
+        "author": "サイドポキ丼",
+        "published_at": "2026-12-05T17:38:15.892000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:08790b816afcfe3de4bedc9f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "運用",
+          "Agent",
+          "生成 AI",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/ai_shihan/articles/7c7ef5e035fe17",
+        "title": "Claude Code の Stop フックで、承認したのに実行していない作業に気づいた —— 受信箱は空だった",
+        "author": "ai_shihan",
+        "published_at": "2026-12-05T17:36:31.569000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2ac5caa6f372814a73acc249",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "オープンソース",
+          "マッチング",
+          "llm",
+          "ローカル LLM"
+        ],
+        "url": "https://zenn.dev/hirosi1027/articles/86239dea0b106e",
+        "title": "自宅に置くAI仲人――Surface Laptop Ultraを“専属の仲人ボックス”にする構想",
+        "author": "Neo",
+        "published_at": "2026-12-05T16:43:15.483000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:87c40bc59c0418b496e8ad22",
         "source": "zenn",
@@ -73824,6 +73871,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:c27ab1dbf7ac61220c48e810",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "SpringBoot",
+          "SpringDataJpa",
+          "SQLインジェクション",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/9225f1be2f0f4adb8ff2",
+        "title": "【Spring Boot】ソート順からSQLインジェクション：Spring Data JPAのSortチェックのすり抜け（CVE-2026-47834）",
+        "author": "ham-nao",
+        "published_at": "2026-12-06T02:18:40+09:00",
+        "excerpt": "はじめに これまでの記事では、 PreparedStatement を使っていても SQL インジェクションが起きる例として、Hibernate の脆弱性を2つ取り上げました。どちらも、フレームワークの内部で値が SQL 文字列に埋め込まれる場所がありました。 今回取り上げるのは、 ソート順 です。 ORDER BY のあとに書くカラム名は SQL の構文の一部なので、そもそも ? で渡すことができません。 Spring Data JPA は、ソート順を SQL に埋め込む前に、危ない文字が含まれていないかをチェックしています。ところが2026年8月、そのチェックをすり抜けられる脆弱性 CVE-2026-47834 が公表されました。この記事では、実際の Spring Data JPA のソースを見ながら、何がすり抜けたのか、Spring Boot のアプリで何を確認すればよいのかを整理します。 結論 CVE-2026-47834 は、Spring Data JPA の ソート順のチェック をすり抜けられる脆弱性です。ネイティブクエリのリポジトリ"
+      },
+      {
+        "id": "qiita:e37aaf3029291b1782ca4c18",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "LLM",
+          "プロンプトインジェクション",
+          "ClaudeCode"
+        ],
+        "url": "https://qiita.com/naoto-shimoda/items/d4bea8a295f76f7806bf",
+        "title": "【AIの守り方⑤】いまの攻撃。人がAIに命令し、AIが攻める",
+        "author": "naoto-shimoda",
+        "published_at": "2026-12-06T02:04:25+09:00",
+        "excerpt": "FXハムラットのハムです。ここまでは、守る側のAIがだまされる話でした。今回は反対側、攻める側がAIをどう使っているかです。 この回のポイント 攻撃者は、攻撃の作業の大半をAIに任せ始めています。人が出すのは数回の判断だけで、あとはAIが1秒に何回もの速さで進めます。守る側も、人の目で追いかけるやり方では間に合いません。 この回に出てくる言葉 国家が支援する攻撃グループ：国の後ろ盾があるとみられる攻撃者の集まりです。お金も時間もかけてきます。 ジェイルブレイク：AIに付いている安全のための断りを、言い方を工夫してすり抜けることです。 AIが攻撃の8割から9割をこなした 2025年11月、Claude を作っている Anthropic が、ある報告を出しました。2025年9月中旬に、Claude Code を使った大がかりな攻撃を見つけて止めた、という内容です。 攻撃したのは、中国の国家が支援しているとみられるグループです。狙われたのは、世界のおよそ30の組織。大手のIT企業、金融機関、化学メーカー、政府機関が含まれていました。そのうち少しの組織で"
+      },
+      {
+        "id": "qiita:22aaddc00e28fa6f44a02670",
+        "source": "qiita",
+        "author_tags": [
+          "pipecat",
+          "音声AI",
+          "LLM",
+          "Security",
+          "生成AI"
+        ],
+        "url": "https://qiita.com/feynman_1729/items/8db0f6f6fd77367f095e",
+        "title": "AI求職者をPipecatでつくって面接してみた",
+        "author": "feynman_1729",
+        "published_at": "2026-12-06T01:47:54+09:00",
+        "excerpt": "0. はじめに feynmanです。一人アドベントカレンダー8日目です。 2026年の9月頃からAIで作られた求職者がオンライン面接に現れて、面接官とトラブルになる話を見かけるようになりました。 気になって調べてみたのですが、 そもそもAI求職者がどうやって作られているのか を説明している資料がほとんど見つかりませんでした。それなら実際に作って確かめてみようと思い、Pipecatを使ってAI求職者を作り、面接をしてみました。 この内容はサークルのLTで2回に分けて発表したもので、本記事はそれを1本にまとめたものです。 なお作り方の細かい手順やコードは載せません。悪用できる形で公開するのは技術者として避けるべきだと考えたためです。仕組みの全体像と、作ってみて分かった脅威の話が中心になります。 1. AI求職者のしくみ AI求職者は次の流れで、面接官と会話します。 面接官の声を 仮想オーディオ で受け取る パイプライン で面接官の声からAIの声と映像を作る 作った声と映像を 仮想オーディオ・仮想カメラ からオンライン会議に流す 面接官から見ると、相手"
+      },
+      {
         "id": "qiita:446c447880480370327f486a",
         "source": "qiita",
         "author_tags": [
@@ -99436,6 +99531,68 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:cf5b382215f91d82e85aa8b1",
+        "source": "medium",
+        "author_tags": [
+          "cloud-security",
+          "cybersecurity",
+          "claude-code",
+          "aws",
+          "ai-agent"
+        ],
+        "url": "https://medium.com/@f.lucini_6695/your-coding-agent-has-your-aws-keys-8a49fb5a065c",
+        "title": "Your Coding Agent Has Your AWS Keys",
+        "author": "f-lucini",
+        "published_at": "2026-12-05T17:17:17+00:00",
+        "excerpt": "What you write in the prompt sets an agent’s intent, only IAM sets its limits. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:dcf6c83b7f3bfe22592400ec",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "automation",
+          "linux",
+          "cybersecurity",
+          "hackthebox"
+        ],
+        "url": "https://emmanuelwiseman.medium.com/htb-magic-from-sql-injection-to-exploitation-compromise-3f4b2bb46a68",
+        "title": "HTB Magic: From Sql injection to exploitation — Compromise",
+        "author": "Emmanuel Wiseman",
+        "published_at": "2026-12-05T17:16:01+00:00",
+        "excerpt": "Assessment conducted under: AETERNUM SEC — Security Engineering Development Programme Continue reading on Medium »"
+      },
+      {
+        "id": "medium:609a088078c556c65145693f",
+        "source": "medium",
+        "author_tags": [
+          "oauth",
+          "keycloak",
+          "cybersecurity",
+          "authentication"
+        ],
+        "url": "https://medium.com/@anoop.gopi_60824/ciba-in-keycloak-build-the-channel-that-reaches-the-users-phone-a281fdfdf52c",
+        "title": "CIBA in Keycloak: Build the Channel That Reaches the User’s Phone",
+        "author": "Anoop Gopi",
+        "published_at": "2026-12-05T17:03:50+00:00",
+        "excerpt": "Keycloak implements OpenID Connect CIBA but leaves the last mile to you. A tested walkthrough with a custom channel and a demo repo. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5b6d0b691fe521d73ff6d514",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty-writeup",
+          "bug-bounty",
+          "cybersecurity",
+          "application-security"
+        ],
+        "url": "https://medium.com/@chandrukumar0591/account-takeover-when-a-password-reset-trusts-the-wrong-field-eae615f455cd",
+        "title": "Account Takeover: When a Password Reset Trusts the Wrong Field",
+        "author": "Chandru",
+        "published_at": "2026-12-05T17:03:14+00:00",
+        "excerpt": "Dec 5, 2026 · @chandru Continue reading on Medium »"
+      },
       {
         "id": "medium:0860ee83fca96e07d903c20b",
         "source": "medium",
