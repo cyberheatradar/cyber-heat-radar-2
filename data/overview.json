@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-06T03:04:50.976517+00:00",
-  "as_of": "2026-12-06T03:00:00+00:00",
+  "generated_at": "2026-12-06T04:05:08.264415+00:00",
+  "as_of": "2026-12-06T04:00:00+00:00",
   "catalog_count": 29311,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -605,6 +605,36 @@
   "persistent_hot": [
     {
       "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046231.html",
+      "cves": [
+        "CVE-2025-7377"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T12:22:59.709153+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-014e03d73464a96b664deb26",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:014e03d73464a96b664deb26",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-04T10:41:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "日立ディスクアレイシステムにおいてセッションのトークンが保存される脆弱性(CVE-2025-7377)が存在します。",
+      "summary_excerpt": "日立ディスクアレイシステムにおいてセッションのトークンが保存される脆弱性(CVE-2025-7377)が存在します。",
+      "threat_actors": [],
+      "title": "日立ディスクアレイシステムにおけるセッショントークンが保存される脆弱性(CVE-2025-7377)について"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
       "cves": [
         "CVE-2026-101351"
@@ -882,36 +912,6 @@
       "summary_excerpt": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
       "threat_actors": [],
       "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1172/",
-      "cves": [
-        "CVE-2026-113953"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-04T00:52:18.640118+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-82e4eeb06435e03eb4005cda",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:82e4eeb06435e03eb4005cda",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-03T15:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-113953.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-113953.",
-      "threat_actors": [],
-      "title": "ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability"
     }
   ],
   "timeseries_status": {
@@ -945,19 +945,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-03T03:00:00+00:00",
-    "last_as_of": "2026-12-06T03:00:00+00:00",
+    "first_as_of": "2026-12-03T04:00:00+00:00",
+    "last_as_of": "2026-12-06T04:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-06T03:00:00+00:00",
-  "heat_as_of": "2026-12-06T03:00:00+00:00",
+  "news_as_of": "2026-12-06T04:00:00+00:00",
+  "heat_as_of": "2026-12-06T04:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 29311,
-  "last_published_at": "2026-12-06T12:05:05.676242+09:00",
-  "publication_slot_jst": "2026-12-06T12:00:00+09:00"
+  "last_published_at": "2026-12-06T13:05:22.999824+09:00",
+  "publication_slot_jst": "2026-12-06T13:00:00+09:00"
 }
