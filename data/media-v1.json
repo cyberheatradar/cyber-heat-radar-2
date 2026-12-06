@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-06T07:40:04.519877+00:00",
+  "source_snapshot_generated_at": "2026-12-06T08:40:03.396923+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:3539f7fb57840d3d4a754128",
+        "source": "zenn",
+        "author_tags": [
+          "AWS",
+          "Security",
+          "IAM",
+          "Claude Code",
+          "breakglass"
+        ],
+        "url": "https://zenn.dev/sk8jp/articles/5c2b260cc0d835",
+        "title": "私がいなくなっても、友人がシステムを守れるように：AWS の非常用の鍵を「管理者を作るだけの鍵」に作り直した",
+        "author": "YAZ",
+        "published_at": "2026-12-06T08:00:05.313000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7bceb99577f3d5f74667b768",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C++",
+          "CUDA",
+          "動画生成",
+          "MiniMax"
+        ],
+        "url": "https://zenn.dev/ainellc/articles/8403a4d74cdc65",
+        "title": "Python も ComfyUI も不要。C++20 + CUDA 単一バイナリ「tela」で MiniMax-H3 の音声付き動画をサクッ",
+        "author": "Aine LLC.",
+        "published_at": "2026-12-06T07:41:54.355000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:bf77b83862dd9d1a3a6145cd",
         "source": "zenn",
@@ -75106,6 +75138,67 @@
     ],
     "qiita": [
       {
+        "id": "qiita:5fa774abac555b0e7ef14581",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "プロンプトインジェクション",
+          "LLM"
+        ],
+        "url": "https://qiita.com/masato_makino/items/6677cea985a0eb5ab745",
+        "title": "プロンプトインジェクションを前提にしたClaude Codeの設定",
+        "author": "masato_makino",
+        "published_at": "2026-12-06T17:36:19+09:00",
+        "excerpt": "この記事は2026年12月時点のClaude Codeの仕様を前提にしています。autoモードのデフォルトの動作、分類器に渡される情報、設定キーの仕様が変わると、書き換えの条件や設定例が当てはまらなくなります。設定する前に、脚注の公式文書で最新の仕様を確認してください。 先に結論だけ プロンプトインジェクションを受けたエージェントは、自分の設定やスキルを書き換え、任意のコードをユーザーの権限で実行するおそれがあります。サンドボックスなどの導入しやすい対策から始め、エージェントが書き換えられない場所に許可とフックを移して、この経路を狭めましょう。 はじめに 私は、長時間自律的に作業するエージェントのために、環境の整備を検討してきました。出発点は、エージェントに安心して作業を任せることとは、安心できない作業を機械的に実行不可能にすることだ、という発想です。この記事では、その実現方法を模索する中で検討した設定を紹介します。 前半では、エージェントによる設定の書き換えがコードの実行につながる理由を説明します。後半では、その経路を狭める対策を紹介します。 "
+      },
+      {
+        "id": "qiita:9a6344b193b0ef20b4290035",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "JavaScript",
+          "indexedDB",
+          "cookie",
+          "chrome拡張機能"
+        ],
+        "url": "https://qiita.com/songchong/items/b535cffe00b67e9cf65f",
+        "title": "ブラウザのデータ保存、結局どれが安全なのか？ LocalStorage・IndexedDB・Cookie・chrome.storage・OPFS など 7 種の保存先を「XSS耐性・容量・暗号化・消去リスク」で徹底比較してみた",
+        "author": "songchong",
+        "published_at": "2026-12-06T17:10:12+09:00",
+        "excerpt": "Web アプリや Chrome 拡張機能を作ると、データをブラウザのどこに保存するかを決める場面があります。保存先は 7 種あり、どれが安全なのかは、仕様を読むだけでは分かりにくいところがあります。IT連携マップ編集部は、7 種の保存先を XSS 耐性・容量・暗号化・消去リスクの 4 つの軸で、Chrome 156（macOS）・Edge 156（Windows 10）・Safari 26.6.2（macOS）を使って各 3 回実験しました。この記事には、3 回とも同じだった結果だけを載せます。 実験で分かった答えは、「どの保存先が安全か」は何から守りたいかで変わる、ということです。同じページで動いた他人のスクリプトからは、ページの保存先 6 種のどれも守れませんでした。PC のファイルを読める人からは、Cookie の値と chrome.storage の session だけが守られていました。閲覧データの削除で消えなかったのは、chrome.storage だけでした。 保存先ごとの詳しい測定は IT連携マップの guide にあります ブ"
+      },
+      {
+        "id": "qiita:8042c19c07cdef08691140a9",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "情シス",
+          "サイバーセキュリティ",
+          "SaaS",
+          "個人情報"
+        ],
+        "url": "https://qiita.com/songchong/items/266ec70bc8f698aeaab9",
+        "title": "委託先 1 社への侵入が「1.8 億件」になる仕組み — KARTE の影響を発表した 81 件を全部読んだ",
+        "author": "songchong",
+        "published_at": "2026-12-06T17:10:07+09:00",
+        "excerpt": "2026 年 11 月、CX プラットフォーム「KARTE」への不正アクセスのあと、利用企業の公表が毎日のように続きました。各社の発表の数を足すと、1 億件を超えます。では、1 社への侵入が、なぜ「1.8 億件」の数になるのでしょうか。 答えは、本体と利用企業とで、数えている相手が違うからです。本体は KARTE を使う人のアカウントを数え、利用企業はそれぞれ自社の顧客を数えています。そして、足した数は事故の大きさではありません。利用者が読むべきなのは、数ではなく、各社が KARTE に何を渡していたかです。 IT連携マップ編集部は、KARTE の影響を発表した会社の公表を、 セキュリティ事故の一覧 に 1 件ずつ載せています。2026 年 12 月 5 日の時点で 81 件です。この 81 件の発表を、数・単位・漏えいした項目まで全部読みました。 最新の公表は IT連携マップで見られます → https://renkeimap.jp/security/incidents KARTE の事故のカードを開くと、公表した会社のカード（漏えいした項目・"
+      },
+      {
+        "id": "qiita:db3d2883ada1171bc5692664",
+        "source": "qiita",
+        "author_tags": [
+          "WordPress",
+          "Security"
+        ],
+        "url": "https://qiita.com/TSA2019/items/f56fa1f9fb87c16e2e5b",
+        "title": "消してから36秒で173ファイル復活――WordPress改ざんで自動化と戦い、こちらもAIを使った話",
+        "author": "TSA2019",
+        "published_at": "2026-12-06T16:47:56+09:00",
+        "excerpt": "冒頭・概要 これ、かなり怖かった話です。 不正なPHPファイルを見つけて削除しました。ところが、こちらが他を確認している間にファイルが戻っています。最短ではファイルを削除した約30秒後に173ファイルが再配置された時もありました。 一つ消す。別の場所から戻る。もう一度消す。今度は名前や置き場所を変えてくる・・・自分の目を疑いました、チェック漏れか？疲れか？？改めて、見直して「これ対処できる？」と一瞬、絶望しかけました・・・ 画面だけを見ていると、向こう側で誰かがこちらの作業を監視し、少しして打ち返しているように感じます。ただし、攻撃者がリアルタイムで手作業していた証拠はありません。実際に相手をしていたのは、攻撃側が残した複数の足場と、設置されたファイル内に記載された自動化された再配置の仕組みでした(これは後で知る) 心折れなかったのは、生成AIを使った経験が「そこそこ」あったためです。人力で追いつけない、大量のファイル、難読化されたPHP、短時間に繰り返される操作を整理するため、AIを調査の補助(実際はメインになりました)に使いました。 この記事"
+      },
+      {
         "id": "qiita:fb2612c109145eeffd24e496",
         "source": "qiita",
         "author_tags": [
@@ -101408,6 +101501,82 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:1ae9eda0d752f06435871f8c",
+        "source": "medium",
+        "author_tags": [
+          "bug-hunter",
+          "cybersecurity",
+          "bug-bounty-writeup",
+          "hacking"
+        ],
+        "url": "https://medium.com/@rdennisius/unauthenticated-error-based-sql-injection-in-geoserver-wfs-endpoint-u-s-81c48ac0cd46",
+        "title": "Unauthenticated Error-Based SQL Injection in GeoServer WFS Endpoint U.S.",
+        "author": "Dennisius Reki",
+        "published_at": "2026-12-06T08:16:28+00:00",
+        "excerpt": "Ditemukan kerentanan SQL Injection berbasis error (error-based SQLi) pada endpoint GeoServer WFS milik U.S. Small Business Administration… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:7c5131f2c8dd436e77e8191d",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@chiragpandat003/directory-traversal-vulnerability-how-attackers-access-restricted-files-bbdb4819120c",
+        "title": "Directory Traversal Vulnerability: How Attackers Access Restricted Files",
+        "author": "Amitra Kumar",
+        "published_at": "2026-12-06T08:03:08+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ada108534eeec79cca02e933",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "microsoft-365",
+          "wazuh",
+          "siem",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@julen.sistemas/monitor-office-365-with-wazuh-exchange-and-sharepoint-4b3ce9fcb50b",
+        "title": "Monitor Office 365 with Wazuh: Exchange and SharePoint",
+        "author": "AI Security",
+        "published_at": "2026-12-06T08:01:01+00:00",
+        "excerpt": "How to monitor Office 365 with Wazuh step by step: an Entra ID app, the office365 module and rules for brute force, unusual sign-ins and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:863a22a9e7660c271aa6b696",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "incident-investigation",
+          "incident-response",
+          "cybersecurity-attack",
+          "hacking"
+        ],
+        "url": "https://medium.com/@stefano.maccaglia/the-signal-in-the-mains-973ada94514d",
+        "title": "The Signal in the Mains",
+        "author": "Stefano Maccaglia",
+        "published_at": "2026-12-06T08:01:01+00:00",
+        "excerpt": "I. The Call Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6e329a6edcbbf0b7f8ca97ae",
+        "source": "medium",
+        "author_tags": [
+          "blue-team",
+          "infosec",
+          "soc",
+          "cybersecurity",
+          "career-advice"
+        ],
+        "url": "https://medium.com/@rehmanwaraich107/5-problems-every-soc-l1-analyst-faces-and-how-i-fix-them-92f29e558df4",
+        "title": "5 Problems Every SOC L1 Analyst Faces (and How I Fix Them)",
+        "author": "Misbah Ur Rehman",
+        "published_at": "2026-12-06T07:50:20+00:00",
+        "excerpt": "By Misbah Ur Rehman Continue reading on Medium »"
+      },
       {
         "id": "medium:636340df5b546e980be1b5e1",
         "source": "medium",
