@@ -1,9 +1,84 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-06T15:40:02.996142+00:00",
+  "source_snapshot_generated_at": "2026-12-06T16:40:03.198981+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:467c7ff93792f4eeaee98593",
+        "source": "zenn",
+        "author_tags": [
+          "AI"
+        ],
+        "url": "https://zenn.dev/ainewscenter/articles/62fc11f37dbd8a",
+        "title": "プロンプトより先に、キャラクターの「引き継ぎ情報」を作る",
+        "author": "CarolLuo",
+        "published_at": "2026-12-06T16:38:27.094000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:830e5188e4737b52f69a09e4",
+        "source": "zenn",
+        "author_tags": [
+          "IoT",
+          "Security",
+          "CTF",
+          "MQTT",
+          "TryHackMe"
+        ],
+        "url": "https://zenn.dev/cococig/articles/80e00d8bf71a68",
+        "title": "[WriteUp]TryHackMe Bugged",
+        "author": "cococig",
+        "published_at": "2026-12-06T16:38:06.048000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:33a7f072a34ce94a677989d3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Database",
+          "SQLite",
+          "llm"
+        ],
+        "url": "https://zenn.dev/atopos/articles/ai-memory-temporal-corrections",
+        "title": "AIメモリの訂正を設計する：SQLiteで「当時の記録」と「訂正後の記録」を分ける",
+        "author": "AtoposDB",
+        "published_at": "2026-12-06T16:16:46.528000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:26e14fd287845b3d5242448d",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "OAuth 2",
+          "Model Context Protocol",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/kk1/articles/07e2e6b9eb04e4",
+        "title": "アプリケーションのための MCP カタログ mcporigin.dev を作った話",
+        "author": "k-k1",
+        "published_at": "2026-12-06T16:15:00.578000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e3ced8ac2c8e979e72c99b37",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Azure",
+          "architecture",
+          "AIエージェント",
+          "Microsoft Foundry"
+        ],
+        "url": "https://zenn.dev/microsoft/articles/f1e3bca0b567fe",
+        "title": "Microsoft Foundry の閉域構成を図解して、エージェントの通信経路や会話履歴の保存先について理解する",
+        "author": "Yusuke Shimizu",
+        "published_at": "2026-12-06T15:52:03.504000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:bd62c987559913465b1340c5",
         "source": "zenn",
@@ -76012,6 +76087,22 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:62c3198ac2c2bea951de5123",
+        "source": "qiita",
+        "author_tags": [
+          "RaspberryPi",
+          "wireguard",
+          "VPN",
+          "Security",
+          "運用"
+        ],
+        "url": "https://qiita.com/volbe/items/8d4f087c69e1038473c1",
+        "title": "【自宅VPN構築 第7回（最終回）】セキュリティ総点検と運用",
+        "author": "volbe",
+        "published_at": "2026-12-07T01:01:02+09:00",
+        "excerpt": "はじめに 連載最終回です。 VPNは開通しましたが、「動く」と「安全に運用できる」は別物です。 今回はこの構成の攻撃面を整理し、グローバルIP変更時の対応・端末紛失時の対応・バックアップ・定期メンテナンスまでを固めます。 記事中のIPアドレス・鍵はすべて例です。 1. 何が外部に露出しているか 外部公開はUDP 51820のみで、しかもWireGuardは正しい鍵のパケット以外に一切応答しません。 ポートスキャンでも存在が判別しにくく、ここまでは既に達成済みです。 残る論点を順に潰します。 2. ルーター管理画面を守る 見落としがちな盲点です。 VPNクライアントは 192.168.1.0/24 全体に到達できるため、既定ではルーターの管理画面(192.168.1.1)にも入れてしまいます。 外出先の端末がマルウェアに感染していた場合、そこを踏み台にルーターを奪われると、ポート開放・DNS書き換え・LAN全体の傍受まで可能になります。 2.1 ルーター側の設定 項目 設定 リモート管理(WAN側からの管理画面) 無効。これが有効だとVPN以前の問"
+      },
       {
         "id": "qiita:8b1a17123f09007b7e8a4663",
         "source": "qiita",
