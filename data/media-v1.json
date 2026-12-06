@@ -1,9 +1,118 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-06T10:40:03.130949+00:00",
+  "source_snapshot_generated_at": "2026-12-06T11:40:03.316095+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:29237f711df38910d5d7efd2",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "監視",
+          "Datadog",
+          "個人情報保護",
+          "ログ管理"
+        ],
+        "url": "https://zenn.dev/ryomiyake/articles/datadog-pii-datadog-side-sds",
+        "title": "Datadogに届いた個人情報を、Sensitive Data Scannerでどこまで制御できるか試してみた",
+        "author": "miyakeen",
+        "published_at": "2026-12-06T11:27:08.324000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:66b86449854e7c96098b9364",
+        "source": "zenn",
+        "author_tags": [
+          "GAS",
+          "Security",
+          "Google Apps Script",
+          "生成 AI",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/rakuwork_kobo/articles/gas-ai-api-key-script-properties-editors",
+        "title": "GASで生成AIのAPIを呼ぶ鍵をスクリプト プロパティに置いたら、誰から見えるのかを数える",
+        "author": "ラクワーク工房",
+        "published_at": "2026-12-06T11:26:45.487000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1490250e3d2225f8f7faa5ee",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "API",
+          "opensource",
+          "Model Context Protocol",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/lxc/articles/f85ae200f30d48",
+        "title": "最安の画像・動画・音声生成APIルートを比較：リージョン別料金と従量課金MCPサーバー（OpenGen）",
+        "author": "LX",
+        "published_at": "2026-12-06T11:19:16.259000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e61b2ed26fe114cb5934405d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "llm",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/kurotoppo/articles/c7b5785a1fb8f8",
+        "title": "複数AIで絵を作る「円卓」を組んだ。「できました」を何で確かめるか",
+        "author": "Toppo",
+        "published_at": "2026-12-06T11:04:24.586000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:599a87e9b91b7f7331598df4",
+        "source": "zenn",
+        "author_tags": [
+          "初心者",
+          "Network",
+          "Security",
+          "UDP",
+          "TCP/IP"
+        ],
+        "url": "https://zenn.dev/migimi_notes/articles/dfe61a0d5889b7",
+        "title": "TCPとUDPはなぜ2つあるのか ― 「確実」と「速さ」は両立しない",
+        "author": "みぎみ",
+        "published_at": "2026-12-06T11:03:06.229000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:122e87cb9353c53d841478be",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "TRPG",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/slowlamp/articles/3fbddc74f9fc19",
+        "title": "AIにダイスを振らせない：AIキーパーのTRPGを作って分かったこと",
+        "author": "slowlamp｜台湾の個人開発者",
+        "published_at": "2026-12-06T11:01:05.287000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4e50e2b2fd2e8a75068931ab",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/maura/articles/4abdbd3a7bba33",
+        "title": "Claude Code の予定タスクに夜の仕事を任せたら、拾えた仕事は12日で0件だった。数えた理由と、任せてよい仕事の4条件",
+        "author": "まうら",
+        "published_at": "2026-12-06T10:58:32.993000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:ec30d2562cce00b0dad8f8e1",
         "source": "zenn",
@@ -75439,6 +75548,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:325dfa714ce88bfda9134c07",
+        "source": "qiita",
+        "author_tags": [
+          "Node.js",
+          "MCP",
+          "ClaudeCode",
+          "Security"
+        ],
+        "url": "https://qiita.com/masa_ClaudeCodeLab/items/43c63f84ae01efef20ac",
+        "title": "飲食店のMCP連携前にメニュー更新の設定をNode.jsで点検する",
+        "author": "masa_ClaudeCodeLab",
+        "published_at": "2026-12-06T20:08:50+09:00",
+        "excerpt": "接続前に止めたい失敗 ランチ営業の前に、飲食店の担当者がメニューCSVを外部ツールへ渡そうとしたとします。読み返すとアレルゲン欄が空で、承認前の行が active=true になっています。試行用の設定なのに dryRun=false も残っています。この状態で担当者に確認を依頼しても、何行目の何を直せばいいか伝わりません。 MCP（Model Context Protocol）は、AIと外部のデータやツールをつなぐ規格です。MCPでAIが呼び出せる機能を tool と呼びます。ここではメニューCSVを送信する前に、架空の設定JSONで更新先のツールと書き込みの設定を検査します。公開するデータを実際につなぐときは、利用者が接続先と操作権限を確認します。 MCPの公式仕様 最小の入力契約 CSVは次の列を持つとします。 menu_id,name,price_yen,allergens,active,approved_by,updated_at allergens には milk 、 egg 、 wheat 、 soy 、 peanut を | 区切"
+      },
+      {
+        "id": "qiita:05d3d67c37810303196b30b5",
+        "source": "qiita",
+        "author_tags": [
+          "GitHub",
+          "GitHubActions",
+          "GitHubCopilot",
+          "Security",
+          "devops"
+        ],
+        "url": "https://qiita.com/shahin0809/items/5a80b542d256cc2f0bae",
+        "title": "【期限あり】年末年始までに確認したい GitHub の変更 12 件：pull_request_target・code review 課金・モデルルール廃止ほか",
+        "author": "shahin0809",
+        "published_at": "2026-12-06T20:08:12+09:00",
+        "excerpt": "はじめに こんにちは！一人アドカレ６日目のロホマン シャヒンです！ この記事は、 VS Code × GitHub Copilot × GitHub の DevOps Tips・最新アップデート検証 Advent Calendar 2026 の６日目です。 この記事が少しでも参考になったら、 ぜひいいね・共有 をお願いします。 間違っている箇所や「ここが分かりにくかった」という指摘は、やさしくコメントいただけると助かります！ 12月2日、GitHub Actions で pull_request_target が公開リポジトリで既定ブロックになりました。その翌日から、GitHub の Issue 検索に「CI が全部落ちた」という報告が並びはじめています。 GitHub has introduced changes to Actions that is currently failing all CI runs in this repo. （出典: publicsuffix/list#3736 ） この変更は 11/2 に予告が出ていて、11/9"
+      },
+      {
+        "id": "qiita:4d0795e3e8dd9f99db9b40f6",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "暗号",
+          "公開鍵暗号",
+          "cryptography",
+          "Security"
+        ],
+        "url": "https://qiita.com/atsushi11o7/items/58be67f96e552a7c2d40",
+        "title": "Python で公開鍵と秘密鍵を使って署名と暗号化を実行してみた",
+        "author": "atsushi11o7",
+        "published_at": "2026-12-06T19:41:43+09:00",
+        "excerpt": "はじめに 公開鍵暗号については、基本情報技術者試験などで学びました。また、HTTPS や SSH など、公開鍵暗号が利用されている技術にも普段から触れています。 しかし、自分で鍵を生成したり、署名や暗号化の処理を実装したりしたことはなく、知識としては知っていても、具体的な処理の流れを十分に理解できていませんでした。 そこで今回は、Python の cryptography ライブラリを使って、実際に鍵の生成から署名・検証、暗号化・復号までの処理を実装し、公開鍵と秘密鍵の役割を整理してみました。 内容は次のとおりです。 公開鍵と秘密鍵の仕組み 署名と検証 暗号化と復号（ハイブリッド暗号、X25519 による鍵交換まで） 環境 Python 3.12 cryptography 51.0.1（ pip install cryptography ） 公開鍵と秘密鍵の仕組み 公開鍵暗号では、対になる2つの鍵を使います。 秘密鍵：本人だけが持ち、誰にも見せない鍵 公開鍵：誰に渡しても構わない鍵 2つの鍵は数学的につながっていて、秘密鍵で行った処理は対になる公"
+      },
+      {
         "id": "qiita:5b31009fbe240f440fa22c89",
         "source": "qiita",
         "author_tags": [
@@ -101848,6 +102004,37 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:427ac03ef076b404d2899616",
+        "source": "medium",
+        "author_tags": [
+          "ethical-hacking",
+          "bug-bounty",
+          "infosec",
+          "web-security",
+          "cybersecurity"
+        ],
+        "url": "https://kd-200.medium.com/client-side-path-traversal-making-the-frontend-attack-its-own-api-5b8a45c9a8de",
+        "title": "Client-Side Path Traversal: Making The Frontend Attack Its Own API",
+        "author": "Nitin yadav",
+        "published_at": "2026-12-06T11:31:01+00:00",
+        "excerpt": "Hello, I am Nitin. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5710e2ed7704293918c9c467",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "agentic-offensive",
+          "cyberattack",
+          "artificial-intelligence"
+        ],
+        "url": "https://medium.com/@tribal.secberet/decide-before-the-incident-a-soc-action-plan-for-machine-speed-intrusions-e5b989860d0f",
+        "title": "Decide Before the Incident: A SOC Action Plan for Machine-Speed Intrusions",
+        "author": "Pietro Romano / SecBeret",
+        "published_at": "2026-12-06T11:06:33+00:00",
+        "excerpt": "Government agencies now agree on the diagnosis: agentic offensive frameworks (AOFs) change the speed and scale of intrusions, not the… Continue reading on Medium »"
+      },
       {
         "id": "medium:5772ccbeb5073e2e1f09e717",
         "source": "medium",
