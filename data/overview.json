@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-06T00:04:55.116704+00:00",
-  "as_of": "2026-12-06T00:00:00+00:00",
+  "generated_at": "2026-12-06T01:04:55.941959+00:00",
+  "as_of": "2026-12-06T01:00:00+00:00",
   "catalog_count": 29310,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -494,41 +494,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887",
-      "cves": [
-        "CVE-2026-87887"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-04T03:38:03.328565+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-705467703261bc35099d1c59",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:705467703261bc35099d1c59",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-12-03T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "summary_excerpt": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "threat_actors": [],
-      "title": "CVE-2026-87887: Acronis Acronis Backup"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
       "cves": [
         "CVE-2026-136858"
@@ -623,22 +588,19 @@
       "summary_excerpt": "Attackers have exploited an incorrect authorization vulnerability (CVE-2026-87887) in Acronis’ backup add-ons for cPanel, WebHost Manager (WHM) and Plesk, the company warns. “Exploitation of this vulnerability has been detected in the wild in limited, targeted attacks against Acronis Backup plugin for cPanel & WHM deployments,” Acronis wrote in its security advisory. CVE-2026-87887, with a CVSS score of 7.5, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without any user interaction. … More → The post Attackers exploit new Acroni",
       "threat_actors": [],
       "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)"
-    }
-  ],
-  "rising": [],
-  "persistent_hot": [
+    },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-87887",
+      "canonical_url": "https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/",
       "cves": [
-        "CVE-2026-87887"
+        "CVE-2026-136858"
       ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-04T03:38:03.328565+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-705467703261bc35099d1c59",
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T20:22:31.373402+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-1efb69db99c8edacaf4e383e",
       "primary_category": "vulnerability",
-      "public_article_id": "url:705467703261bc35099d1c59",
+      "public_article_id": "url:1efb69db99c8edacaf4e383e",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -646,22 +608,25 @@
           "label": "Vulnerability"
         },
         {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
         }
       ],
-      "published_at": "2026-12-03T09:00:00+09:00",
+      "published_at": "2026-12-04T19:51:24+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-      "summary_excerpt": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
+      "summary_excerpt": "Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it. The post JetBrains TeamCity Vulnerability Exploited One Day After Disclosure appeared first on SecurityWeek .",
       "threat_actors": [],
-      "title": "CVE-2026-87887: Acronis Acronis Backup"
-    },
+      "title": "JetBrains TeamCity Vulnerability Exploited One Day After Disclosure"
+    }
+  ],
+  "rising": [],
+  "persistent_hot": [
     {
       "ai_relevance": "none",
       "canonical_url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1173/",
@@ -941,6 +906,36 @@
       "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Apple macOS. Interaction with the USD library is required to exploit this vulnerability but attack vectors may vary depending on the implementation. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-113953.",
       "threat_actors": [],
       "title": "ZDI-26-1172: Apple macOS USD Integer Overflow Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "http://www.zerodayinitiative.com/advisories/ZDI-26-1175/",
+      "cves": [
+        "CVE-2026-90625"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-04T05:53:07.942804+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-a4bd233724193519b2e52f52",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:a4bd233724193519b2e52f52",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-03T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-90625.",
+      "summary_excerpt": "This vulnerability allows remote attackers to create arbitrary files on affected installations of OpenOffice. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-90625.",
+      "threat_actors": [],
+      "title": "ZDI-26-1175: OpenOffice HyperSQL Incorrect Resource Transfer Arbitrary File Creation Vulnerability"
     }
   ],
   "timeseries_status": {
@@ -974,19 +969,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-03T00:00:00+00:00",
-    "last_as_of": "2026-12-06T00:00:00+00:00",
+    "first_as_of": "2026-12-03T01:00:00+00:00",
+    "last_as_of": "2026-12-06T01:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-06T00:00:00+00:00",
-  "heat_as_of": "2026-12-06T00:00:00+00:00",
+  "news_as_of": "2026-12-06T01:00:00+00:00",
+  "heat_as_of": "2026-12-06T01:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 29310,
-  "last_published_at": "2026-12-06T09:05:13.166074+09:00",
-  "publication_slot_jst": "2026-12-06T09:00:00+09:00"
+  "last_published_at": "2026-12-06T10:05:10.877722+09:00",
+  "publication_slot_jst": "2026-12-06T10:00:00+09:00"
 }
