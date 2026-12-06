@@ -1,9 +1,72 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-06T06:40:04.574978+00:00",
+  "source_snapshot_generated_at": "2026-12-06T07:40:04.519877+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:bf77b83862dd9d1a3a6145cd",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/mt_yutto/articles/86b4aa11427da8",
+        "title": "1つの質問を13のAIに聞く実験・第2弾:AIチーム編成とオーケストレーション【最終回: 統合したAIチーム設計と、採用する順番】",
+        "author": "Mt-yutto",
+        "published_at": "2026-12-06T07:24:21.634000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:038ee63893e5100f88ca5605",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "PowerShell",
+          "Security",
+          "Gemini"
+        ],
+        "url": "https://zenn.dev/chukidx_dev/articles/api-key-leak-proxy-check",
+        "title": "AI の API キーが漏れたら何が起きるか — 請求・アカウント停止を防ぐ置き場所と、中継ツールを入れる前の確認",
+        "author": "中小DXラボ(chukidx)",
+        "published_at": "2026-12-06T07:05:26.919000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:14bd604809dd38506157b554",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "スマートコントラクト",
+          "Lean",
+          "zk",
+          "形式検証"
+        ],
+        "url": "https://zenn.dev/komlock_lab/articles/lean-formal-verification-from-zero",
+        "title": "AIが証明を書く時代、Leanが検査するのは答えではなく証明だ",
+        "author": "Kobara Toi",
+        "published_at": "2026-12-06T06:51:57.113000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6f5e0222d09ad3a15e07fcbc",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "情シス",
+          "Copilot",
+          "ガバナンス",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/orcado_tsubasa/articles/ai-governance-preventive-detective-controls",
+        "title": "組織で AI を導入するときの統制の考え方：設定で防ぎ、記録で見つけ、残りは教育で補う",
+        "author": "矢野翼",
+        "published_at": "2026-12-06T06:47:18.380000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f860a99261f966f2ed95ddc4",
         "source": "zenn",
@@ -75043,6 +75106,70 @@
     ],
     "qiita": [
       {
+        "id": "qiita:fb2612c109145eeffd24e496",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "jOOQ",
+          "SpringBoot",
+          "SQLインジェクション",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/2895c7a5363d2ba3aca0",
+        "title": "【jOOQ】Plain SQL APIとSQLインジェクション対策：文字列連結しない書き方",
+        "author": "ham-nao",
+        "published_at": "2026-12-06T16:29:03+09:00",
+        "excerpt": "はじめに jOOQは「型安全にSQLを組み立てられる」ことが売りのライブラリで、DSLで書いている部分はSQLインジェクションが起きにくい設計になっています。調べた範囲では、jOOQ本体にSQLインジェクションのCVEも見当たりませんでした。 ただし、jOOQには生のSQL文字列を差し込めるAPI（Plain SQL API）があり、ここで文字列連結をすると、ほかのライブラリと同じようにSQLインジェクションが起きます。 この記事では、jOOQが安全な理由を確認したうえで、Plain SQL APIで事故が起きやすいパターンと、その対策を解説します。 jOOQが安全な理由 jOOQのDSLで書いたクエリは、Javaのオブジェクト（構文木）として組み立てられ、値は自動でバインド変数になります。 List < ProductsRecord > result = dsl . selectFrom ( PRODUCTS ) . where ( PRODUCTS . NAME . eq ( name )) . fetch (); 実行されるSQLは次のとお"
+      },
+      {
+        "id": "qiita:db7070ddd0f92706f8e949cd",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "SpringBoot",
+          "MyBatis",
+          "SQLインジェクション",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/b760f70dbcd0f314d8d0",
+        "title": "【MyBatis】#{}と${}の違いとSQLインジェクション対策：ORDER BY・LIKE・IN",
+        "author": "ham-nao",
+        "published_at": "2026-12-06T16:14:53+09:00",
+        "excerpt": "はじめに 「ORMやSQLマッパーを使っていればSQLインジェクションは起きない」と思われがちですが、実際には使い方次第で普通に起きます。 MyBatis本体には、SQLインジェクションのCVEはほとんどありません。それでも脆弱性診断でMyBatisが指摘されることが多いのは、 ${} の使い方 が原因です。 この記事では #{} と ${} の違いを整理し、特に事故が多い次の3パターンについて、危険な書き方と安全な書き方を並べて解説します。 ORDER BY ${sort} （ソート項目） LIKE '%${keyword}%' （部分一致検索） IN (${ids}) （複数ID指定） #{} と ${} の違い 記法 動き 安全性 #{} PreparedStatement の ? に置き換わり、値はバインドされる 安全 ${} SQL文字列にそのまま埋め込まれる（文字列置換） 危険 たとえば次のMapperを考えます。 ProductMapper.xml <select id= \"findByName\" resultType= \"Prod"
+      },
+      {
+        "id": "qiita:34af8562213cdef537ef9c4d",
+        "source": "qiita",
+        "author_tags": [
+          "Terraform",
+          "AWS",
+          "IaC",
+          "IAM",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/a00e80f8e0d3aab083be",
+        "title": "【Terraform×AWS】aws_iam_policy_attachmentの落とし穴：ほかのロールからポリシーが外れる",
+        "author": "ham-nao",
+        "published_at": "2026-12-06T15:58:48+09:00",
+        "excerpt": "IAMのポリシーをロールに付けるとき、 aws_iam_policy_attachment を使っていませんか。名前がいかにも「ポリシーを付けるリソース」なので使いたくなりますが、これは ほかのロールに付いている同じポリシーまで外してしまう ことがある、危険なリソースです。 この記事では、何が起きるのかと、安全な書き方を紹介します。 事故の例：別チームのロールからポリシーが外れる ECSのタスクロールに、AWS管理ポリシーを付けるつもりで、次のように書いたとします。 # 悪い例 resource \"aws_iam_policy_attachment\" \"task_ssm\" { name = \"task-ssm\" roles = [ aws_iam_role . ecs_task . name ] policy_arn = \"arn:aws:iam::aws:policy/AmazonSSMReadOnlyAccess\" } apply すると、ECSのタスクロールにポリシーが付きます。ここまでは問題ありません。 ところが、同じアカウントで、別のチ"
+      },
+      {
+        "id": "qiita:160356d9d778e855314d5608",
+        "source": "qiita",
+        "author_tags": [
+          "Terraform",
+          "AWS",
+          "IaC",
+          "SecurityGroup",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/f575e8e25e297aceb34a",
+        "title": "【Terraform×AWS】セキュリティグループの落とし穴：ルールが消える3つの書き方と安全な書き方",
+        "author": "ham-nao",
+        "published_at": "2026-12-06T15:58:05+09:00",
+        "excerpt": "セキュリティグループは、Terraformで書くと「消したつもりのないルールが消える」事故が起きやすいリソースです。原因は、ルールの書き方が複数あり、混ぜて使うとお互いに上書きし合うことにあります。 この記事では、実際に起きやすい3つの落とし穴と、安全な書き方を紹介します。 落とし穴1：インラインのルールと別リソースのルールを混ぜる セキュリティグループのルールは、次の2通りで書けます。 aws_security_group の中に ingress / egress ブロックを書く（インライン） ルールを別のリソース（ aws_security_group_rule や aws_vpc_security_group_ingress_rule ）として書く この2つを 同じセキュリティグループに混ぜてはいけません 。 # 悪い例：インラインと別リソースが混在している resource \"aws_security_group\" \"app\" { name = \"app-sg\" vpc_id = aws_vpc . main . id ingress {"
+      },
+      {
         "id": "qiita:703c4636b6b800e9a667e559",
         "source": "qiita",
         "author_tags": [
@@ -101281,6 +101408,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:636340df5b546e980be1b5e1",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "vulnerability",
+          "php",
+          "cybersecurity",
+          "application-security"
+        ],
+        "url": "https://medium.com/@azhar.great/php-marked-four-2024-cves-as-windows-only-nvds-data-says-so-for-one-after-nine-months-e235887529da",
+        "title": "PHP marked four 2024 CVEs as Windows-only. NVD’s data says so for one, after nine months",
+        "author": "Muhammad Azhar",
+        "published_at": "2026-12-06T07:24:01+00:00",
+        "excerpt": "The Apache count, repeated for PHP, Tomcat and nginx: 27 of 49 Windows-only records carry no Windows platform node, so a version match is… Continue reading on Medium »"
+      },
       {
         "id": "medium:7873c3a80e123501f51ecd87",
         "source": "medium",
