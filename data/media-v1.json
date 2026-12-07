@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-07T10:40:03.729806+00:00",
+  "source_snapshot_generated_at": "2026-12-07T11:40:03.824000+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:ce4258770686b42e9efb122a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rails",
+          "refactoring",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/wsws/articles/claude-code-resumable-refactoring",
+        "title": "ややデカめのコードベースをClaude Codeで一貫性を保ちながらリファクタリングする方法",
+        "author": "wsws（わそわそ）",
+        "published_at": "2026-12-07T11:38:37.373000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f6cdd6036f2b5940207d6370",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "画像認識",
+          "llm",
+          "プロンプトエンジニアリング",
+          "Gemini"
+        ],
+        "url": "https://zenn.dev/aiforall/articles/aa2c4216f82a29",
+        "title": "AIはコップに入った液体を量れるか？",
+        "author": "こま",
+        "published_at": "2026-12-07T11:14:03.966000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:eaecd4e47f6e5dd3313934e3",
+        "source": "zenn",
+        "author_tags": [
+          "PHP",
+          "WordPress",
+          "Security",
+          "脆弱性診断",
+          "CVE"
+        ],
+        "url": "https://zenn.dev/zuck3r/articles/3a77284f5dbf80",
+        "title": "【見つけた脆弱性紹介 #1】CVE-2026-8995 Poll Maker の機微情報の露出",
+        "author": "Zuck3r",
+        "published_at": "2026-12-07T10:58:11.686000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e1ffd9c04c79122b2316bea1",
         "source": "zenn",
@@ -78236,6 +78284,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:724bb75c52ddfa53d4af98ca",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "dotenv",
+          "環境変数",
+          "初心者",
+          "Security"
+        ],
+        "url": "https://qiita.com/IT-love-pug/items/ea8ebf3c211fa83eb438",
+        "title": "python-dotenv入門：APIキーやDBパスワードを .env で安全に管理する — os.environとの使い分けまで",
+        "author": "IT-love-pug",
+        "published_at": "2026-12-07T20:14:34+09:00",
+        "excerpt": "python-dotenv入門：APIキーやDBパスワードを .env で安全に管理する — os.environとの使い分けまで この記事で分かること APIキーなどの秘密情報をソースコードに直書きせず、 .env ファイルで管理する方法 python-dotenv の基本的な使い方（ load_dotenv / dotenv_values ） 環境変数の読み取り方（ os.environ / os.getenv ）と、型変換の注意点 .env をGitに誤って載せないための運用ルール なぜ .env が必要なのか APIキーやデータベースのパスワードを、ソースコードに直接書いたことはありませんか。 # やってはいけない例 API_KEY = \" sk-xxxxxxxxxxxx \" # ソースコードに直書き この書き方には2つの問題があります。 Gitに載せると漏洩する ：一度リポジトリに載った秘密情報は、履歴からも消すのが大変です 環境ごとに書き換えが必要 ：開発・テスト・本番でキーが違うと、コードを書き換えるたびに差し替えが発生します 解決"
+      },
+      {
         "id": "qiita:58486f90132fd1de91ff105a",
         "source": "qiita",
         "author_tags": [
@@ -105602,6 +105666,67 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:16b7630cbc5da1de419db102",
+        "source": "medium",
+        "author_tags": [
+          "data-breach",
+          "cybersecurity",
+          "website-security",
+          "privacy"
+        ],
+        "url": "https://medium.com/@hackerme/whi-holdings-data-leak-cancels-japans-biggest-ipo-6-mfa-checks-for-site-owners-e79d4528e6c3",
+        "title": "WHI Holdings Data Leak Cancels Japan’s Biggest IPO: 6 MFA Checks for Site Owners",
+        "author": "HackerMe",
+        "published_at": "2026-12-07T11:36:34+00:00",
+        "excerpt": "The WHI Holdings data leak has stopped Japan’s biggest IPO of the year, and the company points to a missing sign-in safeguard as the main… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e1bbfcd9e6b681102b8b6f78",
+        "source": "medium",
+        "author_tags": [
+          "data-breach",
+          "privacy",
+          "cybersecurity",
+          "website-security"
+        ],
+        "url": "https://medium.com/@hackerme/woolworths-data-breach-customer-data-offered-for-sale-6-checks-for-site-owners-2383f9cc4a39",
+        "title": "Woolworths Data Breach: Customer Data Offered for Sale, 6 Checks for Site Owners",
+        "author": "HackerMe",
+        "published_at": "2026-12-07T11:31:49+00:00",
+        "excerpt": "What happened in the Woolworths data breach Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c51e9d027160e6a4ef793ce2",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "cybersecurity",
+          "pentesting",
+          "web-security",
+          "ethical-hacking"
+        ],
+        "url": "https://kd-200.medium.com/one-packet-twenty-coupons-race-conditions-in-2026-7576a16ef01b",
+        "title": "One Packet, Twenty Coupons: Race Conditions In 2026",
+        "author": "Nitin yadav",
+        "published_at": "2026-12-07T11:31:02+00:00",
+        "excerpt": "Hello, I am Nitin. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b5b60272a6f65602205ca0a5",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ransomware",
+          "website-security",
+          "small-business"
+        ],
+        "url": "https://medium.com/@hackerme/lg-energy-solution-cyberattack-6-checks-for-small-businesses-today-026b9e8ccae6",
+        "title": "LG Energy Solution Cyberattack: 6 Checks for Small Businesses Today",
+        "author": "HackerMe",
+        "published_at": "2026-12-07T11:29:03+00:00",
+        "excerpt": "The LG Energy Solution cyberattack stopped production at every plant of one of the world’s biggest battery makers, and its cause is still… Continue reading on Medium »"
+      },
       {
         "id": "medium:96c238e93b33b90cade502af",
         "source": "medium",
