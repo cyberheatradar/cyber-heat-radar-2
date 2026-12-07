@@ -1,9 +1,121 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-07T21:40:03.394365+00:00",
+  "source_snapshot_generated_at": "2026-12-07T22:40:03.408617+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:c69b01066a68feb96202c7dd",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "CVE",
+          "NVD",
+          "osv",
+          "epss"
+        ],
+        "url": "https://zenn.dev/zundamon_tools/articles/cve-lookup-nvd-kev-epss-osv-api",
+        "title": "CVE 番号1つから CVSS・KEV・EPSS・修正版を API で引く（NVD・CISA・FIRST・OSV／curl・jq）",
+        "author": "ずんだもんの実験道具箱",
+        "published_at": "2026-12-07T22:37:23.435000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e4ef231d6f247f4fcfc9b453",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "architecture",
+          "statistics",
+          "Gemini"
+        ],
+        "url": "https://zenn.dev/yuki_h_94/articles/decision-layer-app-01-task-extraction",
+        "title": "AIに議事録からタスクを登録させたら、やらなくていい仕事まで入ってきた",
+        "author": "Yuki H",
+        "published_at": "2026-12-07T22:30:05.472000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:de49b0deda395a92126afb81",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Markdown",
+          "Claude Code",
+          "Codex",
+          "Skills"
+        ],
+        "url": "https://zenn.dev/systemdesignsim/articles/how-to-create-an-ai-agent-skill",
+        "title": "AIエージェントのスキルを作る: SKILL.md 1つを2つのエージェントで使う",
+        "author": "System Design Simple",
+        "published_at": "2026-12-07T22:23:29.168000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a999132bb5b40a52f2f76311",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Obsidian",
+          "ナレッジベース",
+          "医療機器",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/taichiendoh/articles/ai-tools-mirror-vault-master-copy-design",
+        "title": "「写し」が複数あるとき、どれを正本にするか ― 複数のAIツールの出力を1つのナレッジベースにミラーする設計",
+        "author": "遠藤太一",
+        "published_at": "2026-12-07T22:08:26+00:00",
+        "excerpt": "Qiitaでは、個人のAI開発基盤を「git worktree運用 × Skill設計 × 公開前ゲート × Obsidianミラーvault」として一体で解説した記事に、複数日にわたって反応が付き続けている。このうち worktree運用・Skill設計・公開前ゲートの3つは、それぞれ単体の記事としても独立した反応があり、翻訳先の発想（貸出管理・手順書・受け入れ検査/出荷判定）も見つけやすかった。 一方で、残る1つ――複数のAIツール（たとえばClaude CodeとCodexなど）の出力を、1つのObsidian vaultにミラーして集約する部分だけは、今のところ扱わないままになっ..."
+      },
+      {
+        "id": "zenn:e94a173a208e2c6ada57ee5e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "WebAssembly",
+          "compiler",
+          "almide"
+        ],
+        "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day08",
+        "title": "出荷前の監査で穴が7つ見つかった。モジュールの依存関係をどう守ったか",
+        "author": "O6lvl4",
+        "published_at": "2026-12-07T22:00:09.835000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3f5afe16a15ac0a1cd73cf2e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "SEO",
+          "webdev",
+          "Claude",
+          "AEO"
+        ],
+        "url": "https://zenn.dev/idaeo_ainews/articles/aeo-getting-started-1",
+        "title": "結果ページのURLをAIに渡すだけ：AEOレポートからサイトを直し、再診断するまで",
+        "author": "IDAEO AINews",
+        "published_at": "2026-12-07T21:51:08+00:00",
+        "excerpt": "AEOの診断結果ページは、ログインなしで開ける固定のURLになっています。このURLをAIに渡して実在のサイトを直し、再診断で確かめるまでの流れを、和心村の例でまとめます。 AEOでは、診断ごとに「店舗コード＋言語」の形をした固定URLの結果ページができます。ログインしていなくても開けるので、URLを1本AIに渡すだけで、AIは要対応の項目と根拠をまとめて読めます。 教材にしたのは、千葉県富津市の和心村のサイトです。2026年12月6日の診断は79点・レベル4、要対応は5件（中4件・低1件）でした。 12月6日、和心村の結果ページのURLをClaude（Claude Opus 5.5）に..."
+      },
+      {
+        "id": "zenn:82e94fcdab0b583c579b69f0",
+        "source": "zenn",
+        "author_tags": [
+          "PHP",
+          "WordPress",
+          "Security",
+          "調査",
+          "脆弱性"
+        ],
+        "url": "https://zenn.dev/newsletterready/articles/c1341e3fedb4f8",
+        "title": "人気の WordPress プラグイン3,000個の脆弱性を数えた：7割に公表済みの脆弱性、修正版がないのは4%",
+        "author": "乾 和志",
+        "published_at": "2026-12-07T21:49:05.045000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:1800d957897e8298eaba6cd7",
         "source": "zenn",
@@ -79160,6 +79272,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:37f1732590c05159a600df39",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "コマース",
+          "ロボット",
+          "Security"
+        ],
+        "url": "https://qiita.com/lhjjjk4/items/f133a3e2916fb9ae2dc8",
+        "title": "AI Daily Digest 2026年12月8日：ChatGPT Wallet、Gemini Robotics 2.5、ルーティングのオープン化",
+        "author": "lhjjjk4",
+        "published_at": "2026-12-08T07:09:19+09:00",
+        "excerpt": "過去24時間の主要ニュース7本をまとめた。カード番号を一度も見ずに支払いを完了するエージェント、蝶結びを覚えたロボットモデル、そしてオープンウェイトモデルの供給経路を静かに組み替えたインフラ提携。4番目の記事は、研究者たちが2023年から求め続けてきたものだ。 1. OpenAI、ChatGPT Wallet を発表：エージェントは支払えるが、カードは見えない OpenAI は American Express、Chase、Mastercard、Visa と共同で構築した決済製品 ChatGPT Wallet を発表した。特徴は明確で、AI エージェントがユーザーの実際のカード情報にアクセスできないまま購入を完了できる初のウォレットであること、そしてすべての購入にセキュリティチェックが必須であることだ。まずは dots 経由で米国の ChatGPT Pro 購読者に展開される。 利用の流れは次の通りだ。カードを一度登録すると、dot が何かを購入しようとするたびに、商品・合計額・選択したカードを確認し、Face ID か指紋で承認する。承認後、決"
+      },
+      {
+        "id": "qiita:1667c1b226e7bea91ce68665",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "初心者",
+          "AWS",
+          "SecretsManager",
+          "Security"
+        ],
+        "url": "https://qiita.com/maees/items/f18790e45e72c70f081c",
+        "title": "30日キーは漏れると720時間有効――ローテーションで落ちるアプリの条件",
+        "author": "maees",
+        "published_at": "2026-12-08T07:07:35+09:00",
+        "excerpt": "固定キーが漏れたら、失効させるまでずっと使える。30日ローテーションなら最悪720時間、1時間の短期トークンなら1時間で切れる。この差がシークレット管理の出発点になる。 ただしローテーションを入れた瞬間にアプリが落ちる現場もある。原因は保管庫ではなく、アプリ側が古い値を掴んだまま離さないことにある。AWS Secrets Managerの2つのローテーション戦略と、Java側のキャッシュの持ち方で結果が変わる。 関連する話として、秘密をリポジトリから消しても履歴に残る問題は GitHubをPrivateにしても秘密は消えない で書いた。今回は「変えたあと」に何が起きるか。 検証結果：single-userは古いキャッシュを落とす Secrets Managerのステージ（AWSCURRENT／AWSPENDING／AWSPREVIOUS）とDB側の有効なパスワードをJavaのモデルに写し、OpenJDK 21で実行した。実物のSecrets ManagerやDBへの接続ではなく、規則を写したモデルである。 ケース 結果 ローテーション前の認証 成"
+      },
+      {
         "id": "qiita:c34387ba03fd467d302b6d5c",
         "source": "qiita",
         "author_tags": [
@@ -80174,6 +80317,22 @@
         "excerpt": "はじめに ここ最近、毎日のように個人情報の流出を伝えるニュースを目にします。内容はさまざまですが、中にはフロントエンドのスクリプトが改ざんされ、利用者が入力した情報が盗まれる事案もあります。 例えば、ECサイトの決済画面を動かすJavaScriptが書き換えられたとします。利用者がいつもどおりカード番号を入力すると、サイト側でカード情報を保存しない仕組みでも、その番号が外部に送られてしまうおそれがあります。 JC3「ECサイト改ざんによるクレジットカード情報窃取について」 、 IPA「ECサイト構築・運用セキュリティガイドライン」参考情報8 こうした書き換えに、サイトの外から気づけないでしょうか。今回は、サイト運営者が承認したHTMLやJavaScriptのハッシュをSymbol Testnetに記録し、配信中のファイルと照合するChrome拡張を作ってみました。 ブラウザーが実行前に照合できる範囲 HTMLの <script> に integrity 属性を付けると、読み込むJavaScriptのハッシュを指定することができます。ブラウザーは受"
       },
       {
+        "id": "qiita:24b8cc0e68aa0518bfae37db",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "OAuth",
+          "OIDC",
+          "Keycloak",
+          "Evilginx"
+        ],
+        "url": "https://qiita.com/kumama_nui/items/48fd6144af94334c11d3",
+        "title": "BitBフィッシングの仕組みと検証ラボ",
+        "author": "kumama_nui",
+        "published_at": "2026-12-06T22:54:06+09:00",
+        "excerpt": "BitB（Browser-in-the-Browser）は、Webページの中に偽のブラウザUIを描く手法です。実際のオリジンは変わりませんが、利用者には正規IdPのURLを表示したログインウィンドウに見えます。この記事では、AitMの検証ラボにBitBのポップアップを追加し、iframeの成立条件、HTTPの流れ、認証後のセッションまでを順に見ます。 1. BitBが対象にするブラウザUI AitMでは、ブラウザのアドレスバーにルアードメインが表示されます。BitBは、ページ内にタブ、アドレスバー、ウィンドウ枠を描き、正規IdPのURLを表示します。 この表示は本物のブラウザUIではありません。HTML、CSS、画像で作ったページの一部です。本物のアドレスバーとオリジンはルアードメインのままです。 本ラボでは、偽ブラウザUIの中にKeycloakのログイン画面をiframeで表示します。Keycloakの画面はAitMプロキシ経由で配信します。BitBが見た目を作り、AitMが認証通信を中継する構成です。 2. BitBの通信の流れ 2.1 全体"
+      },
+      {
         "id": "qiita:6877d57304213ebd0caff57e",
         "source": "qiita",
         "author_tags": [
@@ -80594,6 +80753,21 @@
         "author": "suzukengo",
         "published_at": "2026-12-06T12:45:02+09:00",
         "excerpt": "要旨 「パスキーって聞いたことあるけど、結局なんなの？」——そう感じているエンジニアに向けた記事です。 2026年5月7日、FIDOアライアンスは「World Passkey Day 2026」で最新の調査結果を発表しました。世界でパスキーが利用されている数は 50億個 、10か国の消費者調査では 90%がパスキーを認知 し、 75%が少なくとも1つのアカウントでパスキーを有効にしている とのことです[1]。 日本でも状況は大きく変わっています。メルカリはパスキー登録者1,000万人突破・フィッシングによる不正利用ゼロを達成[2]。トレンドマイクロの2026年2月調査では、日本のパスキー対応サービス利用者の 87.7%が実際にパスキー認証を使っている という結果が出ています[3]。 「まだ対応していなかった」という開発者も、「なんとなく知っていたが深く理解していなかった」というエンジニアも——本記事では、 パスキーの仕組み・なぜパスワードより安全なのか・現実的な弱点・実装時に考えること をセキュリティコンサルタント（ペンテスター）の視点から整理し"
+      },
+      {
+        "id": "qiita:545711b1f8385b903ff2cae3",
+        "source": "qiita",
+        "author_tags": [
+          "IBMi",
+          "PHP",
+          "Security",
+          "php2shell"
+        ],
+        "url": "https://qiita.com/ushiday/items/4f13bc9d31c361883f2e",
+        "title": "【IBM i】PHP2Shell対応の舞台裏 ― なぜすぐにパッチを適用できないのか？ 実際の現場から【第2回】",
+        "author": "ushiday",
+        "published_at": "2026-12-06T12:39:10+09:00",
+        "excerpt": "IBM iでは、パッチがあってもすぐに適用できるとは限らない 今回のPHP2Shellでは、PHP公式から比較的早い段階でセキュリティ修正版が公開されました。しかし、IBM iの場合、修正版が提供されたからといって、すぐに適用できるとは限りません。ここには、IBM iのユーザー環境ならではの事情があります。 そもそも外部リポジトリにアクセスできない 一般的なLinux環境では、パッケージマネージャーを利用してインターネット上のリポジトリから更新することを想定や前提とした更新方法が一般的だと思います。 しかし、私たちが関わっているIBM iのユーザーでは、セキュリティポリシーによってアウトバウンド通信が許可されていないケースがほとんどです。そのため、インターネット上のリポジトリに直接接続して、セキュリティパッチを適用することができません。 もちろん、オフライン環境だからといって、パッケージを更新する手段がないわけではありません。 IBM i Access Client Solutions（ACS） には、インターネットに接続できるローカルPCを経由"
       },
       {
         "id": "qiita:f7e09b2fcd9bd91b301cab48",
@@ -85315,6 +85489,22 @@
         "author": "biometric-vision",
         "published_at": "2026-11-29T13:29:53+09:00",
         "excerpt": "出典（ロシア語の原分析）: https://biometric.vision/ru/blog/odin-chelovek-pyat-zajmov-chto-kazahstanskie-pravila-uzhe-trebuyut-a-chto-ostavili-na-usmotrenie-kreditora 数値・条文は出典の範囲に限定しています。製品紹介ではなく、規制をシステム要件として読み解くためのメモです。 背景 規制要件をKYCフローに落とすとき、最初に決めるのは「どのイベントで、どの照合を必須にするか」です。カザフスタンでは2026年に生体認証のルールが整理されましたが、読み込むと「本人確認（1:1）」のトリガーは定義されている一方、「同一人物の重複登録」の検出は要件として定義されていないことがわかります。 要件1：銀行の初回登録（イベント駆動） 根拠：ARDFM理事会決議第99号・国立銀行理事会決議第72号の共同決議（司法省登録第39186号）、2026年7月12日施行。 第24項第4号：銀行のモバイルアプリおよび（または）インターネッ"
+      },
+      {
+        "id": "qiita:9229974a7d1c6c06fa53bd99",
+        "source": "qiita",
+        "author_tags": [
+          "権限昇格",
+          "Windows",
+          "ActiveDirectory",
+          "Security",
+          "CEH"
+        ],
+        "url": "https://qiita.com/amu-kuroneko/items/9ddd9a26d4b42c05d111",
+        "title": "権限昇格・ルートキット・NTFS ADS・痕跡消去と検知を整理する【CEH v13 復習ログ #8】",
+        "author": "amu-kuroneko",
+        "published_at": "2026-11-29T13:10:38+09:00",
+        "excerpt": "この記事は、CEH(Certified Ethical Hacker)v13 の講座で学んだ内容を 25 回に分けて整理する「CEH v13 復習ログ」アドベントカレンダーの #8 です。 はじめに 今回は CEH v13 のモジュール6「システムハッキング」の後半を扱います。CEH ハッキング方法論でいうと、「アクセスの取得」の後半にあたる権限昇格と、続く「アクセスの維持」「痕跡の消去」です。パスワードクラックや脆弱性の悪用など、アクセスを取得するまでの話は #7 で整理しました。 想定読者は、サーバーの権限設定やログ運用の経験はあるものの、侵入後の攻撃者の動きを体系的には知らないエンジニアです。CEH の講座を受ける少し前の私自身を思い浮かべて書いています。 この回は手口の分類と仕組み、守る側の検知と対策に絞ります。載せるコマンドは、守る側が設定やログを確認するためのものだけです。 この記事を読み終えると、次のことが分かります。 水平型と垂直型の権限昇格の違いと、Windows・Linux で突かれる代表的な設定ミス 盗む道具(キーロガー・ス"
       },
       {
         "id": "qiita:33f0594a608167e5e46f51a7",
@@ -106755,6 +106945,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:5b45936d57e2d0c96cd4574c",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "soc",
+          "blue-team",
+          "wazuh",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@m.elshamy.sec/building-an-ai-powered-security-operations-center-from-scratch-df5d18483396",
+        "title": "Building an AI-Powered Security Operations Center From Scratch",
+        "author": "Mohamed Elshamy",
+        "published_at": "2026-12-07T21:54:19+00:00",
+        "excerpt": "From raw endpoint telemetry to correlated incidents and AI-assisted investigations — designing, implementing, and testing an end-to-end… Continue reading on Medium »"
+      },
       {
         "id": "medium:e72c7bd95905ecebad92ce57",
         "source": "medium",
