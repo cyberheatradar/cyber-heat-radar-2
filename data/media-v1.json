@@ -1,9 +1,40 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-07T18:40:03.248114+00:00",
+  "source_snapshot_generated_at": "2026-12-07T19:40:03.526737+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:f2a3d9d5639f32b626607af6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "Model Context Protocol",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/hashgraphonline/articles/93e9761435a0fb",
+        "title": "Before my coding agent runs a command, I want to see it first",
+        "author": "HOL",
+        "published_at": "2026-12-07T19:01:36.242000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4c0cc9d1207873349d52bcb6",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "RSA",
+          "暗号",
+          "PQC",
+          "Anthropic"
+        ],
+        "url": "https://zenn.dev/djsamm/articles/268229dfcf97bf",
+        "title": "「RSAが破られた？」から考える、耐量子暗号に備えた設計",
+        "author": "サム",
+        "published_at": "2026-12-07T18:51:05.066000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:19db5e80faf8ec39ad94f014",
         "source": "zenn",
@@ -79066,6 +79097,32 @@
     ],
     "qiita": [
       {
+        "id": "qiita:40c25b61eee4f557aece2faf",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ニュース"
+        ],
+        "url": "https://qiita.com/pitopito/items/a5f70dbea6d88633ed69",
+        "title": "2026/12/8主にITとかセキュリティの記事",
+        "author": "pitopito",
+        "published_at": "2026-12-08T04:16:24+09:00",
+        "excerpt": "家事代行大手のベアーズ、個人情報漏洩で「鍵管理情報」「住所」「口座」含む重大事案発覚 最大約18万人に影響(12/6) https://news.yahoo.co.jp/articles/73ebafa3b123fdb051e1f3291c6db5edf183d736 1社への不正アクセスから2200社の顧客情報が流出…プレイド「KARTE」にみる外部連携のリスク(12/6) https://www.tokyo-np.co.jp/article/532912 米国の銀行、社会保障番号をRedditやXと共有(12/5) https://news.lavx.hu/ja/article/beikoku-no-ginko-shakai-hosho-bango-o-reddit-ya-x-to-kyoyu 米ＡＩ、ネットの脆弱性発見 大手２社が声明、将来的に影響も(12/6) https://www.toonippo.co.jp/articles/-/2418228 米国家安全保障局による耐量子暗号に関する緊急警告--わかりやすく解説(12/6) htt"
+      },
+      {
+        "id": "qiita:8b1aba6827bbaf909c888fbb",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "PDF"
+        ],
+        "url": "https://qiita.com/shannonllc/items/78723dcc5b429e74dfc5",
+        "title": "PDF の改ざんを防ぐ・検知する方法：パスワード・電子署名・ハッシュの記録",
+        "author": "shannonllc",
+        "published_at": "2026-12-08T04:14:27+09:00",
+        "excerpt": "この記事は DocRelay に掲載したものです。 PDF の改ざんへの対策は、開ける人と操作を絞る「パスワードと権限」、署名した後の変更を検知する「電子署名」、発行したときのハッシュを残して照合する「ハッシュの記録」の 3 つに分かれます。請求書・見積書・証明書などをシステムで発行して PDF で渡す場面が増えると、取引先から届いた PDF の金額が発行したときと同じか、を確認したい場面も出てきます。この記事では、3 つの方法で分かることと、システムに組み込む流れを説明します。 3 つの方法の比較 方法 できること 組み込みで用意するもの パスワードと権限 開ける人を絞る。印刷・コピー・編集の権限を PDF リーダーに伝える 発行するときにパスワードを設定する仕組み 電子署名 署名した後に変更されたかを、PDF リーダーで表示する 署名の証明書と、署名する仕組み ハッシュの記録 受け取った PDF が発行したときのファイルと同じかを照合する 発行のたびにハッシュを記録し、照合する仕組み パスワードと権限 PDF のパスワードには、開くときのパス"
+      },
+      {
         "id": "qiita:d92369431d23f36e467dd54c",
         "source": "qiita",
         "author_tags": [
@@ -79078,6 +79135,22 @@
         "url": "https://qiita.com/rjoe/items/4da86e5ca90f33d8bb4d",
         "title": "GitHub Actions + インメモリPostgres（PGlite）でSupabaseのRLS漏れをPRごとに自動テストする手順",
         "author": "rjoe",
+        "published_at": "2026-12-08T03:39:38+09:00",
+        "excerpt": "Supabase のマイグレーション SQL を AI（Cursor・Claude Code・Codex など）に書かせると、 supabase db push やローカルテストは普通に通るのに、 Row-Level Security（RLS）の設定漏れだけが本番にすり抜ける ことがあります。 しかも SQL の静的リンター（テキスト解析）だけでは、 複数マイグレーションを順番に当てた最終状態 public スキーマのデフォルト権限による未認証アクセス RETURNING 句なしのブラインド UPDATE / DELETE が通る書き込み穴 までを正確に拾いきれません。 この記事では、 Docker も外部 LLM 呼び出しも使わず 、PR ごとに本物のインメモリ PostgreSQL（ @electric-sql/pglite ）を起動して RLS 漏れと破壊的 DDL を決定論的にブロックする SchemaWall の導入手順をまとめます。 AI が踏みやすい具体的な SQL セキュリティ事故 5 パターンの詳細は、別のまとめ記事（ AIエー"
+      },
+      {
+        "id": "qiita:a91b626e6ef0e1786f400e1f",
+        "source": "qiita",
+        "author_tags": [
+          "Supabase",
+          "PostgreSQL",
+          "GitHubActions",
+          "Security",
+          "pglite"
+        ],
+        "url": "https://qiita.com/ryanbuilds/items/4da86e5ca90f33d8bb4d",
+        "title": "GitHub Actions + インメモリPostgres（PGlite）でSupabaseのRLS漏れをPRごとに自動テストする手順",
+        "author": "ryanbuilds",
         "published_at": "2026-12-08T03:39:38+09:00",
         "excerpt": "Supabase のマイグレーション SQL を AI（Cursor・Claude Code・Codex など）に書かせると、 supabase db push やローカルテストは普通に通るのに、 Row-Level Security（RLS）の設定漏れだけが本番にすり抜ける ことがあります。 しかも SQL の静的リンター（テキスト解析）だけでは、 複数マイグレーションを順番に当てた最終状態 public スキーマのデフォルト権限による未認証アクセス RETURNING 句なしのブラインド UPDATE / DELETE が通る書き込み穴 までを正確に拾いきれません。 この記事では、 Docker も外部 LLM 呼び出しも使わず 、PR ごとに本物のインメモリ PostgreSQL（ @electric-sql/pglite ）を起動して RLS 漏れと破壊的 DDL を決定論的にブロックする SchemaWall の導入手順をまとめます。 AI が踏みやすい具体的な SQL セキュリティ事故 5 パターンの詳細は、別のまとめ記事（ AIエー"
       },
