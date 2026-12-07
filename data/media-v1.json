@@ -1,9 +1,117 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-07T06:40:04.483289+00:00",
+  "source_snapshot_generated_at": "2026-12-07T07:40:04.568266+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:a52951d41e73b5d30a0f4e2c",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Model Context Protocol",
+          "AI コーディング",
+          "Claude Code",
+          "Supply Chain"
+        ],
+        "url": "https://zenn.dev/shun_producer/articles/ox-plug-and-pray-mcp",
+        "title": "MCPサーバーの22%にプロンプトインジェクション／ツール汚染 — OX Security「Plug and Pray」を読む",
+        "author": "シュンク堂",
+        "published_at": "2026-12-07T07:31:12.547000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c9963cfc5d4efde59dd82e5d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rust",
+          "longmemos",
+          "zeroos"
+        ],
+        "url": "https://zenn.dev/zeroos_fidwell/articles/3a723985588897",
+        "title": "即時403 Fail-Closed失効と19.11ms熱召回検証：ZeroOS v2.0.0-GA・LongMemOS統合ガイド",
+        "author": "ZeroOS & LongMemOS Engineering",
+        "published_at": "2026-12-07T07:30:07.190000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:78a83e54e7bf2b29b4900c65",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "frontend",
+          "GitHub Copilot CLI",
+          "Figma MCP"
+        ],
+        "url": "https://zenn.dev/gvatech_blog/articles/e9d085648c2d56",
+        "title": "GitHub Copilot CLI × Figma MCP でフロントを実装してみた",
+        "author": "Heesoozzi",
+        "published_at": "2026-12-07T07:28:44.046000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:939c5db86b0c0d5ce52d763f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "スクリーンショット",
+          "documentation"
+        ],
+        "url": "https://zenn.dev/liora/articles/723b333fe2aed8",
+        "title": "技術文書のスクリーンショットを失敗例で検証する",
+        "author": "liora",
+        "published_at": "2026-12-07T07:20:31.911000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d3b61d9e4688d056f961323a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Generative AI",
+          "生成 AI",
+          "GenAI",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/mstmt/articles/2026-12-05-ai-agent-series-2",
+        "title": "[AI エージェントシリーズ] 買い物と旅の「代理人」は誰の店を選ぶのか――小売・旅行・マーケットプレイスの再編（第2回）",
+        "author": "Masa TAMOTSU",
+        "published_at": "2026-12-07T07:02:12.821000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:68f624537397d3c11af19a44",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "情シス",
+          "ガバナンス",
+          "生成 AI",
+          "ガイドライン"
+        ],
+        "url": "https://zenn.dev/orcado_tsubasa/articles/ai-usage-guideline-contents",
+        "title": "AI 利用ガイドラインに書く 7 つの項目と文例",
+        "author": "矢野翼",
+        "published_at": "2026-12-07T06:57:21.418000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ee9d2f902da52d428ef0f61d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "自動化",
+          "運用",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kazpn/articles/claude-code-failures-5",
+        "title": "Claude Code に仕事を任せて失敗したこと5選と、その防ぎ方",
+        "author": "KAZPN",
+        "published_at": "2026-12-07T06:45:26.934000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:d3fd1671af7f6bea08b2ac76",
         "source": "zenn",
@@ -77780,6 +77888,67 @@
     ],
     "qiita": [
       {
+        "id": "qiita:30f49ad2c2786b3ac3b7dfef",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "TryHackMe",
+          "WalkThrough"
+        ],
+        "url": "https://qiita.com/kk0128/items/29b8cf0ba2e8f1ea8937",
+        "title": "【TryHackMe】Debug：Walkthrough",
+        "author": "kk0128",
+        "published_at": "2026-12-07T16:38:44+09:00",
+        "excerpt": "概要 TryHackMe「Debug」のWalkthroughです。 Task2 Q1 . user.txt ポートスキャンを実行します。 $ nmap -Pn -sCV -T4 -p- 10.49.185.88 -oN nmap_result PORT STATE SERVICE VERSION 22/tcp open ssh OpenSSH 7.2p2 Ubuntu 4ubuntu2.10 (Ubuntu Linux; protocol 2.0) | ssh-hostkey: | 2048 44:ee:1e:ba:07:2a:54:69:ff:11:e3:49:d7:db:a9:01 (RSA) | 256 8b:2a:8f:d8:40:95:33:d5:fa:7a:40:6a:7f:29:e4:03 (ECDSA) |_ 256 65:59:e4:40:2a:c2:d7:05:77:b3:af:60:da:cd:fc:67 (ED25519) 80/tcp open http Apache httpd 2.4.18 ((Ubuntu)) |"
+      },
+      {
+        "id": "qiita:03da1d200c1a5a0f569ea3d3",
+        "source": "qiita",
+        "author_tags": [
+          "RHEL",
+          "PHP",
+          "Security",
+          "EOL"
+        ],
+        "url": "https://qiita.com/tikamoto/items/0d02fbcd2337b7de2221",
+        "title": "EOL を迎えたソフトウェアを安全に使う ～RHEL と PHP の例で見るセキュリティバックポート～",
+        "author": "tikamoto",
+        "published_at": "2026-12-07T16:04:19+09:00",
+        "excerpt": "導入 サーバーを数年単位で運用していると、使っているソフトウェアが開発元のサポート終了（EOL）を迎える場面は避けられない。EOL を迎えたソフトウェアには、原則として、その後に見つかった脆弱性の修正が提供されない。それでも、ソフトウェアのバージョンを上げるのが難しいケースは多い。 そこで重要になるのが「セキュリティバックポート」と呼ばれる仕組みだ。RHEL（Red Hat Enterprise Linux）のように長期間のサポートを提供する OS では、この仕組みによって、上流のサポートが終わった PHP などを使い続けられる場合がある。 一方で、バックポートも万能ではない。対象の CVE が修正されるかどうか、修正がいつ届くか、そもそもどこまでのバージョンが対象になるかは、ディストリビューターやパッケージの種類によって大きく異なる。この記事では、RHEL と PHP を例に、バックポートの仕組みと修正の確認方法、その限界を整理する。 前提：上流と下流 バックポートの説明の前にまず基本的な前提を押さえておこう。 いわゆる「上流（upstream"
+      },
+      {
+        "id": "qiita:6d980331410e0600b5dc7a6f",
+        "source": "qiita",
+        "author_tags": [
+          "password",
+          "argon2",
+          "ハッシュ",
+          "PHP",
+          "Security"
+        ],
+        "url": "https://qiita.com/tikamoto/items/c0e8882585b10c132c0e",
+        "title": "10分で理解する現代のパスワードハッシュ戦略（2026年版）",
+        "author": "tikamoto",
+        "published_at": "2026-12-07T16:02:34+09:00",
+        "excerpt": "結論 特別な理由がない限り、Argon2id を使う。 ただし、安全性はパラメータの設定次第なので、OWASP の推奨値を最低ラインとして、自分の環境に合わせて調整する。 なぜ「ただのハッシュ」ではダメか 昨今の相次ぐ情報漏洩において「ハッシュ化されたパスワードが漏洩した」と報道されることはあるが、そのハッシュ値が十分な強度であったかどうかが一般に論じられることは少ないように思う。安全かどうかは「ハッシュ化したかどうか」ではなく、「盗まれたあとでも解読に膨大なコストがかかる作りになっているか」で決まる。決してハッシュ化していたら安全というわけではない。 たとえば、SHA-256 のような一般的なハッシュ関数を1回通すだけでは不十分で、これらのハッシュ関数は高速に（＝低コストで）計算できるよう設計されているため、攻撃者は GPU を使えば1秒間に何十億通りものパスワードを試せてしまう。推測されやすいパスワードや、他のサービスから漏れたパスワードのリストは、すぐに突破されてしまうだろう。 そのため、パスワードの保存には汎用的なハッシュ関数ではなく、あ"
+      },
+      {
+        "id": "qiita:001ce360c6d4f49dd1c26e02",
+        "source": "qiita",
+        "author_tags": [
+          "Windows",
+          "Defender",
+          "Security",
+          "standard",
+          "zerotrust"
+        ],
+        "url": "https://qiita.com/555hamano/items/92db14add14d730756c6",
+        "title": "第1回：Windows Defender再考 ── 「おまけ」から「標準」への変遷",
+        "author": "555hamano",
+        "published_at": "2026-12-07T15:47:28+09:00",
+        "excerpt": "1. はじめに 「Windowsを買ったら、まずは市販のウイルス対策ソフトを入れる」 「Windows Defender（現 Microsoft Defender ウイルス対策）は、有料ソフトを入れるまでの『つなぎ』で、性能はおまけ程度」 10年ほど前まで、日本のIT現場や一般ユーザーの多くがこうした認識を持っていました。当時のサードパーティ製セキュリティソフトの比較表でも、OS標準のDefenderは検出率や機能面で一歩劣る存在として扱われるのが一般的でした。 しかし2026年現在、状況は大きく変わっています。サードパーティ製のアンチウイルスを入れず、OS標準のDefenderを主要な防御基盤として運用する企業や個人は珍しくありません。第三者評価機関（AV-TESTなど）のテストでも、DefenderはTop Productに選ばれる評価を受けています。 なぜ「おまけ」と呼ばれていたDefenderが、ここまで進化したのでしょうか。 本連載では、 全50回・5章構成 で、Defenderの基礎から内部アーキテクチャ、攻撃対象領域の削減（ASR）"
+      },
+      {
         "id": "qiita:a8920fb4292f06863fbd42f5",
         "source": "qiita",
         "author_tags": [
@@ -105037,6 +105206,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:d0371212596bb1b070143932",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "csrf",
+          "cybersecurity",
+          "cve-2026-128667",
+          "php-gurukul"
+        ],
+        "url": "https://dharmstm.medium.com/cve-2026-128667-cross-site-request-forgery-in-phpgurukul-news-portal-project-v4-1-59c8dddda683",
+        "title": "CVE-2026–128667: Cross-Site Request Forgery in PHPGurukul News Portal Project v4.1",
+        "author": "Dharmendrakumar",
+        "published_at": "2026-12-07T07:26:27+00:00",
+        "excerpt": "Admin actions with no anti-CSRF token, and deletions reachable by a plain GET request Continue reading on Medium »"
+      },
+      {
+        "id": "medium:bd612960d183d2e02b2aecff",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "healthtech",
+          "ransomware",
+          "iso-27001",
+          "business-continuity"
+        ],
+        "url": "https://medium.com/@Jaeson_Bernardsha/the-2-45-billion-unlocked-door-inside-the-2024-change-healthcare-ransomware-attack-3f06fc22bed6",
+        "title": "The $2.45 Billion Unlocked Door: Inside the 2024 Change Healthcare Ransomware Attack",
+        "author": "jaeson Bernardsha",
+        "published_at": "2026-12-07T07:25:59+00:00",
+        "excerpt": "Most people have never heard of Change Healthcare. Yet if you live in the United States and have ever picked up a prescription, visited a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:7efe732e885fbf466d3491ea",
+        "source": "medium",
+        "author_tags": [
+          "cve-2026-128666",
+          "php-gurukul",
+          "cybersecurity",
+          "reflected-xss",
+          "penetration-testing"
+        ],
+        "url": "https://dharmstm.medium.com/cve-2026-128666-reflected-xss-via-the-request-uri-in-phpgurukul-news-portal-project-v4-1-6a219d0e9df9",
+        "title": "CVE-2026–128666: Reflected XSS via the Request URI in PHPGurukul News Portal Project v4.1",
+        "author": "Dharmendrakumar",
+        "published_at": "2026-12-07T07:20:48+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:1b9a2d63f013476ae40852dc",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ai-governance",
+          "grc",
+          "ai-cybersecurity",
+          "cyber-security-solutions"
+        ],
+        "url": "https://medium.com/@JKougbeadjo/building-trust-in-defensive-ai-why-automated-cybersecurity-solutions-require-rigorous-governance-8a158a02bca7",
+        "title": "Building Trust in Defensive AI: Why Automated Cybersecurity Solutions Require Rigorous Governance",
+        "author": "Johanna Kougbeadjo",
+        "published_at": "2026-12-07T07:16:01+00:00",
+        "excerpt": "What if the system built to catch AI jailbreaks could be trained to let them through? In June 2026, a team of researchers showed that… Continue reading on Medium »"
+      },
       {
         "id": "medium:ca91ccc0a5274cbffe18dae3",
         "source": "medium",
