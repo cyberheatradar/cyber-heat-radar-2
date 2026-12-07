@@ -1,9 +1,40 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-07T19:40:03.526737+00:00",
+  "source_snapshot_generated_at": "2026-12-07T20:40:03.154223+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b6e9022bdb3683b4d8926584",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "ゲーム開発",
+          "アルゴリズム"
+        ],
+        "url": "https://zenn.dev/kyusuya/articles/early-stop-team-ranking",
+        "title": "200戦を回し切らずに編成の1位を確定する：戦術AIの勝ち数に上下限を置く",
+        "author": "急須屋",
+        "published_at": "2026-12-07T20:30:34.581000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a2585d77a5347dda78989e87",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "eval",
+          "llm",
+          "Agent"
+        ],
+        "url": "https://zenn.dev/gospel/articles/ai-agent-eval-silence-is-not-approval",
+        "title": "AIエージェント評価で「沈黙＝承認」が破綻する理由：JCS指標と1,572件の実測",
+        "author": "Gospel",
+        "published_at": "2026-12-07T20:10:18.001000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f2a3d9d5639f32b626607af6",
         "source": "zenn",
@@ -79097,6 +79128,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:c34387ba03fd467d302b6d5c",
+        "source": "qiita",
+        "author_tags": [
+          "ESP32",
+          "FIDO2",
+          "パスキー",
+          "電子工作",
+          "Security"
+        ],
+        "url": "https://qiita.com/mirevo_ai/items/3429ff3f9007220f1d0d",
+        "title": "先行事例を読んで作った自作セキュリティキー ― 残った不満2点をAIでなんとかした話",
+        "author": "mirevo_ai",
+        "published_at": "2026-12-08T05:28:21+09:00",
+        "excerpt": "はじめに ESP32-S3 ドングルに FIDO2 ファームウェア「Pico Fido」を焼く自作セキュリティキーは、先行事例を読んで作りました。参考にしたのは次の3つです。 310さん（satouyoshiaki さん）の記事「 ESP32でYubiKeyもどきを作ってみた 」：Web フラッシャーで Pico Fido 8.0 を焼き、キー化するまで 310さんの続編「 YubiKeyもどきに画面表示をつけてみた（補足メモ） 」：自前ビルドでマスコット＋状態テキストの画面表示を追加し、Erase なしの書き込みで資格情報を維持 4noha さんのリポジトリ diy-fido-key ：LCD ドライバから Secure Boot／Flash Encryption の硬化構成まで扱う実践リポジトリ 310さん、4noha さん、きっかけと土台をありがとうございます。セキュリティーキー化も画面表示も、この3つで大抵のことは揃っていました。 私のボードは GNPE Pocket-Dongle-S3 です。310さんの SpotPear とはブランド"
+      },
+      {
+        "id": "qiita:3634399c052a0c31c9b2fddc",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "apiキー",
+          "AIエージェント",
+          "Git"
+        ],
+        "url": "https://qiita.com/supportapp3/items/a84d40ec089c098fd3b3",
+        "title": "Claude Code の「don't ask again」で、コマンド先頭のキーが settings.local.json に残る（Claude Code 2.1.337で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-08T05:17:05+09:00",
+        "excerpt": "残る場所と消し方の早見表 残る場所 残るとき 消し方 <リポジトリ>/.claude/settings.local.json の permissions.allow 許可ダイアログで「Yes, and don't ask again」を選び、コマンドの先頭が X_AUTH=値 node ... のような変数の代入だったとき（名前・値がキーらしく見えないとき） /permissions でそのルールを消す、またはファイルからその行を消す。 claude purge では消えなかった ~/.claude/projects/<プロジェクト>/*.jsonl （会話記録） Claude が実行したコマンドが、そのまま記録される claude purge <プロジェクトのパス> --yes で消えた どこにも保存されない（そのセッションだけ） 名前が OPENAI_API_KEY ・ GH_TOKEN ・ MY_SERVICE_PASS 、値が postgres://user:pass@... のような形 終了すれば消える ファイルから消しても、ディスクに"
+      },
+      {
         "id": "qiita:40c25b61eee4f557aece2faf",
         "source": "qiita",
         "author_tags": [
@@ -106660,6 +106723,37 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:9d3beff302db24232bf74c7f",
+        "source": "medium",
+        "author_tags": [
+          "web-security",
+          "bug-bounty",
+          "cybersecurity",
+          "bug-bounty-writeup",
+          "bug-bounty-tips"
+        ],
+        "url": "https://medium.com/@emresefakazan/bug-bounty-write-up-how-a-basic-endpoint-scan-led-to-a-critical-finding-a5acd737c474",
+        "title": "Bug Bounty Write-Up: How a Basic Endpoint Scan Led to a Critical Finding",
+        "author": "Emresefakazan",
+        "published_at": "2026-12-07T20:28:32+00:00",
+        "excerpt": "Most of us tend to think that running standard recon tools in bug bounty is pointless nowadays. With everyone scanning the same attack… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:45667a9ac19027a2258edd10",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "windows-event-logs",
+          "blue-team",
+          "soc-analyst"
+        ],
+        "url": "https://medium.com/@janamoustafash/windows-event-logs-what-every-soc-analyst-should-know-9f98c067ecbd",
+        "title": "Windows Event Logs: What Every SOC Analyst Should Know",
+        "author": "Jana Moustafa",
+        "published_at": "2026-12-07T20:23:33+00:00",
+        "excerpt": "بِسْمِ اللَّـهِ الرَّحْمَـٰنِ الرَّحِيمِ Continue reading on Medium »"
+      },
       {
         "id": "medium:44a7afd53b4a77d6e96c1c04",
         "source": "medium",
