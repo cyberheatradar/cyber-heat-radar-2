@@ -1,9 +1,103 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-08T06:40:03.629488+00:00",
+  "source_snapshot_generated_at": "2026-12-08T07:40:04.070245+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:440f61d36d3d0b7f19222164",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "生産性向上",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/appleworld/articles/9e82312513746f",
+        "title": "非エンジニアのPMOが、AIを\"自分専用のアシスタント\"に育てた話",
+        "author": "はらだ",
+        "published_at": "2026-12-08T07:24:21.705000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:122f74841439fa21afa39b23",
+        "source": "zenn",
+        "author_tags": [
+          "Chrome",
+          "Security",
+          "TLS",
+          "https",
+          "OpenSSL"
+        ],
+        "url": "https://zenn.dev/orectic/articles/chrome-p256-ca-rsa-ecdsa-chain-gap",
+        "title": "ChromeのP-256 CA不信任に備える｜RSAとECDSAの2枚持ちで見落とす中間CA",
+        "author": "今井政和",
+        "published_at": "2026-12-08T07:19:17.663000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:db13d1fb7be3480a40c035ea",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "CLI",
+          "Claude",
+          "Anthropic",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/sktt_panda/articles/claude-code-2026-12-auto-mode-exit-statusline",
+        "title": "Claude Code 2.1.336〜337：auto mode未判定でclaude -pがexit 1に、status lineも変更",
+        "author": "サクッとぱんだ",
+        "published_at": "2026-12-08T07:19:15.034000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1fddfe390de363b96e6c896b",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Google Cloud",
+          "IAM",
+          "SRE",
+          "Secret Manager"
+        ],
+        "url": "https://zenn.dev/nabeyan_dev/articles/fsfn-secret-manager-backup-restore",
+        "title": "Secret Manager のバックアップと復元（Preview）を入れる前に決める 3 つのこと。戻らない IAM・作成日時・場所",
+        "author": "ナベやん",
+        "published_at": "2026-12-08T07:05:05.124000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:11bdeb6a39c0671e6a262c93",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "llm",
+          "Claude",
+          "Gemma"
+        ],
+        "url": "https://zenn.dev/daphne/articles/ai-system-prompt",
+        "title": "【ゆるっとAI基礎 #7】システムプロンプトって？",
+        "author": "Daphne",
+        "published_at": "2026-12-08T07:00:06.562000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5d0087351b6e4d27b63921bb",
+        "source": "zenn",
+        "author_tags": [
+          "Rust",
+          "機械学習",
+          "Security",
+          "architecture",
+          "Tauri"
+        ],
+        "url": "https://zenn.dev/studio_melchie/articles/39859d16e2a2a2",
+        "title": "LLMファインチューニングの限界から導いた、決定論的数理モデル × Rust/Tauriによる完全ローカル境界防衛の設計思想",
+        "author": "吉川 淳一｜studio melchie",
+        "published_at": "2026-12-08T06:47:53.420000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:9227262b8b6ae0fa519faef2",
         "source": "zenn",
@@ -80432,6 +80526,51 @@
     ],
     "qiita": [
       {
+        "id": "qiita:6a49a42493813dd8b614a24b",
+        "source": "qiita",
+        "author_tags": [
+          "Rails",
+          "Ruby",
+          "Security",
+          "ログ設計",
+          "個人情報"
+        ],
+        "url": "https://qiita.com/azusa-toru/items/19511efcc06bedac7bf5",
+        "title": "Railsアプリのログから秘密情報を消す：機密ログの分離と redact 実装パターン",
+        "author": "azusa-toru",
+        "published_at": "2026-12-08T16:22:34+09:00",
+        "excerpt": "はじめに 個人情報を日常的に扱う Web サービス（私の場合は進学情報メディアの運用・開発）を担当していると、「ログに秘密情報を残さない」は分かっていても、気づくと混入している、という問題に何度もぶつかります。 デバッグのために付けたログ出力がそのまま本番に残っている 例外通知にリクエストパラメータが丸ごと載って届く 外部 API の送受信ログに、認証情報や個人情報が含まれている この記事では、Rails アプリケーションを前提に、 ログへの秘密情報の混入を防ぐための設計方針と実装パターン を整理します。コード例はすべて架空のサンプルですが、考え方と手順は実務でそのまま使える形にしています。 ログに秘密情報が混ざる典型経路 まず敵を知るために、混入経路を棚卸しします。経験上、混入はだいたい次の5経路に集約されます。 経路 混入するものの例 リクエストパラメータのログ パスワード、トークン、メールアドレス、氏名 例外・エラーレポート 例外メッセージ内の SQL、パラメータ、URL のクエリ文字列 SQL ログ WHERE 句に埋め込まれた個人情報、"
+      },
+      {
+        "id": "qiita:925f0b8d11282c31d373b958",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Book"
+        ],
+        "url": "https://qiita.com/ockeghem/items/4299d694903a32296018",
+        "title": "徳丸本第3版発刊のお知らせ",
+        "author": "ockeghem",
+        "published_at": "2026-12-08T16:13:03+09:00",
+        "excerpt": "このエントリーは、 PHP Advent Calendar 2026 の8日目のエントリーです。7日目は @takaram さんの「 【2026年最新版】UbuntuにPHPをインストールする方法 」でした。 既にご案内のとおり、徳丸本こと「体系的に学ぶ 安全なWebアプリケーションの作り方」が8年半ぶりに改版して、第3版が12月23日（水）に発刊されます。Amazonのリンクは こちら 。 このエントリーでは、徳丸本3版の改版の狙いと構成について、FAQの体裁で紹介します。 徳丸本のメイン言語はPHPのままですか? まずは、時々いただく質問の回答から。 Q: 徳丸本は3版でもPHPを使っていますか? A: はい、徳丸本は3版でもメインの言語はPHPです 実は徳丸本執筆の依頼を受けた時にいただいた条件はたった一つ「プログラムのサンプルはPHPにしてください」でした。元々の版元の依頼の意図としては、「初心者向けのウェブアプリケーションセキュリティの入門書」であり、PHPを題材にした方が売れるという目論見があったのだと思います。実はそれまで徳丸はPH"
+      },
+      {
+        "id": "qiita:ac7a01c009acab1f2d37199b",
+        "source": "qiita",
+        "author_tags": [
+          "生成AI",
+          "Security",
+          "ポエム",
+          "個人開発",
+          "キャリア"
+        ],
+        "url": "https://qiita.com/designcreativepurchase/items/2d7818941d4dd03cb41c",
+        "title": "仕事が取られるのが怖いエンジニアさんへ｜バイブコーディング歴1年の私が見た「エンジニアが勝てる場所」",
+        "author": "designcreativepurchase",
+        "published_at": "2026-12-08T15:54:03+09:00",
+        "excerpt": "「仕事がAIに取られるのが怖い」 「プログラミングを続けるとして、どういう人が希少価値が高いんだろう」 エンジニアのあなたなら、一度はこう考えたことがあるかもしれません。 あなたが持っている力は、すごく価値があるものです。 でも、「バイブコーディングで作ったゲームが月600万円稼いだ」みたいな話を見るたびに、自分の力がどこで必要とされるのか、見えにくくなっていくと思うんです。 結論から書きます。 エンジニアが勝てるのは、バイブコーディングと同じところで比べられない場所です。 具体的には、2つあります。 決済や個人情報のような、脆弱性を持ちやすいプロダクトを、あえて作りにいく 「誰が作ったか」を気にする会社（BtoB）に向けて作る そのまま使えるチェックリストと一文 を、下に並べています。 その前に、少しだけ自己紹介を。 初めまして。yumeです。 塾講師をしながら、残りの時間で、完璧主義対策のゲームをバイブコーディングで作ったり、記事を書いたりしています。 バイブコーディングは1年くらい続けていて、最近はプログラミングと安全管理の勉強を毎日してい"
+      },
+      {
         "id": "qiita:e532a647f2b1f1527ca68fc2",
         "source": "qiita",
         "author_tags": [
@@ -80462,6 +80601,22 @@
         "author": "phamxuanquyen22",
         "published_at": "2026-12-08T15:22:29+09:00",
         "excerpt": "執筆している2026年12月8日時点の情報です。Copilot Managed Runtimeは更新が速いため、最新情報は本記事末尾の参考リンクもあわせてご確認ください。 1. コネクタをブロックすれば、アプリからの外部送信も止まるのか コネクタを経由する呼び出しと、ブラウザーからの直接通信では、効く設定が違います。 また、アプリを開ける人と、SharePointなどのデータを読み書きできる人が同じとは限りません。まず、通信経路とどの資格情報でアクセスするかを確認します。 対象は、Copilot CodeまたはCoworkのApp skillからCopilot Managed Runtime（CMR）に公開するアプリです。記載内容は公開資料の整理であり、通信や権限の実機検証は行っていません。 2. この記事で分かること Copilotのプラグイン・MCP管理、CMRのACP、Power PlatformのDLP、ブラウザーのCSPの違い 個人開発者環境で有効なポリシーと、共有後のデータアクセス権限の確認方法 3. 同じ管理センターでも、対象は同じ"
+      },
+      {
+        "id": "qiita:acc002d8fb68b244b9051968",
+        "source": "qiita",
+        "author_tags": [
+          "oracle",
+          "Database",
+          "OracleDatabase",
+          "Security",
+          "autonomous_database"
+        ],
+        "url": "https://qiita.com/jri_narita/items/f4cdd39e127615a96d50",
+        "title": "このご時世なので、OracleDB のセキュリティ機能をおさらいする: Oracle Data Redaction",
+        "author": "jri_narita",
+        "published_at": "2026-12-08T15:19:51+09:00",
+        "excerpt": "Oracle Data Redaction は、任意のデータをクエリ実行時に動的にマスクする機能です。 元のテーブルデータは変更されません。 今回は、CUSTOMERS表を持つ TEST1、TEST1 の CUSTOMERS表に対する SELECT権限を持つ TEST2, TEST3 を使用して、Oracle Data Redaction の基本を確認します。(DB は ADB-S を使用) 当然ながら、Oracle Data Redaction を設定する前にどのユーザから CUSTOMERS表を SELECT しても結果はマスクされていません。 [ opc @ gp labs ] $ sql test1 / xxxxxxxxxxxxxxxxxxx @ xxxxxxxxxxxxxxxxxxx_medium SQLcl : Release 25 . 4 Production on Fri Dec 04 09 : 48 : 40 2026 Copyright ( c ) 1982 , 2026 , Oracle . All rights reser"
       },
       {
         "id": "qiita:084f14a6c79e01b632c18384",
@@ -108432,6 +108587,21 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:eeeb3be78c9876bdb3293fc4",
+        "source": "medium",
+        "author_tags": [
+          "microsoft",
+          "vulnerability",
+          "cybersecurity",
+          "threat-intelligence"
+        ],
+        "url": "https://socfortress.medium.com/microsoft-exchange-server-critical-vulnerability-advisory-3c616f3f22ee",
+        "title": "Microsoft Exchange Server Critical Vulnerability Advisory",
+        "author": "SOCFortress",
+        "published_at": "2026-12-08T07:08:58+00:00",
+        "excerpt": "Note: Create your free account in SOCFortress Signals (https://signals.socfortress.co/) for: Continue reading on Medium »"
+      },
       {
         "id": "medium:c992ea120e7f3f83c4c08366",
         "source": "medium",
