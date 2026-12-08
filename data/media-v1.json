@@ -1,9 +1,115 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-08T04:40:03.939567+00:00",
+  "source_snapshot_generated_at": "2026-12-08T05:40:04.331728+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:90b9826aba08c173eb552652",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "llm",
+          "Agent",
+          "LangGraph"
+        ],
+        "url": "https://zenn.dev/aishift/articles/fd2e4123160606",
+        "title": "LangGraph のエージェント、動いたあとに困る 3 つのこと",
+        "author": "edada",
+        "published_at": "2026-12-08T05:38:53.201000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3127f94816d692376cb81f2e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "SwiftUI",
+          "UX",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/sodeyama/articles/tech-gamepad-software-factory",
+        "title": "Software Factoryの操作をゲームパッドにしてみたけど割とUXいい感じ",
+        "author": "袖山剛@DeploAI",
+        "published_at": "2026-12-08T05:37:47.995000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3e3058f7d6e45b52cc90648e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Copilot",
+          "Model Context Protocol",
+          "WebMCP",
+          "localmcp"
+        ],
+        "url": "https://zenn.dev/thiyagu/articles/80d6723a55ee82",
+        "title": "a11y-trace-mcp：アクセシビリティの問題と、その原因となるファイルを見つける",
+        "author": "Thiyagu",
+        "published_at": "2026-12-08T05:37:24.754000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:eed1449a2c858942de5f0d7d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "translation",
+          "Model Context Protocol",
+          "Cursor",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/equalang/articles/f86d85bf07b5cd",
+        "title": "Claude Code・Cursor向け翻訳MCPサーバー比較：文字列MCPとファイル丸ごと翻訳の使い分け",
+        "author": "Equalang",
+        "published_at": "2026-12-08T05:24:57.786000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d244910f9fd33ce64bef6b82",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "OAuth",
+          "Model Context Protocol",
+          "OWASP",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/cybercommand/articles/71228460db3066",
+        "title": "MCP Proxyの活用と注意点について",
+        "author": "サイバーコマンド 技術コラム編集部",
+        "published_at": "2026-12-08T05:13:44.231000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3fb1350de21267d4f19018cc",
+        "source": "zenn",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://zenn.dev/kanbeworks/articles/b613d207cdbad2",
+        "title": "今週の用語集（2026/11/30-2026/12/06）",
+        "author": "kanbeworks",
+        "published_at": "2026-12-08T04:51:43.693000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4cd9e3ed9f43ee60f15547aa",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "勉強会",
+          "開発体制"
+        ],
+        "url": "https://zenn.dev/polipoli/articles/8bdf6cc1e8cba3",
+        "title": "DiggleとPoliPoliで合同勉強会を開催しました！",
+        "author": "tatsumi",
+        "published_at": "2026-12-08T04:48:15.253000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:0a22d04f0e004a62518d03af",
         "source": "zenn",
@@ -80183,6 +80289,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:084f14a6c79e01b632c18384",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AWS",
+          "GoogleCloud",
+          "cloudflare",
+          "nginx"
+        ],
+        "url": "https://qiita.com/taiga_corp/items/df0936f2a94ce301051a",
+        "title": "本番公開前に必須のHTTPセキュリティ＆キャッシュヘッダー設定まとめ【AWS CloudFront / GCP / Cloudflare / Nginx / Next.js コピペ対応】",
+        "author": "taiga_corp",
+        "published_at": "2026-12-08T14:32:34+09:00",
+        "excerpt": "はじめに：本番公開のたびに調べ直す2つのHTTPヘッダー Webアプリや静的サイトを本番公開するとき、ほぼ毎回調べ直すのが以下の2つです。 HTTPセキュリティヘッダー ：クリックジャッキング・MIMEスニッフィング・XSS・不要な端末APIアクセスを防ぐ設定 キャッシュヘッダー（ Cache-Control ） ：ハッシュ付き静的アセットは長期キャッシュし、HTMLは安全に再検証する設定 しかも、案件によって配信基盤が AWS CloudFront / Google Cloud Load Balancing / Cloudflare / Nginx / Next.js とバラバラなため、同じポリシーでも設定フォーマットを毎回書き直す必要があります。 この記事では、 本番公開前に最低限押さえるべき推奨ヘッダー一覧と5環境別のコピペ設定例 を整理しました。また、チェックボックスを選ぶだけで5環境ぶんを一発出力できる無料ツールも公開しています。 👉 HTTPセキュリティ＆キャッシュヘッダー生成ツール（無料・登録不要・Grade A+診断付き） htt"
+      },
+      {
         "id": "qiita:c6c31a3f1fa91f9ea092ad87",
         "source": "qiita",
         "author_tags": [
@@ -88705,6 +88827,22 @@
         "author": "wataru86",
         "published_at": "2026-11-25T16:59:29+09:00",
         "excerpt": "はじめに Dependabot を使っていると、まだ上げたくない依存を dependabot.yml の ignore で止めることがあります。僕も先日、あるライブラリのメジャーバージョンを止めようとして、 versions と update-types のどちらで書くかを調べました。 調べてみると、 ignore の書き方によって、止めた依存に脆弱性の修正が届くかどうかが変わることが分かりました。また、 update-types は条件によっては何も止めないことも分かりました。 この記事では、 versions と update-types の違いと、脆弱性の修正を取りこぼさないための使い分けと注意点を紹介します。 ignore した依存に、脆弱性の修正は届くか ignore で依存の更新を止める書き方には、 versions と update-types があります。 .github/dependabot.yml ignore : # 2.x への更新を止める - dependency-name : \" example-lib\" versio"
+      },
+      {
+        "id": "qiita:9c6a34e2c3433fba0501fb11",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "Security",
+          "AIエージェント",
+          "OAuth",
+          "owasp"
+        ],
+        "url": "https://qiita.com/cybercom-admin/items/864c0b6a4dec0623ff86",
+        "title": "MCP Proxyの活用と注意点について",
+        "author": "cybercom-admin",
+        "published_at": "2026-11-25T15:53:22+09:00",
+        "excerpt": "はじめに 生成AIは、文書作成だけでなく、社内データの検索や業務システムの操作にも活用され始めています。こうしたAIと外部のデータやツールを共通の方式で接続する仕組みが、MCP(Model Context Protocol)です。MCPの普及に伴い、接続先やツールが増える一方で、認証情報、アクセス権限、操作履歴をどのように管理するかが課題となっています。また、ツールポイズニング、過剰な権限、Confused Deputy、情報漏えいなど、MCP特有のリスクにも注意が必要です。[1][3]そこで注目されるのが、MCPクライアントとMCPサーバーの間で、認証・認可、接続制御、ログ取得などを一元的に管理するMCP Proxyです。ただし、MCP Proxyに権限や認証情報が集中するため、適切な導入・運用が欠かせません。本記事では、MCPとMCP Proxyの概要、想定される脆弱性、セキュリティ上のメリット・デメリット、導入・運用時の注意点を記述しました。 1. MCPとMCP Proxy の概要 MCP とは Model Context Protoco"
       },
       {
         "id": "qiita:78c5aa9f53da8db8c3722245",
@@ -108119,6 +108257,68 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:720c02df907d9544410fe256",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "cybersecurity-jobs",
+          "cybersecurity",
+          "career-advice",
+          "technology"
+        ],
+        "url": "https://medium.com/@nexusdigitalhub123/cybersecurity-jobs-in-2027-skills-certifications-how-to-start-your-career-35beb2450af6",
+        "title": "Cybersecurity Jobs in 2027: Skills, Certifications & How to Start Your Career",
+        "author": "Nexus Digital Hub",
+        "published_at": "2026-12-08T05:33:18+00:00",
+        "excerpt": "Cybersecurity is becoming an increasingly important field as businesses, governments and individuals depend more heavily on digital… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:fe94e67487991dfb36cd9217",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "karanam-shrivasta",
+          "cybersecurity",
+          "risk-analysis",
+          "vulnerability-management"
+        ],
+        "url": "https://medium.com/@Karanam-Shrivasta/part-39-vulnerability-management-risk-analysis-d367b4482763",
+        "title": "Part 39 — Vulnerability Management & Risk Analysis",
+        "author": "Karanam Shrivasta",
+        "published_at": "2026-12-08T05:31:01+00:00",
+        "excerpt": "# Part 39 — Vulnerability Management & Risk Analysis Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c23b34503d683fe7fa3e7cc4",
+        "source": "medium",
+        "author_tags": [
+          "web-security",
+          "cybersecurity",
+          "bug-bounty",
+          "ethical-hacking",
+          "information-security"
+        ],
+        "url": "https://medium.com/@noobsechunter/did-the-developers-vibe-code-this-a-security-finding-0ebfac984f54",
+        "title": "Did the Developers Vibe-Code This? A $$$ Security Finding!",
+        "author": "Whoami",
+        "published_at": "2026-12-08T05:26:02+00:00",
+        "excerpt": "whoami Continue reading on Medium »"
+      },
+      {
+        "id": "medium:13d0311149d279ac4d46c07c",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "phishing-attacks",
+          "spoofing"
+        ],
+        "url": "https://medium.com/@anitha.sugumari/3-5-billion-lost-to-imposter-scams-is-your-inbox-the-next-target-203b8a2aded9",
+        "title": "$3.5 Billion Lost to Imposter Scams: Is Your Inbox the Next Target?",
+        "author": "Anitha Sugumari",
+        "published_at": "2026-12-08T05:07:13+00:00",
+        "excerpt": "$3.5 Billion Lost to Imposter Scams: Is Your Inbox the Next Target? Continue reading on Medium »"
+      },
       {
         "id": "medium:a7d5d457bc3010e556b857c3",
         "source": "medium",
