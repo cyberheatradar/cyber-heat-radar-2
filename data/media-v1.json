@@ -1,9 +1,56 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-08T19:40:03.250462+00:00",
+  "source_snapshot_generated_at": "2026-12-08T20:40:03.333656+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:3dd5f974061accb99644b1e6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "Security",
+          "Model Context Protocol",
+          "Agent"
+        ],
+        "url": "https://zenn.dev/ryasabi/articles/c176bf718a51e4",
+        "title": "監査知識ゼロの私が、AIエージェントに「入れる前に監査」させている話",
+        "author": "ryasabi",
+        "published_at": "2026-12-08T20:34:36.183000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a5719781674212ffa4a87efa",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "governance",
+          "llm",
+          "Agent",
+          "ilang"
+        ],
+        "url": "https://zenn.dev/gospel/articles/ilang-v5-deterministic-ai-governance",
+        "title": "AIエージェントを決定論的に制御する：知覚と裁定を分ける3つのDNA",
+        "author": "Gospel",
+        "published_at": "2026-12-08T20:11:55.274000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e1f79e2a64c57f1396fb1929",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "AIエージェント",
+          "smartglasses"
+        ],
+        "url": "https://zenn.dev/kaminariume/articles/voice-call-vs-smart-glasses",
+        "title": "AIとの音声の通話と、スマートグラスの使い分け",
+        "author": "kaminariume",
+        "published_at": "2026-12-08T19:40:13.172000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:76f6949d36862ad3166a3478",
         "source": "zenn",
@@ -81907,6 +81954,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:4ded9c584cfaefd8908fe661",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "password",
+          "ハッシュ",
+          "bcrypt"
+        ],
+        "url": "https://qiita.com/mirevo_ai/items/2e045bb93d148a523a1f",
+        "title": "『数字6桁＋英字2文字』のパスワードは、ハッシュが漏れたら何分で割れるか実測した",
+        "author": "mirevo_ai",
+        "published_at": "2026-12-09T05:33:12+09:00",
+        "excerpt": "1. きっかけ あるサービスの古いパスワードが、漏洩データの中に「メールアドレス＋パスワードのペア」で存在することを、Google のパスワードチェックアップで知った。使い回しはしていないので、出所はサービス側（またはその委託先）しかあり得ない。 そのパスワードは、数字6文字＋英字2文字（使える英字は6種類だけ）という構造の8文字だった。当時はそれで登録が通ったが、今の基準では短い。問題は「どれくらい短いと、どれくらい危険なのか」が感覚でしか分からないことだ。そこで、空間を計算し、実測で割ってみることにした。 なお本記事の計測に実在のパスワードは一切使っていない。デモの対象はツールが乱数で生成したサンプルである。 2. 空間の計算 パスワードの強さは、まず組み合わせの総数（空間）で決まる。構造が知られている場合、攻撃者はその構造に沿って探索するので、「8文字だから 62^8 通り」という計算は成り立たない。 構造 組み合わせ数 エントロピー 数字8桁 100,000,000 26.6 bits 英小文字＋数字 8文字（36種） 2,821,109"
+      },
+      {
+        "id": "qiita:09194ebe5ea0c2a26b10d6aa",
+        "source": "qiita",
+        "author_tags": [
+          "AIエージェント",
+          "AIガバナンス",
+          "リスク管理",
+          "MLOps",
+          "Security"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/ed9c929cde76086080da",
+        "title": "モデルの精度が高くても、AIエージェントの損失は分からない——保険の引受審査を設計の確認項目にする",
+        "author": "mhamadajp",
+        "published_at": "2026-12-09T05:26:51+09:00",
+        "excerpt": "返金を実行したあとでは、回答を読んでも止められない 金曜の夕方です。顧客対応のAIが、返金条件を満たすと判断し、返金APIを呼びました。生成AIなら、文案を人が読んでから送るので、その時点で止められることがあります。エージェントの場合、判断した時点で返金が実行され、その金額が会社の損失になります。同じ判断が、短い時間に何度も繰り返されることがあります。 これまでの導入でよく確認していたのは、回答は正確か、機密を入力していないか、ハルシネーションはないか、でした。エージェントでは、誤りが業務の操作になります。対象は、金銭、個人情報、外部への送信、業務の停止です。 この記事で確認するのは、保険の引受審査と同じ4つの問いです。事故はどのくらい起き得るか。起きたとき、被害額はどこまで増えるか。防ぐ仕組みはあるか。あとから、どの構成で動いていたかを特定できるか。 返金で判断と操作の許可を分ける手順は、 Microsoft IQは「会社の事情」をAIへ渡す基盤である にあります。台帳と所有者の手順は、 AIエージェントが誰でも作れる時代に、IT部門は何を管理"
+      },
+      {
+        "id": "qiita:bc83fcc4858f7bdf31a203b7",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "apiキー",
+          "AIエージェント",
+          "hooks"
+        ],
+        "url": "https://qiita.com/supportapp3/items/e89f189a6026937a1e28",
+        "title": "Claude Code の hooks でコマンドをログに取ると、No で止めたキーも残る（Claude Code 2.1.337で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-09T05:19:43+09:00",
+        "excerpt": "残る場所と消し方の早見表 残る場所 何が入ったか 権限 claude purge 後 ~/.claude/bash.log （公式ガイドの PreToolUse ログ例） Claude が実行しようとした Bash コマンド全文。 許可ダイアログで No を選んだコマンドも入った -rw-r--r-- 残った ~/.claude/command-log.txt （公式ガイドの PostToolUse ログ例） 実行されたコマンド全文 -rw-r--r-- 残った UserPromptSubmit の入力を保存したファイル（今回は自作の例） 対話画面に打った文そのもの（ \"prompt\" 欄） -rw-r--r-- 残った 参考： ~/.claude/projects/…/*.jsonl （会話記録） 同じ文・コマンド -rw------- 消えた 消し方は「そのファイルを自分で消す」だけです。Claude Code が作るファイルではないので、 claude purge では消えませんでした。本物のキーが入っていたら、消したうえで作り直す（ローテ"
+      },
+      {
         "id": "qiita:c51b831ff2620fbdd8f216ac",
         "source": "qiita",
         "author_tags": [
@@ -110294,6 +110388,82 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:19c4b0df6966c6732443035e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "seo"
+        ],
+        "url": "https://medium.com/@margalladigital/how-to-measure-cybersecurity-seo-when-sales-cycles-run-for-months-d2a6b0f86415",
+        "title": "How to Measure Cybersecurity SEO When Sales Cycles Run for Months",
+        "author": "Margalla Digital",
+        "published_at": "2026-12-08T20:16:38+00:00",
+        "excerpt": "Cybersecurity buyers research for a long time, so a monthly traffic chart says very little about whether SEO is working. This is the… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ede88271c2b72f47a80f1daf",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "xss-attack",
+          "penetration-testing",
+          "account-takeover"
+        ],
+        "url": "https://medium.com/@0xSpiderx/the-illusion-of-httponly-6db696b11432",
+        "title": "The Illusion of HttpOnly",
+        "author": "Khaled Ebrahem",
+        "published_at": "2026-12-08T19:56:45+00:00",
+        "excerpt": "How a Stored SVG XSS Turned a File Upload Feature into an OAuth2 Token Theft and Account Takeover Continue reading on Medium »"
+      },
+      {
+        "id": "medium:cbe8177908c9438dd34a4d16",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "pentesting",
+          "cybersecurity",
+          "hacking",
+          "bug-bounty"
+        ],
+        "url": "https://medium.com/@indudharindu7/how-i-walked-into-a-fashion-apps-seller-vault-with-limit-5000-8ede39c00f40",
+        "title": "How I Walked Into a Fashion App’s Seller Vault With ?limit=5000",
+        "author": "Indudhar",
+        "published_at": "2026-12-08T19:52:12+00:00",
+        "excerpt": "One fresh seller account. One API that overshared. One storage key that should never have left the server. Add it up and you get 49,288… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d3b26915d802a341aedaaeb1",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "malware",
+          "rest-api",
+          "programming",
+          "php"
+        ],
+        "url": "https://cloudmersive.medium.com/how-to-virus-scan-files-inside-a-laravel-queued-job-in-php-f90f5b43a10d",
+        "title": "How to Virus Scan Files Inside a Laravel Queued Job in PHP",
+        "author": "Cloudmersive",
+        "published_at": "2026-12-08T19:51:01+00:00",
+        "excerpt": "While it’s certainly viable to scan uploads for viruses and malware during the request, it makes the user wait on a network round-trip to… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:2b3060924f9fdcb9f4221c4e",
+        "source": "medium",
+        "author_tags": [
+          "wazuh",
+          "vulnerability",
+          "security",
+          "cybersecurity",
+          "threat-intelligence"
+        ],
+        "url": "https://socfortress.medium.com/introducing-socfortress-xdr-your-wazuh-fewer-alerts-real-answers-2c6dc90c92a2",
+        "title": "Introducing SOCFortress XDR: your Wazuh, fewer alerts, real answers",
+        "author": "SOCFortress",
+        "published_at": "2026-12-08T19:49:52+00:00",
+        "excerpt": "Intro Continue reading on Medium »"
+      },
       {
         "id": "medium:6de94a3d96bff0f19842a40d",
         "source": "medium",
