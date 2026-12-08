@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-08T16:05:25.850702+00:00",
-  "as_of": "2026-12-08T16:00:00+00:00",
-  "catalog_count": 31318,
+  "generated_at": "2026-12-08T17:04:56.146984+00:00",
+  "as_of": "2026-12-08T17:00:00+00:00",
+  "catalog_count": 31332,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,194 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://www.securityweek.com/kora-security-emerges-from-stealth-mode-with-20-million-in-funding/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T01:52:26.795906+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-1fca149c677458cb00ab9648",
+      "primary_category": "ai_security",
+      "public_article_id": "url:1fca149c677458cb00ab9648",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        }
+      ],
+      "published_at": "2026-12-09T01:29:40+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
+      "summary_excerpt": "The cybersecurity startup combines forward-deployed engineers with a specialized AI agent builder and evaluation infrastructure. The post Kora Security Emerges From Stealth Mode With $20 Million in Funding appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "Kora Security Emerges From Stealth Mode With $20 Million in Funding"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.proofpoint.com/us/blog/threat-insight/2026-year-ai-slop",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T20:09:36.607892+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-7eec0384fe634d353c94fa1b",
+      "primary_category": "ai_security",
+      "public_article_id": "url:7eec0384fe634d353c94fa1b",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-09T01:27:35+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Proofpoint Threat Insight",
+      "summary": "Despite warnings and hype about how AI and LLM tools make threat actors better at social engineering and email threat campaigns, the reality is much sloppier.AI is genuinely transforming the security landscape. As a productivity tool, it’s enabled people – hackers included – to do more, faster. Not necessarily better. This assessment is based on a year of examining email-based cybercriminal threats, from scams and fraud to credential phishing and malware. In general, what I’ve learned is that AI-enabled attacks are extremely prevalent and attackers are using LLMs to support virtually every step of the attack chain. Just like workers in enterprise environments, they’re experimenting with various software, applications, agentic tools, and coding helpers to do their jobs.Ultimately though, the data show that just because attackers use AI doesn’t mean they’re any good. In fact, if anything this technological revolution has contributed to a greater chasm between the best and all the rest. Clever and successful cybercriminals are using AI to amplify and improve existing attacks, meaning they can do more in less time. The biggest impacts, though, are seen in the mid- to low-tier actors who are jamming AI everywhere; for these actors, AI is making them worse.Watching cybercriminals adopt AI to the detriment of their output over time only solidified my resolve to use it as little as possible in my own creative endeavors. For example, I could ask AI to write this blog for me. But then the next time I try to write one myself it will just be that much worse. So, join me for a human-written stroll down recent memory lane as we look at how threat actors adopted AI throughout email-based campaigns, and what these landscape changes mean for defenders.Defining AI UseOne challenge when measuring the efficacy of AI-enabled attacks is determining whether and how it is used in the attack chain. Beginning in 2026, Proofpoint threat researchers began manually tagging a subset of our email threat campaigns with “Suspected AI Content” to surface threats we assess used AI in some way. A campaign is a time-bound set of related activity manually analyzed and contextualized by threat researchers. Only a fraction of the overall threat landscape is campaigned.The AI tag refers to content that demonstrates suspected AI use based on visible characteristics of the overall attack chain. This can include social engineering lures and web design; phishing landing pages or malware panels; scripts, code, comments, prompt or translation artifacts; prompt injection; highly personalized high-volume content including regional language, brand impersonation, target specificity; visible AI tooling watermarks, domains, prompts, etc.However, it can be difficult to confirm with high confidence whether content was created using AI. The following caveats pertain to challenges of determining whether something used AI:No definitive proof: Often impossible to confirm with certainty when AI is used in threat campaignsObserving only outputs: We see only final attack artifacts, and typically not the tools used to create themLack of forensic markers: Most AI-generated content lacks watermarks or signatures that prove its originHuman-AI overlap: Skilled operators can produce quality comparable to AI; conversely, poor attacks may be human error, not AIHybrid approaches: Threat actors blend AI assistance with manual modifications, obscuring the line between human and machineWith these caveats in mind, we’re able to look at AI-enabled campaigns, compare them to others, and track the use of AI from known threat actors to see how it impacts their activities over time.Campaign ExamplesSince 2023, the expectation is that because threat actors have access to the same tools and resources as very good developers, builders, designers, and all the code and exploits on the internet, they will automatically become better at hacking. One of the most frequently referenced improvements relates to social engineering – the idea being that actors can craft more believable lures than ever, and people will be more easily tricked.According to our email threat data, this hypothesis doesn’t bear out. We can judge efficacy based on click rate, that is, at least one recipient engaging in some way with the identified threat. So far in the second half of 2026, the click rate for campaigns overall is 0.79%. That number is smaller when looking at campaigns that were tagged as using AI content: just 0.35%. This means campaigns that visibly used AI content were generally less effective than the average campaign rate.TA4903One of my favorite examples of this is TA4903. We’ve tracked TA4903 since 2021, and like many threat actors, they are adopting various uses of AI. But instead of improving sophistication or creativity, the addition of LLMs appears to have contributed to a regression of this actor’s behaviors.TA4903 conducts credential phishing and business email compromise activities. They use AI throughout their whole attack chain, from lure creation and social engineering to targeting and data collection, to landing pages and credential harvesting. The actor typically impersonates small businesses with a variety of lure themes including salary increases, missed voicemails, outstanding invoices, and others. Historically this actor impersonated U.S. government entities in credential phishing campaigns but that is no longer a favored impersonation for this actor.While LLM characteristics had emerged in their behaviors in 2025, TA4903 likely began heavily relying on AI to build their attack chains in March 2026, around the same time lures began changing significantly and they adopted new techniques including device code phishing. These campaigns and landing pages looked nearly identical to EvilTokens, a device code phishing-as-a-service platform that gained popularity earlier this year. (Device code phishing threat actors in general rely on AI to set up kits and clone landing pages.) Proofpoint identified infrastructure associated with TA4903 phishing and observed vibe-coded panels that exposed all the Cloudflare deployments, and link and lure creation. Their panels also exposed Telegram app integration, and “watched keywords” identified the targets for turning stolen emails into BEC.In addition to their kit errors, we’ve also seen mistakes in targeting or lures. For example, they’ve sent QR codes that render in a browser but not a mail client, effectively breaking their attack; emails with empty bodies and elaborately designed PDFs; and even PDFs that still use the default AI-generated “Acme Corp” template instead of the impersonated company's name.Figure 1: Broken QR code lure from TA4903.Figure 2: Empty lure body from TA4903.Figure 3: “Acme Corp” PDF attachment.Figure 4: Suspected AI-generated device code lure from TA4903.TA4903 exemplifies a trend we’re seeing across commodity criminal threat actors. Instead of becoming undetectable, threat actors became very good at copying existing tooling or creating the basics from scratch, while leaving errors throughout. Phishing, fraud websites, CAPTCHAs, email lures, documents, landing pages, panels, etc. are using “vibe-coded” techniques, but not necessarily making them more sophisticated. We’re now seeing publicly exposed panels, bad JavaScript, broken automation, exposed credentials, malware that doesn’t work, or email bodies that don’t make any sense.Mediocre MalwareNo one misses Emotet, except maybe my team. Gone are the days of large, frequently updated botnets providing interesting problems to malware reversers. Now, the landscape is flooded with new malware, and much of it is likely developed with AI assistance based on characteristics of the code and functionality. It’s more than can be manually reversed by human teams, but it is often easily detectable without needing to fully reverse engineer the payloads.TA4922 is a good example. This Chinese-speaking cybercrime group distributes new malware on average every two to three weeks. One sample from November 2026 still under investigation by our team includes behavior overlap with an open-source remote access trojan, SparkRAT. While it’s possible that human authors took SparkRAT’s codebase and used it in their malware, it’s more likely based on characteristics in the code and TA4922’s typical payloads that the threat actor directed an LLM to use the malware as a base and add on features. This type of overlap is very common in new, commodity malware samples from lower-tier cybercriminal actors.Vibe-coding characteristics can also appear in targeted campaigns distributed from espionage actors. Our team has observed several campaigns with malware that includes strings like “red team” or related phrasing. In November, Proofpoint researchers identified a campaign using highly urgent, Iran-related geopolitical lures, ultimately delivering a custom implant. A resource path within the malicious LNK was named “RedteamC2” and “native-agent”, suggesting that the actor used an LLM to create the malware using prompts related to red team exercises.In addition to malware, TA4922 is suspected to use AI to generate email lures. TA4922 relies on localized lures often themed around human resources, payroll, taxes, and invoicing to engage with targets across multiple regions. In 2026, the actor’s activity expanded from mostly East and Southeast Asia to countries globally, including throughout Europe, Africa, the Middle East, and South America.Figure 5: TA4922 geographic expansion.Using AI to create lures tailored to specific locales is now much more common across the threat landscape. This allows threat actors to broaden their possible target set. However, lures are not enough – they must be paired with effective payloads and attack chains to bypass enterprise security controls, which can be challenging if you’re not already good at it.BlueMoon Exploit ChainEspionage actors demonstrate creative challenges, too. The BlueMoon exploit kit and related activity show how using AI doesn’t magically make adversaries undefeatable. The exploit chain included multiple Chrome browser and Microsoft Windows vulnerabilities and was used by several Chinese state-sponsored actors in August and September 2026. Notably, the novel Chrome exploits were likely built with LLMs using publicly available Chromium commits patching the vulnerabilities, and attackers took advantage of the “patch-gap” to create an exploit chain that impacted unpatched Chromium-based browser releases. Specifically, while they were known vulnerabilities already fixed in public upstream Chromium source code, they were unpatched in the latest releases of Chrome and other Chromium-based browsers available to the public at the time of exploitation.Although the Windows privilege escalation was a kernel heap corruption exploit requiring significant expertise, the shellcode and loaders relied on well-known reflective loading techniques, contained debugging artifacts, and resembled publicly available tooling. Then, some follow-on activity didn’t make sense. In one case, attackers escaped Chrome and elevated privileges only to install a browser extension rather than establish broader endpoint access. Post-exploitation activity was also noisy. Chrome spawned command shells, downloaded payloads via curl, and executed files directly from disk, all easily detectable activities. Ultimately, there was a disparity between the sophisticated Chrome and Windows exploit chain and the simple shellcode, loaders, and debugging artifacts.AI-Enabled FraudFrom business email compromise (BEC) to job scams to romance fraud to real estate cons, scammers now use AI to improve lures and landing pages. Some more advanced BEC fraudsters use elaborate fake companies, extensive email threads, and customized documents to further their social engineering.One cluster in particular regularly uses AI-assisted visual lures. The actor sends long, fabricated conversation threads purporting to be between executives or accounts payable and vendors. Sometimes they impersonate legitimate companies, other times they make up fake companies with names similar to real ones. Emails will typically have at least two attachments: one is an invoice and the other is a W-9 form. Sometimes there will also be fake master service agreements to add legitimacy to the scam.Figure 6: Fake invoice.The invoice is where the attacker provides instructions for payment into an attacker-controlled account. Based on the characteristics of these invoices including colors, design, emoji, and templating, it is likely the actor uses AI to generate them. The actor also occasionally creates likely vibe-coded websites to go along with its elaborate fraud.Figure 7: AI-generated landing page.It’s easier than ever to use AI to make websites. According to one study published earlier this year, over 35% of new websites were AI generated by mid-2025, and that number is only growing this year.It’s a boon to scammers and fraudsters who make a living creating fake content to trick people into giving them money. However, there are also efforts by defenders and platforms to help people identify slop before it scams them. One interesting campaign for example purported to be a real estate company named Unicorn Estates looking to buy property in southern Spain. The threat actor sent emails to various hospitality-related organizations with benign messages hoping to kickstart conversations with the targets.Figure 8: Suspicious Unicorn Estates email.The associated website was clearly AI-generated and hosted on Vercel, an agentic infrastructure platform.Figure 9: Unicorn Estates website featuring AI-generated content.Notably, the company’s Facebook page features AI generated sales content, and is tagged as such by the platform. The page ownership history is unclear and may have once been a legitimate entity. This shows users that the content they’re seeing may be suspicious since it’s made with AI.Figure 10: Unicorn Estates Facebook page with “AI content” label.Same Techniques, Same DefenseRegardless of whether crime is AI-assisted or not, fraudsters still use the same tricks as always. They want to create compelling social engineering content so someone makes a bad decision and gets swindled. This also goes for malware and credential phishing campaigns we observe in email. AI is mostly used to automate existing attack chains and increase the volume of email threats, while relying on the same techniques that have existed for years.If the last year of tracking cybercriminals and changes in the threat landscape has taught me anything, it’s that I should be careful when implementing AI into my own workflows. I’ve seen how it can make threat actors lazier and cause unintended and annoying work for people. It can also be massively beneficial for folks who are implementing it properly, while still using handcrafted, artisanal, human-generated creativity.AI is a productivity tool. It doesn’t give threat actors superpowers. AI is only as good as the operator, and most threat actors are not improving with its use. In many cases, like TA4903, they’re actively getting worse. Using AI can lead to more, sloppy mistakes, which provide opportunities for defenders. Exposed credentials and panels help with attribution; code re-use means existing detections often work on new malware; commonly used language or emoji patterns are helpful for heuristics in email detections; broken attack chains simply won’t work.All this is not to say that AI hasn’t drastically changed the cybersecurity landscape, or how defenders do our jobs. Open-source AI hacking tools like ARTEX are democratizing threat hunting and cyberattacks, making insecure systems more exploitable than ever. Vulnerabilities are being discovered exponentially faster, and incident response firms are reportedly overwhelmed with requests for help, spurred by a rise in AI-enabled hacking. However, the data also show that despite the seeming groundswell of cyberattacks, the types of attacks aren’t changing much. Attackers are still going after insecure systems with known vulnerabilities; conducting phishing attacks to steal money and credentials and deliver malware; injecting websites with malicious scripts; distributing fake applications and software downloads. Additionally, reported outages that disrupt travel and work, and fuel cyber-driven panic, are not drastically out of the ordinary, according to an analysis by Sky News.What all this boils down to is: it generally doesn’t matter whether AI is used or not.Looking ahead to 2027, I’m optimistic. I think we’re going to see hype die down, and organizations return to the fundamentals of cybersecurity by getting the basics right. My colleagues have also predicted that because we’re now seeing so much AI-generated email content, eventually the handcrafted, human-written lures will be more effective social engineering, garnering more attention from targets.Organizations should focus on fundamentals like patching, defense-in-depth, user training and awareness, and monitoring and securing software supply chains, especially agentic workflows. How defenders prioritize security essentials will change based on unique environments and enterprise requirements. The why does not change. Because hackers are still up to their same old tricks – just with more computing thrown in.",
+      "summary_excerpt": "Despite warnings and hype about how AI and LLM tools make threat actors better at social engineering and email threat campaigns, the reality is much sloppier.AI is genuinely transforming the security landscape. As a productivity tool, it’s enabled people – hackers included – to do more, faster. Not necessarily better. This assessment is based on a year of examining email-based cybercriminal threats, from scams and fraud to credential phishing and malware. In general, what I’ve learned is that AI-enabled attacks are extremely prevalent and attackers are using LLMs to support virtually every ste",
+      "threat_actors": [],
+      "title": "2026: The Year of AI Slop"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.securityweek.com/cyberattacks-on-our-food-supply-refrigeration-hacks-ai-agricultural-cybersecurity/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T01:22:35.088863+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-185e2a473744c79b099a4341",
+      "primary_category": "ai_security",
+      "public_article_id": "url:185e2a473744c79b099a4341",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-09T01:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
+      "summary_excerpt": "As agriculture becomes increasingly connected and automated, cybersecurity is no longer simply an IT concern. It is a critical component of food safety, operational resilience, and national security. The post Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T01:22:35.513669+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-cf35b05754a24172e20635d1",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:cf35b05754a24172e20635d1",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-09T00:45:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+      "summary_excerpt": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+      "threat_actors": [],
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T01:09:20.341526+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-753795e4b01d84286f9a1eac",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:753795e4b01d84286f9a1eac",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-09T00:37:20+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Malwarebytes Blog",
+      "summary": "A critical flaw in TeamViewer could let attackers run code on your device. Check for the app even if you only used it once for tech support.",
+      "summary_excerpt": "A critical flaw in TeamViewer could let attackers run code on your device. Check for the app even if you only used it once for tech support.",
+      "threat_actors": [],
+      "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T01:37:54.299096+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-40bf3e8d81564c4d7821c2ec",
+      "primary_category": "other",
+      "public_article_id": "url:40bf3e8d81564c4d7821c2ec",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-09T00:35:21+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Dark Reading",
+      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+      "summary_excerpt": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
+      "threat_actors": [],
+      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/",
@@ -88,8 +276,8 @@
       "seen_in_kev": false,
       "source_class": "topic_rss",
       "source_name": "SecurityWeek",
-      "summary": "The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
-      "summary_excerpt": "The software maker has released 38 new and updated security notes and advisories addressing 58 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+      "summary": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
+      "summary_excerpt": "The software maker has released 38 new and updated security notes and advisories addressing 61 vulnerabilities. The post SAP Patches Critical Flaws on December 2026 Patch Day appeared first on SecurityWeek .",
       "threat_actors": [],
       "title": "SAP Patches Critical Flaws on December 2026 Patch Day"
     },
@@ -120,168 +308,6 @@
       "summary_excerpt": "Zero-day attacks leave managed service providers scrambling to protect client environments when no vendor patch is available. Acronis examines five layers of defense MSPs can implement to detect exploitation, contain attacks, limit their impact, and safely recover affected systems. [...]",
       "threat_actors": [],
       "title": "When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T23:53:54.168745+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-e02fa5234f6299e38d09b1cc",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:e02fa5234f6299e38d09b1cc",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-08T23:47:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
-      "summary_excerpt": "Transnet Port Terminals (TPT) said in a statement that malicious software discovered on Friday prompted them to take the NAVIS terminal operating system offline.",
-      "threat_actors": [],
-      "title": "South Africa port operator declares Force Majeure after cyberattack"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T23:53:54.650703+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-ecbd3cdb4923e5986ebd2e95",
-      "primary_category": "ransomware",
-      "public_article_id": "url:ecbd3cdb4923e5986ebd2e95",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-08T23:41:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
-      "summary_excerpt": "NYCERS, the largest municipal public employee retirement system in the U.S., confirmed claims made over the weekend by a ransomware gang.",
-      "threat_actors": [],
-      "title": "NYC pension fund says vendor incident exposed member data"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/munich-re-cyber-insurance-offline",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T23:53:54.995453+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-74be2487b40ebbed1e220cad",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:74be2487b40ebbed1e220cad",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-08T23:40:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
-      "summary_excerpt": "Munich Re said it detected and managed cyberattacks targeting “several group entities” last week, and that it took their systems offline as a precaution. It has initiated a \"controlled restart\" this week.",
-      "threat_actors": [],
-      "title": "Cyber insurance giant Munich Re goes offline worldwide after attacks"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://portswigger.net/research/racing-past-https-first",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T23:53:51.463298+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-1a14ee282a69dc3fc3ed9747",
-      "primary_category": "other",
-      "public_article_id": "url:1a14ee282a69dc3fc3ed9747",
-      "public_tags": [],
-      "published_at": "2026-12-08T23:28:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "PortSwigger Research",
-      "summary": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
-      "summary_excerpt": "Solving \"CORS vulnerability with trusted insecure protocols\" in Chrome 157 How a mismatch between two checks in Chrome's HTTPS-Upgrades code lets a page force a plain-HTTP top-level navigation, and wh",
-      "threat_actors": [],
-      "title": "Racing past HTTPS-First"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/cyberattack-forces-paris-clinic-cancel-operations",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T23:53:55.559088+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-659ec257f94de34e6acea692",
-      "primary_category": "ransomware",
-      "public_article_id": "url:659ec257f94de34e6acea692",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-08T23:15:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled. Reports said ransomware was the cause.",
-      "summary_excerpt": "Clinique Bizet said in a notice to patients that all surgeries scheduled for Monday and Tuesday had been canceled. Reports said ransomware was the cause.",
-      "threat_actors": [],
-      "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://therecord.media/fortra-revokes-cobalt-strike-licenses-ai-driven-incident",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T23:22:53.247302+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-03855f5ccf4fa6dadec25f19",
-      "primary_category": "ai_security",
-      "public_article_id": "url:03855f5ccf4fa6dadec25f19",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-08T22:58:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Fortra said it “took our download server offline and revoked all current license keys,” while releasing a new version of the Cobalt Strike that is “functionally the same” but rejects the old licenses.",
-      "summary_excerpt": "Fortra said it “took our download server offline and revoked all current license keys,” while releasing a new version of the Cobalt Strike that is “functionally the same” but rejects the old licenses.",
-      "threat_actors": [],
-      "title": "Fortra revokes all Cobalt Strike licenses after ‘AI-driven’ security incident"
     }
   ],
   "hottest": [
@@ -384,6 +410,34 @@
       "summary_excerpt": "セイコーエプソン株式会社が提供する複数のインクジェットプリンターには、次の脆弱性が存在します。 NULLポインタ参照（CWE-476） - CVE-2026-129340 この脆弱性情報は、milCERT ATが製品開発者に直接報告し、製品開発者との調整を経て、製品利用者への周知を目的にJVNでの公表に至りました。",
       "threat_actors": [],
       "title": "複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/agco-agriculture-company-ptx-hacked",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T01:22:35.513669+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-cf35b05754a24172e20635d1",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:cf35b05754a24172e20635d1",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-09T00:45:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+      "summary_excerpt": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
+      "threat_actors": [],
+      "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack"
     },
     {
       "ai_relevance": "none",
@@ -551,34 +605,6 @@
       "summary_excerpt": null,
       "threat_actors": [],
       "title": "新潟県の婚活システム 情報漏えい"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/south-africas-ports-operator-races-to-restore-container-terminal-operations-after-cyberattack/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T00:52:57.514192+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-953fe0aed37d7a9a985df24f",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:953fe0aed37d7a9a985df24f",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-08T21:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
-      "summary_excerpt": "Transnet Port Terminals said a key operating system was taken offline after the attack. The post South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "South Africa’s Ports Operator Races to Restore Container Terminal Operations After Cyberattack"
     }
   ],
   "rising": [],
@@ -886,32 +912,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】HashiCorp restricts new software releases after credential theft in its build systems",
+    "【LATEST #1】Kora Security Emerges From Stealth Mode With $20 Million in Funding",
     "【HOTTEST #1 / Heat 74.7】AI vulnerability discovery runs inside the Windows build pipeline",
-    "【LATEST #2】LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
+    "【LATEST #2】2026: The Year of AI Slop",
     "【HOTTEST #2 / Heat 67.5】TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-    "【LATEST #3】SAP Patches Critical Flaws on December 2026 Patch Day",
+    "【LATEST #3】Cyberattacks on Our Food Supply: Refrigeration Hacks, AI & Agricultural Cybersecurity",
     "【HOTTEST #3 / Heat 67.5】複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
-    "【LATEST #4】When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks",
-    "【HOTTEST #4 / Heat 65】LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions",
-    "【LATEST #5】South Africa port operator declares Force Majeure after cyberattack",
-    "【HOTTEST #5 / Heat 65】When There Is No Patch: Five Layers an MSP Needs Against Zero-Day Attacks"
+    "【LATEST #4】Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+    "【HOTTEST #4 / Heat 65】Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack",
+    "【LATEST #5】Update TeamViewer now to fix a 10-out-of-10 security flaw",
+    "【HOTTEST #5 / Heat 65】LawfulRAT macOS Malware Runs Hidden Browser to Hijack Sessions"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-05T16:00:00+00:00",
-    "last_as_of": "2026-12-08T16:00:00+00:00",
+    "first_as_of": "2026-12-05T17:00:00+00:00",
+    "last_as_of": "2026-12-08T17:00:00+00:00",
     "unique_snapshots_used": 67,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-08T16:00:00+00:00",
-  "heat_as_of": "2026-12-08T16:00:00+00:00",
+  "news_as_of": "2026-12-08T17:00:00+00:00",
+  "heat_as_of": "2026-12-08T17:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31318,
-  "last_published_at": "2026-12-09T01:05:40.215266+09:00",
-  "publication_slot_jst": "2026-12-09T01:00:00+09:00"
+  "news_catalog_count": 31332,
+  "last_published_at": "2026-12-09T02:05:09.939092+09:00",
+  "publication_slot_jst": "2026-12-09T02:00:00+09:00"
 }
