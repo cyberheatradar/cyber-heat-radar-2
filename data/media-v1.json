@@ -1,9 +1,102 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-08T09:40:03.725570+00:00",
+  "source_snapshot_generated_at": "2026-12-08T10:40:03.758568+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:ccfdb73d36ecfe6360c023cb",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Cursor",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/paddysec/articles/8447d01cfc32ca",
+        "title": "コーディングエージェントに変更のセキュリティレビューを任せる読み取り専用スキル secure-code-review-skill",
+        "author": "PaddySec",
+        "published_at": "2026-12-08T10:17:51.628000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3af00342be5c13bd58cc93bc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "llm",
+          "生成 AI",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/maliangwriter/articles/28d5efa6920a19",
+        "title": "100章超の長編小説でLLMの文脈崩壊を防ぐ設計：状態台帳・マルチエージェント・段落Diff",
+        "author": "Maliang Writer",
+        "published_at": "2026-12-08T10:14:04+00:00",
+        "excerpt": "LLMのコンテキストウィンドウが数十万〜100万トークン規模に広がった現在でも、10万文字・100章を超える長編小説を単一のチャットスレッドで書き継ぐと、第20〜30章付近で高確率に設定破綻が起きます。 私たちが長編小説向けAI執筆ワークスペース Maliang Writer（https://maliangwriter.com/ja/）を設計・開発する中で見えてきたのは、この問題の本質が「文章力の不足」ではなく、ソフトウェア工学における ロングホライズンな状態管理（Long-Horizon State Consistency）とコンテキスト設計（Context Engineering） ..."
+      },
+      {
+        "id": "zenn:b351f3380e7d0b49b8220553",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "GitHub Actions",
+          "Security",
+          "Office",
+          "情報漏えい"
+        ],
+        "url": "https://zenn.dev/shoyomayabot/articles/office-docs-secret-scanner",
+        "title": "Excelの隠しシートに残ったトークンを見つける：Office資料の秘密情報スキャナを作って分かったこと",
+        "author": "mayabot",
+        "published_at": "2026-12-08T10:08:36.567000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:25d4a7bebdfd623196430d60",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "API",
+          "datascience",
+          "Web scraping"
+        ],
+        "url": "https://zenn.dev/everyinfra/articles/jev-ecosystem-field-report",
+        "title": "Jevエコシステム観察（第1回）：4日間の220事例から見える判断プリミティブ",
+        "author": "EveryInfra",
+        "published_at": "2026-12-08T10:00:12+00:00",
+        "excerpt": "この記事は EveryInfra ブログ からの転載です（原文が正本です）。 2026-09-15に、TypeSafe AIはSystem Oneシリーズ初のモデルであるJevをリリースしました。09-19の夜までに、jev-radarリポジトリに220件以上の事例を記録しました（プロジェクト、デモ、アイデアを含み、すべて原典あり。うち108件は構造化リストに登録）。9回目のスキャンから推定したエコシステム全体の規模は、約500リポジトリ、21,600以上のスターです。4日間でこれだけ成長するのは、たいてい現実のニーズが長く抑え込まれていたことを示しています。 本記事は「Jevエコシステ..."
+      },
+      {
+        "id": "zenn:3d00f79d15282a115f1808b0",
+        "source": "zenn",
+        "author_tags": [
+          "GitHub",
+          "GitHub Actions",
+          "Security",
+          "CI/CD"
+        ],
+        "url": "https://zenn.dev/nrkr/articles/d5daafce235b0c",
+        "title": "Branch Protectionだけでは防げない？Write権限侵害に備えるGitHub Actions多層防御",
+        "author": "nrkr",
+        "published_at": "2026-12-08T09:56:19.480000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e2a90dbd60e8d0570937263c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "FX",
+          "MT5",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kakecake/articles/20261208-claude-fx-mt5-demo",
+        "title": "claude -pにFXデモ口座で自動売買させる仕組みを作った（成績は途中経過）",
+        "author": "kani@新人SIer勤務",
+        "published_at": "2026-12-08T09:44:50+00:00",
+        "excerpt": "「Claude に FX の判断をさせたら勝てるのか？」を確かめるために、USDJPY の1時間足が確定するたびに claude -p が判断し、MT5 のデモ口座で自動売買する仕組みを作りました。 先に正直に書くと、2026-12-08 時点の成績は8戦1勝・-1,791円で、まだ何も言えない段階です。この記事は「勝てた話」ではなく、作れたこと・まだできていないこと・ハマったところの記録です。成績は検証が進んだら続報で報告します。 コード一式は GitHub に公開しています（デモ口座専用・投資助言ではありません）。 claude -p（Claude Code のヘッドレス実行）を「判..."
+      },
       {
         "id": "zenn:337132d8fa31c1d27d3cb2ed",
         "source": "zenn",
@@ -124,6 +217,26 @@
         "author": "めぐろう",
         "published_at": "2026-12-08T08:41:49.535000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:d8973d177e37ac7c18e80aa8",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/supremeagents/books/unity-ai-game-dev",
+        "title": "AIに任せるUnityゲーム開発 ― 壊れない土台から全自動まで",
+        "author": "Supreme Agents",
+        "published_at": "2026-12-08T08:36:36+00:00",
+        "excerpt": "AIにUnityのコードを書かせると、最初は速いのに、だんだんプロジェクトが崩れていく。この本は、そこから始めて、AIが書いても壊れにくい土台を作り、要件・計画・タスクで仕事を渡す型を決め、起票からマージまでを自動で回す仕組みを作り、その仕組みでスマホ向けのカーチェイスゲームを遊べるところまで作った記録です。AIがつまずいた実例と直し方、人が残した判断もまとめています。「はじめに」と第1章は無料で、第1章の土台は無料のテンプレート（MIT）として手元で試せます。"
+      },
+      {
+        "id": "zenn:f32f92c289296fd4f2ffaebc",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/dantarg/books/sap-public-cloud-ai-v02",
+        "title": "SAP Cloud × AI コンサル実務の虎の巻 第2巻 ― 構想・Fit・見積",
+        "author": "小野 昭久",
+        "published_at": "2026-12-08T08:34:43+00:00",
+        "excerpt": "顧客の商売を理解し、Fit-to-Standard、項目マッピング、見積・日程・変更管理から受注判断までAIと実践する。新人・若手SEの企業研修や独学に使える、SAP公式教育を補完する全巻無料の非公式実務教材。"
       },
       {
         "id": "zenn:1d90600433f2329ec9d4c5b2",
@@ -80788,6 +80901,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:70be63b379edc2c5ae4a66cb",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AIエージェント",
+          "ClaudeCode",
+          "codex",
+          "cursor"
+        ],
+        "url": "https://qiita.com/paddysec/items/24ce91f2507b45f91fc1",
+        "title": "コーディングエージェントにマージ前の変更を読み取り専用でセキュリティレビューさせる secure-code-review-skill",
+        "author": "paddysec",
+        "published_at": "2026-12-08T19:20:03+09:00",
+        "excerpt": "この記事は「セキュリティ特化型AIエージェント」Advent Calendar の記事です。 コーディングエージェントに、マージ前の変更をセキュリティの観点でレビューしてもらう方法を紹介します。使うのは secure-code-review-skill というスキルです。MIT ライセンスで公開されています。 記事では、スキルの役割、読み取り専用の動き方、対象になる15種類の問題、レビューの進め方、インストール方法、使用例の順に説明します。内容はすべてリポジトリの README、SKILL.md、references の記述に基づいています。 secure-code-review-skill とは 新しく書かれたコードと、それに付随する成果物のセキュリティ上の問題を探すためのスキルです。Agent Skills を読み込めるコーディングエージェントで使えます。README では Claude Code、Codex、Cursor が挙げられています。 レビューの対象にできるのは、次のような変更です。 diff 機能追加 ビルド設定 公開ワークフロー"
+      },
+      {
         "id": "qiita:75cf007266ec6b6369923564",
         "source": "qiita",
         "author_tags": [
@@ -108879,6 +109008,129 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:10916b4ed814bbe0240565f4",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "cybersecurity-course",
+          "cyber-security-courses"
+        ],
+        "url": "https://medium.com/@aayushbostonn/cyber-security-training-in-chennai-top-certifications-that-can-help-freshers-start-their-careers-126b746e1a6d",
+        "title": "Cyber Security Training in Chennai: Top Certifications That Can Help Freshers Start Their Careers",
+        "author": "Aayush",
+        "published_at": "2026-12-08T10:37:47+00:00",
+        "excerpt": "Cyber security is an increasingly important field as businesses rely on digital platforms, cloud services, computer networks, and online… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3ac41a6f3ce52d77da6c02ad",
+        "source": "medium",
+        "author_tags": [
+          "fampay",
+          "famctf",
+          "cybersecurity",
+          "reverse-engineering"
+        ],
+        "url": "https://medium.com/@0xH4ck3r_4k/fam-ctf-android-security-reverse-engineering-challenge-writeup-c9ceb98d20ed",
+        "title": "Fam CTF — Android Security & Reverse Engineering Challenge Writeup",
+        "author": "Ankit Kumar",
+        "published_at": "2026-12-08T10:31:52+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d66ff675d17bce99e78f3051",
+        "source": "medium",
+        "author_tags": [
+          "cyber-security-awareness",
+          "cybersecurity",
+          "ai",
+          "phishing",
+          "email-security"
+        ],
+        "url": "https://medium.com/@CyberWatch0/how-to-detect-deepfake-impersonation-in-corporate-communications-what-the-wpp-attempt-taught-me-b78fa65c095c",
+        "title": "How to Detect Deepfake Impersonation in Corporate Communications: What the WPP Attempt Taught Me",
+        "author": "CyberWatch",
+        "published_at": "2026-12-08T10:30:09+00:00",
+        "excerpt": "A first-person read of how deepfake impersonation reaches employees, the three tests that expose it, and where each test stops and where… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ac17b17c8eda67d7cbf54c0c",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "cybersecurity-course",
+          "cyber-security-courses"
+        ],
+        "url": "https://medium.com/@aayushbostonn/cyber-security-training-in-chennai-how-to-build-a-strong-resume-for-your-first-it-security-job-79dea0448417",
+        "title": "Cyber Security Training in Chennai: How to Build a Strong Resume for Your First IT Security Job",
+        "author": "Aayush",
+        "published_at": "2026-12-08T10:27:14+00:00",
+        "excerpt": "Getting your first job in the IT security field can be an exciting step for students and fresh graduates. However, entering the industry… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:7ca057da3be1ae7677b1b3ac",
+        "source": "medium",
+        "author_tags": [
+          "infosec",
+          "android-security",
+          "cybersecurity",
+          "bug-bounty",
+          "mobile-security"
+        ],
+        "url": "https://medium.com/@kenjisubagja/bypassing-proton-mails-android-app-lock-with-a-single-mailto-intent-250-bounty-20b8958c70e1",
+        "title": "Bypassing Proton Mail’s Android App-Lock with a Single mailto: Intent ($250 Bounty)",
+        "author": "Kenjisubagja",
+        "published_at": "2026-12-08T10:19:06+00:00",
+        "excerpt": "Bypassing Proton Mail’s Android App-Lock with a Single mailto: Intent ($250 Bounty) Continue reading on Medium »"
+      },
+      {
+        "id": "medium:367574b83ac22dda7d8bd93d",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity-training",
+          "cybersecurity",
+          "ethical-hacking",
+          "information-security",
+          "cybersecurity-careers"
+        ],
+        "url": "https://medium.com/@Cybersecurityacademy/how-to-start-a-cyber-security-career-in-hyderabad-in-2027-fb28a545e28f",
+        "title": "How to Start a Cyber Security Career in Hyderabad in 2027",
+        "author": "Cyber Security Academy",
+        "published_at": "2026-12-08T10:17:31+00:00",
+        "excerpt": "Ravi was a support engineer at an IT firm in Madhapur, resetting passwords and fixing laptops. One Monday, a colleague clicked a fake… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:9a364eac8e88b8a536b48ecf",
+        "source": "medium",
+        "author_tags": [
+          "aws",
+          "cloud-security",
+          "cybersecurity",
+          "data-security",
+          "aws-security"
+        ],
+        "url": "https://santhosh-adiga-u.medium.com/the-architects-guide-to-cloud-security-moving-beyond-the-misconfiguration-myth-2994bb24b6e3",
+        "title": "The Architect’s Guide to Cloud Security: Moving Beyond the Misconfiguration Myth",
+        "author": "Santhosh Adiga U",
+        "published_at": "2026-12-08T10:16:11+00:00",
+        "excerpt": "In my years designing and securing cloud architectures, I’ve sat through countless post-incident reviews. The headlines almost always… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:995a687d698f7c7d2623cf73",
+        "source": "medium",
+        "author_tags": [
+          "mergers-and-acquisitions",
+          "cybersecurity",
+          "due-diligence",
+          "startup",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/penetration-testing-hub/what-a-due-diligence-list-means-when-it-asks-for-your-latest-pentest-report-208e860ad4fa",
+        "title": "What a Due-Diligence List Means When It Asks for Your Latest Pentest Report",
+        "author": "Mira Veldkamp",
+        "published_at": "2026-12-08T10:15:31+00:00",
+        "excerpt": "Row 7.3 of the request list is one line long. How to prepare the report, the remediation record and an honest summary so the security… Continue reading on Penetration Testing Hub »"
+      },
       {
         "id": "medium:1238174955a5c85b22548932",
         "source": "medium",
