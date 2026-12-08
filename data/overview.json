@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-08T18:05:10.987643+00:00",
-  "as_of": "2026-12-08T18:00:00+00:00",
-  "catalog_count": 31337,
+  "generated_at": "2026-12-08T19:05:09.939114+00:00",
+  "as_of": "2026-12-08T19:00:00+00:00",
+  "catalog_count": 31343,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,50 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T03:52:47.315308+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-5b7407d19064b0041c4c1602",
+      "primary_category": "other",
+      "public_article_id": "url:5b7407d19064b0041c4c1602",
+      "public_tags": [],
+      "published_at": "2026-12-09T03:37:33+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Dark Reading",
+      "summary": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+      "summary_excerpt": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
+      "threat_actors": [],
+      "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/australia-post-hacked-employee-customer-data-breached",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T03:22:20.718890+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-fdf264849b7fca93ba7b059b",
+      "primary_category": "other",
+      "public_article_id": "url:fdf264849b7fca93ba7b059b",
+      "public_tags": [],
+      "published_at": "2026-12-09T03:08:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+      "summary_excerpt": "Australia Post's current and former employees fared worse in a recent data breach than customers did — their stolen information included salary information and retirement fund names.",
+      "threat_actors": [],
+      "title": "Australian postal service hack impacts 5 million, exposes employee salary and investment data"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
@@ -65,6 +109,39 @@
       "summary_excerpt": "Swiss food and beverage giant Nestlé is investigating a cybersecurity incident after two hacking groups claimed they breached the company's systems and stole corporate data. [...]",
       "threat_actors": [],
       "title": "Nestlé investigates cyberattack claimed by two hacking groups"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T03:52:52.540656+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-32abeb0b4bac1e4bd074520e",
+      "primary_category": "ai_security",
+      "public_article_id": "url:32abeb0b4bac1e4bd074520e",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        }
+      ],
+      "published_at": "2026-12-09T01:41:03+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "summary_excerpt": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain. The campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
+      "threat_actors": [],
+      "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories"
     },
     {
       "ai_relevance": "material",
@@ -219,84 +296,6 @@
       "summary_excerpt": "Georgia-based AGCO reported to the SEC that a cyberattack has shut down PTx — its flagship smart farming and autonomous system — since November.",
       "threat_actors": [],
       "title": "Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.malwarebytes.com/blog/bugs/2026/12/update-teamviewer-now-to-fix-a-10-out-of-10-security-flaw",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T01:09:20.341526+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-753795e4b01d84286f9a1eac",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:753795e4b01d84286f9a1eac",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-09T00:37:20+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Malwarebytes Blog",
-      "summary": "A critical flaw in TeamViewer could let attackers run code on your device. Check for the app even if you only used it once for tech support.",
-      "summary_excerpt": "A critical flaw in TeamViewer could let attackers run code on your device. Check for the app even if you only used it once for tech support.",
-      "threat_actors": [],
-      "title": "Update TeamViewer now to fix a 10-out-of-10 security flaw"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T01:37:54.299096+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-40bf3e8d81564c4d7821c2ec",
-      "primary_category": "other",
-      "public_article_id": "url:40bf3e8d81564c4d7821c2ec",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-09T00:35:21+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Dark Reading",
-      "summary": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-      "summary_excerpt": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-      "threat_actors": [],
-      "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://cyberscoop.com/hashicorp-restricts-software-releases-ci-cd-credential-theft/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T00:52:48.835410+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-ed051c81b81962e81f111b6f",
-      "primary_category": "other",
-      "public_article_id": "url:ed051c81b81962e81f111b6f",
-      "public_tags": [],
-      "published_at": "2026-12-09T00:30:19+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CyberScoop",
-      "summary": "The company says no published releases were compromised, but the researcher behind the analysis says the intrusion likely continued beyond GitHub. The post HashiCorp restricts new software releases after credential theft in its build systems appeared first on CyberScoop .",
-      "summary_excerpt": "The company says no published releases were compromised, but the researcher behind the analysis says the intrusion likely continued beyond GitHub. The post HashiCorp restricts new software releases after credential theft in its build systems appeared first on CyberScoop .",
-      "threat_actors": [],
-      "title": "HashiCorp restricts new software releases after credential theft in its build systems"
     }
   ],
   "hottest": [
@@ -574,15 +573,46 @@
       "title": "Suspected ransomware attack forces Paris clinic to cancel nearly 150 operations"
     },
     {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "ai_relevance": "primary",
+      "canonical_url": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
       "cves": [],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-08T22:52:26.855782+09:00",
+      "first_seen_at": "2026-12-09T03:52:52.669510+09:00",
       "heat_score": 65.0,
-      "permalink_id": "article-url-f26f9cf8d0027fed3b43f118",
+      "permalink_id": "article-url-d49cc446e1bfc307791eb609",
+      "primary_category": "ai_security",
+      "public_article_id": "url:d49cc446e1bfc307791eb609",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-08T22:31:48+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+      "summary_excerpt": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\" Although an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted. Last week, Fortra said it took immediate precautionary measures,",
+      "threat_actors": [],
+      "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack"
+    }
+  ],
+  "rising": [],
+  "persistent_hot": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-07T03:52:26.973254+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-0b5574bdcccb362504ccdcc9",
       "primary_category": "threat_campaign",
-      "public_article_id": "url:f26f9cf8d0027fed3b43f118",
+      "public_article_id": "url:0b5574bdcccb362504ccdcc9",
       "public_tags": [
         {
           "color_family": "red",
@@ -590,20 +620,17 @@
           "label": "Campaign"
         }
       ],
-      "published_at": "2026-12-08T22:29:32+09:00",
+      "published_at": "2026-12-07T03:36:49+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
-      "summary_excerpt": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+      "source_name": "BleepingComputer",
+      "summary": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
+      "summary_excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
       "threat_actors": [],
-      "title": "HashiCorp Restricts Software Releases Following Cyberattack"
-    }
-  ],
-  "rising": [],
-  "persistent_hot": [
+      "title": "Principal Financial Group hit by cyberattack, takes systems offline"
+    },
     {
       "ai_relevance": "primary",
       "canonical_url": "https://news.yahoo.co.jp/pickup/6605210?source=rss",
@@ -647,34 +674,6 @@
       "summary_excerpt": "米国家安全保障局（NSA）は、ポスト量子暗号化への即時移行を求めている。近年のAIの発見は、その理由を説明するのに役立つと同時に、現在の暗号化技術がどれだけ長く通用するのかという、厄介な疑問を提起している。",
       "threat_actors": [],
       "title": "米国家安全保障局による耐量子暗号に関する緊急警告--わかりやすく解説"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.securityweek.com/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-06T03:52:09.459745+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-66de6da216aa995214f0835d",
-      "primary_category": "ai_security",
-      "public_article_id": "url:66de6da216aa995214f0835d",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-06T03:48:22+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-      "summary_excerpt": "She urged developers to open their labs and technologies to testing and keep humans involved in all key decisions. The post British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "British Spy Chief Warns of AI’s ‘Catastrophic Risks’ and Cyber Disruption Ahead"
     },
     {
       "ai_relevance": "primary",
@@ -900,32 +899,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】QuickBooks Tech Support Scam Hides an Account in QBO",
+    "【LATEST #1】Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
     "【HOTTEST #1 / Heat 74.7】AI vulnerability discovery runs inside the Windows build pipeline",
-    "【LATEST #2】Nestlé investigates cyberattack claimed by two hacking groups",
+    "【LATEST #2】Australian postal service hack impacts 5 million, exposes employee salary and investment data",
     "【HOTTEST #2 / Heat 67.5】TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-    "【LATEST #3】Kora Security Emerges From Stealth Mode With $20 Million in Funding",
+    "【LATEST #3】QuickBooks Tech Support Scam Hides an Account in QBO",
     "【HOTTEST #3 / Heat 67.5】複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
-    "【LATEST #4】2026: The Year of AI Slop",
+    "【LATEST #4】Nestlé investigates cyberattack claimed by two hacking groups",
     "【HOTTEST #4 / Heat 65】Nestlé investigates cyberattack claimed by two hacking groups",
-    "【LATEST #5】White House pushes regulators to boost voluntary cybersecurity information sharing",
+    "【LATEST #5】531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
     "【HOTTEST #5 / Heat 65】Farm equipment giant AGCO reports business and manufacturing disruption after cyberattack"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-05T18:00:00+00:00",
-    "last_as_of": "2026-12-08T18:00:00+00:00",
+    "first_as_of": "2026-12-05T19:00:00+00:00",
+    "last_as_of": "2026-12-08T19:00:00+00:00",
     "unique_snapshots_used": 67,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-08T18:00:00+00:00",
-  "heat_as_of": "2026-12-08T18:00:00+00:00",
+  "news_as_of": "2026-12-08T19:00:00+00:00",
+  "heat_as_of": "2026-12-08T19:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31337,
-  "last_published_at": "2026-12-09T03:05:24.620360+09:00",
-  "publication_slot_jst": "2026-12-09T03:00:00+09:00"
+  "news_catalog_count": 31343,
+  "last_published_at": "2026-12-09T04:05:24.206219+09:00",
+  "publication_slot_jst": "2026-12-09T04:00:00+09:00"
 }
