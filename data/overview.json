@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-08T13:05:03.145881+00:00",
-  "as_of": "2026-12-08T13:00:00+00:00",
-  "catalog_count": 31302,
+  "generated_at": "2026-12-08T14:05:03.748424+00:00",
+  "as_of": "2026-12-08T14:00:00+00:00",
+  "catalog_count": 31304,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,56 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T22:52:26.855782+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-f26f9cf8d0027fed3b43f118",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:f26f9cf8d0027fed3b43f118",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-08T22:29:32+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+      "summary_excerpt": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://news.yahoo.co.jp/pickup/6605517?source=rss",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T22:39:18.769911+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-a105e868a627d40f754ca23c",
+      "primary_category": "other",
+      "public_article_id": "url:a105e868a627d40f754ca23c",
+      "public_tags": [],
+      "published_at": "2026-12-08T21:52:03+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Yahoo!ニュース IT",
+      "summary": null,
+      "summary_excerpt": null,
+      "threat_actors": [],
+      "title": "新潟県の婚活システム 情報漏えい"
+    },
     {
       "ai_relevance": "material",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/08/cobalt-strike-license-revoked-security-incident/",
@@ -239,53 +289,39 @@
       "summary_excerpt": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead. The bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
       "threat_actors": [],
       "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw"
-    },
+    }
+  ],
+  "hottest": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/08/arctic-wolf-quantum-computing-preparedness/",
-      "cves": [],
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
+      "cves": [
+        "CVE-2026-125690"
+      ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-08T20:22:59.597862+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-1c4a54e21a39455f24c2ab03",
-      "primary_category": "other",
-      "public_article_id": "url:1c4a54e21a39455f24c2ab03",
-      "public_tags": [],
-      "published_at": "2026-12-08T20:18:47+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "Arctic Wolf has announced the Quantum Computing Preparedness Review, a new posture review solution designed to help organizations build a practical roadmap for the transition to post-quantum cryptography (PQC). As advances in quantum computing continue and federal agencies call for accelerated adoption of quantum-resistant encryption, organizations face growing pressure to understand where cryptography is used across their environments and how emerging threats could affect their long-term security strategy. Many widely used encryption methods, including RSA, … More → The post Arctic Wolf’s new review helps security teams assess quantum risk appeared first on Help Net Security .",
-      "summary_excerpt": "Arctic Wolf has announced the Quantum Computing Preparedness Review, a new posture review solution designed to help organizations build a practical roadmap for the transition to post-quantum cryptography (PQC). As advances in quantum computing continue and federal agencies call for accelerated adoption of quantum-resistant encryption, organizations face growing pressure to understand where cryptography is used across their environments and how emerging threats could affect their long-term security strategy. Many widely used encryption methods, including RSA, … More → The post Arctic Wolf’s new",
-      "threat_actors": [],
-      "title": "Arctic Wolf’s new review helps security teams assess quantum risk"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.security-next.com/193910",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T20:52:27.329366+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-b5aa893194d59ae41f40b70f",
-      "primary_category": "other",
-      "public_article_id": "url:b5aa893194d59ae41f40b70f",
-      "public_tags": [],
-      "published_at": "2026-12-08T20:16:18+09:00",
+      "first_seen_at": "2026-12-08T18:54:05.515186+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-a995533ada87e9008f8a6b17",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:a995533ada87e9008f8a6b17",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-08T18:39:44+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
-      "source_name": "Security NEXT",
-      "summary": "NVIDIAのLinux向けGPUドライバに脆弱性が明らかとなった。修正版を提供している。",
-      "summary_excerpt": "NVIDIAのLinux向けGPUドライバに脆弱性が明らかとなった。修正版を提供している。",
+      "source_name": "Help Net Security",
+      "summary": "TeamViewer has fixed a critical vulnerability chain (CVE-2026-125690) in its client apps that could allow remote attackers to execute code on affected devices, with no user interaction required. The company has also implemented a temporary server-side protective measure that limits who can connect to vulnerable devices, thus reducing the risk of exploitation while users upgrade to a fixed version. About CVE-2026-125690 CVE-2026-125690 is a chain of still unspecified vulnerabilities that was reported through the company’s … More → The post TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690) appeared first on Help Net Security .",
+      "summary_excerpt": "TeamViewer has fixed a critical vulnerability chain (CVE-2026-125690) in its client apps that could allow remote attackers to execute code on affected devices, with no user interaction required. The company has also implemented a temporary server-side protective measure that limits who can connect to vulnerable devices, thus reducing the risk of exploitation while users upgrade to a fixed version. About CVE-2026-125690 CVE-2026-125690 is a chain of still unspecified vulnerabilities that was reported through the company’s … More → The post TeamViewer fixes critical vulnerability chain, update q",
       "threat_actors": [],
-      "title": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開"
-    }
-  ],
-  "hottest": [
+      "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)"
+    },
     {
       "ai_relevance": "primary",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
@@ -294,7 +330,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-08T16:37:56.591027+09:00",
-      "heat_score": 83.0,
+      "heat_score": 74.7,
       "permalink_id": "article-url-6d0e713693a82aec97b57031",
       "primary_category": "ai_security",
       "public_article_id": "url:6d0e713693a82aec97b57031",
@@ -325,36 +361,6 @@
       "summary_excerpt": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution. A use-after-free happens when code keeps using memory after releasing it, and an attacker can sometimes turn that into control of … More → The post AI vulnerability discovery runs inside the Windows build pipeline appeared first on Help Net",
       "threat_actors": [],
       "title": "AI vulnerability discovery runs inside the Windows build pipeline"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/08/teamviewer-fixes-critical-vulnerability-chain-update-quickly-cve-2026-125690/",
-      "cves": [
-        "CVE-2026-125690"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T18:54:05.515186+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-a995533ada87e9008f8a6b17",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:a995533ada87e9008f8a6b17",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-08T18:39:44+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "TeamViewer has fixed a critical vulnerability chain (CVE-2026-125690) in its client apps that could allow remote attackers to execute code on affected devices, with no user interaction required. The company has also implemented a temporary server-side protective measure that limits who can connect to vulnerable devices, thus reducing the risk of exploitation while users upgrade to a fixed version. About CVE-2026-125690 CVE-2026-125690 is a chain of still unspecified vulnerabilities that was reported through the company’s … More → The post TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690) appeared first on Help Net Security .",
-      "summary_excerpt": "TeamViewer has fixed a critical vulnerability chain (CVE-2026-125690) in its client apps that could allow remote attackers to execute code on affected devices, with no user interaction required. The company has also implemented a temporary server-side protective measure that limits who can connect to vulnerable devices, thus reducing the risk of exploitation while users upgrade to a fixed version. About CVE-2026-125690 CVE-2026-125690 is a chain of still unspecified vulnerabilities that was reported through the company’s … More → The post TeamViewer fixes critical vulnerability chain, update q",
-      "threat_actors": [],
-      "title": "TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)"
     },
     {
       "ai_relevance": "none",
@@ -448,6 +454,56 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://www.securityweek.com/hashicorp-restricts-software-releases-following-cyberattack/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T22:52:26.855782+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-f26f9cf8d0027fed3b43f118",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:f26f9cf8d0027fed3b43f118",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-08T22:29:32+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+      "summary_excerpt": "Attackers abused two HashiCorp bot accounts to steal secrets, including credentials that could be used to sign and ship releases. The post HashiCorp Restricts Software Releases Following Cyberattack appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "HashiCorp Restricts Software Releases Following Cyberattack"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://news.yahoo.co.jp/pickup/6605517?source=rss",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T22:39:18.769911+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-a105e868a627d40f754ca23c",
+      "primary_category": "other",
+      "public_article_id": "url:a105e868a627d40f754ca23c",
+      "public_tags": [],
+      "published_at": "2026-12-08T21:52:03+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Yahoo!ニュース IT",
+      "summary": null,
+      "summary_excerpt": null,
+      "threat_actors": [],
+      "title": "新潟県の婚活システム 情報漏えい"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/08/news090.html",
       "cves": [],
       "document_form": "single_story",
@@ -517,67 +573,6 @@
       "summary_excerpt": "NVIDIAのLinux向けGPUドライバに脆弱性が明らかとなった。修正版を提供している。",
       "threat_actors": [],
       "title": "NVIDIAのLinux向けGPUドライバに脆弱性 - 修正版を公開"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://any.run/cybersecurity-blog/ai-powered-cyberattacks-2026/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T20:09:13.255643+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-d78acc38bdc72b795dfd4c33",
-      "primary_category": "ai_security",
-      "public_article_id": "url:d78acc38bdc72b795dfd4c33",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-08T20:03:34+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "ANY.RUN Cybersecurity Blog",
-      "summary": "AI agents are taking on increasingly complex tasks within cyberattacks, accelerating operations that previously required considerable time and human expertise. Meanwhile, SOC and MSSP analysts still spend hours investigating suspicious files, manually enriching alerts, correlating indicators, and preparing reports. This creates a growing imbalance between attackers and defenders. Adversaries can expand their operations without a […] The post AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027 appeared first on ANY.RUN's Cybersecurity Blog .",
-      "summary_excerpt": "AI agents are taking on increasingly complex tasks within cyberattacks, accelerating operations that previously required considerable time and human expertise. Meanwhile, SOC and MSSP analysts still spend hours investigating suspicious files, manually enriching alerts, correlating indicators, and preparing reports. This creates a growing imbalance between attackers and defenders. Adversaries can expand their operations without a […] The post AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027 appeared first on ANY.RUN's Cybersecurity Blog .",
-      "threat_actors": [],
-      "title": "AI-Powered Cyberattacks in 2026: Why SOC Capacity Will Matter More Than Ever in 2027"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/south-korean-battery-maker-lg-energy-solution-resumes-production-following-cyberattack/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T20:23:05.637426+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-3909ab152f48eaa91a65e81a",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:3909ab152f48eaa91a65e81a",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-08T19:50:20+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
-      "summary_excerpt": "LG Energy Solution, which supplies major automakers such as Tesla and General Motors, said in proactively took systems offline after detecting an “external cyberattack”. The post South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "South Korean Battery Maker LG Energy Solution Resumes Production Following Cyberattack"
     }
   ],
   "rising": [],
@@ -887,32 +882,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Cobalt Strike licenses revoked by Fortra after security incident",
-    "【HOTTEST #1 / Heat 83】AI vulnerability discovery runs inside the Windows build pipeline",
-    "【LATEST #2】コンタクトレンズのアイシティに不正アクセス　情報漏えいの有無は",
-    "【HOTTEST #2 / Heat 75】TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-    "【LATEST #3】P0 Security lets teams test AI agent access policies before enforcement",
+    "【LATEST #1】HashiCorp Restricts Software Releases Following Cyberattack",
+    "【HOTTEST #1 / Heat 75】TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
+    "【LATEST #2】新潟県の婚活システム 情報漏えい",
+    "【HOTTEST #2 / Heat 74.7】AI vulnerability discovery runs inside the Windows build pipeline",
+    "【LATEST #3】Cobalt Strike licenses revoked by Fortra after security incident",
     "【HOTTEST #3 / Heat 67.5】複数のセイコーエプソン製インクジェットプリンターにおけるNULLポインタ参照の脆弱性",
-    "【LATEST #4】5 AI Attacks of 2026: What to Test on Your Website Now",
+    "【LATEST #4】コンタクトレンズのアイシティに不正アクセス　情報漏えいの有無は",
     "【HOTTEST #4 / Heat 67.5】Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)",
-    "【LATEST #5】CISA orders feds to mitigate exploited Exchange flaw by Thursday",
+    "【LATEST #5】P0 Security lets teams test AI agent access policies before enforcement",
     "【HOTTEST #5 / Heat 67.5】2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-05T13:00:00+00:00",
-    "last_as_of": "2026-12-08T13:00:00+00:00",
+    "first_as_of": "2026-12-05T14:00:00+00:00",
+    "last_as_of": "2026-12-08T14:00:00+00:00",
     "unique_snapshots_used": 67,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-08T13:00:00+00:00",
-  "heat_as_of": "2026-12-08T13:00:00+00:00",
+  "news_as_of": "2026-12-08T14:00:00+00:00",
+  "heat_as_of": "2026-12-08T14:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31302,
-  "last_published_at": "2026-12-08T22:05:17.327511+09:00",
-  "publication_slot_jst": "2026-12-08T22:00:00+09:00"
+  "news_catalog_count": 31304,
+  "last_published_at": "2026-12-08T23:05:17.907523+09:00",
+  "publication_slot_jst": "2026-12-08T23:00:00+09:00"
 }
