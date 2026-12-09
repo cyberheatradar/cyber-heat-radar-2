@@ -1,6 +1,6 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-09T19:40:03.517380+00:00",
+  "source_snapshot_generated_at": "2026-12-09T20:40:03.381565+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
@@ -84406,6 +84406,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:0a15113171826190cf57f26d",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "apiキー",
+          "AIエージェント",
+          "sandbox"
+        ],
+        "url": "https://qiita.com/supportapp3/items/e69ee3567d8e3d5afc8b",
+        "title": "Claude Code でキーを残さない settings.json テンプレート（コピペ用）：deny だけでは grep -r で .env が読め、値1つの型ミスで deny ごと無効になった（Claude Code 2.1.337で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-10T05:35:19+09:00",
+        "excerpt": "先に結論 Claude Code に API キーを読ませない・残さないための ~/.claude/settings.json を、 Claude Code 2.1.337 で1項目ずつ確かめてからテンプレートにしました。モデルにはつながず、ダミーの API サーバーとダミーキーだけで試しています。 permissions.deny の Read(**/.env) は、Read・Edit・ cat .env を止めた。でも grep -r DUMMY . は承認なしで動き、 .env ・ sub/.env ・ .env.local の中身を全部返した 。 Bash(python3 *) を許可したときの python3 で開くのも素通り sandbox を有効にすると、同じ grep -r と python3 は Permission denied になった（deny のパスがサンドボックスの読み取り禁止にも足される） cleanupPeriodDays を 0 や \"7\" （文字列）にしただけで、同じファイルの deny がまるごと無効になった"
+      },
+      {
+        "id": "qiita:938ab39766f8e3d82f651331",
+        "source": "qiita",
+        "author_tags": [
+          "AIガバナンス",
+          "オープンウェイト",
+          "Security",
+          "AIエージェント",
+          "リスク管理"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/7c2922af0670a28685b7",
+        "title": "公開した重みは回収できない。オープンウェイトの安全性は、公開前の評価と実行環境で決める",
+        "author": "mhamadajp",
+        "published_at": "2026-12-10T05:02:06+09:00",
+        "excerpt": "新しい版を公開しても、すでに保存した重みは動き続ける 金曜の午後です。検証用のクラウドに、オープンウェイトのモデルを置いてあります。提供企業が、安全対策を強めた新しい版を公開しました。APIのサービスなら、古い版への呼び出しを止められます。ディスクに保存した重みは、その停止では止まりません。先月、別のチームが追加学習したコピーも、同じ場所に保存されたままです。 これまでの生成AIでは、提供企業が利用者のアクセスを管理していました。アカウントを止める。危険な入力を拒否する。問題のある版を差し替える。必要なら、サービスごと止める。オープンウェイトでは、これらの方法が使えません。使えなくなる理由は、重みの置き場所です。 オープンウェイト とは、学習済みの重みを取得し、提供企業とは別の環境で実行できるモデルです。学習データや学習コードまで公開されるとは限りません。オープンソースとは別の言葉です。利用、改変、再配布の条件は、ライセンスごとに違います。 この違いを確認した資料は2つです。1つは、Concordia AIが2026年7月に出した State o"
+      },
+      {
         "id": "qiita:8a6b8abb742fbf017e7a80ae",
         "source": "qiita",
         "author_tags": [
@@ -113836,6 +113868,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:cfe071b47ad19e1691c8feb1",
+        "source": "medium",
+        "author_tags": [
+          "tryhackme",
+          "cybersecurity",
+          "soc-analyst",
+          "blue-team",
+          "splunk"
+        ],
+        "url": "https://medium.com/@nagibsherifn/benign-soc-lab-write-up-02bce094e69d",
+        "title": "Benign SOC Lab Write-up",
+        "author": "Nagib Sherif",
+        "published_at": "2026-12-09T20:19:29+00:00",
+        "excerpt": "We will investigate host-centric logs in this challenge room to find suspicious process execution using Splunk. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:19f6e33926fd9c124aa02d51",
+        "source": "medium",
+        "author_tags": [
+          "programming",
+          "ethical-hacking",
+          "technology",
+          "information-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@temitopebenjamin157/beyond-theory-why-hands-on-practice-is-important-in-cybersecurity-1ced1ea6c264",
+        "title": "Beyond Theory: Why Hands-On Practice Is Important in Cybersecurity",
+        "author": "Temitopebenjamin",
+        "published_at": "2026-12-09T20:09:38+00:00",
+        "excerpt": "By Akanbi Temitope Benjamen (DON SMART) Continue reading on Medium »"
+      },
       {
         "id": "medium:00f4a507aa290abad74e1195",
         "source": "medium",
