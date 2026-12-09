@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-09T08:05:20.278071+00:00",
-  "as_of": "2026-12-09T08:00:00+00:00",
-  "catalog_count": 31436,
+  "generated_at": "2026-12-09T09:05:04.574729+00:00",
+  "as_of": "2026-12-09T09:00:00+00:00",
+  "catalog_count": 31442,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,113 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:38:04.679046+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-2cac1da9bf1daa2fcde3d9e0",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:2cac1da9bf1daa2fcde3d9e0",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-09T17:25:38+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "summary_excerpt": "SAP released its December security updates with patches for 24 vulnerabilities, including two maximum-severity issues affecting its Commerce Cloud software and Kyma API Gateway. [...]",
+      "threat_actors": [],
+      "title": "SAP patches max severity flaws in Commerce Cloud, API Gateway"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://gigazine.net/news/20261209-linux-tcp-port-hijack/",
+      "cves": [
+        "CVE-2026-143532"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:24:17.991863+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-1584b5dccdf47166c2d9cd3d",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:1584b5dccdf47166c2d9cd3d",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-09T17:15:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "GIGAZINE",
+      "summary": "Linuxカーネルに管理者権限を持たないローカルユーザーでも他のユーザーが使用しているTCPポートを乗っ取れる脆弱(ぜいじゃく)性「CVE-2026-143532」が発見されました。脆弱性は2017年にリリースされたLinuxカーネル4.11で混入したもので、約9年間にわたって存在していたことになります。 続きを読む...",
+      "summary_excerpt": "Linuxカーネルに管理者権限を持たないローカルユーザーでも他のユーザーが使用しているTCPポートを乗っ取れる脆弱(ぜいじゃく)性「CVE-2026-143532」が発見されました。脆弱性は2017年にリリースされたLinuxカーネル4.11で混入したもので、約9年間にわたって存在していたことになります。 続きを読む...",
+      "threat_actors": [],
+      "title": "Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://news.mynavi.jp/techplus/kikaku/20261209-5481118/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:24:29.073447+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-1be8f23e4816c26fb5e8aac2",
+      "primary_category": "other",
+      "public_article_id": "url:1be8f23e4816c26fb5e8aac2",
+      "public_tags": [],
+      "published_at": "2026-12-09T17:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Mynavi TECH+ Security",
+      "summary": "AIがあらゆるものを変革しつつある中、セキュリティの捉え方もその例外ではない。攻撃者、防御側の組織の双方がAIを活用するようになり、両者の主戦場であるネットワークの重要性が飛躍的に高まっている。そこで、新たなセキュリティの形であり、これからのデファクトスタンダードとして注目されているのが、「ユニバーサルZTNA」と呼ばれる概念だ。",
+      "summary_excerpt": "AIがあらゆるものを変革しつつある中、セキュリティの捉え方もその例外ではない。攻撃者、防御側の組織の双方がAIを活用するようになり、両者の主戦場であるネットワークの重要性が飛躍的に高まっている。そこで、新たなセキュリティの形であり、これからのデファクトスタンダードとして注目されているのが、「ユニバーサルZTNA」と呼ばれる概念だ。",
+      "threat_actors": [],
+      "title": "AIを悪用しながら進化するサイバー脅威に対する、防御の4つの基本方針とその実践方法に迫る"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://techtarget.itmedia.co.jp/tt/article/2612/09/2000003866/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:24:32.328120+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-0d8c0ad073956ba95dbde37f",
+      "primary_category": "other",
+      "public_article_id": "url:0d8c0ad073956ba95dbde37f",
+      "public_tags": [],
+      "published_at": "2026-12-09T16:50:19+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "TechTarget Japan Security",
+      "summary": "「Exchange Server」のゼロデイ脆弱性は2026年12月の更新プログラムでも未修正だ。「Tera Term」の脆弱性8件と、「Windows 11」の起動不能の不具合は修正された。",
+      "summary_excerpt": "「Exchange Server」のゼロデイ脆弱性は2026年12月の更新プログラムでも未修正だ。「Tera Term」の脆弱性8件と、「Windows 11」の起動不能の不具合は修正された。",
+      "threat_actors": [],
+      "title": "Exchangeのゼロデイが12月の更新プログラムでも未修正、Tera Termに脆弱性――今朝の情シスニュース"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/",
@@ -155,114 +262,39 @@
       "summary_excerpt": null,
       "threat_actors": [],
       "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T16:38:02.205064+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-698cf4be909cc6dc39f2f10e",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:698cf4be909cc6dc39f2f10e",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-09T15:22:36+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
-      "summary_excerpt": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
-      "threat_actors": [],
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T16:38:02.311406+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-336e0ce7e8e4586e75a28d9a",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:336e0ce7e8e4586e75a28d9a",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "neutral",
-          "key": "cloud_security",
-          "label": "Cloud Security"
-        }
-      ],
-      "published_at": "2026-12-09T15:22:09+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
-      "summary_excerpt": "Ivanti, SAP, and WatchGuard released patches yesterday for critical flaws in their enterprise software and firewalls, including three rated a maximum 10.0 on the CVSS scale that need no login to exploit. The most severe allows a remote attacker to run code on Ivanti IT Service Management (ITSM) servers, while the other two allow outsiders to read and change protected data in SAP Commerce Cloud",
-      "threat_actors": [],
-      "title": "Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.theregister.com/security/2026/12/09/openwrt-shrinks-security-support-window-citing-its-small-and-part-time-team/5315472",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T16:09:23.527259+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-6ac615b22676d14bcbf97618",
-      "primary_category": "other",
-      "public_article_id": "url:6ac615b22676d14bcbf97618",
-      "public_tags": [],
-      "published_at": "2026-12-09T15:17:35+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Register Security",
-      "summary": "This is not great news, given the open-source router OS is widely used by commercial vendors",
-      "summary_excerpt": "This is not great news, given the open-source router OS is widely used by commercial vendors",
-      "threat_actors": [],
-      "title": "OpenWrt shrinks security support window, citing its small and part-time team"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvn.jp/jp/JVN47533099/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T14:22:56.074372+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-49db725e6ffc65ebaf9432bb",
-      "primary_category": "other",
-      "public_article_id": "url:49db725e6ffc65ebaf9432bb",
-      "public_tags": [],
-      "published_at": "2026-12-09T14:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "JVN",
-      "summary": "アルファサード株式会社が提供するPowerCMSには、OSコマンドインジェクションの脆弱性が存在します。",
-      "summary_excerpt": "アルファサード株式会社が提供するPowerCMSには、OSコマンドインジェクションの脆弱性が存在します。",
-      "threat_actors": [],
-      "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性"
     }
   ],
   "hottest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://gigazine.net/news/20261209-linux-tcp-port-hijack/",
+      "cves": [
+        "CVE-2026-143532"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:24:17.991863+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-1584b5dccdf47166c2d9cd3d",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:1584b5dccdf47166c2d9cd3d",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-09T17:15:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "GIGAZINE",
+      "summary": "Linuxカーネルに管理者権限を持たないローカルユーザーでも他のユーザーが使用しているTCPポートを乗っ取れる脆弱(ぜいじゃく)性「CVE-2026-143532」が発見されました。脆弱性は2017年にリリースされたLinuxカーネル4.11で混入したもので、約9年間にわたって存在していたことになります。 続きを読む...",
+      "summary_excerpt": "Linuxカーネルに管理者権限を持たないローカルユーザーでも他のユーザーが使用しているTCPポートを乗っ取れる脆弱(ぜいじゃく)性「CVE-2026-143532」が発見されました。脆弱性は2017年にリリースされたLinuxカーネル4.11で混入したもので、約9年間にわたって存在していたことになります。 続きを読む...",
+      "threat_actors": [],
+      "title": "Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html",
@@ -292,6 +324,66 @@
       "summary_excerpt": "A critical vulnerability in classic ASP.NET, the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS, in yesterday's monthly security updates, and no attacks using it have been reported. The flaw",
       "threat_actors": [],
       "title": "Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000194.html",
+      "cves": [
+        "CVE-2026-125615"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:24:24.504426+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-bb9a47a6f3bd4f77ff1c82be",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:bb9a47a6f3bd4f77ff1c82be",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-09T14:04:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "アルファサード株式会社が提供するPowerCMSには、次の脆弱性が存在します。 mt-wizard.cgiにおけるOSコマンドインジェクション（CWE-78）- CVE-2026-125615 この脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。",
+      "summary_excerpt": "アルファサード株式会社が提供するPowerCMSには、次の脆弱性が存在します。 mt-wizard.cgiにおけるOSコマンドインジェクション（CWE-78）- CVE-2026-125615 この脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。",
+      "threat_actors": [],
+      "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000192.html",
+      "cves": [
+        "CVE-2026-59264"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:24:24.621245+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-f3d70ac01dfc1240f9aa4e31",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:f3d70ac01dfc1240f9aa4e31",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-09T12:06:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "Apache OpenOfficeのインストーラには、DLLを読み込む際の検索パスに問題があり、同一ディレクトリに存在する特定のDLLを読み込んでしまう次の脆弱性が存在します。 ファイル検索パスの制御不備（CWE-427）- CVE-2026-59264 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：GMOサイバーセキュリティ byイエラエ株式会社 松本 一真 氏",
+      "summary_excerpt": "Apache OpenOfficeのインストーラには、DLLを読み込む際の検索パスに問題があり、同一ディレクトリに存在する特定のDLLを読み込んでしまう次の脆弱性が存在します。 ファイル検索パスの制御不備（CWE-427）- CVE-2026-59264 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：GMOサイバーセキュリティ byイエラエ株式会社 松本 一真 氏",
+      "threat_actors": [],
+      "title": "Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性"
     },
     {
       "ai_relevance": "primary",
@@ -377,6 +469,28 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://techtarget.itmedia.co.jp/tt/article/2612/09/2000003866/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-09T17:24:32.328120+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-0d8c0ad073956ba95dbde37f",
+      "primary_category": "other",
+      "public_article_id": "url:0d8c0ad073956ba95dbde37f",
+      "public_tags": [],
+      "published_at": "2026-12-09T16:50:19+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "TechTarget Japan Security",
+      "summary": "「Exchange Server」のゼロデイ脆弱性は2026年12月の更新プログラムでも未修正だ。「Tera Term」の脆弱性8件と、「Windows 11」の起動不能の不具合は修正された。",
+      "summary_excerpt": "「Exchange Server」のゼロデイ脆弱性は2026年12月の更新プログラムでも未修正だ。「Tera Term」の脆弱性8件と、「Windows 11」の起動不能の不具合は修正された。",
+      "threat_actors": [],
+      "title": "Exchangeのゼロデイが12月の更新プログラムでも未修正、Tera Termに脆弱性――今朝の情シスニュース"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/",
       "cves": [],
       "document_form": "single_story",
@@ -424,39 +538,22 @@
       "summary_excerpt": "A flaw in HTTP.sys, the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw, tracked as",
       "threat_actors": [],
       "title": "IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers"
-    },
+    }
+  ],
+  "rising": [],
+  "persistent_hot": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
-      "cves": [],
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000190.html",
+      "cves": [
+        "CVE-2026-131907"
+      ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-09T16:38:00.650766+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-0a6223cd19dcc82d603eafa4",
-      "primary_category": "other",
-      "public_article_id": "url:0a6223cd19dcc82d603eafa4",
-      "public_tags": [],
-      "published_at": "2026-12-09T15:56:01+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "ITmedia NEWS Bursts",
-      "summary": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。",
-      "summary_excerpt": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。",
-      "threat_actors": [],
-      "title": "国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T16:38:02.205064+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-698cf4be909cc6dc39f2f10e",
+      "first_seen_at": "2026-12-07T17:53:37.961890+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-3524b8077a8c522681b1db0b",
       "primary_category": "vulnerability",
-      "public_article_id": "url:698cf4be909cc6dc39f2f10e",
+      "public_article_id": "url:3524b8077a8c522681b1db0b",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -464,64 +561,17 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-09T15:22:36+09:00",
+      "published_at": "2026-12-07T14:06:00+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
-      "summary_excerpt": "Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197",
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "総務省が提供する会計帳簿・収支報告書等作成ソフトには、次の脆弱性が存在します。 クロスサイトスクリプティング（CWE-79）- CVE-2026-131907 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：チームみらい 中原道智 氏",
+      "summary_excerpt": "総務省が提供する会計帳簿・収支報告書等作成ソフトには、次の脆弱性が存在します。 クロスサイトスクリプティング（CWE-79）- CVE-2026-131907 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：チームみらい 中原道智 氏",
       "threat_actors": [],
-      "title": "Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them"
+      "title": "会計帳簿・収支報告書等作成ソフトにおけるクロスサイトスクリプティングの脆弱性"
     },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvn.jp/jp/JVN47533099/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T14:22:56.074372+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-49db725e6ffc65ebaf9432bb",
-      "primary_category": "other",
-      "public_article_id": "url:49db725e6ffc65ebaf9432bb",
-      "public_tags": [],
-      "published_at": "2026-12-09T14:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "JVN",
-      "summary": "アルファサード株式会社が提供するPowerCMSには、OSコマンドインジェクションの脆弱性が存在します。",
-      "summary_excerpt": "アルファサード株式会社が提供するPowerCMSには、OSコマンドインジェクションの脆弱性が存在します。",
-      "threat_actors": [],
-      "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.security-next.com/193961",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T14:08:05.044814+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-c69d6aa550444623fa0022c8",
-      "primary_category": "other",
-      "public_article_id": "url:c69d6aa550444623fa0022c8",
-      "public_tags": [],
-      "published_at": "2026-12-09T13:18:21+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Security NEXT",
-      "summary": "Adobeは、ウェブアプリケーション基盤「Adobe ColdFusion」のセキュリティアップデートを公開した。クリティカルとされる脆弱性を含む19件に対処している。",
-      "summary_excerpt": "Adobeは、ウェブアプリケーション基盤「Adobe ColdFusion」のセキュリティアップデートを公開した。クリティカルとされる脆弱性を含む19件に対処している。",
-      "threat_actors": [],
-      "title": "「Adobe ColdFusion」に深刻な脆弱性 - 修正版を公開"
-    }
-  ],
-  "rising": [],
-  "persistent_hot": [
     {
       "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
@@ -749,28 +799,6 @@
       "summary_excerpt": "Principal Financial Group suffered a security breach that prompted the company to take all its systems offline, causing service disruptions for customers over the past several days. [...]",
       "threat_actors": [],
       "title": "Principal Financial Group hit by cyberattack, takes systems offline"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046609.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-07T12:54:31.609276+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-111201856866f5055c2957a0",
-      "primary_category": "other",
-      "public_article_id": "url:111201856866f5055c2957a0",
-      "public_tags": [],
-      "published_at": "2026-12-07T11:09:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "Azure API Managementの不適切な認可により、不正な攻撃者がネットワーク上で権限を昇格させることが可能になります。",
-      "summary_excerpt": "Azure API Managementの不適切な認可により、不正な攻撃者がネットワーク上で権限を昇格させることが可能になります。",
-      "threat_actors": [],
-      "title": "マイクロソフトのAzure API Management (APIM)における不正な認証に関する脆弱性"
     }
   ],
   "timeseries_status": {
@@ -791,32 +819,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定",
-    "【HOTTEST #1 / Heat 75】Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-    "【LATEST #2】ビットコイン開発者らがポスト量子アップグレードの詳細を発表、新たなSHRINCS署名方式と従来型の強化版であるP-521楕円曲線のハイブリッド方式",
-    "【HOTTEST #2 / Heat 73】「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
-    "【LATEST #3】IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers",
-    "【HOTTEST #3 / Heat 67.5】CVE-2026-142748: Defending Against Unauthenticated RCE (NemesIIS) in Microsoft IIS and ASP.NET",
-    "【LATEST #4】国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか　新システムへの移行直後に被害",
-    "【HOTTEST #4 / Heat 67.5】TeamViewer fixes critical vulnerability chain, update quickly! (CVE-2026-125690)",
-    "【LATEST #5】Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
-    "【HOTTEST #5 / Heat 65】不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定"
+    "【LATEST #1】SAP patches max severity flaws in Commerce Cloud, API Gateway",
+    "【HOTTEST #1 / Heat 75】Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在",
+    "【LATEST #2】Linuxに管理者権限なしでTCPポートを乗っ取れる脆弱性が発見される、約9年間にわたって存在",
+    "【HOTTEST #2 / Heat 75】Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request",
+    "【LATEST #3】AIを悪用しながら進化するサイバー脅威に対する、防御の4つの基本方針とその実践方法に迫る",
+    "【HOTTEST #3 / Heat 75】PowerCMSにおけるOSコマンドインジェクションの脆弱性",
+    "【LATEST #4】Exchangeのゼロデイが12月の更新プログラムでも未修正、Tera Termに脆弱性――今朝の情シスニュース",
+    "【HOTTEST #4 / Heat 75】Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性",
+    "【LATEST #5】不正アクセスで休館の「109シネマズ」11日に全館再開　チケットは窓口と券売機で販売、オンラインは再開未定",
+    "【HOTTEST #5 / Heat 73】「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-06T08:00:00+00:00",
-    "last_as_of": "2026-12-09T08:00:00+00:00",
+    "first_as_of": "2026-12-06T09:00:00+00:00",
+    "last_as_of": "2026-12-09T09:00:00+00:00",
     "unique_snapshots_used": 67,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-09T08:00:00+00:00",
-  "heat_as_of": "2026-12-09T08:00:00+00:00",
+  "news_as_of": "2026-12-09T09:00:00+00:00",
+  "heat_as_of": "2026-12-09T09:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31436,
-  "last_published_at": "2026-12-09T17:05:41.582646+09:00",
-  "publication_slot_jst": "2026-12-09T17:00:00+09:00"
+  "news_catalog_count": 31442,
+  "last_published_at": "2026-12-09T18:05:19.071322+09:00",
+  "publication_slot_jst": "2026-12-09T18:00:00+09:00"
 }

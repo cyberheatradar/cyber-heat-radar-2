@@ -1,9 +1,86 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-09T07:40:03.510235+00:00",
+  "source_snapshot_generated_at": "2026-12-09T08:40:03.686512+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:761d7a8a930e539c2804171f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OCR",
+          "日付",
+          "介護"
+        ],
+        "url": "https://zenn.dev/kurojica/articles/28a4be0c831b70",
+        "title": "書類内の日付を、項目名とセットで読み取る機能を作ってみた",
+        "author": "堂上 拓",
+        "published_at": "2026-12-09T08:26:35.268000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7bf27a77444ef68dcad9f286",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "CSS",
+          "Python",
+          "Test",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/hakaru_design/articles/094b327dc35568",
+        "title": "AIに作らせた画面を採点する前に、採点コードを3つの例で試す",
+        "author": "測るデザイナー",
+        "published_at": "2026-12-09T08:24:36.799000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5f1f70ffcb06b79c266f3dd1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "PDF"
+        ],
+        "url": "https://zenn.dev/kovatools/articles/43dd501e81c04a",
+        "title": "機密PDFをサーバーに1バイトも送らず結合・分割・墨消しするブラウザ完結ツール（pdf-lib）と10万行CSV処理の実装",
+        "author": "KovaTools Studio",
+        "published_at": "2026-12-09T08:23:13.408000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:73da6d1490b16691666c0bc7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Microsoft 365",
+          "Copilot",
+          "GitHub Copilot",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/ikyos0612/articles/m365-copilot-cowork-github-copilot",
+        "title": "Copilot・Cowork・GitHub Copilot の違いと使い分け",
+        "author": "ikyos0612",
+        "published_at": "2026-12-09T08:11:56.685000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1320950391cbbe7ddfbe6071",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "マネジメント",
+          "キャリア",
+          "働き方",
+          "seciモデル"
+        ],
+        "url": "https://zenn.dev/sdb_blog/articles/masanori-blog-003",
+        "title": "「若手がサボってる」はマネージャーの怠慢じゃない？ AI時代に業務フローの棚卸しと「理解・判断・責任」が必要な理由",
+        "author": "M.Tamura",
+        "published_at": "2026-12-09T08:00:05.799000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f4a0916538480f6477b18023",
         "source": "zenn",
@@ -83205,6 +83282,49 @@
     ],
     "qiita": [
       {
+        "id": "qiita:c952b39e3c8488ecb29f87e7",
+        "source": "qiita",
+        "author_tags": [
+          "CSP",
+          "cloudflare",
+          "JavaScript",
+          "Security",
+          "個人開発"
+        ],
+        "url": "https://qiita.com/AZRES/items/cebf48d67980ac0f8f3d",
+        "title": "静的サイトのCSPを `script-src 'self'` まで引き上げた話 — Cloudflare cf移行・JS外部化・検証自動化",
+        "author": "AZRES",
+        "published_at": "2026-12-09T17:38:01+09:00",
+        "excerpt": "ブラジルの小さなチームでC#/.NETのゲームエンジンを開発している。その公開サイトは単なるランディングページではなく、多言語ページ、法的文書、開発ログ、インタラクティブなデモを抱える静的サイトになっていた。今回、そのサイトを「動いているページ」から「検証可能なプロダクション artifact」へ移した時の記録を残す。 対象は静的サイトなので、認証・DB・決済・サーバ側フォームは存在しない。それでもXSSによる改ざん、フィッシング、iframeの悪用、意図しない外部接続は防ぐ価値がある。 1. 最初の問題: inline JavaScriptが大きすぎる ホームページには約95KBのinline JavaScriptがあった。動作はしていたが、次の問題があった。 HTMLが巨大で差分管理しにくい ブラウザキャッシュを分離できない onclick / oninput / onsubmit がHTML内に散らばる CSPを強くできない 最初のCSPはこの程度だった。 Content-Security-Policy: default-src 'self"
+      },
+      {
+        "id": "qiita:9991a51817ec7f52af4ade2c",
+        "source": "qiita",
+        "author_tags": [
+          "Nikto",
+          "Security"
+        ],
+        "url": "https://qiita.com/gyoza_mori/items/54847347639c20976ce7",
+        "title": "NiktoでWebサイトの脆弱性を確認してみよう！！",
+        "author": "gyoza_mori",
+        "published_at": "2026-12-09T17:06:27+09:00",
+        "excerpt": "注意事項 本記事はローカルの検証環境で実施しています。 検証環境や管理権限のない外部サイトへのスキャンは行わないでください。 Nikto とは？ セキュリティ専門家、侵入テスト担当者、システム管理者向けに設計されたオープンソースの Web サーバースキャナのことです 1 。 主な特徴 幅広いリスクを網羅 : 8,000 種以上の危険なファイル、古いバージョン、設定ミス、情報漏洩を一括チェック 構成の自動特定・更新 : サーバーの環境を自動分析し、診断データも常に最新へアップデート可能 柔軟なレポート出力 : 1 回のスキャンで複数形式に出力でき、手動確認にも自動化にも便利 精度と網羅性を最優先 : 誤検知を抑える仕組みを備え、スピードよりも「漏れのない正確な結果」を重視 検証環境 今回使用した環境は以下のとおりです。 項目 使用環境 攻撃・検証用OS Kali Linux 2024.2 （公式リポジトリ： GitLab ） 使用ツール Nikto 2.5.0 脆弱なWebアプリケーション OWASP-BWA 1.2 検証対象 Peruggia （"
+      },
+      {
+        "id": "qiita:7b8e1572b52c56f980522a84",
+        "source": "qiita",
+        "author_tags": [
+          "SSH",
+          "OpenSSH",
+          "Security"
+        ],
+        "url": "https://qiita.com/yush/items/5e506dffeb407ccab78a",
+        "title": "OpenSSHに耐量子のログイン鍵が来た！ mldsa44-ed25519を試す",
+        "author": "yush",
+        "published_at": "2026-12-09T16:49:38+09:00",
+        "excerpt": "ssh-keygenでログイン鍵を作る 対応バージョン：OpenSSH 10.6以降 ssh-keygen -t mldsa44-ed25519 Ed25519を残す理由 前提として、mldsa44-ed25519は耐量子署名のML-DSA-44と従来のEd25519を組み合わせです。 原文： However, given the relative novelty of the post-quantum algorithms, it is desirable to use composite schemes that combine post-quantum and classical algorithms to protect against quantum attacks while ensuring the composite scheme remains at least as secure as the chosen classical algorithm alone, should a vulnerability be discove"
+      },
+      {
         "id": "qiita:cfc69dcb337bcfbbc485ec2d",
         "source": "qiita",
         "author_tags": [
@@ -112298,6 +112418,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:1520bbcce750ed932d34c0b1",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "data-breach",
+          "technology",
+          "cloudflare",
+          "tech"
+        ],
+        "url": "https://medium.com/@SatyamPathania/cloudflare-actually-got-hacked-2d6198252f89",
+        "title": "Cloudflare Actually Got Hacked?",
+        "author": "Satyam Pathania",
+        "published_at": "2026-12-09T08:29:17+00:00",
+        "excerpt": "No, there is no confirmed evidence that Cloudflare’s core network has been hacked. But here’s why the rumours are getting attention, and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:38754d5da88d13de824b1a19",
+        "source": "medium",
+        "author_tags": [
+          "5",
+          "cybersecurity",
+          "company",
+          "best",
+          "orlando"
+        ],
+        "url": "https://medium.com/@ji5t2j2yg_7751/best-cybersecurity-companies-in-orlando-5-local-security-providers-8dc6fc909761",
+        "title": "Best Cybersecurity Companies in Orlando: 5 Local Security Providers",
+        "author": "Jitjyg",
+        "published_at": "2026-12-09T08:25:24+00:00",
+        "excerpt": "Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5e8486e514ad21ffd514a5ce",
+        "source": "medium",
+        "author_tags": [
+          "orlando",
+          "business",
+          "small",
+          "cybersecurity",
+          "protect"
+        ],
+        "url": "https://medium.com/@nattigl7/cybersecurity-in-orlando-how-small-businesses-protect-against-common-threats-22b2fb01a1c8",
+        "title": "Cybersecurity in Orlando: How Small Businesses Protect Against Common Threats",
+        "author": "Nattigl",
+        "published_at": "2026-12-09T08:24:58+00:00",
+        "excerpt": "Continue reading on Medium »"
+      },
       {
         "id": "medium:9ea093a0744b26d7f39c4c27",
         "source": "medium",
