@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-09T16:05:48.074289+00:00",
-  "as_of": "2026-12-09T16:00:00+00:00",
-  "catalog_count": 31492,
+  "generated_at": "2026-12-09T17:05:12.032467+00:00",
+  "as_of": "2026-12-09T17:00:00+00:00",
+  "catalog_count": 31496,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,36 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T01:08:05.963916+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-c9e11de9164cd187d3cacb8d",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:c9e11de9164cd187d3cacb8d",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T00:52:58+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "summary_excerpt": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "threat_actors": [],
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://isc.sans.edu/diary/33592",
@@ -65,6 +95,36 @@
       "summary_excerpt": "Social engineering attacks in 2026 exposed weaknesses in employee identity verification, from IT support impersonation to fraudulent recruitment. Specops Software examines lessons from these attacks and how organizations can strengthen identity security across onboarding and account recovery. [...]",
       "threat_actors": [],
       "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
+      "cves": [
+        "CVE-2026-136270"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T01:38:05.642231+09:00",
+      "heat_score": 55.0,
+      "permalink_id": "article-url-180c455b0154719c0f3fe224",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:180c455b0154719c0f3fe224",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-09T23:54:01+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+      "summary_excerpt": "A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through",
+      "threat_actors": [],
+      "title": "26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian"
     },
     {
       "ai_relevance": "none",
@@ -152,6 +212,39 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T01:38:05.782677+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-6796bc275394c3357d7980cf",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:6796bc275394c3357d7980cf",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-09T23:27:04+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "summary_excerpt": "Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls",
+      "threat_actors": [],
+      "title": "New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/hackers-target-ivanti-itsm-a-day-after-max-severity-flaw-comes-to-light/",
       "cves": [],
       "document_form": "single_story",
@@ -199,93 +292,39 @@
       "summary_excerpt": "StormStealer pulls its final stage from a video that plays as a short black clip",
       "threat_actors": [],
       "title": "StormStealer Infostealer Hides Payload Inside Playable MP4 Video"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.huntress.com/blog/quickbooks-tech-support-scam",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T02:52:18.745122+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-33cab7928e98601d1dd62519",
-      "primary_category": "other",
-      "public_article_id": "url:33cab7928e98601d1dd62519",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-09T23:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Huntress Blog",
-      "summary": "A fake QuickBooks support call led to custom malware and a hidden user in QuickBooks Online. See how the scam works and why reimaging won't remove it.",
-      "summary_excerpt": "A fake QuickBooks support call led to custom malware and a hidden user in QuickBooks Online. See how the scam works and why reimaging won't remove it.",
-      "threat_actors": [],
-      "title": "QuickBooks Tech Support Scam Hides an Account in QBO"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/australia-post-data-breach-impacts-5-3-million-people/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T23:23:07.063940+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-b3099ce5ce0aff1c56ac59af",
-      "primary_category": "incident",
-      "public_article_id": "url:b3099ce5ce0aff1c56ac59af",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-12-09T22:59:31+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
-      "summary_excerpt": "The hackers accessed personal, contact, and employment information, but no banking or credit card details. The post Australia Post Data Breach Impacts 5.3 Million People appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Australia Post Data Breach Impacts 5.3 Million People"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/japan-cyberattack-political-party",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T22:52:33.995646+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-6ca7b4c1f116a83e00321fa8",
-      "primary_category": "incident",
-      "public_article_id": "url:6ca7b4c1f116a83e00321fa8",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-12-09T22:45:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
-      "summary_excerpt": "Japan’s Democratic Party for the People (DPP) said hackers had stolen the personal information of nearly 900 of its members and supporters after exploiting a flaw in its newly introduced membership management system.",
-      "threat_actors": [],
-      "title": "Japanese opposition party discloses data breach affecting hundreds of members"
     }
   ],
   "hottest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
+      "cves": [
+        "CVE-2026-145705"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T01:08:05.963916+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-c9e11de9164cd187d3cacb8d",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:c9e11de9164cd187d3cacb8d",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T00:52:58+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "summary_excerpt": "A new vulnerability dubbed IIS2Bleed (CVE-2026-145705) in Microsoft Windows allows unauthenticated remote attackers to read server memory and steal sensitive data, potentially leading to remote code execution (RCE) under certain IIS/ASP.NET configurations. [...]",
+      "threat_actors": [],
+      "title": "Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/09/nemesiis-cve-2026-142748-december-2026-patch-tuesday/",
@@ -414,7 +453,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-09T21:10:04.667140+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-2b04be850cd075354cdcafcd",
       "primary_category": "vulnerability",
       "public_article_id": "url:2b04be850cd075354cdcafcd",
@@ -561,36 +600,6 @@
       "summary_excerpt": "アルファサード株式会社が提供するPowerCMSには、次の脆弱性が存在します。 mt-wizard.cgiにおけるOSコマンドインジェクション（CWE-78）- CVE-2026-125615 この脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。",
       "threat_actors": [],
       "title": "PowerCMSにおけるOSコマンドインジェクションの脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000192.html",
-      "cves": [
-        "CVE-2026-59264"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T17:24:24.621245+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-f3d70ac01dfc1240f9aa4e31",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:f3d70ac01dfc1240f9aa4e31",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-09T12:06:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "Apache OpenOfficeのインストーラには、DLLを読み込む際の検索パスに問題があり、同一ディレクトリに存在する特定のDLLを読み込んでしまう次の脆弱性が存在します。 ファイル検索パスの制御不備（CWE-427）- CVE-2026-59264 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：GMOサイバーセキュリティ byイエラエ株式会社 松本 一真 氏",
-      "summary_excerpt": "Apache OpenOfficeのインストーラには、DLLを読み込む際の検索パスに問題があり、同一ディレクトリに存在する特定のDLLを読み込んでしまう次の脆弱性が存在します。 ファイル検索パスの制御不備（CWE-427）- CVE-2026-59264 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：GMOサイバーセキュリティ byイエラエ株式会社 松本 一真 氏",
-      "threat_actors": [],
-      "title": "Apache OpenOfficeのインストーラにおけるDLL読み込みに関する脆弱性"
     }
   ],
   "rising": [],
@@ -906,32 +915,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
-    "【HOTTEST #1 / Heat 75】Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
-    "【LATEST #2】What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-    "【HOTTEST #2 / Heat 75】NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
-    "【LATEST #3】Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX",
-    "【HOTTEST #3 / Heat 75】Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
-    "【LATEST #4】Woolworths halts online shopping after second cyberattack, customer data offered on dark web",
-    "【HOTTEST #4 / Heat 75】Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure",
-    "【LATEST #5】Cobalt Strike Returns Online After AI-Driven Cyber Incident",
-    "【HOTTEST #5 / Heat 75】NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework"
+    "【LATEST #1】Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "【HOTTEST #1 / Heat 75】Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE",
+    "【LATEST #2】NemesIIS - patch your Microsoft IIS servers immediately, (Wed, Dec 9th)",
+    "【HOTTEST #2 / Heat 75】Microsoft fixes NemesIIS, a one-request RCE hitting IIS, SharePoint and Exchange (CVE-2026-142748)",
+    "【LATEST #3】What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+    "【HOTTEST #3 / Heat 75】NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know",
+    "【LATEST #4】26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian",
+    "【HOTTEST #4 / Heat 75】Microsoft ‘NemesIIS’ Vulnerability Exploited Within Hours of Disclosure",
+    "【LATEST #5】Introducing Wiz Vulnerability Intel Exchange, powered by OpenVEX",
+    "【HOTTEST #5 / Heat 75】Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-06T16:00:00+00:00",
-    "last_as_of": "2026-12-09T16:00:00+00:00",
+    "first_as_of": "2026-12-06T17:00:00+00:00",
+    "last_as_of": "2026-12-09T17:00:00+00:00",
     "unique_snapshots_used": 67,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-09T16:00:00+00:00",
-  "heat_as_of": "2026-12-09T16:00:00+00:00",
+  "news_as_of": "2026-12-09T17:00:00+00:00",
+  "heat_as_of": "2026-12-09T17:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31492,
-  "last_published_at": "2026-12-10T01:06:02.373940+09:00",
-  "publication_slot_jst": "2026-12-10T01:00:00+09:00"
+  "news_catalog_count": 31496,
+  "last_published_at": "2026-12-10T02:05:26.291751+09:00",
+  "publication_slot_jst": "2026-12-10T02:00:00+09:00"
 }
