@@ -1,9 +1,85 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-09T06:40:03.930188+00:00",
+  "source_snapshot_generated_at": "2026-12-09T07:40:03.510235+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:f4a0916538480f6477b18023",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OWASP",
+          "セキュリティ対策",
+          "脅威モデリング",
+          "stride"
+        ],
+        "url": "https://zenn.dev/dmmdata/articles/a4e16cd3abb93f",
+        "title": "チームではじめる脅威モデリング",
+        "author": "ひなた",
+        "published_at": "2026-12-09T07:24:58.851000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:df5dedf3bb344d585bbc30ea",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OCI",
+          "Oracle Cloud",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/falcon0001/articles/acc15667e96aa6",
+        "title": "OCIでAIエージェント基盤を作る：全体設計と考え方",
+        "author": "ふぁるこん",
+        "published_at": "2026-12-09T07:22:01.277000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a2a80f0eb4453fd202731b55",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "開発標準",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/intprime/articles/devstd-06-subtract-not-add",
+        "title": "開発標準は、育てるより削るほうが大事だった",
+        "author": "dkano",
+        "published_at": "2026-12-09T07:01:42.184000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:15ecf48504197bf29eaf565e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "デザイン",
+          "UI",
+          "UX",
+          "Vibe Coding"
+        ],
+        "url": "https://zenn.dev/yoshiyasuohama/articles/cd3793f1874d81",
+        "title": "ぽまえらが生成AIで作らせたWebアーティファクトのUI/UXがゴミすぎて滅",
+        "author": "Yoshiyasu Ohama",
+        "published_at": "2026-12-09T07:00:07+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:973af59a305b368f8dda1d28",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "コードレビュー",
+          "llm"
+        ],
+        "url": "https://zenn.dev/marginalsoft_jp/articles/8eb020555e85a0",
+        "title": "AIがコードを書く時代、「人間によるコードレビュー」は消滅するのか？",
+        "author": "Horiuchi Kei",
+        "published_at": "2026-12-09T07:00:06.866000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:7a95c506397be80ed0b216ef",
         "source": "zenn",
@@ -83129,6 +83205,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:cfc69dcb337bcfbbc485ec2d",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "OAuth",
+          "Keycloak",
+          "Security"
+        ],
+        "url": "https://qiita.com/k-enomoto-oss/items/544cb5656492e26726af",
+        "title": "「署名OK」だけでは足りない: MCP Serverのアクセストークン検証",
+        "author": "k-enomoto-oss",
+        "published_at": "2026-12-09T16:34:42+09:00",
+        "excerpt": "はじめに MCP(Model Context Protocol)の認可は、OAuth 2.1の枠組みに沿っています。トークンを発行するのは認可サーバーですが、 受け取ったトークンが本当に使ってよいものかを判断するのは、MCP Server自身 です。認可サーバーにKeycloakやクラウドのIDサービスを使っていても、MCP Server側の検証が甘ければ別サービス向けのトークンや改ざんしたトークンが通ってしまいます。 本記事ではMCP Serverがアクセストークンの何を検証すべきかを次の順で整理します。 仕様がMCP Serverに求めていること やりがちなミスと、そこで起きる異常系(8パターン) KeycloakとMCP公式のPython SDKを使った実機検証 扱うのは、Streamable HTTP(HTTPベースのトランスポート)で公開するMCP Serverにおける リソースサーバーとしてのトークン検証 です。クライアント登録、認可コードフロー、DPoPやmTLSによるトークンの束縛は扱いません。 本記事は2026年11月時点での最"
+      },
+      {
+        "id": "qiita:8aecffa43246b774f3c454fd",
+        "source": "qiita",
+        "author_tags": [
+          "PHP",
+          "OpenSSL",
+          "pqc",
+          "耐量子暗号",
+          "Security"
+        ],
+        "url": "https://qiita.com/masakielastic/items/fcef0490ad0c6172ccf4",
+        "title": "PHPの耐量子暗号対応はこれからが本番 ― OpenSSL 3.5で解決できることと、今後の実装課題",
+        "author": "masakielastic",
+        "published_at": "2026-12-09T16:23:28+09:00",
+        "excerpt": "はじめに 2026年12月8日、PHP FoundationはPHPの耐量子暗号（Post-Quantum Cryptography、以下PQC）への対応状況と今後の方針を発表しました。 PHP and Post-Quantum Cryptography: Where We Stand 12月2日のNSAによる勧告を受け、RustやPythonなどのプログラミング言語の開発コミュニティでも、耐量子暗号への移行方針が示され始めています。 PHPについては、OpenSSL 3.5以降を利用することで、既存のPHPコードを変更せずに耐量子鍵交換を利用できるようになっています。 一方で、暗号鍵の生成、鍵カプセル化、通信状態の取得、ソフトウェアの電子署名など、PHP側で実装すべき課題は残されています。 本記事では、耐量子暗号そのものの解説よりも、PHP本体や拡張モジュール、ライブラリの開発コミュニティが今後取り組むべき課題に焦点を合わせます。 なお、開発状況は2026年12月9日時点のものです。 1. OpenSSL 3.5への更新で解決できること、できな"
+      },
+      {
+        "id": "qiita:a870e9f30ec9a2fe9722d9f0",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "脆弱性",
+          ".NET",
+          "nuget",
+          "初心者"
+        ],
+        "url": "https://qiita.com/futayubi5656/items/eb3ac20d7764e6c88b42",
+        "title": "「うちは .NET だから大丈夫」は危ない。2026年10月の脆弱性ラッシュで学ぶ、版と NuGet パッケージの見方",
+        "author": "futayubi5656",
+        "published_at": "2026-12-09T16:19:54+09:00",
+        "excerpt": "はじめに 2026年10月21日、PHP に重大な脆弱性が公表され、職場のチャットも一気に騒がしくなりました。 そのとき、後輩からこう聞かれました。 「うちは C# と .NET なので、関係ないですよね?」 PHP の件に限れば、そのとおりです。ところが同じ10月、.NET にも CVSS 9.4 の脆弱性が出ていました。Windows の Web サーバー(IIS)にも、よく使われる NuGet パッケージの先にも、穴が見つかっていました。 「どの言語を使っているか」だけで安全かどうかは決まりません。決めるのは、 どの版を使っているか と、 何を参照しているか です。この記事では、後輩に説明するためにまとめた内容を、Visual Studio の操作まで含めて整理します。 ⏱ 10秒まとめ 2026年10月は、PHP・Node.js・Java・.NET がそろって重大な修正を出した。安全な言語はない 修正版が出た「あと」が、いちばん危ない。修正の差分を見れば、誰でも穴の場所が分かるから 自分で入れた覚えのない NuGet パッケージにも穴はあ"
+      },
+      {
         "id": "qiita:02fb37a174f5cde6ccf898d1",
         "source": "qiita",
         "author_tags": [
@@ -112175,6 +112298,53 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:9ea093a0744b26d7f39c4c27",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "cybersecurity",
+          "technology",
+          "digital-forensics",
+          "incident-response"
+        ],
+        "url": "https://medium.com/@dunniel21/perang-kucing-kucingan-di-dunia-digital-mengungkap-timestomping-log-tampering-dan-steganografi-bb65a219915d",
+        "title": "Perang Kucing-Kucingan di Dunia Digital: Mengungkap Timestomping, Log Tampering, dan Steganografi",
+        "author": "Dunniel",
+        "published_at": "2026-12-09T07:19:52+00:00",
+        "excerpt": "Sebuah bedah forensik tentang bagaimana pelaku kejahatan siber menghapus jejak menggunakan teknik anti-forensik, dan bagaimana penyidik… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3f4fceb044af9af593872be7",
+        "source": "medium",
+        "author_tags": [
+          "mitre-attack",
+          "incident-response",
+          "soc-analyst",
+          "cybersecurity",
+          "threat-intelligence"
+        ],
+        "url": "https://medium.com/@info_39707/mapping-an-attack-to-mitre-att-ck-a-beginner-walkthrough-d2c55d962f9a",
+        "title": "Mapping an Attack to MITRE ATT&CK: A Beginner Walkthrough",
+        "author": "Skill IT Education | IT Training in Hyderabad",
+        "published_at": "2026-12-09T07:14:47+00:00",
+        "excerpt": "Take one realistic intrusion, follow it log by log, and turn it into a clear ATT&CK map your team can act on. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:52247d88e4a087fa739fc318",
+        "source": "medium",
+        "author_tags": [
+          "web-security-testing",
+          "ctf-writeup",
+          "cybersecurity",
+          "web-security"
+        ],
+        "url": "https://medium.com/@dwedar98/admin-gate-first-secret-browser-inbox-challenges-on-cyber-talents-c1b7937cbafc",
+        "title": "Admin gate first & Secret Browser & Inbox Challenges on Cyber Talents",
+        "author": "Mohamed Dwedar",
+        "published_at": "2026-12-09T07:10:39+00:00",
+        "excerpt": "Hi and welcome to another Web exploitation write-up, we will solve three challenges as each challenge is not complex so let’s get started. Continue reading on Medium »"
+      },
       {
         "id": "medium:02c5cba8396db13106796fb7",
         "source": "medium",
