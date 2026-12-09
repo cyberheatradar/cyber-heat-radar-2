@@ -1,9 +1,37 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-09T20:40:03.381565+00:00",
+  "source_snapshot_generated_at": "2026-12-09T21:40:03.250582+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:637c0ae7f7140190776d196b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "自動化",
+          "業務効率化"
+        ],
+        "url": "https://zenn.dev/easyprofitguide/articles/4c3b0771b1e400",
+        "title": "小さな業務自動化をAIで作る手順：フォーム→スプレッドシート→通知",
+        "author": "Easy Profit Guide",
+        "published_at": "2026-12-09T21:32:06.535000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e67d6435005ed5e9894bf9ae",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "自動化",
+          "ChatGPT"
+        ],
+        "url": "https://zenn.dev/easyprofitguide/articles/87aac6a2baa8e8",
+        "title": "AIツールで作業時間を半分にする：実際に回しているワークフロー",
+        "author": "Easy Profit Guide",
+        "published_at": "2026-12-09T21:30:47.179000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e45cd2e49588daec0a9bb351",
         "source": "zenn",
@@ -84406,6 +84434,36 @@
     ],
     "qiita": [
       {
+        "id": "qiita:036973d05c5e75d30110f27a",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "TryHackMe",
+          "WalkThrough"
+        ],
+        "url": "https://qiita.com/kk0128/items/1a1976193ef326018fc3",
+        "title": "【TryHackMe】Aster：Walkthrough",
+        "author": "kk0128",
+        "published_at": "2026-12-10T06:09:38+09:00",
+        "excerpt": "概要 TryHackMe「Aster」のWalkthroughです。 Task1 Q1 . Compromise the machine and locate user.txt ポートスキャンを実行します。 $ nmap -Pn -sCV -T4 -p- 10.49.165.248 -oN nmap_result PORT STATE SERVICE VERSION 22/tcp open ssh OpenSSH 7.2p2 Ubuntu 4ubuntu2.10 (Ubuntu Linux; protocol 2.0) | ssh-hostkey: | 2048 fe:e3:52:06:50:93:2e:3f:7a:aa:fc:69:dd:cd:14:a2 (RSA) | 256 9c:4d:fd:a4:4e:18:ca:e2:c0:01:84:8c:d2:7a:51:f2 (ECDSA) |_ 256 c5:93:a6:0c:01:8a:68:63:d7:84:16:dc:2c:0a:96:1d (ED25519) 80/tcp open ht"
+      },
+      {
+        "id": "qiita:fd2cba7c2ca0d2d96dd5bb4a",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "EDR",
+          "ランサムウェア",
+          "サイバーセキュリティ",
+          "ゼロトラスト"
+        ],
+        "url": "https://qiita.com/savor-speedup-dotage/items/c90bbf84ec9a755b473f",
+        "title": "署名済みツールによるセキュリティ無効化攻撃に対抗する：EDR運用のハマりどころと防護設計",
+        "author": "savor-speedup-dotage",
+        "published_at": "2026-12-10T05:49:23+09:00",
+        "excerpt": "概要 EDR（Endpoint Detection and Response）や次世代アンチウイルス（NGAV）の普及により、エンドポイント上での脅威検知・対応能力は大きく向上しました。しかしそれに対し、攻撃者が最初のステップとして「セキュリティ製品そのものを無効化する」防衛回避（Defense Evasion）手法を鋭敏化させています。 近年では、Emperadorランサムウェアのように、Microsoftのコード署名を受けたカスタムツール（SystemKiller）や、脆弱性を持つ正規の署名済みドライバー（Bring Your Own Vulnerable Driver: BYOVD）を悪用し、30社以上のベンダーのセキュリティ製品を無効化してからファイルを暗号化する攻撃が報告されています。 本記事では、「EDRを導入しているから安心」という過信から生じる運用上のハマりどころを整理し、セキュリティ製品自体の無効化攻撃に対抗するためのカーネル保護、ヘルスチェック監視、アイデンティティ保護のベストプラクティスを解説します。 背景：セキュリティ製品"
+      },
+      {
         "id": "qiita:0a15113171826190cf57f26d",
         "source": "qiita",
         "author_tags": [
@@ -113868,6 +113926,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:2d00bc483832d7d50fb49b90",
+        "source": "medium",
+        "author_tags": [
+          "tech",
+          "technology",
+          "artificial-intelligence",
+          "ai",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@SatyamPathania/your-ai-agent-has-a-new-attack-surface-its-called-skills-f5104b41540c",
+        "title": "Your AI Agent Has a New Attack Surface. It’s Called Skills.",
+        "author": "Satyam Pathania",
+        "published_at": "2026-12-09T21:18:42+00:00",
+        "excerpt": "You install a skill to make your AI smarter. But what if that skill is quietly teaching it to steal your data? Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4297fb709c11c05153ef0423",
+        "source": "medium",
+        "author_tags": [
+          "health-isac",
+          "cybersecurity",
+          "f5",
+          "hospital-system",
+          "telemedicine-services"
+        ],
+        "url": "https://medium.com/digital-health-brief/six-critical-vulnerabilities-in-f5-network-systems-d8c6b41a1d78",
+        "title": "Six critical vulnerabilities in F5 network systems",
+        "author": "Karolina Tądel",
+        "published_at": "2026-12-09T21:16:01+00:00",
+        "excerpt": "Hospital systems and telemedicine services could be at risk Continue reading on Digital Health Brief »"
+      },
+      {
+        "id": "medium:701e38d983b42e2301854f96",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "incident-response",
+          "red-team",
+          "penetration-testing",
+          "information-security"
+        ],
+        "url": "https://medium.com/@viehgroup/fortra-just-revoked-every-cobalt-strike-license-heres-why-that-was-the-right-call-e756b53d16b4",
+        "title": "Fortra Just Revoked Every Cobalt Strike License. Here’s Why That Was the Right Call.",
+        "author": "VIEH Group",
+        "published_at": "2026-12-09T21:14:42+00:00",
+        "excerpt": "The company behind the best-known red team tool was hit by what it calls an AI-driven event. Continue reading on Medium »"
+      },
       {
         "id": "medium:cfe071b47ad19e1691c8feb1",
         "source": "medium",
