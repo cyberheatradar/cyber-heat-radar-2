@@ -1,9 +1,103 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T10:40:02.629522+00:00",
+  "source_snapshot_generated_at": "2026-12-10T11:40:04.121328+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:33a6476fb37eefb13aa95b50",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "macOS",
+          "Claude Code",
+          "Agent Skills"
+        ],
+        "url": "https://zenn.dev/ar1/articles/mac-index-backup-exclusions-skill",
+        "title": "AI ツールやキャッシュを Spotlight・バックアップから外すスキル mac-index-backup-exclusions",
+        "author": "ar1",
+        "published_at": "2026-12-10T11:39:06.629000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b0d67a701bf3d3c8531ee256",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "OSS",
+          "llm",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/meshu/articles/4fa2d3bb1dc7ad",
+        "title": "10年前のCeleronノートに住むAI社員に「完全下道・日本一周」を自律エミュレートさせてみた話",
+        "author": "MESHu Office",
+        "published_at": "2026-12-10T11:34:27.509000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b652da37479ba7257fe6379c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AWS",
+          "Terraform",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/satori_tech/articles/b5248b7fc671d8",
+        "title": "Claude Codeと進める、慣れない技術領域でも理解を手放さないための3つの工夫",
+        "author": "paralleltree",
+        "published_at": "2026-12-10T11:32:38.785000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:cc18854913e644fd3ea2e3be",
+        "source": "zenn",
+        "author_tags": [
+          "WordPress",
+          "Security",
+          "SPF",
+          "DKIM",
+          "DMARC"
+        ],
+        "url": "https://zenn.dev/edgeailab/articles/mail-spf-dkim-dmarc-smb",
+        "title": "問い合わせフォームのメールが届かない——SPF・DKIM・DMARCを小さな会社向けに整理する",
+        "author": "EdgeAI Lab",
+        "published_at": "2026-12-10T11:14:46.846000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b6d70780abf16f9ba88537dd",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub Actions",
+          "個人開発",
+          "Security",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/peyangu485/articles/jibun-os-security-ci",
+        "title": "AIが安全なコードを書くことには、期待しない——個人開発に「書き手を信用しないCI」を入れた話",
+        "author": "𣜿音サクヤ",
+        "published_at": "2026-12-10T10:59:53.579000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b71907dcf8d2644a7b8b77c9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "麻雀",
+          "Agent",
+          "llm",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/sinonomelab202/articles/f93c9a74c3af0b",
+        "title": "不完全情報ゲーム（麻雀）で複数LLMの思考ログを解剖したら、「決定論の目」を添えても起きる意外な罠が見えた",
+        "author": "東雲研究所",
+        "published_at": "2026-12-10T10:43:00.174000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:7d990b16a573cc32b79869b3",
         "source": "zenn",
@@ -86159,6 +86253,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:3c405701d20ca80eb50cb566",
+        "source": "qiita",
+        "author_tags": [
+          "初心者",
+          "Security",
+          "脆弱性",
+          "初投稿"
+        ],
+        "url": "https://qiita.com/algKK/items/98dc834e54bdd40bd4d3",
+        "title": "脆弱性公開からExploit流通まで ―― なぜExploitは公開されるのか",
+        "author": "algKK",
+        "published_at": "2026-12-10T20:34:02+09:00",
+        "excerpt": "0. はじめに なぜExploitコードを公開するのか疑問に思い、初学者に向けて脆弱性とExploitについてまとめた。 1. Exploit とは Exploit（エクスプロイト） とは、ソフトウェアやシステムに存在する脆弱性（セキュリティ上の欠陥）を突いて、本来は許されていない動作を引き起こすためのコードや手法のことである。 イメージとしては、 脆弱性 … 「鍵のかかっていない窓」のような、システムの弱点そのもの Exploit … 「その窓から実際に侵入する具体的な方法」 という関係になる。脆弱性が“ある”だけでは何も起きないが、それを突く Exploit が存在して初めて、攻撃として成立する。 2. exploitコードが公開されるまで Exploit コードが作られるには次のような段階がある。 脆弱性情報（アドバイザリ・CVE）→ PoC（概念実証コード）→ 武器化された Exploit 右にいくほど「誰でもすぐ使える」状態に近づく。CVE の説明だけなら悪用に手間がかかるが、Metasploit モジュールが出れば、数コマンドで攻撃が"
+      },
+      {
+        "id": "qiita:671d6b83bc57b643dd28f718",
+        "source": "qiita",
+        "author_tags": [
+          "チュートリアル",
+          "Security",
+          "クラウドセキュリティ",
+          "cloudflare",
+          "AIセキュリティ"
+        ],
+        "url": "https://qiita.com/alibabacloud-sa/items/10cac74e601c05821a76",
+        "title": "攻撃は決して眠らない：Cloudflareのバックアップが必要な理由と、ESAが最適な代替手段である理由",
+        "author": "alibabacloud-sa",
+        "published_at": "2026-12-10T20:33:58+09:00",
+        "excerpt": "今日、インターネット上でパブリックに公開されるサービスを1つでも運用しているなら、すでに常識となっている事実を知っているでしょう。すなわち——攻撃は絶え間なく発生し、完全に自動化されており、日々高度化しています。記録的な規模のDDoSキャンペーンは、 テラビット／秒単位のトラフィック と 1秒あたり数千万リクエスト で測定されます。ボットトラフィック——スクレイピング、資格情報の総当たり攻撃（credential stuffing）、在庫の不当な確保（inventory hoarding）、AIエージェントによるクローリング——は、あなたのエンドポイントに到達するトラフィックの非常に大きな割合を占めるようになりました。さらに、重大な脆弱性（例：Wizがクラウド環境の39％で検出したCVSS 10.0のReact Server Components脆弱性「 React2Shell（CVE-2025-55182） 」）が公表されると、数時間以内に悪用が始まります。研究者らは、デフォルト設定に対してほぼ100％の悪用成功率を観測しており、脆弱性の公表後"
+      },
+      {
+        "id": "qiita:c37e45e0e3cd43901587298a",
+        "source": "qiita",
+        "author_tags": [
+          "API",
+          "決済",
+          "Webhook",
+          "fintech",
+          "Security"
+        ],
+        "url": "https://qiita.com/Payneteasy/items/d1d58064b3f399fef5ab",
+        "title": "不正対策は「ルール+ログ+フィードバック」で組む:決済バックエンドに入れる判定レイヤーの設計メモ",
+        "author": "Payneteasy",
+        "published_at": "2026-12-10T19:47:54+09:00",
+        "excerpt": "本記事は Payneteasy ブログの記事 combatting-advanced-payment-fraud-practical-tips-for-merchants をもとに、日本の開発者向けに書き下ろしたものです。 本記事は Payneteasy ブログの「Combatting Advanced Payment Fraud: Practical Tips for Merchants」をもとに、日本の開発者向けに書き下ろしたものです。特定の製品仕様ではなく、一般的な決済の仕組みに沿った設計の考え方を扱います。 不正対策は購入するものではなく、コードの中の「判定レイヤー」です カード決済の不正対策というと、不正検知サービスを導入すれば終わりだと考えがちです。実際には、サービスのスコアを受け取って「どう扱うか」を決めるのは加盟店側のバックエンドです。そこに設計がないと、次の状態になりやすくなります。 ルールが if 文として散らばり、誰も全体を説明できません。 ルールを変えた結果が、承認率と不正率のどちらにどう効いたのか分かりません。 チャージ"
+      },
+      {
         "id": "qiita:a80ee8e817149d98c8d4d716",
         "source": "qiita",
         "author_tags": [
@@ -116256,6 +116397,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:f054a194005911fdd2b915e5",
+        "source": "medium",
+        "author_tags": [
+          "siem",
+          "soc-analyst",
+          "wazuh",
+          "cybersecurity",
+          "virtualbox"
+        ],
+        "url": "https://medium.com/@mansisharmasidd2/i-built-my-own-siem-with-wazuh-heres-how-you-can-too-1fccbae9d769",
+        "title": "I Built My Own SIEM with Wazuh. Here’s How You Can Too",
+        "author": "Mansi Sharma",
+        "published_at": "2026-12-10T11:32:04+00:00",
+        "excerpt": "Build a working SIEM with an Ubuntu manager, a Windows agent and real-time file integrity monitoring, all for free. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:349351ed7f388fd6b5702793",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty-writeup",
+          "hacking",
+          "security",
+          "cybersecurity",
+          "bug-bounty"
+        ],
+        "url": "https://kd-200.medium.com/a-400-bounty-for-50-000-passports-and-what-it-teaches-hunters-feb57d9bd704",
+        "title": "A $400 Bounty For 50,000 Passports, And What It Teaches Hunters",
+        "author": "Nitin yadav",
+        "published_at": "2026-12-10T11:31:01+00:00",
+        "excerpt": "A lab with a locked folder and readable files, the dated-wordlist trick, a canary that proves the leak is live, and how to report it so it… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ce5d1e16bbc3d81833c0b555",
+        "source": "medium",
+        "author_tags": [
+          "digital-forensics",
+          "malware",
+          "cybercrime",
+          "cybersecurity",
+          "history"
+        ],
+        "url": "https://medium.com/@seniormanjosh/stuxnet-the-worm-that-crossed-into-the-physical-world-cc542bbaad4e",
+        "title": "Stuxnet: The Worm That Crossed Into the Physical World",
+        "author": "CyberWe",
+        "published_at": "2026-12-10T11:28:27+00:00",
+        "excerpt": "How a few hundred kilobytes of code quietly broke centrifuges in Iran and changed what we mean by “cyberwar” Continue reading on Medium »"
+      },
       {
         "id": "medium:8b8a47cd292773f17e12199e",
         "source": "medium",
