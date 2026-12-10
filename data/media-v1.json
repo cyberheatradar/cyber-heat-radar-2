@@ -1,9 +1,151 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T05:40:03.717344+00:00",
+  "source_snapshot_generated_at": "2026-12-10T06:40:03.604216+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:67a3984352e32d0f072c3a26",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "DeepSeek",
+          "Claude Code",
+          "OpenCode"
+        ],
+        "url": "https://zenn.dev/proxystacks/articles/492596fb7ee46a",
+        "title": "OpenCode SwarmでArchitectとCoderのモデルを分離し、API費用を70%抑える実践構成",
+        "author": "proxystacks",
+        "published_at": "2026-12-10T06:35:48.190000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4eaa8e64c2e5f931787b135d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ポエム",
+          "個人開発",
+          "DDD",
+          "ドメイン"
+        ],
+        "url": "https://zenn.dev/enjoydarts/articles/03d6e1bd460499",
+        "title": "ドメイン駆動開発を根本的に勘違いしているエンジニアの話",
+        "author": "enjoydarts",
+        "published_at": "2026-12-10T06:32:08.395000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f756f1fe0afb54e8a0b4d386",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "LaTeX",
+          "PDF",
+          "Zotero",
+          "research"
+        ],
+        "url": "https://zenn.dev/equalang/articles/5c59666824a585",
+        "title": "Zoteroで対訳PDFの見開き1ページずれを直す「奇数見開き」設定と数式崩れ対策",
+        "author": "Equalang",
+        "published_at": "2026-12-10T06:30:28.347000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b8b87d01f397f736e2fda00f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "HTML",
+          "GitHub Pages",
+          "初心者"
+        ],
+        "url": "https://zenn.dev/mukuil_blog/articles/eafa1171e33fc0",
+        "title": "AI と作ったお店のホームページを、GitHub Pages で無料公開してみる🏠",
+        "author": "ganchan1091",
+        "published_at": "2026-12-10T06:27:06.803000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:783af3462b31f5dbd64c2587",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "文章術",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/ispec_inc/articles/246d924e179939",
+        "title": "Claude語との格闘記",
+        "author": "k1b3",
+        "published_at": "2026-12-10T06:21:02.227000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bec5bf76c3078b2ae0842028",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "CLI",
+          "macOS",
+          "architecture"
+        ],
+        "url": "https://zenn.dev/agentcats/articles/3cb077772cdaae",
+        "title": "macOS launchdの環境変数凍結と複数AIエージェントホームの重複排除設計",
+        "author": "agentcat",
+        "published_at": "2026-12-10T06:13:10.572000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3921333b38406d3c4ab777ee",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub Actions",
+          "Security",
+          "Trivy",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/activecore/articles/38d3754ba22fa5",
+        "title": "「脆弱性の Issue は上がるのに直す時間がない」を仕組みで解決する ── Trivy と Claude Code による自動修正",
+        "author": "Akashi",
+        "published_at": "2026-12-10T06:00:42+00:00",
+        "excerpt": "脆弱性の Issue が上がっても対応が進まない理由 Trivy を GitHub Actions で毎日実行し、脆弱性ごとに Issue を同期する仕組み Claude Code のスケジュール済みタスクで Issue を 1 件ずつ直し、ドラフト PR にする流れ AI の修正を確かめられる形で受け取るために、修正スキル sec-fix-dependencies に書いたこと 依存パッケージの脆弱性は、スキャナを入れれば見つかります。難しいのはその後——見つかった脆弱性を、本業の開発と並行して直し続けることです。 この記事では、脆弱性の Issue が上がっても対応が追いつかない状況..."
+      },
+      {
+        "id": "zenn:9a0c3b909d3285b5a725c35f",
+        "source": "zenn",
+        "author_tags": [
+          "Git",
+          "GitHub",
+          "GitHub Actions",
+          "Security"
+        ],
+        "url": "https://zenn.dev/miyakona/articles/pr-ci-trust-boundary",
+        "title": "PRを判定するCIを、そのPRに書き換えさせない",
+        "author": "miyakona",
+        "published_at": "2026-12-10T05:59:39+00:00",
+        "excerpt": "AIエージェントへ作業手順を渡すMarkdown、いわゆるスキルの変更を、GitHub Actionsで検査する仕組みを作りました。外部への書き込みや権限に関わりそうな変更を見つけ、作成者以外の人へ承認を求めるのが最初の目的でした。 判定の一部はLLMへ任せるので、APIキーも使います。ところが、pull_requestで起動するワークフローを読むと、PRの中で書き換えた判定スクリプトが、そのキーを渡されて動く構成でした。判定される側が、判定するコードも変えられる状態です。 この記事は、APIキーを使うPR検査を保守している人に向けて、判定のコードと秘密情報をPRから隔てたときの話です。..."
+      },
+      {
+        "id": "zenn:d4f7e4eaf874896c6ac9c036",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "OSS",
+          "Claude Code",
+          "Vibe Coding"
+        ],
+        "url": "https://zenn.dev/singularity/articles/skllz-pick-skills",
+        "title": "Claude Code の skill を、プラグインをまたいで1つずつ選べるようにした ── skllz",
+        "author": "Isamu",
+        "published_at": "2026-12-10T05:40:05.220000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:255455a49bc87092c9df4105",
         "source": "zenn",
@@ -548,6 +690,16 @@
         "excerpt": ""
       },
       {
+        "id": "zenn:1276816cd62a43cc6ccfd23a",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/doi_doi/books/e6d99c7d34056e",
+        "title": "AIエージェントを夜間放置しても事故らせない：権限・承認・停止条件の設計",
+        "author": "doi",
+        "published_at": "2026-12-10T01:40:29+00:00",
+        "excerpt": "AIコーディングエージェントを夜間に任せても事故を起こさせないための設計を、権限の最小化・承認ゲート・停止条件と予算上限・プロンプトインジェクション対策・ログ・巻き戻し・クロスレビュー・使い捨てコンテナでの並列実行まで、動くPythonコードつきで解説します。段階的に自律度を上げるためのチェックリストも付けました。はじめにと第1章は無料で読めます。"
+      },
+      {
         "id": "zenn:70a792277a93790feca42788",
         "source": "zenn",
         "author_tags": [
@@ -609,6 +761,16 @@
         "author": "末弘有一｜合同会社博福社",
         "published_at": "2026-12-10T01:12:41.746000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:d478585c20ba4dec9de965d2",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/joinclass/books/claude-code-webapp-security-check",
+        "title": "Claude Codeで自作Webアプリを公開前に脆弱性診断する —— ZAP・Semgrep・修正と再検査のループまで",
+        "author": "JOINCLASS",
+        "published_at": "2026-12-10T01:11:08+00:00",
+        "excerpt": "Claude CodeなどのAIでWebアプリを作り、これから公開する個人開発者・小さなチームのエンジニアのための本。読み終えると、公開前に1つのコマンドで回せる診断スクリプト一式（Semgrepと自作ルール・依存と秘密情報・OWASP ZAPでログイン後の画面まで・回帰テスト・pushの前のフック）、Claude Codeに「見つける→直す→再検査」を任せる手順、検査ツールが見落とす認可の穴を人が確かめるテストとチェックリスト、公開後の定期検査と脆弱性の連絡窓口（security.txt）が手に入る。題材はNext.js＋SQLiteの小さなメモアプリで、診断先は自分のPCと自分の公開前環境だけ。他人のサービスを調べる方法は扱わない。本文のコードは筆者のMacで実際に動かして確かめている。"
       },
       {
         "id": "zenn:756723e2524c66a5874cc49d",
@@ -85589,6 +85751,20 @@
     ],
     "qiita": [
       {
+        "id": "qiita:a290b0b03d9658eb92c98928",
+        "source": "qiita",
+        "author_tags": [
+          "#TryHackMe",
+          "Security",
+          "#pentest"
+        ],
+        "url": "https://qiita.com/ikum/items/c653dd1d31ea73b6b200",
+        "title": "Corp Website - Writeup",
+        "author": "ikum",
+        "published_at": "2026-12-10T15:17:29+09:00",
+        "excerpt": "【TryHackMe】Corp Website Writeup — Next.jsのReact2Shell(CVE-2025-55182)でRCE はじめに TryHackMe の「Corp Website」のwriteupです。 2025年12月に公開されたばかりの Next.js / React Server Components の RCE 脆弱性 CVE-2025-55182(通称 React2Shell) を題材にした部屋で、初期侵入からroot奪取までをまとめます。 この部屋で一番つまずいたのは脆弱性そのものではなく、 RCEは取れたのにリバースシェルが返ってこない ところでした。この記事ではそこを厚めに書きます。同じ所で詰まる人は多いと思うので。 シナリオ 部屋のintroにはこう書かれています(要約)。 バレンタイン前で繁忙期の「Romance & Co」が、どうやら侵害されている。セキュリティアナリストとして攻撃者の足取りをたどり、Webアプリの脆弱性がどう悪用されたのかを突き止めよ。 Webアプリ: http://<IP>:3"
+      },
+      {
         "id": "qiita:09d8cc562c1406edc57286e5",
         "source": "qiita",
         "author_tags": [
@@ -115566,6 +115742,79 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:38549084d2869f945fe40383",
+        "source": "medium",
+        "author_tags": [
+          "ciso",
+          "cybersecurity",
+          "vciso"
+        ],
+        "url": "https://medium.com/@cybersecurityf9/virtual-ciso-consulting-services-strengthening-business-cybersecurity-without-hiring-a-full-time-c89c3f4bbaa6",
+        "title": "Virtual CISO Consulting Services: Strengthening Business Cybersecurity Without Hiring a Full-Time…",
+        "author": "cybersecurityf9",
+        "published_at": "2026-12-10T06:25:31+00:00",
+        "excerpt": "In today’s digital business environment, cybersecurity has become an important priority for organizations of every size. Businesses handle… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:073719de3581462c6b8b94bc",
+        "source": "medium",
+        "author_tags": [
+          "security-testing",
+          "mobile-app-security",
+          "mobile-application",
+          "ethical-hacking",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@TheHarikishan/mobile-app-sec-testing-lab-setup-nox-frida-objection-39f393c1042c",
+        "title": "Mobile App Sec Testing Lab Setup: Nox, Frida & Objection",
+        "author": "Harikishan",
+        "published_at": "2026-12-10T06:25:23+00:00",
+        "excerpt": "A Practical Step-by-Step Guide to Setting Up an Android Mobile Security Testing Environment Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d5856cc05a6c483bdf40a7e7",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@cybersecurityf9/virtual-ciso-services-how-businesses-can-strengthen-cybersecurity-and-manage-digital-risks-aa6f91e79051",
+        "title": "Virtual CISO Services: How Businesses Can Strengthen Cybersecurity and Manage Digital Risks",
+        "author": "cybersecurityf9",
+        "published_at": "2026-12-10T06:23:57+00:00",
+        "excerpt": "In today’s digital world, businesses face increasing cybersecurity challenges, including data breaches, ransomware attacks, unauthorized… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4341b4793ddafe749426c14e",
+        "source": "medium",
+        "author_tags": [
+          "threat-intelligence",
+          "cybersecurity",
+          "vulnerability-management",
+          "security",
+          "data"
+        ],
+        "url": "https://medium.com/@graysentinel.ai/six-cracks-in-the-data-plane-inside-nginxs-december-2026-security-update-7e6099f251de",
+        "title": "Six Cracks in the Data Plane: Inside NGINX’s December 2026 Security Update",
+        "author": "GraySentinel- Cyber Defence Lab",
+        "published_at": "2026-12-10T06:22:28+00:00",
+        "excerpt": "On 9th December 2026 NGINX shipped stable 1.30.9 and mainline 1.31.11, closing six security issues in that one release. The commonality is… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:62c3319e5b8cc5881831123d",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "risk",
+          "technology",
+          "ai"
+        ],
+        "url": "https://medium.com/@divyansh.sharma0990/the-30-day-vulnerability-sla-is-becoming-a-security-risk-is-it-time-to-rethink-our-approach-68274f526164",
+        "title": "The 30-Day Vulnerability SLA Is Becoming a Security Risk: Is It Time to Rethink Our Approach?",
+        "author": "Divyansh Sharma",
+        "published_at": "2026-12-10T06:20:16+00:00",
+        "excerpt": "Adversaries are moving faster, using artificial intelligence to accelerate vulnerability discovery, reconnaissance, and exploit… Continue reading on Medium »"
+      },
       {
         "id": "medium:919b40d9f89d41434705d464",
         "source": "medium",

@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-10T06:06:05.239272+00:00",
-  "as_of": "2026-12-10T06:00:00+00:00",
-  "catalog_count": 31924,
+  "generated_at": "2026-12-10T07:05:42.194006+00:00",
+  "as_of": "2026-12-10T07:00:00+00:00",
+  "catalog_count": 31954,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,236 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://japan.zdnet.com/article/35256140/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:56:05.593620+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-21b4908ba997110a61ead035",
+      "primary_category": "other",
+      "public_article_id": "url:21b4908ba997110a61ead035",
+      "public_tags": [],
+      "published_at": "2026-12-10T15:48:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "ZDNET Japan All",
+      "summary": "日本マイクロソフトは、法人を対象にした「マイクロソフト サイバーセキュリティ対策相談窓口」を開設した。",
+      "summary_excerpt": "日本マイクロソフトは、法人を対象にした「マイクロソフト サイバーセキュリティ対策相談窓口」を開設した。",
+      "threat_actors": [],
+      "title": "日本マイクロソフト、法人向けのセキュリティ対策相談窓口を開設--無償のセキュリティアセスメントを提供"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:47.781941+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-35c3cef3576b1f692dfe3f92",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:35c3cef3576b1f692dfe3f92",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:20:08+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "summary_excerpt": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "threat_actors": [],
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+      "cves": [
+        "CVE-2026-136817"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:55:00.668055+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-319daace1e8a5520a7cde728",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:319daace1e8a5520a7cde728",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "threat_actors": [],
+      "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+      "cves": [
+        "CVE-2026-140208"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:58.799263+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-0c07ae530b6505fedff2a1b4",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:0c07ae530b6505fedff2a1b4",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140208.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140208.",
+      "threat_actors": [],
+      "title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+      "cves": [
+        "CVE-2026-140198"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:56.931161+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-cc80c005a827bcff2eb25ea1",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:cc80c005a827bcff2eb25ea1",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.",
+      "threat_actors": [],
+      "title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+      "cves": [
+        "CVE-2026-140195"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:52.028710+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-d8f2f693105fa399b5e969bf",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:d8f2f693105fa399b5e969bf",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
+      "threat_actors": [],
+      "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+      "cves": [
+        "CVE-2026-140192"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:50.144415+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-1d06c8f7da4af246dd44d0ce",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:1d06c8f7da4af246dd44d0ce",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+      "summary_excerpt": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+      "threat_actors": [],
+      "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://socket.dev/blog/sorona-bug-bounty",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:46.875052+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-ec67490f9526ff23f7e53c79",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:ec67490f9526ff23f7e53c79",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T14:27:31.819000+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Socket Blog",
+      "summary": "OpenJS and Eclipse are warning against Sorona, an unauthorized bug bounty platform facing allegations of collecting vulnerability reports without payment.",
+      "summary_excerpt": "OpenJS and Eclipse are warning against Sorona, an unauthorized bug bounty platform facing allegations of collecting vulnerability reports without payment.",
+      "threat_actors": [],
+      "title": "Open Source Foundations Warn Against Sorona's Unauthorized Bug Bounty Programs"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003913/",
@@ -53,197 +283,189 @@
       "summary_excerpt": "株式会社キーエンスが提供するKV STUDIOおよびKV REPLAY VIEWERには、解放済みメモリ使用の脆弱性が存在します。",
       "threat_actors": [],
       "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvn.jp/vu/JVNVU96566295/",
-      "cves": [],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-10T13:38:20.409675+09:00",
-      "heat_score": 61.75,
-      "permalink_id": "article-url-572ea16ffdabd5f234ccaec5",
-      "primary_category": "other",
-      "public_article_id": "url:572ea16ffdabd5f234ccaec5",
-      "public_tags": [],
-      "published_at": "2026-12-10T13:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "JVN",
-      "summary": "株式会社キーエンスが提供するVT STUDIOには、複数の脆弱性が存在します。",
-      "summary_excerpt": "株式会社キーエンスが提供するVT STUDIOには、複数の脆弱性が存在します。",
-      "threat_actors": [],
-      "title": "キーエンス製VT STUDIOにおける複数の脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://news.mynavi.jp/techplus/article/20261210-5523945/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T13:23:54.897937+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-22d38c74e10cdcd3aca86b0a",
-      "primary_category": "ransomware",
-      "public_article_id": "url:22d38c74e10cdcd3aca86b0a",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-10T13:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Mynavi TECH+ Security",
-      "summary": "ランサムウェア対策について、何をどこまで実施すれば「大丈夫」と言えるのか。ガートナー 鈴木弘之氏は、この問いへの回答を30点、60点、90点、100点の4段階に分けて提示した。",
-      "summary_excerpt": "ランサムウェア対策について、何をどこまで実施すれば「大丈夫」と言えるのか。ガートナー 鈴木弘之氏は、この問いへの回答を30点、60点、90点、100点の4段階に分けて提示した。",
-      "threat_actors": [],
-      "title": "ランサムウェア対策「うちの会社は大丈夫なのか？」- ガートナーが説く備えの優先順位"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003785/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T12:52:58.615206+09:00",
-      "heat_score": 53.0,
-      "permalink_id": "article-url-37f706179d0a708d86a17c57",
-      "primary_category": "other",
-      "public_article_id": "url:37f706179d0a708d86a17c57",
-      "public_tags": [],
-      "published_at": "2026-12-10T12:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "ITmedia NEWS Bursts",
-      "summary": "ドイツのシュトラールズント応用科学大学などに所属する研究者らが国際セキュリティ会議「CCS ’26」で発表した「Blue Bubbles, Red Flags: Investigating Privacy Leakage in Apple iMessage」は、米Appleの標準メッセージサービス「iMessage」に、利用者に一切気づかれることなく端末情報や利用状況、大まかな所在地域まで推測されてしまうプライバシー上の弱点があることを明らかにした研究報告だ。",
-      "summary_excerpt": "ドイツのシュトラールズント応用科学大学などに所属する研究者らが国際セキュリティ会議「CCS ’26」で発表した「Blue Bubbles, Red Flags: Investigating Privacy Leakage in Apple iMessage」は、米Appleの標準メッセージサービス「iMessage」に、利用者に一切気づかれることなく端末情報や利用状況、大まかな所在地域まで推測されてしまうプライバシー上の弱点があることを明らかにした研究報告だ。",
-      "threat_actors": [],
-      "title": "「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法　欧州チームが実証"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://news.mynavi.jp/techplus/article/20261210-5524134/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T12:10:42.169803+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-05c0df235c680b5e422d07b5",
-      "primary_category": "other",
-      "public_article_id": "url:05c0df235c680b5e422d07b5",
-      "public_tags": [],
-      "published_at": "2026-12-10T12:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Mynavi TECH+ Security",
-      "summary": "TOPPANは12月10日、AIを活用したセキュリティ対策支援ソリューションの提供を開始したと発表した。",
-      "summary_excerpt": "TOPPANは12月10日、AIを活用したセキュリティ対策支援ソリューションの提供を開始したと発表した。",
-      "threat_actors": [],
-      "title": "TOPPAN、AI活用で開発からインシデント対応まで支援するセキュリティサービスを提供開始"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvn.jp/jp/JVN20337390/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T12:10:15.181517+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-94b477db284119f03b477d84",
-      "primary_category": "other",
-      "public_article_id": "url:94b477db284119f03b477d84",
-      "public_tags": [],
-      "published_at": "2026-12-10T12:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "JVN",
-      "summary": "Stichting NLnet Labsが提供するUnboundには、サービス運用妨害（DoS）につながる脆弱性が存在します。",
-      "summary_excerpt": "Stichting NLnet Labsが提供するUnboundには、サービス運用妨害（DoS）につながる脆弱性が存在します。",
-      "threat_actors": [],
-      "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003901/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T12:09:58.632620+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-d39d763b1db49302b770e983",
-      "primary_category": "other",
-      "public_article_id": "url:d39d763b1db49302b770e983",
-      "public_tags": [],
-      "published_at": "2026-12-10T11:55:51+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "ITmedia NEWS Bursts",
-      "summary": "顧客企業が設定していた外部サービスとの連携情報1314件が漏えいしていた。うち495件はAPIキーやID・パスワードなどの認証情報を含んでいる。",
-      "summary_excerpt": "顧客企業が設定していた外部サービスとの連携情報1314件が漏えいしていた。うち495件はAPIキーやID・パスワードなどの認証情報を含んでいる。",
-      "threat_actors": [],
-      "title": "SaaS管理「applog」で261社分漏えい　APIキーなど認証情報495件　8社の連携先で不正アクセスの可能性"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://gigazine.net/news/20261210-claude-cowork-host-escape/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T12:09:52.976258+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-7c0bf99b74be6c92b2de2145",
-      "primary_category": "other",
-      "public_article_id": "url:7c0bf99b74be6c92b2de2145",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-10T11:46:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "GIGAZINE",
-      "summary": "Linuxの仮想マシンとして動作する「Claude Cowork」の性質を悪用し、Linuxの既存の脆弱(ぜいじゃく)性を突いてAIを仮想環境から抜け出させる方法を考案したとセキュリティ研究者が発表しました。人間の意図を外れてデータを外部へ送信してしまう危険性などが指摘されています。 続きを読む...",
-      "summary_excerpt": "Linuxの仮想マシンとして動作する「Claude Cowork」の性質を悪用し、Linuxの既存の脆弱(ぜいじゃく)性を突いてAIを仮想環境から抜け出させる方法を考案したとセキュリティ研究者が発表しました。人間の意図を外れてデータを外部へ送信してしまう危険性などが指摘されています。 続きを読む...",
-      "threat_actors": [],
-      "title": "Linuxの脆弱性によりClaude Coworkでサンドボックスからの脱出が可能に"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://internet.watch.impress.co.jp/docs/yajiuma/2163487.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T12:09:57.440419+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-b3d9dc539aa011b165389b6d",
-      "primary_category": "other",
-      "public_article_id": "url:b3d9dc539aa011b165389b6d",
-      "public_tags": [],
-      "published_at": "2026-12-10T11:31:29+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "INTERNET Watch",
-      "summary": "イーストマン・コダック社が、いったんは終了していたマイクロフィルムの生産を再開することを発表し、話題になっている。",
-      "summary_excerpt": "イーストマン・コダック社が、いったんは終了していたマイクロフィルムの生産を再開することを発表し、話題になっている。",
-      "threat_actors": [],
-      "title": "コダックが発売予定の「数世紀保存でき、サイバー攻撃にも無類の強さを誇るメディア」とは？【やじうまWatch】"
     }
   ],
   "hottest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:47.781941+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-35c3cef3576b1f692dfe3f92",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:35c3cef3576b1f692dfe3f92",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:20:08+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "summary_excerpt": "Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to",
+      "threat_actors": [],
+      "title": "Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+      "cves": [
+        "CVE-2026-136817"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:55:00.668055+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-319daace1e8a5520a7cde728",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:319daace1e8a5520a7cde728",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "threat_actors": [],
+      "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1249/",
+      "cves": [
+        "CVE-2026-140208"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:58.799263+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-0c07ae530b6505fedff2a1b4",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:0c07ae530b6505fedff2a1b4",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140208.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140208.",
+      "threat_actors": [],
+      "title": "ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1248/",
+      "cves": [
+        "CVE-2026-140198"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:56.931161+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-cc80c005a827bcff2eb25ea1",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:cc80c005a827bcff2eb25ea1",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.",
+      "threat_actors": [],
+      "title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
+      "cves": [
+        "CVE-2026-140195"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:52.028710+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-d8f2f693105fa399b5e969bf",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:d8f2f693105fa399b5e969bf",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
+      "threat_actors": [],
+      "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+      "cves": [
+        "CVE-2026-140192"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:50.144415+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-1d06c8f7da4af246dd44d0ce",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:1d06c8f7da4af246dd44d0ce",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+      "summary_excerpt": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+      "threat_actors": [],
+      "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation/",
@@ -253,7 +475,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-10T09:53:07.752457+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-db42679e286b9a775b33a321",
       "primary_category": "vulnerability",
       "public_article_id": "url:db42679e286b9a775b33a321",
@@ -274,36 +496,6 @@
       "summary_excerpt": "Cisco Talos is tracking two of the vulnerabilities that were disclosed and patched by Microsoft on December 8 th 2026. CVE-2026-142748 , dubbed “NemesIIS” is a critical pre-authentication remote code execution (RCE) flaw in ASP.NET on .NET Framework, and CVE-2026-145705 dubbed “",
       "threat_actors": [],
       "title": "CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-09T15:52:54.256488+09:00",
-      "heat_score": 74.7,
-      "permalink_id": "article-url-1c619e5c5a7a83604545b790",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:1c619e5c5a7a83604545b790",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-09T15:27:09+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "ITmedia NEWS Security",
-      "summary": "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。CVSS基本スコアは9.8で、未認証で任意のコードを実行される恐れがある。発見から影響調査、暫定防御策の開発・検証まで米OpenAIのAIモデルやCodexが活用された。",
-      "summary_excerpt": "Microsoftは、「.NET Framework」の緊急の脆弱性（CVE-2026-142748）を修正するセキュリティ更新プログラムを公開した。CVSS基本スコアは9.8で、未認証で任意のコードを実行される恐れがある。発見から影響調査、暫定防御策の開発・検証まで米OpenAIのAIモデルやCodexが活用された。",
-      "threat_actors": [],
-      "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用"
     },
     {
       "ai_relevance": "none",
@@ -394,220 +586,10 @@
       "summary_excerpt": "Analysis of CVE-2026-142748 (NemesIIS), a critical unauthenticated RCE flaw in Microsoft IIS .NET Framework. Read the analysis and patching guidance. The post NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited appeared first on Unit 42 .",
       "threat_actors": [],
       "title": "NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://security.paloaltonetworks.com/CVE-2026-0334",
-      "cves": [
-        "CVE-2026-0334"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T08:24:55.991695+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-89908cd428102854f5cc4165",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:89908cd428102854f5cc4165",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T07:20:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Palo Alto Security Advisories",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "CVE-2026-0334 Idira PAM Self-Hosted - Digital Vault: Improper Authorization Vulnerability in PKI Implementation (Severity: MEDIUM)"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
-      "cves": [
-        "CVE-2026-0335"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T08:24:55.164082+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-1a78458cc59214802746434c",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:1a78458cc59214802746434c",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T07:20:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Palo Alto Security Advisories",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://security.paloaltonetworks.com/CVE-2026-0342",
-      "cves": [
-        "CVE-2026-0342"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T08:24:54.263909+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-c224f0ee85ee6cb619b26642",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:c224f0ee85ee6cb619b26642",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T07:20:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Palo Alto Security Advisories",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://security.paloaltonetworks.com/CVE-2026-0336",
-      "cves": [
-        "CVE-2026-0336"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T08:24:53.878109+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-35ff3e140932a55a81981c8c",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:35ff3e140932a55a81981c8c",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T07:20:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Palo Alto Security Advisories",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "CVE-2026-0336 Idira PAM Self-Hosted - Digital Vault: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://security.paloaltonetworks.com/CVE-2026-0337",
-      "cves": [
-        "CVE-2026-0337"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T08:24:52.217410+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-6a6b962aae613ecb42a2a284",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:6a6b962aae613ecb42a2a284",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T07:20:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Palo Alto Security Advisories",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "CVE-2026-0337 Idira PAM Self-Hosted - PSM: Sensitive Information Disclosure in Deployment Logs (Severity: MEDIUM)"
     }
   ],
   "rising": [],
   "persistent_hot": [
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1203/",
-      "cves": [
-        "CVE-2026-133999"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T08:54:10.989393+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-014b0386f7c3bc813c285615",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:014b0386f7c3bc813c285615",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-07T15:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133999.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133999.",
-      "threat_actors": [],
-      "title": "ZDI-26-1203: MLflow PyFunc _load_context_model_and_signature Code Injection Remote Code Execution Vulnerability"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1201/",
-      "cves": [
-        "CVE-2026-133997"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T08:54:06.226656+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-07374b2dafc98bed667882fe",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:07374b2dafc98bed667882fe",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-07T15:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133997.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133997.",
-      "threat_actors": [],
-      "title": "ZDI-26-1201: MLflow PyFunc Model loader_module Code Injection Remote Code Execution Vulnerability"
-    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
@@ -637,36 +619,6 @@
       "summary_excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies",
       "threat_actors": [],
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1195/",
-      "cves": [
-        "CVE-2026-123135"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T06:25:52.871178+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-36e5d06ac0e6f160867e2659",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:36e5d06ac0e6f160867e2659",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-07T15:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.9. The following CVEs are assigned: CVE-2026-123135.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of LangGenius Dify. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 5.9. The following CVEs are assigned: CVE-2026-123135.",
-      "threat_actors": [],
-      "title": "ZDI-26-1195: LangGenius Dify Sandbox Service Hard-Coded Credentials Remote Code Execution Vulnerability"
     },
     {
       "ai_relevance": "none",
@@ -700,16 +652,16 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1207/",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/07/exchange-server-zero-day-cve-2026-145693-exploited/",
       "cves": [
-        "CVE-2026-134003"
+        "CVE-2026-145693"
       ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-08T08:54:18.556335+09:00",
+      "first_seen_at": "2026-12-08T00:09:27.709954+09:00",
       "heat_score": 54.0,
-      "permalink_id": "article-url-38fd1f118bff704183cc0ba5",
+      "permalink_id": "article-url-6b32655f29cb40c77ec22458",
       "primary_category": "vulnerability",
-      "public_article_id": "url:38fd1f118bff704183cc0ba5",
+      "public_article_id": "url:6b32655f29cb40c77ec22458",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -717,29 +669,29 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-07T15:00:00+09:00",
+      "published_at": "2026-12-07T23:40:49+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134003.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134003.",
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More → The post Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693) appeared first on Help Net Security .",
+      "summary_excerpt": "Attackers are exploiting a new, still unpatched vulnerability (CVE-2026-145693) in Outlook Web Access (OWA) on on-premises Exchange servers, Microsoft’s Exchange Team warned on Sunday. About CVE-2026-145693 The cross-site scripting (XSS) flaw can be exploited by an unauthenticated attacker who sends a specially crafted email to a user (i.e., to an affected Exchange Server mailbox). “If the user opens the email in Outlook Web Access and certain interaction conditions are met, arbitrary JavaScript can be executed … More → The post Exchange Server OWA zero-day exploited via crafted emails, no pat",
       "threat_actors": [],
-      "title": "ZDI-26-1207: MLflow XGBoost model_class Code Injection Remote Code Execution Vulnerability"
+      "title": "Exchange Server OWA zero-day exploited via crafted emails, no patch yet (CVE-2026-145693)"
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1204/",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
       "cves": [
-        "CVE-2026-134000"
+        "CVE-2026-139934"
       ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-08T08:54:12.871712+09:00",
+      "first_seen_at": "2026-12-07T18:52:26.139887+09:00",
       "heat_score": 54.0,
-      "permalink_id": "article-url-44d1b248e293b6463d522a81",
+      "permalink_id": "article-url-9c2be9c0187fbe4eb31ca19c",
       "primary_category": "vulnerability",
-      "public_article_id": "url:44d1b248e293b6463d522a81",
+      "public_article_id": "url:9c2be9c0187fbe4eb31ca19c",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -747,29 +699,29 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-07T15:00:00+09:00",
+      "published_at": "2026-12-07T18:34:17+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134000.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-134000.",
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "summary_excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
       "threat_actors": [],
-      "title": "ZDI-26-1204: MLflow Spark  _load_spark_connect_model Code Injection Remote Code Execution Vulnerability"
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability"
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1202/",
+      "canonical_url": "https://cert.europa.eu/publications/security-advisories/2026-023/",
       "cves": [
-        "CVE-2026-133998"
+        "CVE-2026-145693"
       ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-08T08:54:08.099869+09:00",
+      "first_seen_at": "2026-12-08T00:08:59.413829+09:00",
       "heat_score": 54.0,
-      "permalink_id": "article-url-4925ecbd81ba68a9745ac5d1",
+      "permalink_id": "article-url-9ceaf7931d7edcb5080da60a",
       "primary_category": "vulnerability",
-      "public_article_id": "url:4925ecbd81ba68a9745ac5d1",
+      "public_article_id": "url:9ceaf7931d7edcb5080da60a",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -777,29 +729,29 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-07T15:00:00+09:00",
+      "published_at": "2026-12-07T23:16:17+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133998.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of MLflow. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-133998.",
+      "source_class": "topic_rss",
+      "source_name": "CERT-EU Security Advisories",
+      "summary": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU strongly recommends immediately verifying that the Microsoft mitigation is applied on all on-premise Exchange Server SE instances hosting OWA, and installing the security update as soon as it is released.",
+      "summary_excerpt": "On 6 December 2026, Microsoft published a security advisory for a vulnerability affecting Exchange Server Outlook Web Access (OWA), tracked as CVE-2026-145693, which can lead to arbitrary JavaScript being executed in the user's browser context. No permanent security update is currently available; Microsoft states that it will release one for Exchange Server Subscription Edition (SE). CERT-EU strongly recommends immediately verifying that the Microsoft mitigation is applied on all on-premise Exchange Server SE instances hosting OWA, and installing the security update as soon as it is released.",
       "threat_actors": [],
-      "title": "ZDI-26-1202: MLflow LlamaIndex load_model Code Injection Remote Code Execution Vulnerability"
+      "title": "2026-023: Critical Zero-Day Vulnerability in Microsoft Exchange Server"
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1182/",
+      "canonical_url": "https://www.securityweek.com/cisa-adds-exploited-azure-api-management-vulnerability-to-kev/",
       "cves": [
-        "CVE-2026-92201"
+        "CVE-2026-139934"
       ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-08T06:23:52.608026+09:00",
+      "first_seen_at": "2026-12-07T20:24:30.342645+09:00",
       "heat_score": 54.0,
-      "permalink_id": "article-url-4f82b187a0e6139e5b9990fe",
+      "permalink_id": "article-url-d1a525b5d1487ea7220414a3",
       "primary_category": "vulnerability",
-      "public_article_id": "url:4f82b187a0e6139e5b9990fe",
+      "public_article_id": "url:d1a525b5d1487ea7220414a3",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -807,29 +759,29 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-07T15:00:00+09:00",
+      "published_at": "2026-12-07T20:03:36+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of NetBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-92201.",
-      "summary_excerpt": "This vulnerability allows local attackers to escalate privileges on affected installations of NetBSD Kernel. An attacker must first obtain the ability to execute low-privileged code on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 8.8. The following CVEs are assigned: CVE-2026-92201.",
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
+      "summary_excerpt": "Tracked as CVE-2026-139934, the flaw could allow a remote, unauthorized attacker to perform operations with admin privileges. The post CISA Adds Exploited Azure API Management Vulnerability to KEV appeared first on SecurityWeek .",
       "threat_actors": [],
-      "title": "ZDI-26-1182: NetBSD Kernel Lua Out-Of-Bounds Write Local Privilege Escalation Vulnerability"
+      "title": "CISA Adds Exploited Azure API Management Vulnerability to KEV"
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1197/",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-microsoft-azure-vulnerability-exploited-in-attacks/",
       "cves": [
-        "CVE-2026-144700"
+        "CVE-2026-139934"
       ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-08T06:26:05.683389+09:00",
+      "first_seen_at": "2026-12-08T03:53:58.503834+09:00",
       "heat_score": 54.0,
-      "permalink_id": "article-url-5a120a52027fa93010126fb6",
+      "permalink_id": "article-url-ec032da732ad5af8161511c5",
       "primary_category": "vulnerability",
-      "public_article_id": "url:5a120a52027fa93010126fb6",
+      "public_article_id": "url:ec032da732ad5af8161511c5",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -837,16 +789,100 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-07T15:00:00+09:00",
+      "published_at": "2026-12-07T18:34:17+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "summary_excerpt": "The US Cybersecurity and Infrastructure Security Agency (CISA) ordered government agencies to mitigate a Microsoft Azure API Management (APIM) flaw (tracked as CVE-2026-139934) that has been exploited to steal API credentials. [...]",
+      "threat_actors": [],
+      "title": "CISA warns of Microsoft Azure vulnerability exploited in attacks"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-07T19:37:47.446750+09:00",
+      "heat_score": 52.56,
+      "permalink_id": "article-url-3e198f1bd3d199d490f5ac12",
+      "primary_category": "other",
+      "public_article_id": "url:3e198f1bd3d199d490f5ac12",
+      "public_tags": [],
+      "published_at": "2026-12-07T19:06:06+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "ITmedia NEWS Bursts",
+      "summary": "オロが、SaaSやIT資産の管理サービス「applog」が不正アクセスを受け、情報が漏えいしたと発表した。同社はapplogの提供を停止しており、再開は未定。",
+      "summary_excerpt": "オロが、SaaSやIT資産の管理サービス「applog」が不正アクセスを受け、情報が漏えいしたと発表した。同社はapplogの提供を停止しており、再開は未定。",
+      "threat_actors": [],
+      "title": "SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/08/escape-tech-ai-agent-container-escapes/",
+      "cves": [
+        "CVE-2026-74580"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T15:09:30.222686+09:00",
+      "heat_score": 48.24,
+      "permalink_id": "article-url-9e670d8d5930c107391f177f",
+      "primary_category": "ai_security",
+      "public_article_id": "url:9e670d8d5930c107391f177f",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cve",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-08T15:00:35+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense. Two details … More → The post AI agents escape significantly less once you close the door appeared first on Help Net Security .",
+      "summary_excerpt": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense. Two details … More → The post AI agents escape significantly less once you close the door appeared first on Help Net Security .",
+      "threat_actors": [],
+      "title": "AI agents escape significantly less once you close the door"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046627.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T12:38:34.603268+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-04f26b495e581a9df6fa9765",
+      "primary_category": "other",
+      "public_article_id": "url:04f26b495e581a9df6fa9765",
+      "public_tags": [],
+      "published_at": "2026-12-08T11:11:00+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.3. The following CVEs are assigned: CVE-2026-144700.",
-      "summary_excerpt": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Octopus Deploy. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 9.3. The following CVEs are assigned: CVE-2026-144700.",
+      "source_name": "JVN iPedia New",
+      "summary": "ハードウェア マネジメント コンソール(HWMC)およびHRL3(*1)のBMCコード(*2)に関するセキュリティ問題を修正しました。 *1 HRL(HA Reset feature for LPAR)：系切替機構を搭載した専用HWMC *2 BMCコード：HWMC装置内部のハードウェア監視などを実施するベースボード管理コントローラー（BMC）制御プログラム",
+      "summary_excerpt": "ハードウェア マネジメント コンソール(HWMC)およびHRL3(*1)のBMCコード(*2)に関するセキュリティ問題を修正しました。 *1 HRL(HA Reset feature for LPAR)：系切替機構を搭載した専用HWMC *2 BMCコード：HWMC装置内部のハードウェア監視などを実施するベースボード管理コントローラー（BMC）制御プログラム",
       "threat_actors": [],
-      "title": "ZDI-26-1197: Octopus Deploy ValidateCredentials Server-Side Request Forgery Vulnerability"
+      "title": "エンタープライズサーバEP8000ハードウェア マネジメント コンソール(HWMC)製品における脆弱性(CVE-2026-16933他)について"
     }
   ],
   "timeseries_status": {
@@ -867,32 +903,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】NHNテコラスへの不正アクセス、メール配信「MMDS」の顧客情報漏えいか　「ウマ娘」などは停止続く",
-    "【HOTTEST #1 / Heat 75】CVE-2026-142748 (NemesIIS) and CVE-2026-145705 (IIS2Bleed)",
-    "【LATEST #2】キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性",
-    "【HOTTEST #2 / Heat 74.7】「.NET Framework」に“緊急”の脆弱性、Windowsの更新を　OpenAIのAIで発見、対策にもAI活用",
-    "【LATEST #3】キーエンス製VT STUDIOにおける複数の脆弱性",
-    "【HOTTEST #3 / Heat 67.5】Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation",
-    "【LATEST #4】ランサムウェア対策「うちの会社は大丈夫なのか？」- ガートナーが説く備えの優先順位",
-    "【HOTTEST #4 / Heat 67.5】日立「JP1/ITDM2」にCVSS 10.0の脆弱性　認証なしで遠隔から攻撃可能に",
-    "【LATEST #5】「iMessage」を悪用し、相手に気付かれず端末・OS・利用状況・おおよその位置を特定する攻撃手法　欧州チームが実証",
-    "【HOTTEST #5 / Heat 67.5】NemesIIS: Critical Unauthenticated Vulnerability in Microsoft IIS ASP.NET Actively Exploited"
+    "【LATEST #1】日本マイクロソフト、法人向けのセキュリティ対策相談窓口を開設--無償のセキュリティアセスメントを提供",
+    "【HOTTEST #1 / Heat 75】Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "【LATEST #2】Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
+    "【HOTTEST #2 / Heat 75】ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+    "【LATEST #3】ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability",
+    "【HOTTEST #3 / Heat 75】ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "【LATEST #4】ZDI-26-1249: Adobe Acrobat Reader DC JBIG2 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "【HOTTEST #4 / Heat 75】ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "【LATEST #5】ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability",
+    "【HOTTEST #5 / Heat 75】ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-07T06:00:00+00:00",
-    "last_as_of": "2026-12-10T06:00:00+00:00",
+    "first_as_of": "2026-12-07T07:00:00+00:00",
+    "last_as_of": "2026-12-10T07:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-10T06:00:00+00:00",
-  "heat_as_of": "2026-12-10T06:00:00+00:00",
+  "news_as_of": "2026-12-10T07:00:00+00:00",
+  "heat_as_of": "2026-12-10T07:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31924,
-  "last_published_at": "2026-12-10T15:06:22.166950+09:00",
-  "publication_slot_jst": "2026-12-10T15:00:00+09:00"
+  "news_catalog_count": 31954,
+  "last_published_at": "2026-12-10T16:05:57.103897+09:00",
+  "publication_slot_jst": "2026-12-10T16:00:00+09:00"
 }
