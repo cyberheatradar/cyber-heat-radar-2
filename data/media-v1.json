@@ -1,9 +1,36 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T15:40:03.555521+00:00",
+  "source_snapshot_generated_at": "2026-12-10T16:40:04.395351+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:edc67dafaff331ac5949d618",
+        "source": "zenn",
+        "author_tags": [
+          "AI"
+        ],
+        "url": "https://zenn.dev/seedance3video/articles/30f35eafdebe31",
+        "title": "画像から動画へのAI生成で「アスペクト比と尺」を最初に固定すべき理由と検証フロー",
+        "author": "Seedance 3.0",
+        "published_at": "2026-12-10T16:28:04.140000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:123697322016bfc5b31fb151",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "Anthropic",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/tmasuyama1114/articles/claude-downgrade-weekly-limit-reset",
+        "title": "【検証】Claudeをダウングレードしたら、Usage Limitはリセットされるのか？",
+        "author": "とまだ｜『Claude Codeで作って学ぶ』著者（増山友司）",
+        "published_at": "2026-12-10T16:00:14.606000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e0df70948691ca70806c7944",
         "source": "zenn",
@@ -86845,6 +86872,65 @@
     ],
     "qiita": [
       {
+        "id": "qiita:de2e031d6a81bb88aad13451",
+        "source": "qiita",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://qiita.com/tgbaggio/items/02b5f839577999562237",
+        "title": "FinShieldでCodex・Claude Codeを包む前に、OS別の実行ファイルと検証範囲を確認する",
+        "author": "tgbaggio",
+        "published_at": "2026-12-11T01:28:05+09:00",
+        "excerpt": "FinShield の開発に関わっています。Windows、macOS、Linux 向けの配布物があっても、同じリリースタグだけで同じ機能を使えるとは判断できません。端末をまたいで Codex CLI や Claude Code CLI の保護を確認する場合、まず実際に起動するバイナリと起動方式を記録します。 配布物 v0.11.89 の中身 確認できる入口 Windows x64 v0.11.89 個人版では準備済みの Effective YAML を選択。Codex CLI は保護された app-server に TUI を接続し、Claude Code CLI は CLI 本体を起動する方式 macOS arm64 v0.11.48 を再利用 wrapper YAML を指定して新しい finsafe run を起動 Linux x64 v0.11.48 を再利用 wrapper YAML とパッケージに対応する実行環境を確認し、新しい finsafe run を起動 Unix 側で最初に確認するコマンドです。 finsafe --vers"
+      },
+      {
+        "id": "qiita:83cebc88a5525e7b7b280c1d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "脆弱性",
+          "バグ",
+          "バグバウンティ"
+        ],
+        "url": "https://qiita.com/UMA_yuma/items/0ec0b04ae13f560ed6ad",
+        "title": "脆弱性とはなんぞや",
+        "author": "UMA_yuma",
+        "published_at": "2026-12-11T01:26:48+09:00",
+        "excerpt": "本記事は 脆弱エンジニアの日常 Advent Calendar 2026 の2026年12月11日の記事です。 はじめに 日々情報漏洩が発生し「脆弱だな〜」と心の中で思っている方も多いと思います。 寝るときにふと「脆弱性ってどういう意味なんだろう」「脆弱って弱いくらいのイメージしかないな」「バグと何が違うんだろう」と思って8時間しか寝ることができなかったのでこの記事を書くことにしました。 脆弱性を説明できますか? 勉強熱心な後輩に「脆弱性ってなんですか?」と熱い眼差しと共に聞かれた時に(XSSやSQLインジェクションのような具体的な攻撃名を出さずに)正しく説明できますか? 少なくとも自分はダメです。一回調べます。 そうなってしまう前に言葉の正しい定義をここで一緒に復習しておきましょう。 脆弱性 on 辞書 辞書にはなんて書いてあるのでしょうか。 脆弱 ［名・形動］もろくて弱いこと。また、そのさま。「脆弱な地盤」「脆弱な神経」 引用元: コトバンク ぜい-じゃく 脆弱性 １ もろくて弱い性質または性格。 ２ コンピューターネットワークにおける安全上"
+      },
+      {
+        "id": "qiita:701ac0eeb38414052d7c4e63",
+        "source": "qiita",
+        "author_tags": [
+          "OAuth",
+          "AuthZEN",
+          "MCP",
+          "Security",
+          "認可"
+        ],
+        "url": "https://qiita.com/kou1046/items/057f506ac2f959e09589",
+        "title": "AuthZEN Authorization API を 最小 MCP サーバーで試す",
+        "author": "kou1046",
+        "published_at": "2026-12-11T01:23:04+09:00",
+        "excerpt": "今日の問い MCP サーバーには、 read_note や write_note のようなツールが並びます。ここで出てくるのが、 誰がどのツールを使っていいか です。これを capability （どの操作を許すか）と呼びます。 ユーザーごとに使わせるツールを限定したいユースケースはあるでしょう。 素朴にやると、各ツールの頭に if を置きます。「 writer ロールでなければ 403」とか。 でもこれはツールが増えるたびにコピーされ、認可の判断がアプリのあちこちに散らばっていきます。 Day 14 の最後に、検証も交換も、必須なのに毎回アプリに書くのはだるいと感想を書いたんですが、今日はその認可判断版です。 「この操作、していい？」の判断だけを、アプリの外に出せないか。 TL;DR 各ツールに散らばる capability の if （「この操作していい？」）を外に出すのが、 PDP（判断）と PEP（強制）の分離 。 PEP と PDP のやりとりを標準化したのが AuthZEN Authorization API 1.0 。 MCP など"
+      },
+      {
+        "id": "qiita:84b2c065b3ee10fee77a5d32",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "不正アクセス",
+          "情報漏洩",
+          "個人情報保護",
+          "ISMS"
+        ],
+        "url": "https://qiita.com/matsubo/items/c33d22753c6b53766204",
+        "title": "Fastask（ファストアスク）不正アクセスまとめ：公表内容・通知メール・取得認証の扱い",
+        "author": "matsubo",
+        "published_at": "2026-12-11T01:12:08+09:00",
+        "excerpt": "この記事は筆者のブログ Matsubo Tech Blog に2026年11月15日に掲載した記事の転載です。内容は2026年11月15日時点の情報です。 概要 ジャストシステムが運営するアンケートサービス「Fastask（ファストアスク）」が外部から不正アクセスを受け、2026年11月5日から10日までサービスを停止しました。 2026年11月10日の公表では、モニター会員 最大376,921件 、法人顧客 最大31,264件 の情報が「閲覧可能な状態にあった」とされています（閲覧された事実は確認されていないとしています）。 Fastaskは公式サイトで「ISO/IEC 27001」「ISO/IEC 27017」「プライバシーマーク」の取得を掲げています。本記事では、公表内容と通知メール、Xの投稿、認証の登録内容、事故が起きたときの各制度の扱いを、確認できた資料に基づいてまとめます。 筆者が検索した範囲では、本件を取り上げた報道は見当たりませんでした。2026年11月15日時点で、ジャストシステムの企業サイトのニュースリリース一覧とお知らせ一覧"
+      },
+      {
         "id": "qiita:7969ebb63726eafcefc428d6",
         "source": "qiita",
         "author_tags": [
@@ -117111,6 +117197,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:bc74750c13370278264a2eef",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "advent-of-cyber-2026",
+          "sql-injection",
+          "tryhackme",
+          "tryhackme-walkthrough"
+        ],
+        "url": "https://hackwithdev.medium.com/let-myself-in-advent-of-cyber-2026-day-10-tryhackme-walkthrough-99fe4743976d",
+        "title": "Let Myself In | Advent of Cyber 2026 Day 10 | TryHackMe Walkthrough",
+        "author": "Debmalya Mondal",
+        "published_at": "2026-12-10T16:31:36+00:00",
+        "excerpt": "Exploiting a SQL Injection Authentication Bypass to Access the Admin Dashboard Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c0b08cfad2a7219efcf81c6a",
+        "source": "medium",
+        "author_tags": [
+          "ethical-hacking",
+          "education",
+          "cybersecurity",
+          "web-security",
+          "information-security"
+        ],
+        "url": "https://medium.com/@cybermindspace/web-reconnaissance-for-beginners-d817103a363d",
+        "title": "Web Reconnaissance Explained: What Every Cybersecurity Beginner Should Know",
+        "author": "CYBER MIND SPACE",
+        "published_at": "2026-12-10T16:27:47+00:00",
+        "excerpt": "Before testing a website, understand how it works. Here is where to start. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:899752c2e06e937850eca716",
+        "source": "medium",
+        "author_tags": [
+          "cisco",
+          "mag212-cyber",
+          "vulnerability",
+          "network-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@letvoip_13679/when-the-security-box-is-the-way-in-lessons-from-the-f5-and-cisco-gateway-attacks-7e86efba624a",
+        "title": "When the Security Box Is the Way In: Lessons From the F5 and Cisco Gateway Attacks",
+        "author": "El Mostafa Ouchen",
+        "published_at": "2026-12-10T16:25:51+00:00",
+        "excerpt": "Attackers are exploiting an F5 BIG-IP remote-access flaw and a Cisco email gateway bug that gives root from a single email. A practical… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3248158d256ef047ceaa9700",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "windows-server",
+          "mag212-cyber",
+          "microsoft",
+          "incident-response"
+        ],
+        "url": "https://medium.com/@letvoip_13679/nemesiis-attackers-are-stealing-machine-keys-why-patching-your-iis-server-isnt-enough-a38126eeb0da",
+        "title": "NemesIIS Attackers Are Stealing Machine Keys: Why Patching Your IIS Server Isn’t Enough",
+        "author": "El Mostafa Ouchen",
+        "published_at": "2026-12-10T16:24:57+00:00",
+        "excerpt": "A critical .NET Framework flaw is under mass exploitation, and attackers are taking ASP.NET machine keys that survive the patch. A plain… Continue reading on Medium »"
+      },
       {
         "id": "medium:5941ff77ec9c70777e33b547",
         "source": "medium",
