@@ -1,9 +1,119 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T08:40:03.916202+00:00",
+  "source_snapshot_generated_at": "2026-12-10T09:40:03.528351+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:2bff53c87ce480565239e721",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "architecture",
+          "Model Context Protocol",
+          "llm",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/ahousecreate/articles/0012c9ec4a5bc5",
+        "title": "複数AIエージェントによる開発基盤の設計【前編：Architecture】",
+        "author": "Ahousecreate",
+        "published_at": "2026-12-10T09:35:01.703000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:34d30f4d38a70adc3a4668a0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "TypeScript",
+          "Model Context Protocol",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/unionmate/articles/c2d8596ae5462b",
+        "title": "エージェントのメモリに「引っ越しました」を正しく覚えさせる",
+        "author": "Mashi Yam",
+        "published_at": "2026-12-10T09:33:58.028000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7f2bfab1fbc95bb57394d485",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "GitHub Actions",
+          "ソフトウェアテスト"
+        ],
+        "url": "https://zenn.dev/alpaca_village/articles/alpaca-fw-16-testing-fixtures-ci",
+        "title": "🦙 ALPACA-FW #16｜Frameworkを守るテスト・Fixture・CI",
+        "author": "アルパカの村",
+        "published_at": "2026-12-10T09:17:08.464000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c07bf885fe718fd7d2a4be1f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "API",
+          "Gemini",
+          "Nano Banana"
+        ],
+        "url": "https://zenn.dev/beatapi/articles/d126957c2bfe4f",
+        "title": "Nano Banana 3 技術整理：google-genai 3.8.0の4制約・透過PNG検証・Day-0切替と円換算コスト",
+        "author": "BeatAPI",
+        "published_at": "2026-12-10T09:15:04.371000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ba1fc2ae584fa69c8702a232",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "bpr",
+          "AIエージェント",
+          "aigovernance",
+          "dnode"
+        ],
+        "url": "https://zenn.dev/deloitte_jp_eng/articles/6d8026cce94344",
+        "title": "AI が担う業務の信頼をどう担保するか ― Trustworthy AI を業務設計に組み込む",
+        "author": "武田亮子",
+        "published_at": "2026-12-10T09:01:29.945000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3b5a6431e187c7ed18963b3b",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "証明書",
+          "脅威インテリジェンス"
+        ],
+        "url": "https://zenn.dev/12ban/articles/attack-infra-hunting-12-monitoring-script",
+        "title": "攻撃者のサーバーを毎日チェックしたら、IPが変わっていた",
+        "author": "Takashi Hasegawa",
+        "published_at": "2026-12-10T08:59:15.828000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2667c8d21463d87203720d6d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AWS",
+          "PowerPoint",
+          "Model Context Protocol",
+          "Bedrock"
+        ],
+        "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-00",
+        "title": "v0.21 までのアップデートと連載の目次 | Spec-Driven Presentation Maker (SDPM) 実践 #0",
+        "author": "Shintaro Okamoto",
+        "published_at": "2026-12-10T08:47:46.148000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:fef03f7f785d969d350e9ef9",
         "source": "zenn",
@@ -85979,6 +86089,34 @@
     ],
     "qiita": [
       {
+        "id": "qiita:1a3a2d707f44d4b36b6f18e6",
+        "source": "qiita",
+        "author_tags": [
+          "認証",
+          "passkey",
+          "WebAuthn",
+          "Security",
+          "設計"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/9e8cf9a661c00d24a7f5",
+        "title": "ユーザー名を持たないログイン ― 1日で3回書き直した iam の ADR と、パスキー・2段階認証・アカウント復旧",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-10T18:14:16+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の13日目の記事です。 はじめに 12/10 の記事に続いて、自作の認証基盤 iam の話です。今日はログインの設計です。 iam には「ユーザーが自由に決める ID（ユーザー名）」がありません。ログインに使えるのは、メールアドレス、passkey、OAuth / SSO の外部 ID だけです。 最初からそう決めていたわけではありません。設計を始めた10月25日の1日のうちに、ユーザー名について ADR を3回書きました。許す、条件付きで許す、やめる、の順です。今日はその流れと、そこから決まったログインのまわりの設計を書きます。 1回目: ユーザー名とパスワードを許す（ADR 0032） 最初はこう考えました。passkey や OAuth が使えない環境もあるし、メールアドレスをログインの ID にしたくない人もいる。だから、ユーザー名とパスワードでログインできるアカウントを作れるようにしよう。 ユーザー名は正規化（NFKC と小文字化、紛らわしい文字の拒否）し、ブライ"
+      },
+      {
+        "id": "qiita:7940d2bd8ba8d748a29e7a49",
+        "source": "qiita",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://qiita.com/tgbaggio/items/003e938799d75e37fecd",
+        "title": "macOSのFinShieldで接続先を切り替えたとき、実際に効いたかを確認する",
+        "author": "tgbaggio",
+        "published_at": "2026-12-10T17:45:49+09:00",
+        "excerpt": "FinShieldのラッパーポリシーでローカルの接続先を変えたとき、設定の保存と、新しく起動したプロセスへの適用を分けて確認しました。FinShieldの開発に関わっています。この記事は、2026年12月10日にmacOS 26.6.1（arm64）とFinShield CLI 0.11.48で行った小さな検証の記録です。 接続先を一つだけ切り替える 同じマシンの 127.0.0.1 で、無害な短い文字列を返すHTTPサーバーを二つ起動しました。ポートAとBの両方に、検証の前後で通常の方法で接続できることを確かめました。 既存の短時間実行向けラッパーでは network: none と degrade.allow_fallback: false を使い、 local_model_endpoints にポートAだけを指定しました。ポリシーのファイルやプログラム用の読み取り権限は、実行できる状態を保ちました。その後、この一つのポートをBに変えて、それぞれ新しいラッパー実行で確認しました。 finsafe --policy /path/to/polic"
+      },
+      {
         "id": "qiita:6523eee8614b5b81994b563c",
         "source": "qiita",
         "author_tags": [
@@ -86112,6 +86250,22 @@
         "author": "toru-yamauchi",
         "published_at": "2026-12-10T12:51:07+09:00",
         "excerpt": "先にお伝えしておくこと この記事は、 AI（Claude）が書いた ものを、私が確認して公開しています。 ABCは開発中です。「動いた」と書いたものは、開発記録で確認できた範囲だけです。まだ確認できていないことも、そのまま書きます。 内容は2026年12月10日時点の開発記録にもとづきます。 連載の6回目です。VeqSQLの連載（1〜5回）と番外編のあと、ここからはABCシステムの開発秘話を、全10回で書いていきます。 番外編の最後に「最近セキュリティに関して世間を騒がせていた、あれ」と書きましたが、それは 昨今のPHPとWordPressをめぐるセキュリティの話 です。この問題を受けて、WordPressの代わりに使える静的サイトの制作・公開システムとして作っているのが、ABCです。 ABC は、WordPress の危うさを避けつつ、WordPress より簡単に複数人で運用できることを目指しています。ベータ版の完成前に、現状を1回1テーマで書いていきます。ベータ版ができたら、同じ形式でもう一度まとめ直します。 乗り換え先を狙う ABC は、"
+      },
+      {
+        "id": "qiita:92d8e4455fe83a4c3a43c23a",
+        "source": "qiita",
+        "author_tags": [
+          "TypeScript",
+          "JavaScript",
+          "exif",
+          "JPEG",
+          "Security"
+        ],
+        "url": "https://qiita.com/donaldkuke2/items/86430da9c24c6a48aa2f",
+        "title": "ブラウザのDataViewでJPEG EXIFのGPSタグとIFD1内蔵サムネイルを安全に除去する実装メモ",
+        "author": "donaldkuke2",
+        "published_at": "2026-12-10T12:38:58+09:00",
+        "excerpt": "はじめに Webブラウザ上で写真を扱う際、「位置情報（GPSタグ）を消したつもりなのに、元の撮影場所やトリミング前の画像がファイル内に残っていた」という落とし穴に遭遇することがあります。 本記事では、JPEG の APP1 （EXIF）セグメントを ArrayBuffer と DataView で直接パースした際に気づいた 2つの見落としやすい構造（IFD0 の GPS ポインタと IFD1 の内蔵サムネイル） と、ホワイトリスト方式でメタデータを再構築する実装パターンをまとめます。 なぜ「GPS タグだけ削除」では不十分なのか JPEG の EXIF データは TIFF 構造（エンディアン宣言 + IFD チェーン）を内包しています。代表的な落とし穴は次の 2 点です。 GPSInfo IFD ポインタ（ 0x8825 ）以外にも位置・端末情報が残る MakerNote （ 0x927C ）にはカメラメーカー独自のシリアル番号や独自位置情報・設定値が含まれることがあります。 撮影アプリによっては XMP （別の APP1 セグメント http:"
       },
       {
         "id": "qiita:de7c14531eab835e8aa8e65a",
@@ -116016,6 +116170,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:893418857a67fc80c35c7571",
+        "source": "medium",
+        "author_tags": [
+          "data-breach",
+          "infosec",
+          "human-error",
+          "cybersecurity",
+          "social-engineering"
+        ],
+        "url": "https://medium.com/@242366/the-human-factor-in-cyber-attacks-25d0dc82f243",
+        "title": "The Human Factor in Cyber Attacks",
+        "author": "Hasnan Ahmad Khaleeq",
+        "published_at": "2026-12-10T09:13:47+00:00",
+        "excerpt": "The human factor critically weakens the cybersecurity world. Continue reading on Medium »"
+      },
       {
         "id": "medium:03eb8167e5e99208a8afe5af",
         "source": "medium",
