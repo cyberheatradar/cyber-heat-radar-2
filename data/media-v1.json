@@ -1,9 +1,40 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T17:40:03.497066+00:00",
+  "source_snapshot_generated_at": "2026-12-10T18:40:03.227736+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:971384bfbf334733101238df",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "マネジメント",
+          "ドキュメント",
+          "レビュー",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/kudosho/articles/ai-slop-starts-before-writing",
+        "title": "AIスロップは「書く前」に生まれている。資料レビューで気づいた原因と対策案",
+        "author": "kudo sho",
+        "published_at": "2026-12-10T18:04:18.259000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:39b8c4cda9e9bbbab4315e31",
+        "source": "zenn",
+        "author_tags": [
+          "Git",
+          "GitHub",
+          "Security",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/oha_note/articles/cd68e8a1fcdde5",
+        "title": "Claude Code のサンドボックスを ON にしたら、GitHub に SSH でつながらなくなった",
+        "author": "OHA",
+        "published_at": "2026-12-10T18:02:07+00:00",
+        "excerpt": "この記事は、Claude Code のサンドボックスと GitHub の認証について、公式ドキュメントと手元での確認をもとに整理したメモです。2026年12月時点の内容で、Claude Code の版によって動きが変わります。正確な仕様は、末尾の「参考」にある公式ドキュメントを見てください。適切でない表現や誤りがあれば、ご指摘ください。 Claude Code のセキュリティの見直しで、サンドボックスを ON にしました。そのあと、Claude に任せていた Git の操作が通らなくなりました。調べてみると、原因は GitHub へのつなぎ方（SSH）にあったので、その内容を整理したいと..."
+      },
       {
         "id": "zenn:e3a40540e7b99ca284453ce6",
         "source": "zenn",
@@ -86904,6 +86935,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:f104fd459aeae66b7c53970a",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "SQLite",
+          "Security",
+          "暗号技術",
+          "個人開発"
+        ],
+        "url": "https://qiita.com/ironruleai/items/38a5a44c02e5c5a1dcea",
+        "title": "Python標準ライブラリ + SQLiteだけで「改ざん検知できるSHA-256監査台帳（Commit-and-Reveal）」を実装した設計メモ",
+        "author": "ironruleai",
+        "published_at": "2026-12-11T02:49:23+09:00",
+        "excerpt": "はじめに システム開発やAIモデルの評価ログ、ベンチマーク結果、あるいはゲーム・競技の判定記録などを外部に公開する際、次のような 相反する2つの要件 に直面することがあります。 「後から都合の悪い記録を削除・書き換えしていない」ことを第三者が数学的に検証できるようにしたい 「公開直後は中身を秘匿し、一定期間（例：30日後）が経過してから平文を公開したい」 ブロックチェーンや高価な外部データベースを導入しなくても、 Python 標準ライブラリ（ hashlib , json , secrets , sqlite3 ）だけ で、この「事後改ざんの不可能性」と「遅延公開（Commit-and-Reveal）」を両立する仕組みをシンプルに実装できます。 本記事では、実際に本番運用を見据えて設計した 2層構造（Append-only ハッシュ連鎖 × Commit-and-Reveal） の実装パターンと、ハマりやすい落とし穴の回避策をまとめます。 設計の全体像（2層構造） 改ざん検知と遅延公開を両立するため、データを次の2段階で管理します。 第1層：C"
+      },
+      {
         "id": "qiita:cb6c8b4a5d560a00f2ef6ceb",
         "source": "qiita",
         "author_tags": [
@@ -117243,6 +117290,84 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:8f40b3e9ae0b180a432d8393",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "owasp",
+          "api-security",
+          "ethical-hacking",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@reblinecybersec/owasp-api-security-top-10-practical-vulnerability-testing-3e57deb0bb86",
+        "title": "OWASP API Security Top 10: Practical Vulnerability Testing",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-10T18:39:00+00:00",
+        "excerpt": "A Beginner-to-Advanced Guide to Discovering, Validating, and Fixing API Security Vulnerabilities Continue reading on Medium »"
+      },
+      {
+        "id": "medium:85a7f83ad5f16f520edc5a84",
+        "source": "medium",
+        "author_tags": [
+          "privacy",
+          "obsidian",
+          "productivity",
+          "cybersecurity",
+          "notetaking"
+        ],
+        "url": "https://ashernoor.medium.com/obsidian-for-cybersecurity-analysts-a-local-offline-note-setup-without-the-overwhelm-0334a306ee26",
+        "title": "Obsidian for Cybersecurity Analysts: A Local, Offline Note Setup Without the Overwhelm",
+        "author": "Ash Noor",
+        "published_at": "2026-12-10T18:25:33+00:00",
+        "excerpt": "As a cybersecurity professional, I end up doing a lot of research and taking a LOT of notes. Having an offline writing tool is amazing for… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e98671e0a1be2d8b613e565e",
+        "source": "medium",
+        "author_tags": [
+          "authentication-bypass",
+          "tryhackme-walkthrough",
+          "cybersecurity",
+          "tryhackme",
+          "sql-injection"
+        ],
+        "url": "https://medium.com/@angelinemariettacharley/advent-of-cyber-2026-let-myself-in-tryhackme-walkthrough-18c1b7b2c932",
+        "title": "Advent of Cyber 2026: Let Myself In, TryHackMe Walkthrough",
+        "author": "Angeline Marietta Charley",
+        "published_at": "2026-12-10T18:19:48+00:00",
+        "excerpt": "Day 10 of TryHackMe Advent of Cyber 2026. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:9a3097344f9e0719c0488089",
+        "source": "medium",
+        "author_tags": [
+          "learning",
+          "cybersecurity",
+          "careerskill"
+        ],
+        "url": "https://medium.com/@konkhushi11/why-cybersecurity-could-be-the-career-skill-to-learn-in-2026-143a083cc847",
+        "title": "Why Cybersecurity Could Be the Career Skill to Learn in 2026",
+        "author": "Konkhushi",
+        "published_at": "2026-12-10T18:15:41+00:00",
+        "excerpt": "The internet has made life easier, but it has also created a responsibility for businesses. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:84a14c529f111f7f4bcc365a",
+        "source": "medium",
+        "author_tags": [
+          "healthcare",
+          "data-breach",
+          "cybersecurity",
+          "hipaa",
+          "ai-note-taking"
+        ],
+        "url": "https://medium.com/@saltinehacker/when-an-ai-note-taker-enters-the-exam-room-where-does-the-patient-data-go-4b67d1b8ea08",
+        "title": "When an AI Note-Taker Enters the Exam Room, Where Does the Patient Data Go?",
+        "author": "Travis Ray Caverhill",
+        "published_at": "2026-12-10T18:08:37+00:00",
+        "excerpt": "A doctor opens a personal phone, taps an AI note-taking app, and starts the appointment. The patient describes a diagnosis, lists… Continue reading on Medium »"
+      },
       {
         "id": "medium:6091e1afcc1eb6bf26b4572e",
         "source": "medium",

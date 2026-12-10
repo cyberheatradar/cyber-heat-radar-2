@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-10T18:03:39.197892+00:00",
-  "as_of": "2026-12-10T18:00:00+00:00",
-  "catalog_count": 32041,
+  "generated_at": "2026-12-10T19:03:40.209599+00:00",
+  "as_of": "2026-12-10T19:00:00+00:00",
+  "catalog_count": 32048,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,134 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:52:35.466462+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-9c4e2559dc9615d91183f36e",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:9c4e2559dc9615d91183f36e",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T03:44:25+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "summary_excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "threat_actors": [],
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://isc.sans.edu/diary/33600",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:52:34.073526+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-ce8f5a214c761e0824106721",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:ce8f5a214c761e0824106721",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T03:27:32+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SANS Internet Storm Center",
+      "summary": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being compromised by related exploits. Right now, we do see pretty much \"steady-state\" scanning for this vulnerability. The number of sources scanning hovers around 400 per hour across our sensors, triggering a few thousand reports per hour. This suggests that individual actors are scanning the internet for vulnerable systems. Right now, we are not seeing a \"worm\" yet, which would be indicated by a rapid increase in the number of scanning sources. Interestingly, many of the sources we are seeing have no prior reports in our data. Attackers may be using \"fresh\" infrastructure for some of the scans. Others, however, are long-compromised routers and other devices that have added this exploit to their repertoire.",
+      "summary_excerpt": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being compromised by related exploits. Right now, we do see pretty much \"steady-state\" scanning for this vulnerability. The number of sources scanning hovers around 400 per hour across our sensors, triggering a few thousand reports per hour. This suggests that individual actors are scanning the internet for vulnerable systems. Right now, we are not seeing a \"worm\" yet, which would be indicated by a rapid increase in the number of scanni",
+      "threat_actors": [],
+      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:52:35.586760+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-7439ef6d511e00b43fa8f060",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:7439ef6d511e00b43fa8f060",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T03:18:28+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "summary_excerpt": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "threat_actors": [],
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+    },
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:52:35.694091+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-308be684dd6a1e69ba873895",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:308be684dd6a1e69ba873895",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "cyan",
+          "key": "ai",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-11T03:07:02+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+      "summary_excerpt": "How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some",
+      "threat_actors": [],
+      "title": "ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/threat-hunting-with-wazuh-finding-threats-that-evade-detection/",
@@ -67,6 +195,34 @@
       "summary_excerpt": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
       "threat_actors": [],
       "title": "Fortinet warns of critical FortiManager flaw exploited in attacks"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.theregister.com/patches/2026/12/10/cisco-secure-email-gateway-remote-code-execution-vuln-under-active-exploit-says-cisa/5315861",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:09:04.609860+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-b6e357f83d2a39351df28c03",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:b6e357f83d2a39351df28c03",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T02:10:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Register Security",
+      "summary": "No workaround is available, but a patch is",
+      "summary_excerpt": "No workaround is available, but a patch is",
+      "threat_actors": [],
+      "title": "Cisco Secure Email Gateway remote code execution vuln under active exploit, says CISA"
     },
     {
       "ai_relevance": "none",
@@ -156,139 +312,21 @@
       "summary_excerpt": "The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.",
       "threat_actors": [],
       "title": "Emperador Ransomware Attack Spills From One Company to Another"
-    },
+    }
+  ],
+  "hottest": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T02:22:40.171722+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-6c191db69bb73537d7d6294e",
-      "primary_category": "defense_ops",
-      "public_article_id": "url:6c191db69bb73537d7d6294e",
-      "public_tags": [
-        {
-          "color_family": "blue",
-          "key": "defense_ops",
-          "label": "Defense & Ops"
-        }
+      "canonical_url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "cves": [
+        "CVE-2026-147577"
       ],
-      "published_at": "2026-12-11T01:23:21+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
-      "summary_excerpt": "Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday. His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches. The flaws sit in how the kernel handles network",
-      "threat_actors": [],
-      "title": "Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://cyberscoop.com/jamie-raskin-accuses-kash-patel-fbi-ncic-breach-cover-up/",
-      "cves": [],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-11T01:37:30.208593+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-ae1b213a1ae6166e5ae7dddc",
-      "primary_category": "incident",
-      "public_article_id": "url:ae1b213a1ae6166e5ae7dddc",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-12-11T01:04:53+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CyberScoop",
-      "summary": "Rep. Jamie Raskin, D-Md., also said a second breach compromised the information of more than 100,000 people. The post Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony appeared first on CyberScoop .",
-      "summary_excerpt": "Rep. Jamie Raskin, D-Md., also said a second breach compromised the information of more than 100,000 people. The post Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony appeared first on CyberScoop .",
-      "threat_actors": [],
-      "title": "Top House Dem accuses FBI director of cover-up in NCIC breach, demands testimony"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.infosecurity-magazine.com/news/nvalt-rmm-tool-purehvnc-phishing/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T01:37:31.550011+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-95da9ccfd67c1e624285f0de",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:95da9ccfd67c1e624285f0de",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        },
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-11T01:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Infosecurity Magazine",
-      "summary": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
-      "summary_excerpt": "PureHVNC RAT reached victims through Nvalt, a Python tool spread by fake complaint emails",
-      "threat_actors": [],
-      "title": "Phishing Campaign Uses New Nvalt Tool to Drop PureHVNC Malware"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://research.checkpoint.com/2026/zero-trust-is-not-enough-for-ai-security-how-agents-fail-together/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T01:53:23.444439+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-3882fb8cc9bb7ecba28742eb",
-      "primary_category": "ai_security",
-      "public_article_id": "url:3882fb8cc9bb7ecba28742eb",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-11T00:38:28+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Check Point Research",
-      "summary": "As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe behaviors […] The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research .",
-      "summary_excerpt": "As organizations move from individual AI agents to interconnected systems where agents communicate, delegate tasks and make decisions together, securing each agent individually no longer guarantees the safety of the wider system. Even when every agent is authenticated and authorized, legitimate interactions can cause inaccurate information to spread, critical instructions to disappear and unsafe behaviors […] The post Zero Trust Is Not Enough for AI Security: How Agents Fail Together appeared first on Check Point Research .",
-      "threat_actors": [],
-      "title": "Zero Trust Is Not Enough for AI Security: How Agents Fail Together"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-google-chrome-could-allow-for-arbitrary-code-execution_2026-153",
-      "cves": [],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T01:53:23.741991+09:00",
-      "heat_score": 61.75,
-      "permalink_id": "article-url-d96e05936ef998b6f43efb1e",
+      "first_seen_at": "2026-12-11T03:52:35.466462+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-9c4e2559dc9615d91183f36e",
       "primary_category": "vulnerability",
-      "public_article_id": "url:d96e05936ef998b6f43efb1e",
+      "public_article_id": "url:9c4e2559dc9615d91183f36e",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -296,19 +334,77 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-11T00:37:02+09:00",
+      "published_at": "2026-12-11T03:44:25+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
-      "source_name": "Center for Internet Security Advisories",
-      "summary": "Multiple vulnerabilities have been discovered in Google Chrome, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged on user. Depending on the privileges associated with the user an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Users whose accounts are configured to have fewer user rights on the system could be less impacted than those who operate with administrative user rights.",
-      "summary_excerpt": "Multiple vulnerabilities have been discovered in Google Chrome, the most severe of which could allow for arbitrary code execution. Successful exploitation of the most severe of these vulnerabilities could allow for arbitrary code execution in the context of the logged on user. Depending on the privileges associated with the user an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Users whose accounts are configured to have fewer user rights on the system could be less impacted than those who operate with administrative user right",
+      "source_name": "The Hacker News",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "summary_excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
       "threat_actors": [],
-      "title": "Multiple Vulnerabilities in Google Chrome Could Allow for Arbitrary Code Execution"
-    }
-  ],
-  "hottest": [
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://isc.sans.edu/diary/33600",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:52:34.073526+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-ce8f5a214c761e0824106721",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:ce8f5a214c761e0824106721",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T03:27:32+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SANS Internet Storm Center",
+      "summary": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being compromised by related exploits. Right now, we do see pretty much \"steady-state\" scanning for this vulnerability. The number of sources scanning hovers around 400 per hour across our sensors, triggering a few thousand reports per hour. This suggests that individual actors are scanning the internet for vulnerable systems. Right now, we are not seeing a \"worm\" yet, which would be indicated by a rapid increase in the number of scanning sources. Interestingly, many of the sources we are seeing have no prior reports in our data. Attackers may be using \"fresh\" infrastructure for some of the scans. Others, however, are long-compromised routers and other devices that have added this exploit to their repertoire.",
+      "summary_excerpt": "Yesterday, we increased our Infocon to \"yellow\" in response to the \"NemesIIS\" vulnerability actively being exploited. We continue to receive reports of systems being compromised by related exploits. Right now, we do see pretty much \"steady-state\" scanning for this vulnerability. The number of sources scanning hovers around 400 per hour across our sensors, triggering a few thousand reports per hour. This suggests that individual actors are scanning the internet for vulnerable systems. Right now, we are not seeing a \"worm\" yet, which would be indicated by a rapid increase in the number of scanni",
+      "threat_actors": [],
+      "title": "NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:52:35.586760+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-7439ef6d511e00b43fa8f060",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:7439ef6d511e00b43fa8f060",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T03:18:28+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "summary_excerpt": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
+      "threat_actors": [],
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
@@ -439,71 +535,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T21:52:33.434713+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-1afb1c647d327862f90bb3a9",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:1afb1c647d327862f90bb3a9",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T21:24:19+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748) appeared first on Help Net Security .",
-      "summary_excerpt": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that o",
-      "threat_actors": [],
-      "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T01:37:13.806936+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-0578992c795c5f0e1365249f",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:0578992c795c5f0e1365249f",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "red",
-          "key": "ttp",
-          "label": "TTP"
-        }
-      ],
-      "published_at": "2026-12-10T21:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CISA Cybersecurity Advisories",
-      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability , for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) Catalog on Dec. 9, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework security updates and restart affected systems, prioritizing internet-facing IIS servers (including hosts with default IIS/ASP.NET configurations). After restarting, verify the security updates are properly installed and the .NET Framework version is correct. If unable to patch immediately, consider restricting access to internet-facing IIS servers where possible by configuring web application firewall (WAF) rules to block known exploitation attempts. Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations for additional guidance. Note: WAF rules are a temporary compensating control and do not replace patching. Identify third-party applications using vulnerable ASP.NET and apply vendor updates when available. The vulnerability affects the underlying ASP.NET runtime compilation pipeline, meaning it impacts any dependent third-party applications or web frameworks. After applying patches on internet-facing or potentially exposed IIS servers, rotate ASP.NET machine keys and then restart IIS (or the host) to apply the change. Monitor for signs of exploitation. Review WAF, reverse-proxy, and IIS logs (including HTTPERR logs) for anomalous HTTP requests containing encoded quotation marks, Unicode punctuation variants, or line separators in URL paths. Resources CISA recommends organizations review the following resources and apply necessary updates: Canadian Centre for Cyber Security (Cyber Centre): Critical vulnerability impacting Microsoft .NET Framework and ASP.NET New Zealand National Cyber Security Centre (NCSC-NZ): CVE-2026-142748 affecting .NET Framework ASP.NET United Kingdom National Cyber Security Centre (NCSC-UK): Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET Searchlight Labs: NemesIIS: The Path to RCE in Microsoft IIS Huntress: Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET Aikido: NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it VulnCheck: CVE-2026-142748: Microsoft .NET Framework RCE Analysis Tenable: CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework Wiz: NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know Rapid7: NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework Disclaimer The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any reference to specific commercial entities, products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply endorsement, recommendation, or favoring by CISA.",
-      "summary_excerpt": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Fr",
-      "threat_actors": [],
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858",
       "cves": [
         "CVE-2026-136858"
@@ -611,36 +642,6 @@
       "summary_excerpt": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
       "threat_actors": [],
       "title": "CVE-2026-0342: Palo Alto Networks PAN-OS"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T20:54:35.121248+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-c71bfc74be683d4954cee383",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:c71bfc74be683d4954cee383",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T20:32:54+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-      "summary_excerpt": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Fortinet Warns of Exploited FortiManager Vulnerability"
     }
   ],
   "rising": [],
@@ -961,32 +962,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Threat hunting with Wazuh: Finding threats that evade detection",
-    "【HOTTEST #1 / Heat 75】Fortinet warns of critical FortiManager flaw exploited in attacks",
-    "【LATEST #2】Fortinet warns of critical FortiManager flaw exploited in attacks",
-    "【HOTTEST #2 / Heat 75】Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-    "【LATEST #3】Raskin demands answers from FBI director over hacks that compromised sensitive data",
-    "【HOTTEST #3 / Heat 75】Critical RCE vulnerability in Microsoft IIS ASP.NET (CVE-2026-142748)",
-    "【LATEST #4】Frontier AI agents keep mum about past indiscretions",
-    "【HOTTEST #4 / Heat 75】Breaking the Document-Service Boundary: SSRF and Remote Code Execution in Zimbra (Part 3)",
-    "【LATEST #5】Emperador Ransomware Attack Spills From One Company to Another",
-    "【HOTTEST #5 / Heat 75】Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)"
+    "【LATEST #1】Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "【HOTTEST #1 / Heat 75】Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
+    "【LATEST #2】NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+    "【HOTTEST #2 / Heat 75】NemesIIS Update: What are our honeypots seeing so far (CVE-2026-142748), (Thu, Dec 10th)",
+    "【LATEST #3】Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "【HOTTEST #3 / Heat 75】Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+    "【LATEST #4】ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories",
+    "【HOTTEST #4 / Heat 75】Fortinet warns of critical FortiManager flaw exploited in attacks",
+    "【LATEST #5】Threat hunting with Wazuh: Finding threats that evade detection",
+    "【HOTTEST #5 / Heat 75】Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-07T18:00:00+00:00",
-    "last_as_of": "2026-12-10T18:00:00+00:00",
+    "first_as_of": "2026-12-07T19:00:00+00:00",
+    "last_as_of": "2026-12-10T19:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-10T18:00:00+00:00",
-  "heat_as_of": "2026-12-10T18:00:00+00:00",
+  "news_as_of": "2026-12-10T19:00:00+00:00",
+  "heat_as_of": "2026-12-10T19:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 32041,
-  "last_published_at": "2026-12-11T03:03:54.052096+09:00",
-  "publication_slot_jst": "2026-12-11T03:00:00+09:00"
+  "news_catalog_count": 32048,
+  "last_published_at": "2026-12-11T04:03:54.962788+09:00",
+  "publication_slot_jst": "2026-12-11T04:00:00+09:00"
 }
