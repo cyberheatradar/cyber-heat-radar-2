@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-10T10:05:40.492815+00:00",
-  "as_of": "2026-12-10T10:00:00+00:00",
-  "catalog_count": 31971,
+  "generated_at": "2026-12-10T11:05:41.219087+00:00",
+  "as_of": "2026-12-10T11:00:00+00:00",
+  "catalog_count": 31979,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,214 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:52:47.711019+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-960da37f8b2d808fb151aa2a",
+      "primary_category": "ai_security",
+      "public_article_id": "url:960da37f8b2d808fb151aa2a",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-10T19:47:11+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+      "summary_excerpt": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+      "cves": [
+        "CVE-2026-131530"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:40:01.748872+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-10bbbb4ed55e82097bf888ca",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:10bbbb4ed55e82097bf888ca",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T19:33:53+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) appeared first on Help Net Security .",
+      "summary_excerpt": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-20",
+      "threat_actors": [],
+      "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://techtarget.itmedia.co.jp/tt/article/2612/10/2000003932/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:40:18.405998+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-2d2a799f4c93f00aa967376e",
+      "primary_category": "other",
+      "public_article_id": "url:2d2a799f4c93f00aa967376e",
+      "public_tags": [],
+      "published_at": "2026-12-10T19:11:30+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "TechTarget Japan Security",
+      "summary": "2026年12月、MicrosoftのWebサーバ関連技術で深刻な脆弱（ぜいじゃく）性が相次いで見つかり、悪用も観測された。しかし更新プログラムを適用するだけでは、攻撃者の侵入を防ぎ切れない恐れがある。それはなぜか。",
+      "summary_excerpt": "2026年12月、MicrosoftのWebサーバ関連技術で深刻な脆弱（ぜいじゃく）性が相次いで見つかり、悪用も観測された。しかし更新プログラムを適用するだけでは、攻撃者の侵入を防ぎ切れない恐れがある。それはなぜか。",
+      "threat_actors": [],
+      "title": "「Windows」と「ASP.NET」の深刻な脆弱性　更新後も残る“侵入リスク”とは？"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://gigazine.net/news/20261210-kodak-microfilm/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:39:59.603552+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-ea31c4c2565ab57cb14cff5d",
+      "primary_category": "other",
+      "public_article_id": "url:ea31c4c2565ab57cb14cff5d",
+      "public_tags": [],
+      "published_at": "2026-12-10T19:05:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "GIGAZINE",
+      "summary": "老舗写真用品メーカーとして知られるイーストマン・コダックが、マイクロフィルム事業に再参入することを明らかにしました。背景には、サイバー攻撃やデータ損失からデジタルアーカイブを保護するにあたり、アナログとデジタルの両方のストレージを組み合わせるハイブリッド戦略が注目されていることがあります。 続きを読む...",
+      "summary_excerpt": "老舗写真用品メーカーとして知られるイーストマン・コダックが、マイクロフィルム事業に再参入することを明らかにしました。背景には、サイバー攻撃やデータ損失からデジタルアーカイブを保護するにあたり、アナログとデジタルの両方のストレージを組み合わせるハイブリッド戦略が注目されていることがあります。 続きを読む...",
+      "threat_actors": [],
+      "title": "コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:40:03.215543+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-c82dc62551a35bb1c3c17848",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:c82dc62551a35bb1c3c17848",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T19:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Infosecurity Magazine",
+      "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
+      "summary_excerpt": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
+      "threat_actors": [],
+      "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:08:06.216802+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-94a96fdcf5d62cdea121bce7",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:94a96fdcf5d62cdea121bce7",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T18:44:22+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+      "summary_excerpt": "Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways. [...]",
+      "threat_actors": [],
+      "title": "Cisco warns of new Secure Email Gateway zero-day exploited in attacks"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.security-next.com/194023",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:08:07.898939+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-b84c99141152dc12c57ea92b",
+      "primary_category": "other",
+      "public_article_id": "url:b84c99141152dc12c57ea92b",
+      "public_tags": [],
+      "published_at": "2026-12-10T18:35:36+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Security NEXT",
+      "summary": "Apache Software Foundation（ASF）は、ウェブサーバ「Apache HTTP Server」のアップデートを公開した。",
+      "summary_excerpt": "Apache Software Foundation（ASF）は、ウェブサーバ「Apache HTTP Server」のアップデートを公開した。",
+      "threat_actors": [],
+      "title": "「Apache HTTPD」に複数脆弱性 - 「クリティカル」も"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://any.run/cybersecurity-blog/annual-report-2026/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T19:39:28.320753+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-ce516efc0052ca793623648c",
+      "primary_category": "other",
+      "public_article_id": "url:ce516efc0052ca793623648c",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-10T18:31:25+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "ANY.RUN Cybersecurity Blog",
+      "summary": "Based on 5.9 million sandbox analyses, ANY.RUN‘s 2026 Threat Report examines how the cyber threat landscape evolved globally and across six industries: banking, government, manufacturing, technology, telecom, and logistics. While several major threat trends emerged across all six sectors, notable differences in malware composition, credential theft, phishing activity, and analyzed file formats highlight the need […] The post 2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries appeared first on ANY.RUN's Cybersecurity Blog .",
+      "summary_excerpt": "Based on 5.9 million sandbox analyses, ANY.RUN‘s 2026 Threat Report examines how the cyber threat landscape evolved globally and across six industries: banking, government, manufacturing, technology, telecom, and logistics. While several major threat trends emerged across all six sectors, notable differences in malware composition, credential theft, phishing activity, and analyzed file formats highlight the need […] The post 2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries appeared first on ANY.RUN's Cybersecurity Blog .",
+      "threat_actors": [],
+      "title": "2026 Cyber Threat Landscape: Global Trends and Insights Across Six Industries"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://techtarget.itmedia.co.jp/tt/article/2612/10/2000003907/",
@@ -53,216 +261,39 @@
       "summary_excerpt": "株式会社Cygamesは12月10日、緊急メンテナンス中の同社運営のゲームについて、一部データの漏えいや今後の対応などの情報を発表した。",
       "threat_actors": [],
       "title": "Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行　一部データの漏えいも確認"
-    },
+    }
+  ],
+  "hottest": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://news.yahoo.co.jp/pickup/6605736?source=rss",
-      "cves": [],
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+      "cves": [
+        "CVE-2026-131530"
+      ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-10T18:24:07.145687+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-ea825c56f525c12b3215e2f1",
-      "primary_category": "other",
-      "public_article_id": "url:ea825c56f525c12b3215e2f1",
-      "public_tags": [],
-      "published_at": "2026-12-10T17:34:58+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Yahoo!ニュース IT",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "国民民主HP 攻撃受け閲覧できず"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/hirundo-activationguard/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T18:08:52.761925+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-43a5b35a0bf8677ebd3e2aa2",
-      "primary_category": "ai_security",
-      "public_article_id": "url:43a5b35a0bf8677ebd3e2aa2",
+      "first_seen_at": "2026-12-10T19:40:01.748872+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-10bbbb4ed55e82097bf888ca",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:10bbbb4ed55e82097bf888ca",
       "public_tags": [
         {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-10T17:33:50+09:00",
+      "published_at": "2026-12-10T19:33:53+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
       "source_name": "Help Net Security",
-      "summary": "Hirundo has launched ActivationGuard to protect open AI models from the inside, and released nine free guards for three open models. Open models now run inside banks, AI agents and coding tools, where they face prompt injection, in which hidden instructions hijack the AI, and cyber misuse, in which the AI becomes a hacking tool. Anthropic, Google and OpenAI protect their own models by watching their internal activity with small detectors called probes. Existing AI … More → The post Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models appeared first on Help Net Security .",
-      "summary_excerpt": "Hirundo has launched ActivationGuard to protect open AI models from the inside, and released nine free guards for three open models. Open models now run inside banks, AI agents and coding tools, where they face prompt injection, in which hidden instructions hijack the AI, and cyber misuse, in which the AI becomes a hacking tool. Anthropic, Google and OpenAI protect their own models by watching their internal activity with small detectors called probes. Existing AI … More → The post Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models appeared first on Help Net Sec",
+      "summary": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) appeared first on Help Net Security .",
+      "summary_excerpt": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-20",
       "threat_actors": [],
-      "title": "Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models"
+      "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)"
     },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T17:09:38.169835+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-f956fb7669a3f649e6e41e62",
-      "primary_category": "incident",
-      "public_article_id": "url:f956fb7669a3f649e6e41e62",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-12-10T17:01:11+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
-      "summary_excerpt": "The Texas Workforce Commission (TWC) has confirmed a cyber incident behind its days-long unemployment portal outage, following reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as attacks hit unemployment systems in at least 17 states. [...]",
-      "threat_actors": [],
-      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.itmedia.co.jp/news/article/2612/10/2000003926/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T17:23:06.331954+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-79bf3788b1ca9c6e31eb5179",
-      "primary_category": "other",
-      "public_article_id": "url:79bf3788b1ca9c6e31eb5179",
-      "public_tags": [],
-      "published_at": "2026-12-10T16:53:14+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "ITmedia NEWS Bursts",
-      "summary": "Gakken IDのポータルサイトが脆弱性を突いた不正アクセスを受け、個人情報の一部が外部へ漏えいした。",
-      "summary_excerpt": "Gakken IDのポータルサイトが脆弱性を突いた不正アクセスを受け、個人情報の一部が外部へ漏えいした。",
-      "threat_actors": [],
-      "title": "学研の共通IDに不正アクセス　未成年含む最大262万件の個人情報漏えい"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047192.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T17:09:54.089488+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-ab90f17669df29200cb70631",
-      "primary_category": "other",
-      "public_article_id": "url:ab90f17669df29200cb70631",
-      "public_tags": [],
-      "published_at": "2026-12-10T16:44:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "Vulnerability Note VU#691395 Heap-based buffer overflow in orjson can lead to out-of-bounds write",
-      "summary_excerpt": "Vulnerability Note VU#691395 Heap-based buffer overflow in orjson can lead to out-of-bounds write",
-      "threat_actors": [],
-      "title": "orjsonにおける複数のヒープベースバッファオーバーフローの脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
-      "cves": [
-        "CVE-2026-131530"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T16:52:31.559050+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-427d1018360b91a14f2aea5f",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:427d1018360b91a14f2aea5f",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T16:40:54+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-      "summary_excerpt": "The vulnerability, tracked as CVE-2026-131530, can be exploited by an unauthenticated remote attacker to execute arbitrary code with root privileges. The post Cisco Warns of Another Exploited Secure Email Gateway Vulnerability appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Cisco Warns of Another Exploited Secure Email Gateway Vulnerability"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T16:37:38.348201+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-8e409a758871572f702a8648",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:8e409a758871572f702a8648",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T16:35:31+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-      "summary_excerpt": "Threat actors have begun exploiting a critical ASP.NET vulnerability (dubbed NemesIIS) in widespread attacks hours after Microsoft released security patches on Tuesday. [...]",
-      "threat_actors": [],
-      "title": "Critical NemesIIS Microsoft flaw now widely exploited in attacks"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://news.mynavi.jp/techplus/article/20261210-5525057/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T17:09:58.602511+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-575c1d6fe22ef02d71fea514",
-      "primary_category": "other",
-      "public_article_id": "url:575c1d6fe22ef02d71fea514",
-      "public_tags": [],
-      "published_at": "2026-12-10T16:30:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Mynavi TECH+ Security",
-      "summary": "トビラシステムズは12月10日、企業のセキュリティ教育や詐欺メール・SMS対策に関する調査結果を発表した。従業員を起点とした情報漏えいや詐欺被害への対策を強化・導入した企業担当者の割合は63.0%だった。一方、59.9%が自社の詐欺メール・SMS対策を不十分と感じていることが分かった。",
-      "summary_excerpt": "トビラシステムズは12月10日、企業のセキュリティ教育や詐欺メール・SMS対策に関する調査結果を発表した。従業員を起点とした情報漏えいや詐欺被害への対策を強化・導入した企業担当者の割合は63.0%だった。一方、59.9%が自社の詐欺メール・SMS対策を不十分と感じていることが分かった。",
-      "threat_actors": [],
-      "title": "企業の6割がセキュリティ対策を強化、それでも約6割が「不十分」と回答"
-    }
-  ],
-  "hottest": [
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/cisco-warns-of-another-exploited-secure-email-gateway-vulnerability/",
@@ -537,36 +568,6 @@
       "summary_excerpt": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
       "threat_actors": [],
       "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000193.html",
-      "cves": [
-        "CVE-2026-129554"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T17:09:54.157099+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-17b7794ce50660c2badca23f",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:17b7794ce50660c2badca23f",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T12:07:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "Stichting NLnet Labsが提供するUnboundには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416）- CVE-2026-129554 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：株式会社インターネットイニシアティブ 鈴木 健一 氏",
-      "summary_excerpt": "Stichting NLnet Labsが提供するUnboundには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416）- CVE-2026-129554 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：株式会社インターネットイニシアティブ 鈴木 健一 氏",
-      "threat_actors": [],
-      "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性"
     }
   ],
   "rising": [],
@@ -823,28 +824,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-07T19:37:47.446750+09:00",
-      "heat_score": 52.56,
-      "permalink_id": "article-url-3e198f1bd3d199d490f5ac12",
-      "primary_category": "other",
-      "public_article_id": "url:3e198f1bd3d199d490f5ac12",
-      "public_tags": [],
-      "published_at": "2026-12-07T19:06:06+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "ITmedia NEWS Bursts",
-      "summary": "オロが、SaaSやIT資産の管理サービス「applog」が不正アクセスを受け、情報が漏えいしたと発表した。同社はapplogの提供を停止しており、再開は未定。",
-      "summary_excerpt": "オロが、SaaSやIT資産の管理サービス「applog」が不正アクセスを受け、情報が漏えいしたと発表した。同社はapplogの提供を停止しており、再開は未定。",
-      "threat_actors": [],
-      "title": "SaaS管理「applog」に不正アクセス　連携サービスのID・パスやAPIキーなど漏えい"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000191.html",
       "cves": [
         "CVE-2026-137692",
@@ -879,6 +858,38 @@
       "summary_excerpt": "TeraTerm Projectが提供するTera Termには、次の複数の脆弱性が存在します。 エラーハンドラーにおける整数アンダーフロー（CWE-191）- CVE-2026-137692 境界外書き込み（CWE-787）- CVE-2026-137693 Off-by-oneエラー（CWE-193）- CVE-2026-137694 整数オーバーフロー（CWE-190）- CVE-2026-137695 受信パケットのデータ長算出処理における整数アンダーフロー（CWE-191）- CVE-2026-137696 境界外読み取り（CWE-125）- CVE-2026-137697 符号付き数値から符号なし数値への変換エラー（CWE-195）- CVE-2026-137698 戻り値のチェック欠如（CWE-252）- CVE-2026-137699 CVE-2026-137692 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：Kio Hirokawa 氏 CVE-2026-137693、CVE-2026-137694、CVE-2026-137695、CVE-2026-137696、CVE-2026-137697、CVE-2026-137698 この脆弱性情報は、情報セキュリティ",
       "threat_actors": [],
       "title": "Tera Termにおける複数の脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000189.html",
+      "cves": [
+        "CVE-2026-137167",
+        "CVE-2026-140859",
+        "CVE-2026-141676"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2026-12-08T17:38:53.481965+09:00",
+      "heat_score": 51.3,
+      "permalink_id": "article-url-9cbd3c7c5f298abb0e616a69",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:9cbd3c7c5f298abb0e616a69",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-08T12:23:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "日本医師会ORCA管理機構株式会社が提供する日医標準レセプトソフトWebORCAオンプレ版には、次の複数の脆弱性が存在します。 入力値検証の不備（CWE-20）- CVE-2026-137167 ユーザが制御可能な識別子による認可処理の回避 （CWE-639）- CVE-2026-140859 無害化処理の不備（CWE-707）- CVE-2026-141676",
+      "summary_excerpt": "日本医師会ORCA管理機構株式会社が提供する日医標準レセプトソフトWebORCAオンプレ版には、次の複数の脆弱性が存在します。 入力値検証の不備（CWE-20）- CVE-2026-137167 ユーザが制御可能な識別子による認可処理の回避 （CWE-639）- CVE-2026-140859 無害化処理の不備（CWE-707）- CVE-2026-141676",
+      "threat_actors": [],
+      "title": "日医標準レセプトソフトWebORCAオンプレ版における複数の脆弱性"
     }
   ],
   "timeseries_status": {
@@ -899,32 +910,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】HTTP.sysに「iis2bleed」、BIG-IPで悪用――今朝の情シスニュース",
-    "【HOTTEST #1 / Heat 75】Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-    "【LATEST #2】Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行　一部データの漏えいも確認",
-    "【HOTTEST #2 / Heat 75】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
-    "【LATEST #3】国民民主HP 攻撃受け閲覧できず",
-    "【HOTTEST #3 / Heat 75】F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
-    "【LATEST #4】Hirundo’s ActivationGuard detects prompt injection and cyber misuse in open models",
-    "【HOTTEST #4 / Heat 75】Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access",
-    "【LATEST #5】Texas, Maryland confirm cyber incidents as unemployment sites go dark",
-    "【HOTTEST #5 / Heat 75】ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability"
+    "【LATEST #1】F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
+    "【HOTTEST #1 / Heat 75】Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+    "【LATEST #2】Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+    "【HOTTEST #2 / Heat 75】Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+    "【LATEST #3】「Windows」と「ASP.NET」の深刻な脆弱性　更新後も残る“侵入リスク”とは？",
+    "【HOTTEST #3 / Heat 75】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
+    "【LATEST #4】コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため",
+    "【HOTTEST #4 / Heat 75】F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+    "【LATEST #5】NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse",
+    "【HOTTEST #5 / Heat 75】Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-07T10:00:00+00:00",
-    "last_as_of": "2026-12-10T10:00:00+00:00",
+    "first_as_of": "2026-12-07T11:00:00+00:00",
+    "last_as_of": "2026-12-10T11:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-10T10:00:00+00:00",
-  "heat_as_of": "2026-12-10T10:00:00+00:00",
+  "news_as_of": "2026-12-10T11:00:00+00:00",
+  "heat_as_of": "2026-12-10T11:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31971,
-  "last_published_at": "2026-12-10T19:05:55.132410+09:00",
-  "publication_slot_jst": "2026-12-10T19:00:00+09:00"
+  "news_catalog_count": 31979,
+  "last_published_at": "2026-12-10T20:05:56.219542+09:00",
+  "publication_slot_jst": "2026-12-10T20:00:00+09:00"
 }
