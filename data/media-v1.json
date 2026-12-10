@@ -1,9 +1,117 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T11:40:04.121328+00:00",
+  "source_snapshot_generated_at": "2026-12-10T12:40:04.133105+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:ef98c7ee01a669a771375ca3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Agent",
+          "llm",
+          "Claude",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/i_ichi/articles/claude-projects-orchestration-vs-swarm",
+        "title": "新しい Claude Project のオーケストレーションで約 300 PR 出した話：Team 解放と `/swarm` との比較",
+        "author": "いち",
+        "published_at": "2026-12-10T12:37:48.311000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b4ad0d515d16e54454b15c5d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Snowflake",
+          "データ基盤",
+          "データ",
+          "データ活用"
+        ],
+        "url": "https://zenn.dev/potepopo/articles/3ead90037875af",
+        "title": "AIに渡すのはデータである ― AI-Readyなデータ基盤としてSnowflakeを選んだ理由と、その先に描くもの",
+        "author": "ぽてぽぽ",
+        "published_at": "2026-12-10T12:30:23.657000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:aaee7c479e16ea7ae071cb31",
+        "source": "zenn",
+        "author_tags": [
+          "Node.js",
+          "PostgreSQL",
+          "Security",
+          "個人開発",
+          "cryptography"
+        ],
+        "url": "https://zenn.dev/mementomori/articles/a006f1f45cbe17",
+        "title": "もし自分が帰らなかったら、パスワードはどうなる? 家族のための dead man's switch を作った話",
+        "author": "mementomori.digital",
+        "published_at": "2026-12-10T12:22:28.040000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:891f906cf474d8b92d90c3c4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/starken/articles/claude-code-sandbox-skills-hooks-edit",
+        "title": "Claude Codeのサンドボックスで止まらずにskillsとhooksを直す手順",
+        "author": "starken",
+        "published_at": "2026-12-10T12:11:13.424000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3999ffc69261ed1d37c21096",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub Actions",
+          "math",
+          "Lean 4",
+          "mathlib"
+        ],
+        "url": "https://zenn.dev/dantarg/articles/ai-math-preprints-lean4-research",
+        "title": "リーマン予想の証明、その先へ――AIとの独立研究から生まれた2本の数学論文とLean 4",
+        "author": "小野 昭久",
+        "published_at": "2026-12-10T12:10:59.722000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:8ae9eb1377a5f4b5854fd1ff",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "トークン",
+          "開発ツール",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/hariverselabs/articles/d10500cf976f6f",
+        "title": "AIのトークン消費を『依頼単位』で見たくて、通帳を作った",
+        "author": "hariverselabs",
+        "published_at": "2026-12-10T11:54:40.685000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:763621ac048aeb06714697d1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/godmasa/articles/df250270827e90",
+        "title": "Claude Certified Associate – Foundations（CCAO-F）勉強メモ",
+        "author": "godmasa",
+        "published_at": "2026-12-10T11:47:18.683000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:33a6476fb37eefb13aa95b50",
         "source": "zenn",
@@ -86253,6 +86361,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:8a57a6f098d48d60692125b8",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "初心者",
+          "Security",
+          "AWS",
+          "owasp"
+        ],
+        "url": "https://qiita.com/maees/items/a4969155fe789f6ac171",
+        "title": "Studio94.7万件、暗号化でも読める状態に――鍵まで同じ権限",
+        "author": "maees",
+        "published_at": "2026-12-10T21:11:35+09:00",
+        "excerpt": "暗号化して保存していても、復号鍵を同じ認証情報で読めるなら、攻撃者にとっては平文とほぼ同じである。Studioの調査結果（12月9日公開）はその形をそのまま示している。登録者947,355件が対象で、フォーム送信内容や外部サービスのAPIキーは暗号化されていたが、復号に必要な鍵が読み出されたため内容を知られた可能性がある、と公式が書いている。 対象は、APIキーや個人情報を「暗号化済み」で済ませているJava／Webの開発者。結論を先に置く。守るべき境界は暗号方式ではなく、データと鍵に同じ権限で届かないことだ。 関連する自分の記事： 3層でSSRFを止める 項目 公式発表の数字 不正アクセス 2026年9月30日〜10月1日 外部から取得できる状態 9月30日〜10月14日 社内調査で確認 10月13日（開始から13日） 登録者（退会済み含む） 947,355件、ハッシュ化パスワード含む Studio AI先行利用 53,252件 自社サイトのフォーム送信者 8,166人 旧決済のカード一部 1,653人（下4桁・有効期限・ブランドのみ） 実際に"
+      },
+      {
         "id": "qiita:3c405701d20ca80eb50cb566",
         "source": "qiita",
         "author_tags": [
@@ -86282,6 +86406,22 @@
         "author": "alibabacloud-sa",
         "published_at": "2026-12-10T20:33:58+09:00",
         "excerpt": "今日、インターネット上でパブリックに公開されるサービスを1つでも運用しているなら、すでに常識となっている事実を知っているでしょう。すなわち——攻撃は絶え間なく発生し、完全に自動化されており、日々高度化しています。記録的な規模のDDoSキャンペーンは、 テラビット／秒単位のトラフィック と 1秒あたり数千万リクエスト で測定されます。ボットトラフィック——スクレイピング、資格情報の総当たり攻撃（credential stuffing）、在庫の不当な確保（inventory hoarding）、AIエージェントによるクローリング——は、あなたのエンドポイントに到達するトラフィックの非常に大きな割合を占めるようになりました。さらに、重大な脆弱性（例：Wizがクラウド環境の39％で検出したCVSS 10.0のReact Server Components脆弱性「 React2Shell（CVE-2025-55182） 」）が公表されると、数時間以内に悪用が始まります。研究者らは、デフォルト設定に対してほぼ100％の悪用成功率を観測しており、脆弱性の公表後"
+      },
+      {
+        "id": "qiita:5f332ae336f16bbb2fac54af",
+        "source": "qiita",
+        "author_tags": [
+          "Android",
+          "Kotlin",
+          "R8",
+          "難読化",
+          "Security"
+        ],
+        "url": "https://qiita.com/kani_presso/items/b041d1df4ca4335be65e",
+        "title": "注意喚起でなぜ Android アプリが挙がるのか、AI 時代のリバースエンジニアリングについて自作アプリを解析して考えてみた",
+        "author": "kani_presso",
+        "published_at": "2026-12-10T20:12:49+09:00",
+        "excerpt": "はじめに NewsPicks Advent Calendar の 10 日目の記事です。 普段は Android エンジニアをやっているのですが、今回は「AI 時代のリバースエンジニアリング」をテーマに書いてみます。 きっかけは 10 月中ごろの世間の動きです。社内の勉強会で発表した内容をベースに整理したものなので、もしかすると少し情報が古くなっている部分があるかもしれません。そのあたりはご容赦ください。 2026 年 10 月に入ってから、公的機関から「モバイルアプリの解析を入口にした攻撃」に関する注意喚起が立て続けに出ました。 ざっくり言うと、JPCERT/CC の注意喚起 1 では、国内で相次いでいる不正アクセスの手口のひとつとして、一般公開されているスマホアプリを解析して API のエンドポイントやキーを抜き出すものが挙げられています。アプリの画面からは操作できないはずの内部 API を直接叩いて、ユーザー権限を書き換えたり不正アカウントを作ったりする攻撃です。 さらに 10 月 13 日には NICT のチームからも、公開中の Andr"
       },
       {
         "id": "qiita:c37e45e0e3cd43901587298a",
@@ -116397,6 +116537,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:b539f9201f205a4fa412ddbf",
+        "source": "medium",
+        "author_tags": [
+          "threat-hunting",
+          "cybersecurity",
+          "data-breach",
+          "waf",
+          "retail-technology"
+        ],
+        "url": "https://medium.com/@ibisarief/what-the-2026-australian-retail-breach-wave-should-change-about-your-waf-and-threat-hunting-3206d83dd119",
+        "title": "What the 2026 Australian retail breach wave should change about your WAF and threat hunting",
+        "author": "Ibisarief",
+        "published_at": "2026-12-10T12:35:54+00:00",
+        "excerpt": "A practitioner’s view for retail and loyalty security teams running a cloud WAF, a bot-management layer and a hosted identity provider… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3afb403dd9ae19d7fa6897ef",
+        "source": "medium",
+        "author_tags": [
+          "threat-hunting",
+          "malware",
+          "資訊安全",
+          "github",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@nth03737/%E6%8A%8A-github-%E7%95%B6%E6%8C%87%E6%8F%AE%E6%89%80%E7%9A%84%E4%BB%A3%E5%83%B9-%E6%8B%86%E8%A7%A3-shadowcloud-%E7%9A%84-gitdoor-%E9%80%9A%E8%A8%8A%E5%8D%94%E5%AE%9A%E8%88%87%E5%81%B5%E6%B8%AC%E6%96%B9%E6%B3%95-b7e24d8b9564",
+        "title": "把 GitHub 當指揮所的代價：拆解 ShadowCloud 的 GitDoor 通訊協定與偵測方法",
+        "author": "何宗諺｜資安與系統開發",
+        "published_at": "2026-12-10T12:23:55+00:00",
+        "excerpt": "利用合法雲端服務作為 C2（命令與控制）通道，在 APT 行動裡早已不是新鮮事。防火牆不會封鎖 api.github.com，流量是正常的 TLS，網域信譽無可挑剔。可是 Operation ShadowCloud 讓我們看到這種做法的另一面：GitHub… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:547ac415eb105fc798181f53",
+        "source": "medium",
+        "author_tags": [
+          "microsoft-exchange",
+          "cybersecurity",
+          "xs",
+          "資訊安全",
+          "zero-day"
+        ],
+        "url": "https://medium.com/@nth03737/%E6%89%93%E9%96%8B%E4%B8%80%E5%B0%81%E4%BF%A1%E5%B0%B1%E4%BA%A4%E5%87%BA%E6%95%B4%E5%80%8B%E4%BF%A1%E7%AE%B1-%E5%BE%9E-exchange-owa-%E9%9B%B6%E6%99%82%E5%B7%AE%E6%BC%8F%E6%B4%9E%E7%9C%8B%E6%87%82%E7%B6%B2%E9%A0%81%E4%BF%A1%E7%AE%B1%E7%9A%84-xss-4d0789d1189f",
+        "title": "打開一封信就交出整個信箱：從 Exchange OWA 零時差漏洞看懂網頁信箱的 XSS",
+        "author": "何宗諺｜資安與系統開發",
+        "published_at": "2026-12-10T12:21:48+00:00",
+        "excerpt": "12 月 6 日，Microsoft 的 Exchange 團隊發布公告：自建的 Exchange Server 在 Outlook Web Access（OWA，也就是用瀏覽器收發公司信件的網頁版信箱）有一個跨站指令碼漏洞，編號… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5d1f04ef6e49571fcc5118ec",
+        "source": "medium",
+        "author_tags": [
+          "networking",
+          "cybersecurity",
+          "network-security",
+          "ethical-hacking",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@abxploit/dns-explained-how-domain-name-resolution-works-and-why-it-matters-in-cybersecurity-252a800fa3e9",
+        "title": "DNS Explained: How Domain Name Resolution Works and Why It Matters in Cybersecurity",
+        "author": "Abinesh Masanamuthu",
+        "published_at": "2026-12-10T12:09:52+00:00",
+        "excerpt": "when you enter google.com, how does your computer know where to find Google's server? Does it directly understand the domain name, or is… Continue reading on Medium »"
+      },
       {
         "id": "medium:f054a194005911fdd2b915e5",
         "source": "medium",

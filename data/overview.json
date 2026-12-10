@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-10T12:06:05.513195+00:00",
-  "as_of": "2026-12-10T12:00:00+00:00",
-  "catalog_count": 31984,
+  "generated_at": "2026-12-10T13:03:34.684054+00:00",
+  "as_of": "2026-12-10T13:00:00+00:00",
+  "catalog_count": 31991,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,147 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.infosecurity-magazine.com/news/hashicorp-hcp-terraform-suspended/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T21:52:34.986447+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-a24efdb4a78b2ceb21f0d720",
+      "primary_category": "other",
+      "public_article_id": "url:a24efdb4a78b2ceb21f0d720",
+      "public_tags": [],
+      "published_at": "2026-12-10T21:30:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Infosecurity Magazine",
+      "summary": "HashiCorp suspended HCP Terraform while it investigates unauthorized access inside the service",
+      "summary_excerpt": "HashiCorp suspended HCP Terraform while it investigates unauthorized access inside the service",
+      "threat_actors": [],
+      "title": "HashiCorp Halts HCP Terraform Over Unauthorized Access"
+    },
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.securityweek.com/ai-attacks-hit-at-least-17-states-unemployment-systems-and-7-take-portals-offline-ap-source-says/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T21:52:39.904736+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-573f0960ed9ddbe3c7385381",
+      "primary_category": "ai_security",
+      "public_article_id": "url:573f0960ed9ddbe3c7385381",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-10T21:29:25+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .",
+      "summary_excerpt": "The outages follow several high-profile cyberattacks that appeared to involve artificial intelligence tools, which have grown dramatically in capability. The post AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T21:52:33.434713+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-1afb1c647d327862f90bb3a9",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:1afb1c647d327862f90bb3a9",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T21:24:19+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748) appeared first on Help Net Security .",
+      "summary_excerpt": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that o",
+      "threat_actors": [],
+      "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.securityweek.com/10th-known-ics-malware-turntag-hit-hundreds-of-plcs/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T21:22:05.667559+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-8fc9dbb0a0f5cfc565a4c912",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:8fc9dbb0a0f5cfc565a4c912",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-10T21:14:25+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+      "summary_excerpt": "The newly documented Turntag malware was used in a campaign that targeted over 2,000 industrial controllers worldwide. The post 10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.infosecurity-magazine.com/news/ransomware-attacks-up-sharp-drop/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T21:09:01.312042+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-bff3abd66cc8569fc8c6809f",
+      "primary_category": "threat_report",
+      "public_article_id": "url:bff3abd66cc8569fc8c6809f",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-10T20:45:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Infosecurity Magazine",
+      "summary": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+      "summary_excerpt": "According to Orange Cyberdefense’s annual threat report, cyber extortion victims have jumped 60% while ransomware payment rates are falling",
+      "threat_actors": [],
+      "title": "Ransomware Attacks Up 60%, Despite Sharp Drop in Payments"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
@@ -39,6 +180,28 @@
       "summary_excerpt": "Tracked as CVE-2026-147577, the critical-severity improper authentication flaw can be exploited via crafted HTTP or HTTPS requests. The post Fortinet Warns of Exploited FortiManager Vulnerability appeared first on SecurityWeek .",
       "threat_actors": [],
       "title": "Fortinet Warns of Exploited FortiManager Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T21:09:07.815587+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-7e27685ee0760e88e6eb9ccf",
+      "primary_category": "other",
+      "public_article_id": "url:7e27685ee0760e88e6eb9ccf",
+      "public_tags": [],
+      "published_at": "2026-12-10T20:19:29+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+      "summary_excerpt": "Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators. But this time, it could be an attacker. How would your team tell the difference? In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday",
+      "threat_actors": [],
+      "title": "The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It"
     },
     {
       "ai_relevance": "none",
@@ -111,47 +274,21 @@
       "summary_excerpt": "Nestlé has confirmed a data breach involving unauthorized third-party access to company data, impacting employee, consumer and partner information",
       "threat_actors": [],
       "title": "Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T19:52:47.711019+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-960da37f8b2d808fb151aa2a",
-      "primary_category": "ai_security",
-      "public_article_id": "url:960da37f8b2d808fb151aa2a",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-10T19:47:11+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
-      "summary_excerpt": "The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks. The post F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities"
-    },
+    }
+  ],
+  "hottest": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
       "cves": [
-        "CVE-2026-131530"
+        "CVE-2026-142748"
       ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-10T19:40:01.748872+09:00",
+      "first_seen_at": "2026-12-10T21:52:33.434713+09:00",
       "heat_score": 75.0,
-      "permalink_id": "article-url-10bbbb4ed55e82097bf888ca",
+      "permalink_id": "article-url-1afb1c647d327862f90bb3a9",
       "primary_category": "vulnerability",
-      "public_article_id": "url:10bbbb4ed55e82097bf888ca",
+      "public_article_id": "url:1afb1c647d327862f90bb3a9",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -159,124 +296,17 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-10T19:33:53+09:00",
+      "published_at": "2026-12-10T21:24:19+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
       "source_name": "Help Net Security",
-      "summary": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) appeared first on Help Net Security .",
-      "summary_excerpt": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-20",
+      "summary": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748) appeared first on Help Net Security .",
+      "summary_excerpt": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that o",
       "threat_actors": [],
-      "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)"
+      "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)"
     },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://techtarget.itmedia.co.jp/tt/article/2612/10/2000003932/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T19:40:18.405998+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-2d2a799f4c93f00aa967376e",
-      "primary_category": "other",
-      "public_article_id": "url:2d2a799f4c93f00aa967376e",
-      "public_tags": [],
-      "published_at": "2026-12-10T19:11:30+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "TechTarget Japan Security",
-      "summary": "2026年12月、MicrosoftのWebサーバ関連技術で深刻な脆弱（ぜいじゃく）性が相次いで見つかり、悪用も観測された。しかし更新プログラムを適用するだけでは、攻撃者の侵入を防ぎ切れない恐れがある。それはなぜか。",
-      "summary_excerpt": "2026年12月、MicrosoftのWebサーバ関連技術で深刻な脆弱（ぜいじゃく）性が相次いで見つかり、悪用も観測された。しかし更新プログラムを適用するだけでは、攻撃者の侵入を防ぎ切れない恐れがある。それはなぜか。",
-      "threat_actors": [],
-      "title": "「Windows」と「ASP.NET」の深刻な脆弱性　更新後も残る“侵入リスク”とは？"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://gigazine.net/news/20261210-kodak-microfilm/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T19:39:59.603552+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-ea31c4c2565ab57cb14cff5d",
-      "primary_category": "other",
-      "public_article_id": "url:ea31c4c2565ab57cb14cff5d",
-      "public_tags": [],
-      "published_at": "2026-12-10T19:05:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "GIGAZINE",
-      "summary": "老舗写真用品メーカーとして知られるイーストマン・コダックが、マイクロフィルム事業に再参入することを明らかにしました。背景には、サイバー攻撃やデータ損失からデジタルアーカイブを保護するにあたり、アナログとデジタルの両方のストレージを組み合わせるハイブリッド戦略が注目されていることがあります。 続きを読む...",
-      "summary_excerpt": "老舗写真用品メーカーとして知られるイーストマン・コダックが、マイクロフィルム事業に再参入することを明らかにしました。背景には、サイバー攻撃やデータ損失からデジタルアーカイブを保護するにあたり、アナログとデジタルの両方のストレージを組み合わせるハイブリッド戦略が注目されていることがあります。 続きを読む...",
-      "threat_actors": [],
-      "title": "コダックがマイクロフィルムを再生産することを決定、デジタルだけでなくアナログ保存も使うハイブリッド戦略のため"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T20:23:07.211841+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-c3f4e554b60f47791c190376",
-      "primary_category": "ai_security",
-      "public_article_id": "url:c3f4e554b60f47791c190376",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-10T19:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-      "summary_excerpt": "The critical infrastructure security company extends its access controls to enterprise AI agents. The post Xage Security Raises $65 Million to Expand Zero Trust Platform appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Xage Security Raises $65 Million to Expand Zero Trust Platform"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.infosecurity-magazine.com/news/ncsc-warning-critical-nemesiis/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T19:40:03.215543+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-c82dc62551a35bb1c3c17848",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:c82dc62551a35bb1c3c17848",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T19:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Infosecurity Magazine",
-      "summary": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
-      "summary_excerpt": "Critical vulnerability in .NET Framework dubbed “NemesIIS” is being exploited in the wild",
-      "threat_actors": [],
-      "title": "NCSC Issues Warning as Critical NemesIIS Flaw Exploited En Masse"
-    }
-  ],
-  "hottest": [
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/fortinet-warns-of-exploited-fortimanager-vulnerability/",
@@ -375,7 +405,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-10T16:38:01.496860+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-db4fe53b2c017818b379b70e",
       "primary_category": "vulnerability",
       "public_article_id": "url:db4fe53b2c017818b379b70e",
@@ -405,7 +435,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-10T17:23:08.784099+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-dfc768aefd1c474599c52840",
       "primary_category": "vulnerability",
       "public_article_id": "url:dfc768aefd1c474599c52840",
@@ -440,7 +470,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-10T15:54:47.781941+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-35c3cef3576b1f692dfe3f92",
       "primary_category": "vulnerability",
       "public_article_id": "url:35c3cef3576b1f692dfe3f92",
@@ -470,7 +500,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-10T15:55:00.668055+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-319daace1e8a5520a7cde728",
       "primary_category": "vulnerability",
       "public_article_id": "url:319daace1e8a5520a7cde728",
@@ -500,7 +530,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-10T15:54:58.799263+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-0c07ae530b6505fedff2a1b4",
       "primary_category": "vulnerability",
       "public_article_id": "url:0c07ae530b6505fedff2a1b4",
@@ -530,7 +560,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-10T15:54:56.931161+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-cc80c005a827bcff2eb25ea1",
       "primary_category": "vulnerability",
       "public_article_id": "url:cc80c005a827bcff2eb25ea1",
@@ -551,36 +581,6 @@
       "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140198.",
       "threat_actors": [],
       "title": "ZDI-26-1248: Adobe Acrobat Reader DC JPEG2000 File Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1247/",
-      "cves": [
-        "CVE-2026-140195"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T15:54:52.028710+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-d8f2f693105fa399b5e969bf",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:d8f2f693105fa399b5e969bf",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T15:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "Zero Day Initiative Published Advisories",
-      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
-      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-140195.",
-      "threat_actors": [],
-      "title": "ZDI-26-1247: Adobe Acrobat Reader DC Font Parsing Out-Of-Bounds Write Remote Code Execution Vulnerability"
     }
   ],
   "rising": [],
@@ -624,66 +624,6 @@
       "summary_excerpt": "Microsoft researchers wired a team of AI agents into the pipeline that builds and tests Windows, and the agents found 225 previously unknown Windows vulnerabilities that now carry CVE numbers. One of them, CVE-2026-33827, is a use-after-free in tcpip.sys, in the kernel’s handling of IPv4 source routes, that could allow unauthenticated remote code execution. A use-after-free happens when code keeps using memory after releasing it, and an attacker can sometimes turn that into control of … More → The post AI vulnerability discovery runs inside the Windows build pipeline appeared first on Help Net",
       "threat_actors": [],
       "title": "AI vulnerability discovery runs inside the Windows build pipeline"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "cves": [
-        "CVE-2026-145693"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T06:07:59.150731+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-0e3642a4ec95bde4f42a1c31",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:0e3642a4ec95bde4f42a1c31",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-07T21:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CISA Cybersecurity Advisories",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
-      "summary_excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies",
-      "threat_actors": [],
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "cves": [
-        "CVE-2026-125690"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-08T00:09:43.028211+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-38986ea40c4c163b87067d01",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:38986ea40c4c163b87067d01",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-07T21:56:26+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "summary_excerpt": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity. \"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "threat_actors": [],
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution"
     },
     {
       "ai_relevance": "none",
@@ -913,6 +853,50 @@
       "summary_excerpt": "Earlier this year Tencent reported a vhost vulnerability in the Linux kernel (CVE-2026-74580), found with help from Corvus AI, a multi-agent system Tencent built to hunt for kernel bugs. The bug had sat in the kernel’s vhost subsystem for about nine years. It lets a local user become root, and in one virtualization setup it lets a guest VM write into the host’s QEMU process: a sandbox escape in the most literal sense. Two details … More → The post AI agents escape significantly less once you close the door appeared first on Help Net Security .",
       "threat_actors": [],
       "title": "AI agents escape significantly less once you close the door"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046697.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T17:38:50.045569+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-0080d0ac8753b8febeacead1",
+      "primary_category": "other",
+      "public_article_id": "url:0080d0ac8753b8febeacead1",
+      "public_tags": [],
+      "published_at": "2026-12-08T12:26:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "Dell Secure Connect Gateway - Virtual Edition バージョン5.36.00.16以前には、OSコマンドに使用される特殊文字の不適切な無害化（いわゆる「OSコマンドインジェクション」）の脆弱性が含まれていました。権限の低いローカル攻撃者がこの脆弱性を悪用する可能性があり、その結果、スクリプトインジェクションが発生する恐れがあります。",
+      "summary_excerpt": "Dell Secure Connect Gateway - Virtual Edition バージョン5.36.00.16以前には、OSコマンドに使用される特殊文字の不適切な無害化（いわゆる「OSコマンドインジェクション」）の脆弱性が含まれていました。権限の低いローカル攻撃者がこの脆弱性を悪用する可能性があり、その結果、スクリプトインジェクションが発生する恐れがあります。",
+      "threat_actors": [],
+      "title": "デルのsecure connect gatewayにおけるOS コマンドインジェクションの脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-046783.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-08T17:38:43.124195+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-0132385f41be68344dcf4fc7",
+      "primary_category": "other",
+      "public_article_id": "url:0132385f41be68344dcf4fc7",
+      "public_tags": [],
+      "published_at": "2026-12-08T12:31:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "複数の箇所でコードの論理エラーにより使用後の解放（Use-After-Free）が発生する可能性があります。この問題によって、追加の実行権限が不要なローカル権限昇格が引き起こされる可能性があります。悪用する際にユーザーの操作は必要ありません。",
+      "summary_excerpt": "複数の箇所でコードの論理エラーにより使用後の解放（Use-After-Free）が発生する可能性があります。この問題によって、追加の実行権限が不要なローカル権限昇格が引き起こされる可能性があります。悪用する際にユーザーの操作は必要ありません。",
+      "threat_actors": [],
+      "title": "GoogleのAndroidにおける解放済みメモリの使用に関する脆弱性"
     }
   ],
   "timeseries_status": {
@@ -933,32 +917,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Fortinet Warns of Exploited FortiManager Vulnerability",
-    "【HOTTEST #1 / Heat 75】Fortinet Warns of Exploited FortiManager Vulnerability",
-    "【LATEST #2】Smashing Security podcast #496: Did a router maker just burgle its own customers?",
-    "【HOTTEST #2 / Heat 75】Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
-    "【LATEST #3】Microsoft fixes printing issues triggered by security updates",
-    "【HOTTEST #3 / Heat 75】Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
-    "【LATEST #4】Nestlé Confirms Cyber Incident Affecting Employee and Consumer Information",
-    "【HOTTEST #4 / Heat 75】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)",
-    "【LATEST #5】F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities",
-    "【HOTTEST #5 / Heat 75】F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability"
+    "【LATEST #1】HashiCorp Halts HCP Terraform Over Unauthorized Access",
+    "【HOTTEST #1 / Heat 75】Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
+    "【LATEST #2】AI Attacks Hit at Least 17 States’ Unemployment Systems and 7 Take Portals Offline, AP Source Says",
+    "【HOTTEST #2 / Heat 75】Fortinet Warns of Exploited FortiManager Vulnerability",
+    "【LATEST #3】Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)",
+    "【HOTTEST #3 / Heat 75】Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)",
+    "【LATEST #4】10th Known ICS Malware ‘Turntag’ Hit Hundreds of PLCs",
+    "【HOTTEST #4 / Heat 75】Cisco Warns of Another Exploited Secure Email Gateway Vulnerability",
+    "【LATEST #5】Ransomware Attacks Up 60%, Despite Sharp Drop in Payments",
+    "【HOTTEST #5 / Heat 67.5】注意喚起: .NET Frameworkにおけるリモートコード実行が可能な脆弱性（CVE-2026-142748）に関する注意喚起  (公開)"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-07T12:00:00+00:00",
-    "last_as_of": "2026-12-10T12:00:00+00:00",
+    "first_as_of": "2026-12-07T13:00:00+00:00",
+    "last_as_of": "2026-12-10T13:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-10T12:00:00+00:00",
-  "heat_as_of": "2026-12-10T12:00:00+00:00",
+  "news_as_of": "2026-12-10T13:00:00+00:00",
+  "heat_as_of": "2026-12-10T13:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 31984,
-  "last_published_at": "2026-12-10T21:06:21.976299+09:00",
-  "publication_slot_jst": "2026-12-10T21:00:00+09:00"
+  "news_catalog_count": 31991,
+  "last_published_at": "2026-12-10T22:03:49.539893+09:00",
+  "publication_slot_jst": "2026-12-10T22:00:00+09:00"
 }
