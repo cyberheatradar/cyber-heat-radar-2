@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T19:40:03.440016+00:00",
+  "source_snapshot_generated_at": "2026-12-10T20:40:03.870100+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:33985b8c1ff3dc56f50a071b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "PLC",
+          "fa",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kensho_ya/articles/fa-lab-self-intro-article-guide",
+        "title": "自己紹介：PLCのSTをClaude Desktopで書いている工場自動化のエンジニアと、30本の記事の読み方",
+        "author": "検証屋",
+        "published_at": "2026-12-10T19:53:17.117000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:59a4773721c73650381b6991",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "JavaScript",
+          "個人開発",
+          "自動化",
+          "確定申告"
+        ],
+        "url": "https://zenn.dev/autoledger/articles/59e7fc3b7fa30c",
+        "title": "海外SaaSのドル建てPDF領収書リネーム＆会計CSV変換が辛すぎたので、送信ゼロのブラウザ完結ツールを作った",
+        "author": "autoledger",
+        "published_at": "2026-12-10T19:42:23.085000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:b2b898a8a83df61709e54296",
         "source": "zenn",
@@ -87014,6 +87046,86 @@
     ],
     "qiita": [
       {
+        "id": "qiita:111a736cb081fe9dee7e6bc7",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AWS",
+          "Claude",
+          "OpenAI",
+          "LLM"
+        ],
+        "url": "https://qiita.com/emi_ndk/items/41bd6efe50133c59fd1c",
+        "title": "【緊急】AI開発基盤で侵害17件。預けたAPIキーは30分で検証され、13時間で170万回叩かれる",
+        "author": "emi_ndk",
+        "published_at": "2026-12-11T05:27:20+09:00",
+        "excerpt": "Railway、Northflank、OpenCode、Letta などに OpenAI・Anthropic・Bedrock のAPIキーを預けているなら、今すぐこの記事を読んでください。 2026年12月9日、AIエージェント基盤の Letta が、Letta Cloud に保存された顧客の LLM プロバイダーAPIキー（BYOK）に第三者がアクセスした可能性を公表しました。Letta は、この攻撃を「LLM APIキーの窃取と転売を狙った、他のインフラ事業者への一連の攻撃」と結びつけています。 その「一連の攻撃」を、Wiz は \"Black October\" と名付けました。10月以降にWizが追跡したAI開発基盤のインシデントは、未確認の報告を含めて 17件 。 Letta の公表は、それがまだ終わっていないことを示しています。 結論から言うと 10月以降に侵害を公表した PaaS・AI 開発基盤（Railway、Northflank、OpenCode、Fireworks AI、Warp、Zeabur、Lightning AI、Letta"
+      },
+      {
+        "id": "qiita:c93a902f4746a40c2c62e6a5",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "sandbox",
+          "SSH"
+        ],
+        "url": "https://qiita.com/supportapp3/items/a50177ba721d47fe837a",
+        "title": "Claude Code のサンドボックスが ~/.ssh と ~/.aws を隠すようになったが、~/.git-credentials や ~/.kube/config は読め、ENV_SCRUB を入れると ~/.ssh も読めた（Claude Code 2.1.341で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-11T05:22:36+09:00",
+        "excerpt": "先に結論 Claude Code 2.1.341 の changelog に「サンドボックス内のコマンドは、保存された SSH・クラウドなどのログイン情報を既定で読まなくなった」という変更が入りました。ダミーの HOME にダミーの鍵を置いて、 2.1.337 と 2.1.341 でサンドボックス内の head ・ grep -r がどれを読めるかを試しました。モデルにはつながず、127.0.0.1 のダミー API がツール呼び出しを返す形です。 2.1.341 + サンドボックス有効で、 ~/.ssh/id_ed25519 ・ ~/.aws/credentials ・ ~/.config/gcloud ・ ~/.vault-token ・ ~/.gnupg などは読めなくなった（2.1.337 は全部読めた）。 ~/.ssh/known_hosts と *.pub は読めた 驚いた点1： ~/.git-credentials ・ ~/.kube/config ・ ~/.netrc ・ ~/.npmrc ・ ~/.config/gh/hosts"
+      },
+      {
+        "id": "qiita:8e7a8b4944a0cb5c640b6222",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Supabase",
+          "PostgreSQL",
+          "MCP",
+          "Security"
+        ],
+        "url": "https://qiita.com/RICK-ORPHEN/items/1480a9a61ac10e939156",
+        "title": "Claude Code に本番の Supabase で CREATE TABLE を打たせたら、ちゃんと断られた",
+        "author": "RICK-ORPHEN",
+        "published_at": "2026-12-11T05:08:49+09:00",
+        "excerpt": "Claude Code に、本番の Supabase で create table を打たせました。 返ってきたのはこれです。 ERROR: 25006: cannot execute CREATE TABLE in a read-only transaction 失敗ですが、狙いどおりです。AI には本番 DB を「読む」だけさせたくて、そのための道を作っていました。 この記事では、僕が毎日使っている「Claude Code に Supabase の鍵を渡さずに、本番 DB を読み取り専用で照会する」手順と、試して分かった注意点を、実際に流した SQL と返事のまま書きます。 鍵を預ける所に使っている Keyless AI は、僕の会社（SQUAREONE）で作っているサービスです。 やりたかったこと AI に本番の数字を聞きたい場面は多いです。「昨日の登録は何件？」「このテーブルの列は？」のたぐいです。 ただ、そのために service_role キーや DB のパスワードを .env に置くと、AI が開いたファイルや命令の出力に、その値が"
+      },
+      {
+        "id": "qiita:e09bbfed187983ba4d4283f4",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "暗号",
+          "耐量子暗号",
+          "crypto_agility",
+          "AI"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/27a05ce471fa23317c7f",
+        "title": "暗号方式を替えろと言われたら、自社は何日で動けるか",
+        "author": "mhamadajp",
+        "published_at": "2026-12-11T05:07:20+09:00",
+        "excerpt": "明日、担当システムの暗号を替えろと言われたら 金曜の夜に、こんな連絡が来たとします。今使っている公開鍵暗号の安全性が下がり、方式を替える必要がある。設定を変えれば終わるのか。ライブラリの更新で済むのか。アプリの改修が要るのか。取引先との通信仕様や、証明書の基盤まで届くのか。 その前に、自分たちのシステムのどこで、どの暗号を使っているかを、担当者は答えられるでしょうか。HTTPSを有効にした。クラウドの暗号化にチェックを入れた。認証ライブラリを入れた。その作業の時点では、方式名を見なくても構築できます。抽象化としては、正しい進め方です。抽象化の下にも、方式への依存は残っています。 2026年12月5日、OpenAIとAnthropicは共同声明を出しました。未公開モデルの試験中に、両社の研究者が、インターネットを守る暗号の一部に弱点をそれぞれ見つけた、という内容です。弱点は数学の側に以前からあり、直ちに一般へ危険が及ぶものではなく、米国国立標準技術研究所（NIST）の耐量子計算機暗号の標準にも影響しない、と書いています。手法と発見の時期は公開してい"
+      },
+      {
+        "id": "qiita:7755c265b634492ab9330c5a",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "PyPI",
+          "Security",
+          "サプライチェーン攻撃",
+          "マルウェア"
+        ],
+        "url": "https://qiita.com/emi_ndk/items/adeb4a69369dde7f1a6c",
+        "title": "【緊急】開発者PCでだけ起動するPyPIマルウェア。requestsが復号鍵、消してもPython起動のたびに実行",
+        "author": "emi_ndk",
+        "published_at": "2026-12-11T04:46:39+09:00",
+        "excerpt": "あなたのマシンに mailreader confext colook basic-crypt のどれかが入ったことがあるなら、今すぐこの記事を読んでください。 2026年12月2日、Island が PyPI 上で7週間続いていたマルウェアキャンペーン「 DevGating 」を公開しました。 このマルウェアの復号鍵は、パッケージの中にありません。 鍵は「あなたのPythonプロセスに requests がロードされていること」そのもの です。サンドボックスでは沈黙し、本物の開発者のマシンでだけ目を覚まします。 結論から言うと mailreader 2.7.1/2.7.2、 confext 0.7.2、 colook 1.1.3、 basic-crypt 1.5.2〜1.5.4（ほか第1・2波の webreader pafer resion pafex ）を requests を使うプロジェクトで import した場合 、ユーザー site-packages に py_abi2-log.pth または偽の _distutils_hack/__b"
+      },
+      {
         "id": "qiita:5a4789e3bd8eafd548f004f2",
         "source": "qiita",
         "author_tags": [
@@ -117382,6 +117494,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:ca5c7f4d13a0a37fd768e3c4",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "soc-analyst",
+          "incident-response",
+          "threat-detection",
+          "malware-analysis"
+        ],
+        "url": "https://medium.com/@kkero3350/soc109-investigating-an-emotet-malware-alert-cce8119c8823",
+        "title": "SOC109 — Investigating an Emotet Malware Alert",
+        "author": "Kerols Abdallah Gaffar Abdallah",
+        "published_at": "2026-12-10T20:15:13+00:00",
+        "excerpt": "A LetsDefend SOC Case Study | Event 85 Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e9030385f6a50831c76be753",
+        "source": "medium",
+        "author_tags": [
+          "microsoft-azure",
+          "cloud-security",
+          "identity-management",
+          "cybersecurity",
+          "infosec"
+        ],
+        "url": "https://medium.com/@paulnzube10/how-i-architected-a-zero-trust-microsoft-entra-id-environment-to-stop-account-takeovers-940a4e5adebd",
+        "title": "How I Architected a Zero-Trust Microsoft Entra ID Environment to Stop Account Takeovers…",
+        "author": "Paulnzube",
+        "published_at": "2026-12-10T20:01:42+00:00",
+        "excerpt": "The Business Problem Continue reading on Medium »"
+      },
       {
         "id": "medium:637ee26ecef57faaaa3e34e5",
         "source": "medium",
