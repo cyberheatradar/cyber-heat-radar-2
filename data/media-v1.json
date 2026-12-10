@@ -1,9 +1,116 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-10T07:40:03.840217+00:00",
+  "source_snapshot_generated_at": "2026-12-10T08:40:03.916202+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:fef03f7f785d969d350e9ef9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rust",
+          "GitHub Copilot",
+          "llm"
+        ],
+        "url": "https://zenn.dev/7thcode/articles/8bf52fbf654897",
+        "title": "Copilot Fusionに実タスクを1つ投げてみた —— 完了・単価・手戻り・時間で測る",
+        "author": "7thCode",
+        "published_at": "2026-12-10T08:37:50.840000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:debf07da15d9676f26cdbbd7",
+        "source": "zenn",
+        "author_tags": [
+          "初心者",
+          "Network",
+          "Security",
+          "TCP/IP",
+          "インターネット"
+        ],
+        "url": "https://zenn.dev/migimi_notes/articles/ab8c4bf2ba072e",
+        "title": "ルーター・スイッチ・ハブの違い ― 似た箱はどこで見分ける？",
+        "author": "みぎみ",
+        "published_at": "2026-12-10T08:33:40.432000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f26a1b134d0e8332a85e3c29",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub Actions",
+          "CI/CD",
+          "DevOps",
+          "release"
+        ],
+        "url": "https://zenn.dev/mitene/articles/mitene-release-flow-2026",
+        "title": "アプリのリリースフローを改善した話",
+        "author": "ひっか",
+        "published_at": "2026-12-10T08:32:38.487000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:26012e0b2e5d7a302f328cf8",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Google Cloud",
+          "IAM",
+          "Advent calendar"
+        ],
+        "url": "https://zenn.dev/google_cloud_jp/articles/no-service-account-key-adc-2026",
+        "title": "Service Account Key はもう作らない：2026 年の ADC 実践ガイド",
+        "author": "Google Cloud Japan Advent Calendar",
+        "published_at": "2026-12-10T08:32:16.552000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2b36f55f52640866855521f1",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Zsh",
+          "Model Context Protocol",
+          "1Password",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/no9_dev/articles/66e45065ae9a01",
+        "title": "AIツールに渡すAPIトークンを1Password CLIで管理する：平文をやめ、AIツールごとに渡す",
+        "author": "clearether",
+        "published_at": "2026-12-10T08:22:54.975000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6159a4d0d1db554ff3ff7e56",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "音声入力",
+          "ONNX",
+          "音声認識"
+        ],
+        "url": "https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0",
+        "title": "CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました",
+        "author": "nadare",
+        "published_at": "2026-12-10T07:59:32.288000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:084f69f2dbbd9092e7f5cf7e",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "マイクロセグメンテーション",
+          "illumio"
+        ],
+        "url": "https://zenn.dev/metric/articles/9d707306bcbb9d",
+        "title": "[Illumio連載] 第2回：WindowsとLinuxへのVEN導入",
+        "author": "kazu7x",
+        "published_at": "2026-12-10T07:55:11.943000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:7536e81ef5ad04a6dc0b21d5",
         "source": "zenn",
@@ -85871,6 +85978,22 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:6523eee8614b5b81994b563c",
+        "source": "qiita",
+        "author_tags": [
+          "認証",
+          "OIDC",
+          "耐量子暗号",
+          "Go",
+          "Security"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/8d47ab51743ced9099d0",
+        "title": "RSA を使わないと決めた認証基盤に、3週間後 RSA を入れた話 ― 既定は安全側、互換はフィーチャーで",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-10T16:42:03+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の10日目の記事です。 はじめに セルフホストできる認証・認可の基盤 iam を作っています（まだ実験段階です）。設計の判断はすべて ADR に残していて、10月25日に書き始めてから、今は120本を超えました。 その中で一番大きく方針が動いたのが、暗号の選び方です。最初に「自前の鍵では RSA を使わない」と決め、3週間ほど後に、RSA を入れる ADR を書きました。今日はその経緯を書きます。 結論を先に書くと、方針を捨てたのではなく、 既定は安全側のまま、互換のための選択肢を「既定オフのフィーチャー」として足す 形に落ち着きました。 追記（2026年12月）: 最近の暗号の騒ぎについて 12月に入って、NSA の勧告をきっかけに「楕円曲線暗号（P-256 など）が危ないのでは」「RSA も含めて耐量子暗号への移行を急げ」という話が騒がれています（中身の詳細はまだ公表されていません）。 iam は、この記事を書いた11月の時点で、すでに次のようにしていました。 自前の鍵"
+      },
       {
         "id": "qiita:daa37733c76d20f8f8ef222c",
         "source": "qiita",
