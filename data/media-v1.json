@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T18:40:03.623686+00:00",
+  "source_snapshot_generated_at": "2026-12-11T19:40:03.357175+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:d26c6997bd8e7fb375e0c9b8",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "アーキテクチャ",
+          "ソフトウェア工学",
+          "形式手法",
+          "Lean 4"
+        ],
+        "url": "https://zenn.dev/iroha1203/articles/8cd856cd4ff8d8",
+        "title": "ArchSig v0.6.0 をリリースしました — 守りたい性質を「計算可能」にする新しいツール",
+        "author": "Hiroyuki Nakahata",
+        "published_at": "2026-12-11T19:14:03.592000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:c510cd4dc42cd2e55be53ff8",
         "source": "zenn",
@@ -89571,6 +89587,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:89fa5d5f753edfdb44aac88c",
+        "source": "qiita",
+        "author_tags": [
+          "個人情報",
+          "Security",
+          "Database",
+          "運用",
+          "プロジェクト管理"
+        ],
+        "url": "https://qiita.com/azusa-toru/items/bad78e18ed714fbda4f8",
+        "title": "個人情報の保有を減らす：保持期間ポリシーの決め方と、件数集計から始める削減プロジェクトの進め方",
+        "author": "azusa-toru",
+        "published_at": "2026-12-12T04:26:43+09:00",
+        "excerpt": "個人情報の保有を減らす：保持期間ポリシーの決め方と、件数集計から始める削減プロジェクトの進め方 はじめに 個人情報を扱うWebサービスでは、「いつか使うかもしれないから」と古いデータが残り続けます。しかし保有している個人情報は、そのまま漏洩時の被害規模であり、法令対応の観点からも「保有し続ける理由」を説明できる必要があります。 この記事では、進学情報メディアで進めた 個人情報の保有削減プロジェクト の進め方を一般化して整理します。いきなり削除から始めるのではなく、(1)保持期間ポリシーを決める、(2)実態を件数で把握する、(3)削除と別保管の仕組みを作る、という順序がポイントです。 なぜ「削除」から始めないのか いきなり削除に着手すると、次の問題で止まります。 業務側から「そのデータはまだ参照する」と反対され、線引きが決まらない 関連テーブルが多く、どこまで消せば個人情報が消えたことになるか分からない バックアップや連携先に残っているデータの扱いが決まっていない だからこそ、最初にやるのは ポリシー（保持期間と扱いのルール）を文章として決める こ"
+      },
+      {
+        "id": "qiita:106ee1632c8b967d247898ba",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Rails",
+          "SQL",
+          "脆弱性診断",
+          "レガシー"
+        ],
+        "url": "https://qiita.com/azusa-toru/items/1be6d8d5063ad4bc935a",
+        "title": "静的解析ツールがない環境でSQLインジェクションを棚卸しする：入力経路の洗い出しと守り方",
+        "author": "azusa-toru",
+        "published_at": "2026-12-12T04:25:45+09:00",
+        "excerpt": "静的解析ツールがない環境でSQLインジェクションを棚卸しする：入力経路の洗い出しと守り方 はじめに 「SQLインジェクション対策を棚卸ししたいが、有償の静的解析ツールは導入していないし、コードベースは大きくて目視では追いきれない」。長年運用しているWebサービスでは、こういう状態が普通です。 この記事では、進学情報メディアのRailsアプリケーションで実践した、 ツールに頼らないSQLインジェクションの棚卸し手順 を整理します。やることは地味ですが、(1)危険な書き方のパターンを機械的に検索する、(2)ヒットした箇所を入力経路まで遡って判定する、(3)守るべき箇所に絞って対策する、の3段階です。 前提：Railsでも油断できない場所がある ActiveRecordは通常のクエリではプレースホルダを使いますが、次のような書き方ではインジェクションの余地が生まれます。 where に文字列補間（ #{} ）で条件を組み立てている order にユーザー入力をそのまま渡している（ORDER BYはプレースホルダで守れない） find_by_sql や生"
+      },
+      {
+        "id": "qiita:387d33592a717356ae7915da",
+        "source": "qiita",
+        "author_tags": [
+          "インフラ",
+          "運用",
+          "Linux",
+          "Security",
+          "保守"
+        ],
+        "url": "https://qiita.com/azusa-toru/items/bfa678aa72c7f9fbd43b",
+        "title": "ミドルウェアEOL管理の型：サポート期限から逆算するパッチ適用計画と停止時間の見積もり方",
+        "author": "azusa-toru",
+        "published_at": "2026-12-12T04:24:11+09:00",
+        "excerpt": "ミドルウェアEOL管理の型：サポート期限から逆算するパッチ適用計画と停止時間の見積もり方 はじめに Webサービスを数年単位で運用していると、OS・言語ランタイム・ミドルウェアのサポート期限（EOL）は必ずやってきます。問題は、期限が来ること自体ではなく、**「気づいたら期限まで残りわずかで、検証も含めた作業計画が立っていない」**という状態です。 私が担当する進学情報メディア（Rails製Webサービス＋WordPress製のサブサイト群）でも、対象はOS、PHP、Ruby、データベース、画像処理ライブラリ、ネットワーク系ライブラリなど多岐にわたります。この記事では、実務で回している EOL管理の型 ――棚卸し、期限の台帳化、逆算スケジュール、停止時間の見積もり、適用後の確認――を整理します。 まず「台帳」を作る：棚卸ししないと始まらない EOL管理の第一歩は、対象を漏れなく列挙した台帳です。ポイントは「名前とバージョン」だけでなく、 「どこで動いているか」「誰が影響を受けるか」まで書く ことです。 項目 書く内容 コンポーネント名 例：PHP"
+      },
+      {
         "id": "qiita:c1276bdbd5c472787be4262b",
         "source": "qiita",
         "author_tags": [
@@ -121160,6 +121224,102 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:6ea810e270dd47c9bb1fd434",
+        "source": "medium",
+        "author_tags": [
+          "tryhackme",
+          "day-3",
+          "advent-of-cyber-2026",
+          "cybersecurity",
+          "phishing"
+        ],
+        "url": "https://medium.com/@saniaimam/try-hack-me-advent-of-cyber-2026-day-3-gone-phishing-home-alone-a2e5054c2d8f",
+        "title": "Try Hack Me | Advent of Cyber 2026 | Day 3: Gone Phishing | Home Alone",
+        "author": "Sania Imam",
+        "published_at": "2026-12-11T19:20:39+00:00",
+        "excerpt": "1. Overview Continue reading on Medium »"
+      },
+      {
+        "id": "medium:efdbb0f550a45284e5bf948c",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "telegram",
+          "online-safety",
+          "computer-security",
+          "malware"
+        ],
+        "url": "https://medium.com/@axonosint/telegram-voice-message-rce-what-happened-in-2026-axon-osint-9fab462258af",
+        "title": "Telegram Voice Message RCE: What Happened in 2026? | Axon OSINT",
+        "author": "Axon OSINT",
+        "published_at": "2026-12-11T19:17:42+00:00",
+        "excerpt": "On 7 December 2026, researcher Kirill Firsov reported that a specially crafted Telegram voice message could cause code to run when played… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0d9aee753ff8a2bc16095adc",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty-writeup",
+          "web-security",
+          "api-security",
+          "bug-bounty",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@zackchurch2/how-a-missing-server-check-exposed-every-answer-on-a-competitive-pok%C3%A9mon-assistant-wisp-coach-60ee95117126",
+        "title": "How a missing server check exposed every answer on a Competitive Pokémon Assistant (Wisp Coach)",
+        "author": "Zackery Church",
+        "published_at": "2026-12-11T19:14:33+00:00",
+        "excerpt": "Anyone on the internet could pull the answer to any puzzle on Wisp Coach with one unauthenticated request, no account required. I reported… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:750f8b5a9a65c2d440c0defb",
+        "source": "medium",
+        "author_tags": [
+          "ransomware",
+          "endpoint-security",
+          "cybersecurity",
+          "threat-intelligence",
+          "artificial-intelligence"
+        ],
+        "url": "https://medium.com/@danjethh/the-illusion-of-the-last-line-4538d33fc0e0",
+        "title": "The Illusion of the Last Line",
+        "author": "Daniel Addai",
+        "published_at": "2026-12-11T19:11:06+00:00",
+        "excerpt": "Security Is an Abstraction Until the Attacker Reaches the Kernel. EDR and SIEM Can't Change That. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6a4ce9ca64d6e6ad02fdd4d1",
+        "source": "medium",
+        "author_tags": [
+          "soc-analyst",
+          "jobs",
+          "information-technology",
+          "cybersecurity",
+          "windows"
+        ],
+        "url": "https://medium.com/@rajputbalwant56/windows-processes-internals-for-soc-analysts-how-to-spot-evil-by-knowing-normal-22ddeae4a28b",
+        "title": "Windows Processes & Internals for SOC Analysts: How to Spot Evil by Knowing Normal",
+        "author": "Balwant Singh",
+        "published_at": "2026-12-11T19:10:45+00:00",
+        "excerpt": "When transitioning from basic IT administration to a Security Operations Center (SOC) Analyst role, one of the biggest mindset shifts is… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:03d432aab0f69f5d4d381e1c",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ethical-hacking",
+          "careers",
+          "students",
+          "education"
+        ],
+        "url": "https://medium.com/@qnaydsacademy/cybersecurity-myths-vs-reality-9-things-every-student-in-kerala-should-know-in-2026-d8a350f1bde1",
+        "title": "Cybersecurity Myths vs Reality: 9 Things Every Student in Kerala Should Know in 2026",
+        "author": "QNAYDS Academy",
+        "published_at": "2026-12-11T19:09:28+00:00",
+        "excerpt": "Have you ever thought that cybersecurity is only for computer experts? Or that ethical hackers must be programming geniuses? These are… Continue reading on Medium »"
+      },
       {
         "id": "medium:5e67622f5b0b8cc3f5397eb3",
         "source": "medium",
