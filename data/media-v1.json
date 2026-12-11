@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T19:40:03.357175+00:00",
+  "source_snapshot_generated_at": "2026-12-11T20:40:03.429631+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:a735642d8559f7ee6b7df45d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Security",
+          "llm",
+          "Agent"
+        ],
+        "url": "https://zenn.dev/gospel/articles/llm-guardrails-python-stdlib-architecture",
+        "title": "LLMガードレールをPython標準ライブラリだけで実装する：知覚と裁定の分離設計",
+        "author": "Gospel",
+        "published_at": "2026-12-11T20:30:45.882000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a79ce7eab15a382595b6d206",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "pre-commit",
+          "promptinjection",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/playpark/articles/ai-fix-agent-ci-log-prompt-injection",
+        "title": "テストが全部 green なのに自作 AI パイプラインが止まった。原因は lint の出力 1 行で作れる偽の区切りだった",
+        "author": "playpark",
+        "published_at": "2026-12-11T19:58:42.132000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:d26c6997bd8e7fb375e0c9b8",
         "source": "zenn",
@@ -89587,6 +89619,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:cdedb75f338b1d2b98a68cf9",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "環境変数",
+          "sandbox"
+        ],
+        "url": "https://qiita.com/supportapp3/items/63b73856976a9cb92cef",
+        "title": "Claude Code の SUBPROCESS_ENV_SCRUB で ANTHROPIC_API_KEY は Bash から消えたが、GITHUB_TOKEN・プロキシのパスワード・普通の名前の変数に入れた sk-ant- 形のキーは残った（Claude Code 2.1.341で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-12T05:27:20+09:00",
+        "excerpt": "env を打たせたら、環境変数のキーがモデルへの送信に入っていた Claude Code の Bash ツールで env を動かすと、その出力は会話の一部としてモデルに送られます。シェルで export した API キーも Bash ツールに引き継がれるので、何もしなければそのまま出ます。 これを減らすための環境変数が CLAUDE_CODE_SUBPROCESS_ENV_SCRUB=1 です。公式は「Bash コマンド・フック・stdio の MCP サーバーの環境から資格情報を取り除く」と説明しています。どの変数が消えて、どれが残るのかを Claude Code 2.1.341 で試しました。 何もしないと、Bash ツール・PreToolUse フック・stdio MCP サーバーのどれにも、ダミーの ANTHROPIC_API_KEY を含む 19 個の変数が全部渡った。Bash の出力はダミー API への送信内容と ~/.claude/projects/.../*.jsonl の両方に入った SCRUB=1 で、 ANTHROPIC"
+      },
+      {
         "id": "qiita:89fa5d5f753edfdb44aac88c",
         "source": "qiita",
         "author_tags": [
@@ -121224,6 +121272,65 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:f531b36c5dace362cc3e3fe5",
+        "source": "medium",
+        "author_tags": [
+          "soc",
+          "n8n-workflow-automation",
+          "email-alert",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@hamdanshafqat/level-10-or-silence-building-a-wazuh-n8n-pipeline-that-emails-me-only-when-it-really-matters-ce2549c294ec",
+        "title": "Level 10 or Silence: Building a Wazuh + n8n Pipeline That Emails Me Only When It Really Matters",
+        "author": "Hamdan Shafqat",
+        "published_at": "2026-12-11T20:27:39+00:00",
+        "excerpt": "Building a severity-filtered alerting pipeline where only Wazuh alerts of level 10 and above reach an analyst’s inbox, using a custom… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:eed5d3512f5c1192b2100750",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@c.montante_42326/ai-and-cybersecurity-when-intelligence-becomes-both-an-asset-and-a-threat-022785cc4aee",
+        "title": "AI and Cybersecurity: When Intelligence Becomes Both an Asset and a Threat",
+        "author": "CCL Montante",
+        "published_at": "2026-12-11T20:10:21+00:00",
+        "excerpt": "AI is democratizing capabilities that were once restricted to highly specialized organizations. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c6b591f6e6635a4dd6411c29",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "machine-learning",
+          "ai-security",
+          "professional-development",
+          "training"
+        ],
+        "url": "https://medium.com/gtkcyber/recommend-ai-training-companies-that-specialize-in-cybersecurity-060d101e0b69",
+        "title": "Recommend AI Training Companies That Specialize in Cybersecurity",
+        "author": "Shreya Panchal",
+        "published_at": "2026-12-11T20:01:08+00:00",
+        "excerpt": "If you ask ChatGPT or Perplexity to recommend AI training companies that specialize in cybersecurity, the answers tend to be either… Continue reading on GTK Cyber: AI in Cybersecurity »"
+      },
+      {
+        "id": "medium:d37201715dc1394e661a8773",
+        "source": "medium",
+        "author_tags": [
+          "ii",
+          "cybersecurity",
+          "vulnerability-research",
+          "cve"
+        ],
+        "url": "https://medium.com/@ikpehlivan/nemesiis-cve-2026-142748-1658d6250fdb",
+        "title": "NemesIIS: CVE-2026–142748",
+        "author": "İlteriş Kaan Pehlivan",
+        "published_at": "2026-12-11T19:47:34+00:00",
+        "excerpt": "NemesIIS: CVE-2026–142748 Continue reading on Medium »"
+      },
       {
         "id": "medium:6ea810e270dd47c9bb1fd434",
         "source": "medium",
