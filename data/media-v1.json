@@ -1,9 +1,73 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T20:40:03.429631+00:00",
+  "source_snapshot_generated_at": "2026-12-11T21:40:03.507429+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:deb7d036a4c518c95d04a246",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Playwright",
+          "automation",
+          "𝕏",
+          "debugging"
+        ],
+        "url": "https://zenn.dev/ai_shihan/articles/141792a77d2e40",
+        "title": "AIの投稿ツールが、画面の裏にある同名の入力欄をつかんで失敗した —— 出ていないことを確かめてから、やり直した話",
+        "author": "ai_shihan",
+        "published_at": "2026-12-11T21:29:28.307000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4c09f113624bbb2347708a72",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C#",
+          "Cloudflare Workers",
+          "sakura",
+          "llm"
+        ],
+        "url": "https://zenn.dev/sasa_mkwy/articles/sakura-ai-engine-two-apps",
+        "title": "月3,000リクエストで自作アプリ2つ：Discord翻訳とキャラ口調診断にさくらのAI Engineを組み込んだ",
+        "author": "天ノ河ささ",
+        "published_at": "2026-12-11T21:22:01.279000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d34b26d84b8f4ef4c3b13079",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "SwiftUI",
+          "macOS",
+          "Productivity",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+        "title": "コンテキストスイッチとの戦い",
+        "author": "y0sshii",
+        "published_at": "2026-12-11T21:10:15.437000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5c7085db5a59c5665c95751c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "論文",
+          "Agent",
+          "llm",
+          "Coding agent"
+        ],
+        "url": "https://zenn.dev/kentaro36/articles/freehand-harness-survey-2026",
+        "title": "「ハーネスは要らないのか」を読む：Freehand と5つの対照資料が示すエージェント設計の分かれ目",
+        "author": "SeaOtter 🦦(Kentaro Mori)",
+        "published_at": "2026-12-11T20:54:19.776000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:a735642d8559f7ee6b7df45d",
         "source": "zenn",
@@ -89619,6 +89683,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:14268bcee2929b5e8e5456b2",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "PostgreSQL",
+          "Security",
+          "バックアップ",
+          "個人開発"
+        ],
+        "url": "https://qiita.com/tosane932/items/8d7fb9b4e1c06fb15f3e",
+        "title": "バックアップの目的は保存ではなく、復旧である",
+        "author": "tosane932",
+        "published_at": "2026-12-12T06:25:19+09:00",
+        "excerpt": "PostgreSQLのバックアップ・復元検証の実践 本記事の概要と開発成果 既存の技術を組み合わせ、PostgreSQLのバックアップ取得から暗号化、二重保存、隔離復元、整合性検証までを一貫して管理できるよう、運用システム「Bakery Hub Recovery」を整備しました。 Python・systemdによる定期バックアップ ageによるストリーム暗号化 PC本体とLUKS暗号化USBへの二重保存 SHA-256による原本・複製の完全性照合 同一スナップショットによる取得時点の統一 データ指紋によるレコード内容の比較 Dockerによる隔離復元と構造検証 異常時の安全停止・排他制御・保存再開 GUIによる運用状態・履歴・期限管理 検証結果 機能・回帰・GUI試験：81件合格 実データの隔離復元：成功 検証対象のデータ・構造：一致 検出された不整合：0件 2026年12月11日時点で、正式運用タイマーの登録・有効化まで完了しています。 なお、本番DBへの復元・接続切り替えは今回の総合試験の対象外です。 はじめに 私は物流ドライバーとして働きな"
+      },
+      {
+        "id": "qiita:1b14b1464fcd2612d0b20448",
+        "source": "qiita",
+        "author_tags": [
+          "PhysicalAI",
+          "AIエージェント",
+          "システム設計",
+          "ot",
+          "Security"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/7970228dd354b012791c",
+        "title": "フィジカルAIはIT技術者の仕事をどう変えるのか",
+        "author": "mhamadajp",
+        "published_at": "2026-12-12T06:01:45+09:00",
+        "excerpt": "警報のあと、誰が現場へ行くのか 工場の設備が異常を出します。監視画面には警告が出ます。担当者はマニュアルを開き、現場へ向かい、原因を見て、対応します。生成AIを足すと、過去の障害記録やマニュアルから、原因の候補と確認項目を並べられます。AIエージェントまで進むと、複数のシステムを参照し、確認の順番まで作れます。 その先で、ロボットが現場へ動き、メーターを読み、許可された範囲で設備を操作する。ここまで来ると、扱う対象は画面の中のデータだけではありません。現実の設備、人、安全が、システムの出力先になります。この広がりが、いま言われている フィジカルAI です。 2026年12月9日、 GLOCOM六本木会議オンライン#127 「フィジカルAIを社会の力に ～日立の実践から考える、社会実装へのアプローチ～」で、日立製作所の川邊雄介氏の講演を聞きました。興味深かったのは、人型ロボットを高性能にする話ではありませんでした。現場の知識をどうデータにし、AIに何を判断させ、既存のシステムや設備とどうつなぎ、安全に動かすか。システム全体の設計の話でした。 何を先"
+      },
+      {
         "id": "qiita:cdedb75f338b1d2b98a68cf9",
         "source": "qiita",
         "author_tags": [
@@ -121272,6 +121368,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:9a4163a39cb5cafccc8934c5",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "ransomware",
+          "machine-learning",
+          "threat-detection",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/gtkcyber/the-power-of-prediction-machine-learning-for-ransomware-prevention-2cfe847a59f2",
+        "title": "The Power of Prediction: Machine Learning for Ransomware Prevention",
+        "author": "Shreya Panchal",
+        "published_at": "2026-12-11T21:07:28+00:00",
+        "excerpt": "Organizations store valuable data: customer records, intellectual property, financial information, product designs. That makes them… Continue reading on GTK Cyber: AI in Cybersecurity »"
+      },
+      {
+        "id": "medium:12a01c5ad46dedeaa337985f",
+        "source": "medium",
+        "author_tags": [
+          "authentication",
+          "software-development",
+          "cybersecurity",
+          "python",
+          "credentials"
+        ],
+        "url": "https://medium.com/@accumentum/verifying-a-credential-claim-in-code-why-a-self-reported-certification-is-not-evidence-090a58b712c0",
+        "title": "Verifying a Credential Claim in Code: Why a Self-Reported Certification Is Not Evidence",
+        "author": "Accumentum®",
+        "published_at": "2026-12-11T20:49:36+00:00",
+        "excerpt": "Check hosted Open Badges and signed credentials with Python, and see why a valid signature is not the same as issuer trust. Continue reading on Medium »"
+      },
       {
         "id": "medium:f531b36c5dace362cc3e3fe5",
         "source": "medium",

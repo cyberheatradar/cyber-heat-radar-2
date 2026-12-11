@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-11T21:04:14.211007+00:00",
-  "as_of": "2026-12-11T21:00:00+00:00",
-  "catalog_count": 32512,
+  "generated_at": "2026-12-11T22:04:10.783043+00:00",
+  "as_of": "2026-12-11T22:00:00+00:00",
+  "catalog_count": 32516,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,62 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T06:52:35.522832+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-86f65183bf9fd4b7354aa5de",
+      "primary_category": "ransomware",
+      "public_article_id": "url:86f65183bf9fd4b7354aa5de",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-12T06:13:30+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Dark Reading",
+      "summary": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "summary_excerpt": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
+      "threat_actors": [],
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T06:22:07.081220+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-c5bbfe2ac31776aab85e6a33",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:c5bbfe2ac31776aab85e6a33",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-12T06:02:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+      "summary_excerpt": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+      "threat_actors": [],
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
@@ -221,62 +277,6 @@
       "summary_excerpt": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
       "threat_actors": [],
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T03:37:01.846158+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-7d1b3c3c2e08f88f8bdb40bb",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:7d1b3c3c2e08f88f8bdb40bb",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-12T03:20:25+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "summary_excerpt": "The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as \"very serious and powerful.\" [...]",
-      "threat_actors": [],
-      "title": "Czech government shuts down IT systems to contain cyberattack"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T03:07:46.223573+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-4e4babceed0bc230df5707f9",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:4e4babceed0bc230df5707f9",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-12T02:48:35+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-      "summary_excerpt": "Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code. [...]",
-      "threat_actors": [],
-      "title": "Unpatched critical orjson Python library flaws allow code execution"
     }
   ],
   "hottest": [
@@ -379,6 +379,71 @@
       "summary_excerpt": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
       "threat_actors": [],
       "title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2026-12-12T06:07:31.875565+09:00",
+      "heat_score": 70.97,
+      "permalink_id": "article-url-6dc92700d9d52e62c642ff58",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:6dc92700d9d52e62c642ff58",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "orange",
+          "key": "kev",
+          "label": "KEV"
+        }
+      ],
+      "published_at": "2026-12-11T09:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": true,
+      "source_class": "enrichment_kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "summary_excerpt": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "threat_actors": [],
+      "title": "CVE-2026-140097: Vite Vite"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T06:07:31.449782+09:00",
+      "heat_score": 67.5,
+      "permalink_id": "article-url-747319368ff03fcda81bb446",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:747319368ff03fcda81bb446",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T21:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "summary_excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and req",
+      "threat_actors": [],
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
     },
     {
       "ai_relevance": "none",
@@ -529,66 +594,6 @@
       "summary_excerpt": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
       "threat_actors": [],
       "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047488.html",
-      "cves": [
-        "CVE-2025-9480"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T18:09:00.535544+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-292668f15de334ee6fcc60a0",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:292668f15de334ee6fcc60a0",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-11T13:43:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "[脆弱性の内容] 日立ディスクアレイシステムにおける管理ソフトウェア(Storage Navigator)に、権限昇格の脆弱性(CVE-2025-9480)が存在し、ストレージシステムの管理/保守に影響する可能性があります。",
-      "summary_excerpt": "[脆弱性の内容] 日立ディスクアレイシステムにおける管理ソフトウェア(Storage Navigator)に、権限昇格の脆弱性(CVE-2025-9480)が存在し、ストレージシステムの管理/保守に影響する可能性があります。",
-      "threat_actors": [],
-      "title": "日立ディスクアレイシステムにおける権限昇格の脆弱性(CVE-2025-9480)について"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047485.html",
-      "cves": [
-        "CVE-2026-34868"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T18:09:00.304346+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-d13f6e66b69c30ff24d227c8",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:d13f6e66b69c30ff24d227c8",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-11T13:43:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "[脆弱性の内容] 日立ディスクアレイシステムにおける管理ソフトウェア(Storage Navigator)に、権限管理の脆弱性(CVE-2026-34868)が存在し、ユーザが本来付与されている権限範囲を超えた操作を実行できてしまう問題があります。",
-      "summary_excerpt": "[脆弱性の内容] 日立ディスクアレイシステムにおける管理ソフトウェア(Storage Navigator)に、権限管理の脆弱性(CVE-2026-34868)が存在し、ユーザが本来付与されている権限範囲を超えた操作を実行できてしまう問題があります。",
-      "threat_actors": [],
-      "title": "日立ディスクアレイシステムにおける権限管理の脆弱性(CVE-2026-34868)について"
     }
   ],
   "rising": [],
@@ -947,32 +952,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Ryanair data breach at payment provider impacts 500,000 passengers",
+    "【LATEST #1】International Police Take Down Chaos Ransomware, Arrest 4",
     "【HOTTEST #1 / Heat 75】Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
-    "【LATEST #2】Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+    "【LATEST #2】Cyberattack on investment giant Principal bars millions from accessing retirement accounts",
     "【HOTTEST #2 / Heat 75】Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
-    "【LATEST #3】Funding shortage severely limits EPA efforts to boost water cybersecurity",
+    "【LATEST #3】Ryanair data breach at payment provider impacts 500,000 passengers",
     "【HOTTEST #3 / Heat 75】Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor",
-    "【LATEST #4】NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-    "【HOTTEST #4 / Heat 67.5】Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-    "【LATEST #5】US Labor Department coordinating with states after cyberattacks on unemployment systems",
-    "【HOTTEST #5 / Heat 67.5】Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)"
+    "【LATEST #4】Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+    "【HOTTEST #4 / Heat 70.97】CVE-2026-140097: Vite Vite",
+    "【LATEST #5】Funding shortage severely limits EPA efforts to boost water cybersecurity",
+    "【HOTTEST #5 / Heat 67.5】CISA Adds One Known Exploited Vulnerability to Catalog"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-08T21:00:00+00:00",
-    "last_as_of": "2026-12-11T21:00:00+00:00",
+    "first_as_of": "2026-12-08T22:00:00+00:00",
+    "last_as_of": "2026-12-11T22:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-11T21:00:00+00:00",
-  "heat_as_of": "2026-12-11T21:00:00+00:00",
+  "news_as_of": "2026-12-11T22:00:00+00:00",
+  "heat_as_of": "2026-12-11T22:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 32512,
-  "last_published_at": "2026-12-12T06:04:29.791412+09:00",
-  "publication_slot_jst": "2026-12-12T06:00:00+09:00"
+  "news_catalog_count": 32516,
+  "last_published_at": "2026-12-12T07:04:26.602757+09:00",
+  "publication_slot_jst": "2026-12-12T07:00:00+09:00"
 }
