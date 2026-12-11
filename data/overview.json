@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-11T16:04:13.192500+00:00",
-  "as_of": "2026-12-11T16:00:00+00:00",
-  "catalog_count": 32486,
+  "generated_at": "2026-12-11T17:04:14.879208+00:00",
+  "as_of": "2026-12-11T17:00:00+00:00",
+  "catalog_count": 32493,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,136 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T01:52:08.414238+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-50f4aacab0e1e96f4368ab33",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:50f4aacab0e1e96f4368ab33",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-12T01:28:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+      "summary_excerpt": "Researcher Eaton Zveare breached the passport systems of six countries and posted information about the vulnerabilities he exploited, as well as redacted images from celebrities' and politicians' passports.",
+      "threat_actors": [],
+      "title": "Vulnerabilities in six countries’ immigration systems allow broad access to passports"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T01:52:08.928590+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-dffa5176fdbfb4076cd40f9a",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:dffa5176fdbfb4076cd40f9a",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-12T01:13:38+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Wiz Blog",
+      "summary": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
+      "summary_excerpt": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
+      "threat_actors": [],
+      "title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.malwarebytes.com/blog/data-breaches/2026/12/nestle-confirms-hackers-access-employee-consumer-and-partner-data",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T01:39:07.591865+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-e9ac87ab45f9e67b673b1ac9",
+      "primary_category": "other",
+      "public_article_id": "url:e9ac87ab45f9e67b673b1ac9",
+      "public_tags": [],
+      "published_at": "2026-12-12T01:07:06+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Malwarebytes Blog",
+      "summary": "Two hacking groups claim they stole Nestlé data, and one is demanding $80 million. Here’s what we know.",
+      "summary_excerpt": "Two hacking groups claim they stole Nestlé data, and one is demanding $80 million. Here’s what we know.",
+      "threat_actors": [],
+      "title": "Nestlé confirms hackers accessed employee, consumer, and partner data"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://blog.cloudflare.com/pq-your-domain/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T01:07:19.421736+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-136ecec649a432d2f41b0e34",
+      "primary_category": "cryptography",
+      "public_article_id": "url:136ecec649a432d2f41b0e34",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-12T00:59:41+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Cloudflare Blog Security",
+      "summary": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "summary_excerpt": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps you can take for better security.",
+      "threat_actors": [],
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.theregister.com/security/2026/12/11/shinyhunters-fbi-data-raid-affected-100000-people-congressman-reveals/5316143",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T01:39:10.622954+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-03b10dc261e191e54d1528c1",
+      "primary_category": "other",
+      "public_article_id": "url:03b10dc261e191e54d1528c1",
+      "public_tags": [],
+      "published_at": "2026-12-12T00:48:14+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Register Security",
+      "summary": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+      "summary_excerpt": "Jamie Raskin tears into director Kash Patel for litany of failures related to cybersecurity and broader conduct",
+      "threat_actors": [],
+      "title": "ShinyHunters FBI data raid affected 100,000+ people, congressman reveals"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
@@ -142,142 +272,39 @@
       "summary_excerpt": "Sources say a foreign adversary broke into two US Cyber Command networks. Investigators suspect the hackers may have used a modified AI tool.",
       "threat_actors": [],
       "title": "Hackers reportedly breached two Pentagon networks"
-    },
+    }
+  ],
+  "hottest": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/",
-      "cves": [],
+      "canonical_url": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
+      "cves": [
+        "CVE-2026-142748"
+      ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-11T23:52:04.819702+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-549c487fee60a859a31b521b",
-      "primary_category": "other",
-      "public_article_id": "url:549c487fee60a859a31b521b",
-      "public_tags": [],
-      "published_at": "2026-12-11T23:15:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
-      "summary_excerpt": "Preventing cyberattacks matters. But boards also need to know what happens when defenses fail—and whether the business can keep operating while critical systems recover. The post Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time? appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/runa-britain-gift-card-cyberattacks",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T23:22:44.645130+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-b53b9adbc16472c2d2104d72",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:b53b9adbc16472c2d2104d72",
+      "first_seen_at": "2026-12-12T01:52:08.928590+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-dffa5176fdbfb4076cd40f9a",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:dffa5176fdbfb4076cd40f9a",
       "public_tags": [
         {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-11T23:11:00+09:00",
+      "published_at": "2026-12-12T01:13:38+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Runa, a British gift card provider, and several of its business customers have filed breach reports. Meanwhile consumers are left struggling to figure out who should reimburse them.",
-      "summary_excerpt": "Runa, a British gift card provider, and several of its business customers have filed breach reports. Meanwhile consumers are left struggling to figure out who should reimburse them.",
+      "source_name": "Wiz Blog",
+      "summary": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
+      "summary_excerpt": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
       "threat_actors": [],
-      "title": "Consumer gift card balances are vanishing amid a wave of cyberattacks"
+      "title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor"
     },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T23:08:48.648256+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-0936828268aa19f341f7c13c",
-      "primary_category": "other",
-      "public_article_id": "url:0936828268aa19f341f7c13c",
-      "public_tags": [],
-      "published_at": "2026-12-11T23:01:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Register Security",
-      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-      "summary_excerpt": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-      "threat_actors": [],
-      "title": "VIP passports exposed by Swiss cheese border security"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.rapid7.com/blog/post/it-2027-cybersecurity-predictions-ai-attackers-exposure/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T00:23:49.396827+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-0f0496039c46dcf3484f343a",
-      "primary_category": "ai_security",
-      "public_article_id": "url:0f0496039c46dcf3484f343a",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-11T23:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Rapid7 Blog",
-      "summary": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities without creating unnecessary disruption. Rapid7’s 2027 Security Predictions webinar brought together Sabeen Malik, Christiaan Beek, and Rik Ferguson, hosted by cybersecurity journalist Dan Raywood, to explore those challenges. Now available on demand, the session connects changes in the threat landscape with practical questions about governance, defensive priorities, and business risk, offering a useful starting point for the year ahead. Watch the 2027 Security Predictions webinar on demand 1. We upgraded the engine. We forgot the brakes. As AI agents gain autonomy and access faster than controls keep pace, boards will demand enforceable permissions, clear ownership, and tested ways to stop them. Giving an agent responsibility for a business process raises questions about who understands its actions and who can intervene. The challenge becomes more complex when agents have different roles, permissions, and consequences for failure. The webinar explores where oversight needs to become enforceable control, and why an “AI kill switch” leaves some important questions unanswered. 2. Who they are matters less than what they do. As attackers share tools and exploit legitimate accounts, defenders will increasingly prioritize observed behavior over actor attribution. Knowing a group’s name offers limited guidance when that group can pursue different objectives against different victims. Understanding the activity unfolding in your environment gives you a stronger basis for deciding how to respond. The session examines where attribution still adds value and how to judge whether threat intelligence provides information your team can act on. 3. Find faster. Fix smarter. Agent-driven vulnerability discovery will outpace traditional feeds, making continuous exposure assessment essential for deciding what matters and what to fix. Faster discovery also puts pressure on the people and processes responsible for assessing findings and testing changes. An urgent response can carry business consequences of its own, particularly when services support customers or partners. The webinar explores how to make those decisions with greater confidence, including why a vulnerability can cause commercial damage without ever being successfully exploited. Bring a clearer set of priorities into 2027 Across these predictions, familiar security responsibilities take on greater urgency: setting boundaries around access, recognizing harmful behavior, and understanding the consequences of action. AI increases the speed and scale at which those responsibilities must be fulfilled, while leaving organizations accountable for the outcomes. Watch Rapid7’s 2027 Security Predictions webinar to explore the reasoning behind the forecasts and identify where your approach to AI oversight, threat intelligence, and exposure assessment may need to evolve.",
-      "summary_excerpt": "As AI gains more authority inside organizations and accelerates vulnerability discovery, security leaders face decisions that reach well beyond adopting new technology. They need to establish what automated systems can do, recognize attacks carried out through legitimate access, and respond to emerging vulnerabilities without creating unnecessary disruption. Rapid7’s 2027 Security Predictions webinar brought together Sabeen Malik, Christiaan Beek, and Rik Ferguson, hosted by cybersecurity journalist Dan Raywood, to explore those challenges. Now available on demand, the session connects changes",
-      "threat_actors": [],
-      "title": "2027 Cybersecurity Predictions: AI, Attackers, and Exposure"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://www.securityweek.com/ibm-eyes-30-billion-quantum-business-as-pressure-mounts-to-modernize-encryption/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T23:22:43.647933+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-6c6b406756454bb131822f65",
-      "primary_category": "cryptography",
-      "public_article_id": "url:6c6b406756454bb131822f65",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-11T23:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
-      "summary_excerpt": "Big Blue is expanding its post-quantum cybersecurity offerings as advances in AI and quantum computing put pressure on organizations to overhaul their cryptographic infrastructure. The post IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "IBM Eyes $30 Billion Quantum Business as Pressure Mounts to Modernize Encryption"
-    }
-  ],
-  "hottest": [
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
@@ -286,7 +313,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-11T19:52:04.789958+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-d24086132230d1b12e2ca711",
       "primary_category": "vulnerability",
       "public_article_id": "url:d24086132230d1b12e2ca711",
@@ -316,7 +343,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-11T19:37:32.776657+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-2db36b2ba0a762b68d1ca945",
       "primary_category": "vulnerability",
       "public_article_id": "url:2db36b2ba0a762b68d1ca945",
@@ -547,41 +574,6 @@
       "summary_excerpt": "Cisco Talos is tracking the out-of-band (OOB) disclosure of CVE-2026-105519, affecting Microsoft IIS.",
       "threat_actors": [],
       "title": "Microsoft Releases Update to Address CVE-2026-105519"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20IOS%20and%20IOS%20XE%20Software%20SNMPv3%20Configuration%20Restriction%20Vulnerability%26vs_k=1",
-      "cves": [
-        "CVE-2025-20151"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T08:08:18.722740+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-d3f9af5bc3924dc49a40a80d",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:d3f9af5bc3924dc49a40a80d",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "neutral",
-          "key": "cloud_security",
-          "label": "Cloud Security"
-        }
-      ],
-      "published_at": "2026-12-11T07:30:25+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Cisco PSIRT Security Advisories",
-      "summary": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco IOS XE Software startup configuration. An attacker could exploit this vulnerability by polling an affected device from a source address that should have been denied. A successful exploit could allow the attacker to perform SNMP operations from a source that should be denied. Note: The attacker has no control of the SNMPv3 configuration. To exploit this vulnerability, the attacker must have valid SNMPv3 user credentials. For more information, see the Details section of this advisory. Cisco has not released software updates that address this vulnerability. However, there is a new method for configuring SNMPv3 so that it will not be affected by this vulnerability. There are workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-snmpv3-qKEYvzsy This advisory is part of the May 2025 release of the Cisco IOS and IOS XE Software Security Advisory Bundled Publication. For a complete list of the advisories and links to them, see Cisco Event Response: May 2025 Semiannual Cisco IOS and IOS XE Software Security Advisory Bundled Publication . <br/>Security Impact Rating: Medium <br/>CVE: CVE-2025-20151",
-      "summary_excerpt": "A vulnerability in the implementation of the Simple Network Management Protocol Version 3 (SNMPv3) feature of Cisco IOS Software and Cisco IOS XE Software could allow an authenticated, remote attacker to poll an affected device using SNMP, even if the device is configured to deny SNMP traffic from an unauthorized source or the SNMPv3 username is removed from the configuration. This vulnerability exists because of the way that the SNMPv3 configuration is stored in the Cisco IOS Software and Cisco IOS XE Software startup configuration. An attacker could exploit this vulnerability by polling an a",
-      "threat_actors": [],
-      "title": "Cisco IOS and IOS XE Software SNMPv3 Configuration Restriction Vulnerability"
     }
   ],
   "rising": [],
@@ -917,32 +909,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
-    "【HOTTEST #1 / Heat 75】Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
-    "【LATEST #2】Key cyber nominees clear Senate panel but face hurdles to confirmation",
-    "【HOTTEST #2 / Heat 75】Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
-    "【LATEST #3】Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-    "【HOTTEST #3 / Heat 67.5】Hitachi Advanced DatabaseにおけるApache Thriftの脆弱性（CVE-2026-55969）",
-    "【LATEST #4】「BIG-IP APM」に深刻な脆弱性 - すでに悪用を確認",
-    "【HOTTEST #4 / Heat 67.5】Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-    "【LATEST #5】Hackers reportedly breached two Pentagon networks",
-    "【HOTTEST #5 / Heat 67.5】日立ディスクアレイシステムにおける権限昇格の脆弱性(CVE-2025-9480)について"
+    "【LATEST #1】Vulnerabilities in six countries’ immigration systems allow broad access to passports",
+    "【HOTTEST #1 / Heat 75】Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor",
+    "【LATEST #2】Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor",
+    "【HOTTEST #2 / Heat 67.5】Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability",
+    "【LATEST #3】Nestlé confirms hackers accessed employee, consumer, and partner data",
+    "【HOTTEST #3 / Heat 67.5】Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)",
+    "【LATEST #4】Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "【HOTTEST #4 / Heat 67.5】Hitachi Advanced DatabaseにおけるApache Thriftの脆弱性（CVE-2026-55969）",
+    "【LATEST #5】ShinyHunters FBI data raid affected 100,000+ people, congressman reveals",
+    "【HOTTEST #5 / Heat 67.5】Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-08T16:00:00+00:00",
-    "last_as_of": "2026-12-11T16:00:00+00:00",
+    "first_as_of": "2026-12-08T17:00:00+00:00",
+    "last_as_of": "2026-12-11T17:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-11T16:00:00+00:00",
-  "heat_as_of": "2026-12-11T16:00:00+00:00",
+  "news_as_of": "2026-12-11T17:00:00+00:00",
+  "heat_as_of": "2026-12-11T17:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 32486,
-  "last_published_at": "2026-12-12T01:04:28.347269+09:00",
-  "publication_slot_jst": "2026-12-12T01:00:00+09:00"
+  "news_catalog_count": 32493,
+  "last_published_at": "2026-12-12T02:04:29.849025+09:00",
+  "publication_slot_jst": "2026-12-12T02:00:00+09:00"
 }
