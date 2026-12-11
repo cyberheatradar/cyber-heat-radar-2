@@ -1,9 +1,85 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T16:40:03.812230+00:00",
+  "source_snapshot_generated_at": "2026-12-11T17:40:03.392701+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:7dfc8f0ad0dbd3964184d88e",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "OpenID",
+          "Keycloak",
+          "caep",
+          "ssf"
+        ],
+        "url": "https://zenn.dev/kg0r0/articles/8c5c01003a547a",
+        "title": "Keycloak の SSF 拡張を Receiver として caep.dev と接続してためしてみた",
+        "author": "56",
+        "published_at": "2026-12-11T17:30:57.801000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:256ab3c9adc77ee4a49fd97d",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "OpenID",
+          "Keycloak",
+          "caep",
+          "ssf"
+        ],
+        "url": "https://zenn.dev/kg0r0/articles/d2faa21c51ea3c",
+        "title": "Keycloak の Shared Signals Framework (SSF) 拡張をローカルでためしてみた",
+        "author": "56",
+        "published_at": "2026-12-11T17:28:36.056000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:053f31bd58852d1878acc781",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Node.js",
+          "hooks",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/ichikawa_y/articles/claude-code-stop-hook-validation",
+        "title": "Claude CodeのStop hookが増えたので、バリデーションのように「NGの一覧」を返す入口1本にまとめた",
+        "author": "ichikawa",
+        "published_at": "2026-12-11T17:21:39.719000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b2eaefa79cc320c5907ed2bd",
+        "source": "zenn",
+        "author_tags": [
+          "組織",
+          "Security"
+        ],
+        "url": "https://zenn.dev/taku_ito/articles/5505ea9521010a",
+        "title": "脆弱性と向き合い続けるために必要な、システムと組織の備え",
+        "author": "Taku Ito",
+        "published_at": "2026-12-11T17:10:37.220000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c839a99d631315885ee7d6a7",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "log",
+          "audit",
+          "不正アクセス"
+        ],
+        "url": "https://zenn.dev/mikoto2000/articles/ee1cc0062578b6",
+        "title": "不審なアクセスが見つかった。その次に何を調べるかを示すツールを作った",
+        "author": "mikoto2000",
+        "published_at": "2026-12-11T16:59:56.900000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:57e885922b058613c29a67fb",
         "source": "zenn",
@@ -89479,6 +89555,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:7472fe6cdc36ac0c9f50a6b8",
+        "source": "qiita",
+        "author_tags": [
+          "GitHub",
+          "GitHubActions",
+          "初心者",
+          "個人開発",
+          "Security"
+        ],
+        "url": "https://qiita.com/gongcha/items/bd2c4bf0478e15d6d72f",
+        "title": "GitHub Actions secretの値を確認したい",
+        "author": "gongcha",
+        "published_at": "2026-12-12T02:34:17+09:00",
+        "excerpt": "GitHub Actions の Secret に何が保存されているか、設定後に確認したくなったことはありませんか？ ただし、GitHub は登録済み Secret の平文を API や画面から再取得できません。値を確かめるには、確認したい Secret を信頼できるワークフローから明示的に渡し、実行中の runner で暗号化してから、対応する秘密鍵を持つブラウザーで復号する方法があります。 この記事では、 GitHub Actions Secret Viewer と Marketplace Action を使って、選んだ Secret の暗号化リンクを作る手順を紹介します。 先に知っておくこと この方法は GitHub に保存済みの Secret を読み戻すものではありません。ワークフローに渡した値を、その実行中に暗号化する仕組みです。 暗号化前の平文は GitHub Actions runner と実行する Action に渡ります。ワークフロー、Action のバージョン、実行環境を信頼できる場合にだけ使ってください。 暗号化リンクは U"
+      },
+      {
+        "id": "qiita:58ec9baab899375e76d8555b",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AIエージェント",
+          "LLM",
+          "Muse"
+        ],
+        "url": "https://qiita.com/yuuzin217/items/da0c2ba658627fec9740",
+        "title": "Meta Museは本当に危険なのか？公式の技術資料を確かめてみた",
+        "author": "yuuzin217",
+        "published_at": "2026-12-12T01:34:27+09:00",
+        "excerpt": "はじめに 最近、Xで「Muse は Meta が運営しているから信用できない」という投稿を見かけました。調べてみると、同じような声がかなり広がっていました。 中には、実際に連携してみて怖い思いをした、という報告もありました。 運営が Meta というのは置いといて、さすがに僕も不安になったので、そもそも Muse がどういうセキュリティの仕組みで動いているのか気になって調べてみました。 そこで、2026年9月8日に公開された技術記事「 How We Built Safety Into Muse 」を見つけたので、読んで確認してみました。 結論を先に言うと、Muse は、厳密には「モデルを信用しない前提でシステムを作る」という設計になっていました。 なお、Meta 自身の言い方は「エージェントが攻撃され得ることを想定し、被害を最小限に抑える」で、「モデルを信用しない」は Meta の表現ではなく、この設計を一言で表した要約です。英語圏の解説記事 TAI Labs では、\"Muse doesn't trust its own model, and t"
+      },
+      {
         "id": "qiita:072927da1150bc2cb8d61022",
         "source": "qiita",
         "author_tags": [
@@ -121022,6 +121129,69 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:63a2ab2cb97994d645e18aec",
+        "source": "medium",
+        "author_tags": [
+          "technology",
+          "vulnerability",
+          "sharepoint",
+          "cybersecurity",
+          "microsoft"
+        ],
+        "url": "https://ismailtasdelen.medium.com/sharepoint-zero-day-cve-2026-56164-how-plume-castle-turned-edge-access-into-fileless-espionage-4415beb2e3b1",
+        "title": "SharePoint Zero-Day CVE-2026–56164: How Plume Castle Turned Edge Access Into Fileless Espionage",
+        "author": "Ismail Tasdelen",
+        "published_at": "2026-12-11T17:21:48+00:00",
+        "excerpt": "A practical analysis of the SharePoint vulnerability, NetScaler persistence, and memory-only intrusion techniques defenders need to… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:487cb53e56263d48681c3a70",
+        "source": "medium",
+        "author_tags": [
+          "vulnerability",
+          "cybersecurity",
+          "technology",
+          "vitejs",
+          "hacking"
+        ],
+        "url": "https://ismailtasdelen.medium.com/cve-2026-140097-explained-how-an-exposed-vite-dev-server-can-become-a-windows-attack-path-c7f3639e1ed8",
+        "title": "CVE-2026–140097 Explained: How an Exposed Vite Dev Server Can Become a Windows Attack Path",
+        "author": "Ismail Tasdelen",
+        "published_at": "2026-12-11T17:20:09+00:00",
+        "excerpt": "A practical guide to the critical Vite remote-code-execution flaw, the observed attack chain, and the controls that reduce the risk. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:28b4d89494ad9fba9d9188e7",
+        "source": "medium",
+        "author_tags": [
+          "it-support",
+          "wazuh",
+          "soc",
+          "cybersecurity",
+          "file-integrity-monitoring"
+        ],
+        "url": "https://medium.com/@dhanikabulathsinhala/enterprise-wazuh-soc-part-2-file-integrity-malware-detection-vulnerability-management-5514bf7e5907",
+        "title": "Enterprise Wazuh SOC — Part 2: File Integrity, Malware Detection & Vulnerability Management",
+        "author": "Dhanika Bulathsinhala",
+        "published_at": "2026-12-11T17:18:30+00:00",
+        "excerpt": "Investigate file changes, validate malware alerts, and assess endpoint vulnerabilities using Wazuh and Microsoft Defender in a hands-on… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6d7513e37c0984c4ac9be566",
+        "source": "medium",
+        "author_tags": [
+          "threat-intelligence",
+          "cybersecurity",
+          "cve",
+          "nemesiis"
+        ],
+        "url": "https://medium.com/@silvasec/nemesiis-cve-2026-142748-como-saber-se-seus-servidores-iis-est%C3%A3o-expostos-e-o-que-fazer-23fde34c9601",
+        "title": "NemesIIS (CVE-2026–142748): como saber se seus servidores IIS estão expostos e o que fazer",
+        "author": "Jonathan M.",
+        "published_at": "2026-12-11T17:13:56+00:00",
+        "excerpt": "Roteiro prático de inventário, verificação, correção e pós-incidente para uma falha crítica no ASP.NET em .NET Framework Continue reading on Medium »"
+      },
       {
         "id": "medium:abbd334313349080819b0e7b",
         "source": "medium",
