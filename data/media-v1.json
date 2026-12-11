@@ -1,9 +1,72 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T04:40:03.757055+00:00",
+  "source_snapshot_generated_at": "2026-12-11T05:40:04.251517+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:ed40a0529d6b0af7f038bb82",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "YouTube",
+          "動画生成 AI",
+          "MiniMax",
+          "Seedance"
+        ],
+        "url": "https://zenn.dev/hinata007/articles/95e8af59a29cde",
+        "title": "AI ドラマを量産するのに、いちばん良い動画モデルを使わない理由",
+        "author": "ヒナタ",
+        "published_at": "2026-12-11T05:25:53.850000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:15644d1120df6898c5e01648",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "初心者向け",
+          "Google Sheets",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/cloud_ace_jp/articles/234ae5bd15bbea",
+        "title": "grill-me を時短したい",
+        "author": "クラウドエース株式会社",
+        "published_at": "2026-12-11T05:07:20.987000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6169f746ee52a04e312a2fd0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Bash",
+          "jq",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/winky/articles/claude-code-session-title-hooks",
+        "title": "Claude Code のセッション名を Claude 自身に付けさせる（CLI は Hooks で対応）",
+        "author": "winky",
+        "published_at": "2026-12-11T04:54:54.834000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5853641cedc98cac3cea124a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Google Cloud",
+          "architecture",
+          "llm",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/snafkin547/articles/agentic-arch-01-5layer-overview",
+        "title": "【第1回】本番AIエージェント設計の全体像：5層アーキテクチャと症状別トリアージ",
+        "author": "snafkin547",
+        "published_at": "2026-12-11T04:40:00+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:1d1647c1e6718105ff640236",
         "source": "zenn",
@@ -87998,6 +88061,118 @@
     ],
     "qiita": [
       {
+        "id": "qiita:3c6079602f01b17eb4e6dd5f",
+        "source": "qiita",
+        "author_tags": [
+          "Azure",
+          "ApplicationGateway",
+          "waf",
+          "Security",
+          "HTTP"
+        ],
+        "url": "https://qiita.com/akafuku76/items/28c277d0e5972b5ffa37",
+        "title": "Backendで隠しても残る？ Azure Application Gatewayのエラー応答からServer情報を消してみた",
+        "author": "akafuku76",
+        "published_at": "2026-12-11T14:37:11+09:00",
+        "excerpt": "この記事は Microsoft Azure Tech Advent Calendar 2026 の 11 日目の記事です。 はじめに Azure Application Gateway（以下 AppGW）の配下にある Web サーバーが脆弱性診断で「Server ヘッダーから製品情報が見える」と指摘されたとします。Web サーバー側でヘッダーを消しても、応答に Microsoft-Azure-Application-Gateway/v2 が残ることがあります。 この文字列は、Backend ではなく AppGW 自身が返したエラー応答に含まれている場合があります。Backend pool にリクエストを渡せないとき、不正なリクエストを受け取ったとき、WAF がリクエストをブロックしたとき、AppGW は Backend を通さずに 502、400、403 を返します。その応答は Backend の設定では変えられません。 この製品名は AppGW の「サーバー情報」設定で消せるようになりました。2026年12月に Azure Updates で一"
+      },
+      {
+        "id": "qiita:e72f44d33efab435beb49306",
+        "source": "qiita",
+        "author_tags": [
+          "SRE",
+          "Security",
+          "サプライチェーン攻撃",
+          "SSL証明書",
+          "AI"
+        ],
+        "url": "https://qiita.com/Doc-Tanukichi/items/4a0b9e2a575b6c621689",
+        "title": "【本番に届くまで：運用 #5】更新し続ける運用 ― 急ぐ更新と待つ更新を分け、止めずに回す",
+        "author": "Doc-Tanukichi",
+        "published_at": "2026-12-11T14:01:20+09:00",
+        "excerpt": "はじめに 運用シリーズの最後は、 更新し続ける運用 です。 本番のシステムは、何もしなくても古くなります。OS やミドルウェアには毎月のように修正が出て、依存しているパッケージは更新され、証明書には期限があり、鍵はいつか替える必要があり、設定はいつの間にかコードからずれていきます。#1 から #4 までの仕組みも、この「古くなるもの」を更新し続けられなければ、土台から崩れます。 この回の軸は、一つの矛盾です。 攻撃が速くなっているので、更新は早く入れたい。一方で、更新そのものが攻撃の経路になっているので、すぐには入れたくない 。この二つをどう両立させるか。そして、更新の多くを AI と自動化に任せるとき、人間がどこを押さえるかを考えます。 何が古くなるのか 対象 古くなるとどうなる 関連する回 OS やミドルウェアのパッチ 既知の脆弱性を突かれる 運用 #3（守りの期限） 依存パッケージ 脆弱性が残る。古すぎると、更新が大仕事になる この回 証明書 期限が切れると、サービスが止まる この回 鍵とシークレット 漏れていた場合に、使われ続ける 権限と"
+      },
+      {
+        "id": "qiita:5e042b293d87947b94faa070",
+        "source": "qiita",
+        "author_tags": [
+          "SRE",
+          "インシデント対応",
+          "ポストモーテム",
+          "Security",
+          "AI"
+        ],
+        "url": "https://qiita.com/Doc-Tanukichi/items/e587c0998158a2802e10",
+        "title": "【本番に届くまで：運用 #4】インシデント対応とポストモーテム ― AI のエージェントと人間で、障害に向き合う",
+        "author": "Doc-Tanukichi",
+        "published_at": "2026-12-11T14:00:59+09:00",
+        "excerpt": "はじめに #3 では、SLO とアラートで「いつ人間を呼ぶか」を決めました。それでも、障害は起きます。この回は、障害が起きてから終わった後までを扱います。前半がインシデント対応（incident response：障害や事故が起きたときの対応）、後半がポストモーテム（postmortem：終わった後の振り返り）です。 ここ一年で、障害対応の現場に AI のエージェントが入ってきました。アラートを受けて自分で調べ始め、原因の候補を挙げ、ロールバックを勧めます。この回の中心は、 障害対応の中で、AI と人間がどう役割を分けるか です。あわせて、運用の障害とセキュリティの事故を同じ流れで扱うときに気をつけること、そして AI 自身が障害の原因になったときのことも考えます。 早めに宣言する SRE ワークブックは、インシデント対応の基本として、役割をはっきり決めること、調べたことと手を打ったことを記録しながら進めること、早めに、ためらわずに宣言することを挙げています。 宣言とは、「これはインシデントだ」と決めて、対応の体制に切り替えることです。宣言が遅れ"
+      },
+      {
+        "id": "qiita:756d97138fca5c6d387a8f9d",
+        "source": "qiita",
+        "author_tags": [
+          "SRE",
+          "SLO",
+          "監視",
+          "Security",
+          "AI"
+        ],
+        "url": "https://qiita.com/Doc-Tanukichi/items/66d9c6c70e16da3bad6d",
+        "title": "【本番に届くまで：運用 #3】SLO とエラーバジェット ― 信頼性の目標で、自動化と AI の速度を決める",
+        "author": "Doc-Tanukichi",
+        "published_at": "2026-12-11T14:00:39+09:00",
+        "excerpt": "はじめに #2 の最後で、「アラートは利用者への影響で出す。その基準になるのが、次回の SLO」と書きました。この回は、その SLO（Service Level Objective：サービスの信頼性について、社内で置く目標）と、そこから生まれるエラーバジェット（error budget：目標の範囲内で、失敗してよい量）を扱います。 SLO とエラーバジェットは、もともと「開発の速さ」と「運用の安定」の綱引きを、数字の合意に置き換えるための道具です。このシリーズでは、もう一歩進めて、 自動化と AI をどこまで任せるかを、エラーバジェットの残りで決める ことを提案します。あわせて、セキュリティの変更をこの仕組みにどう組み込むかも考えます。 言葉の整理 言葉 英語名 意味 例 SLI service level indicator 利用者の体験を表す指標 成功したリクエストの割合、300 ミリ秒以内に返ったリクエストの割合 SLO service level objective SLI の目標 30 日間で、成功したリクエストが 99.9% 以上 S"
+      },
+      {
+        "id": "qiita:ecae93fde11bde2d52f686b4",
+        "source": "qiita",
+        "author_tags": [
+          "監視",
+          "オブザーバビリティ",
+          "Security",
+          "opentelemetry",
+          "AI"
+        ],
+        "url": "https://qiita.com/Doc-Tanukichi/items/0fe43ac5ca6aba4c9710",
+        "title": "【本番に届くまで：運用 #2】観測する ― 運用とセキュリティの観測を一つにし、AI に読ませるデータを疑う",
+        "author": "Doc-Tanukichi",
+        "published_at": "2026-12-11T14:00:18+09:00",
+        "excerpt": "はじめに #1 では、AI も含めて自動化を積極的に使いながら、運用を固く保つための原則を扱いました。この回は、運用のすべての土台になる 観測 です。 自動化も AI も、観測データがなければ何も判断できません。そして、観測データそのものが、攻撃の対象にも、攻撃の経路にもなります。この回では、観測を「運用の道具」としてだけでなく、「守るべきもの」「疑うべきもの」としても扱います。 観測とは何か 観測（オブザーバビリティ、observability）は、システムの外に出てくるデータから、システムの中で何が起きているかを理解できる度合いのことです。一般に、次の三つのデータが柱とされます。 データ 英語名 中身 例 ログ logs 出来事の記録 「このリクエストでエラーが起きた」 メトリクス metrics 数値の時系列 エラー率、応答時間、CPU の使用率 トレース traces 一つのリクエストが、どのサービスをどの順に通ったか API → 認証 → データベース の各区間の時間 このシリーズでは、ここに四本目を加えます。 データ 英語名 中身 例"
+      },
+      {
+        "id": "qiita:79c3c9d10d617c74869c9a62",
+        "source": "qiita",
+        "author_tags": [
+          "SRE",
+          "自動化",
+          "Security",
+          "運用",
+          "AI"
+        ],
+        "url": "https://qiita.com/Doc-Tanukichi/items/f93ea046621870b3f843",
+        "title": "【本番に届くまで：運用 #1】自動化と守りのバランス ― AI も含めて自動化し、それでも固く運用する",
+        "author": "Doc-Tanukichi",
+        "published_at": "2026-12-11T13:59:55+09:00",
+        "excerpt": "はじめに シリーズ「本番に届くまで」の 3 本目、「運用」を始めます。 1 本目の「AI と人間のチーム開発」では、AI と人間の分担と、AI を仕組みで止める方法を扱いました。2 本目の「権限とシークレット」では、権限の分け方と、シークレットの守り方を扱いました。このシリーズでは、それらを土台に、 本番に届いた後のシステムを、どう動かし続けるか を扱います。 このシリーズの軸は、次の一文です。 AI も含めて自動化を積極的に使う。そのうえで、運用を固くする。 運用は、自動化の恩恵が最も大きい分野の一つです。同時に、自動化が最も大きな事故を起こしてきた分野でもあります。速さと固さのバランスを、どう取るか。それをシリーズ全体で考えていきます。 このシリーズの回は次のとおりです。 # テーマ 1 自動化と守りのバランス：AI も含めて自動化し、それでも固く運用する （この記事） 2 観測する：ログ、メトリクス、トレース、監査ログ。運用とセキュリティの観測を一つに 3 SLO とエラーバジェット：自動化が「止める」「戻す」を判断する物差し 4 インシデ"
+      },
+      {
+        "id": "qiita:5c8c7e65aad9a82d219b3244",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "初心者",
+          "CTF",
+          "exploit",
+          "TryHackMe"
+        ],
+        "url": "https://qiita.com/algKK/items/63c1c3da71c000eb4877",
+        "title": "手を動かして学ぶ EternalBlue（MS17-010）",
+        "author": "algKK",
+        "published_at": "2026-12-11T13:56:23+09:00",
+        "excerpt": "0. はじめに 以前参加した初心者向けの CTF で SMB の Exploit を扱う問題があり、講師の方から類題として TryHackMe の Blue を紹介していただいた。本記事では、Blue に取り組んで学んだ記録を残す。 なお、TryHackMe の規約に配慮し、本記事では具体的なフラグや解答には触れない。コマンドや手順の考え方を中心に扱う。 Blue は、Windows の SMB (Server Message Block) に存在する脆弱性 MS17-010（通称 EternalBlue） を題材としたルームである。偵察から始め、exploit によるシェルの取得、権限昇格、パスワードのクラッキングの一連の流れに取り組む。 なお、Blue は無料で取り組める Free Room だが、ブラウザ上の仮想マシンを快適に使いたい場合は、有料プランの利用をおすすめする。 1. 偵察 ターゲットIPのポートをnmapで調べる。 nmap -p 1-1000 -sV 10.49.190.48 ポート445番のSMBのversionが古いとわ"
+      },
+      {
         "id": "qiita:e84bf6adb46662e236d05fc4",
         "source": "qiita",
         "author_tags": [
@@ -119026,6 +119201,36 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:6d5cc042aabc1c133a7c86a0",
+        "source": "medium",
+        "author_tags": [
+          "venture-capital",
+          "artificial-intelligence",
+          "mergers-and-acquisitions",
+          "ciso",
+          "cybersecurity"
+        ],
+        "url": "https://amitspitzer.medium.com/cybersecurity-m-a-hit-40-ai-deals-this-year-almost-none-of-them-diligenced-the-ai-dba135b46414",
+        "title": "Cybersecurity M&A Hit 40 AI Deals This Year. Almost None of Them Diligenced the AI.",
+        "author": "Amit Spitzer",
+        "published_at": "2026-12-11T05:20:21+00:00",
+        "excerpt": "Cybersecurity acquirers bought roughly forty AI-security startups in the first three quarters of 2026. In all of 2025, they bought ten… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a030dff514526afa406efb36",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "emailphising",
+          "threat-intelligence"
+        ],
+        "url": "https://medium.com/@anitha.sugumari/how-artificial-intelligence-is-changing-the-way-cybercriminals-target-businesses-1819aae15463",
+        "title": "How Artificial Intelligence Is Changing the Way Cybercriminals Target Businesses",
+        "author": "Anitha Sugumari",
+        "published_at": "2026-12-11T05:17:53+00:00",
+        "excerpt": "The Email Sounds Like Your CEO. The Voice on the Phone Sounds Like Your CEO. But Neither May Actually Be Your CEO. Continue reading on Medium »"
+      },
       {
         "id": "medium:d11f51a35110061d73500c94",
         "source": "medium",
