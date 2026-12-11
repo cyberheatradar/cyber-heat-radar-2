@@ -1,9 +1,135 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T21:40:03.507429+00:00",
+  "source_snapshot_generated_at": "2026-12-11T22:40:03.909312+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:3eb800130a064f9b7c02aae1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "アルゴリズム",
+          "llm",
+          "RAG"
+        ],
+        "url": "https://zenn.dev/fumofumo3/articles/8593f95bb98e34",
+        "title": "10 個の Issue を全部片付けた v0.4.0: 機密を出さずにクラウド同等精度のハイブリッド Pre-RAG",
+        "author": "rintaro",
+        "published_at": "2026-12-11T22:39:40.281000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:17c245afe8d944e4a5729ee9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "WordPress",
+          "Model Context Protocol",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/nurutto_ai/articles/20261210-wp-mcp-server-typescript",
+        "title": "セルフホスト版 WordPress 向け MCP サーバーを TypeScript で自作｜誤爆防止ガード〜実サイト検証ログ",
+        "author": "ぬるっとAI",
+        "published_at": "2026-12-11T22:26:36.911000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7784a57fa2e5483e7db74b28",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "ChatGPT",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/tahaghafuri/articles/df304f516d3412",
+        "title": "GoでLLMのコンテキスト最適化プロキシを実装して考えたこと",
+        "author": "Taha Amin Ghafuri [T@G]",
+        "published_at": "2026-12-11T22:15:05+00:00",
+        "excerpt": "AIコーディングエージェントを長時間利用すると、以前に読み込んだファイルやツールの出力が、後続のリクエストでも繰り返しコンテキストに含まれることがあります。 こうした重複は、リクエストサイズを増やし、限られたコンテキストを効率的に使ううえで課題になります。 この問題に取り組むため、Goで透明なHTTP/SSEリバースプロキシ ctxproxy を開発しました。 この記事では、その設計とコンテキスト最適化の考え方を紹介します。 エージェントのSDKやアプリケーションコードを変更する方法では、利用するツールごとに個別の対応が必要になります。 そこで、クライアントとLLM APIの間にプロキシ..."
+      },
+      {
+        "id": "zenn:1c6b327037d26d9c364754f4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "llm",
+          "ガバナンス",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/taichiendoh/articles/multi-agent-tool-permission-least-privilege",
+        "title": "記憶は分けた、承認ログも残した。では「できること」自体は分けたか ― 複数AIエージェントに持たせるツール・権限の絞り方",
+        "author": "遠藤太一",
+        "published_at": "2026-12-11T22:07:09.390000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:cb25e03a69336d9a04be7d4e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "macOS",
+          "自動化",
+          "launchd",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/wwwave/articles/1d3079b0c00dda",
+        "title": "【Tips】Claude Codeの5時間利用枠を勤務時間に合わせる",
+        "author": "シランケド",
+        "published_at": "2026-12-11T22:00:12+00:00",
+        "excerpt": "この記事は、社内アドベントカレンダー12/12の記事です。 Claude Codeを利用している時に、中途半端なところで5時間利用枠の上限に達してしまい、作業を中断せざるを得ない、なんてことありませんか？ 特に、昼休み明けに利用制限に達してしまい、1〜2時間の待ち時間が発生すると、作業効率も落ちて少し勿体ない気がしますね。 今回は、始業前にClaude Codeの利用枠を自動で開始→昼休み中にリセットされるという、ちょっとしたTipsをご紹介します。 日常的にClaude Codeを利用している方 昼休みなどの休憩時間が決まっている方 5時間の利用枠を効率的に使いたい方 Claude C..."
+      },
+      {
+        "id": "zenn:43c20eb039114ed19c272912",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rust",
+          "compiler",
+          "errorhandling",
+          "almide"
+        ],
+        "url": "https://zenn.dev/o6lvl4/articles/almide-advent-2026-day12",
+        "title": "「!」を1つ書くと、コンパイラは何を片づけるのか",
+        "author": "O6lvl4",
+        "published_at": "2026-12-11T22:00:12+00:00",
+        "excerpt": "この記事は Almide Advent Calendar 2026 の 12 日目です。 Almide（アルマイド）は、AI に書かせることを前提に私が作っている言語です。今年の8月まで、この言語では次の2つのプログラムがどちらも通りました。最初の2行は、まったく同じです。 get は文字列を数に直す関数で、\"zz\" は直せないので失敗します。当時のコンパイラ（0.53.6）で動かしました。1つ目の出力です。 2つ目は、こうなります。 ここは通った が出ていません。プログラムは1行目で終わっています。3行目を書き換えただけで、1行目が止まるようになりました。 ! は、失敗したらそこで関数..."
+      },
+      {
+        "id": "zenn:183b12c797500aa54288c0f3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Gemini",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/densan_techblog/articles/d4f5f2fb8b3bbd",
+        "title": "個人プランで始めるAntigravity入門：生活のタスクをAIに丸投げする",
+        "author": "しば",
+        "published_at": "2026-12-11T22:00:12+00:00",
+        "excerpt": "DSKアドベントカレンダー2026 12日目の記事です。 ※記事の内容は2026年12月時点の情報です。 この記事では、非エンジニアでも、追加費用なく、日常で生成AIを使いまくる方法をお伝えします。 業務でもプライベートでも、AIを使いまくっている人は多いでしょう。 生成AIが日常に溶け込むようになっています。 私も、個人でGoogle AI Proを契約しており、日々生成AIを使い込んでいます。 そんなある日、ふとこう思いました。 「Google AI Pro」ってGeminiとストレージ以外にもいろんな特典あったよな...... 公式サイト ()を覗いてみると、 Geminiアプリ ..."
+      },
+      {
+        "id": "zenn:f462bc2992dd4a44e3d147de",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "CI",
+          "Model Context Protocol",
+          "llm",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/torcheees/articles/enterprise-ai-mcp-guardrail-design",
+        "title": "業務システムへ生成AI・MCPを組み込むときの4つの安全ガードレール",
+        "author": "torcheees株式会社",
+        "published_at": "2026-12-11T21:42:00.421000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:deb7d036a4c518c95d04a246",
         "source": "zenn",
@@ -89683,6 +89809,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:2d13e30c72907142e055e48d",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "ロボット",
+          "Security",
+          "ビジネス"
+        ],
+        "url": "https://qiita.com/lhjjjk4/items/a7f2d43ecccc86744958",
+        "title": "AI日報 2026年12月12日：GPT-6.3 Astra登場、Anthropicが減速を決断、NVIDIAは売らず貸す",
+        "author": "lhjjjk4",
+        "published_at": "2026-12-12T07:20:31+09:00",
+        "excerpt": "過去24時間の注目7本：OpenAIが音声と動画を直接理解し、24時間以上自律稼働できるGPT-6.3 Astraを投入。Anthropicは自動化AI研究開発のリスク評価を「不確定」に引き上げ、次世代モデルの事前学習を1月に延期。NVIDIAは黄仁勳CEOが議会証言で、地域クラウド事業者へのチップ提供を売却から賃貸方式へ転換すると表明。Broadcomは2027会計年度のAI半導体収益目標を1250億ドルに上方修正。Black Forest Labsが欧州最大のロボットスタートアップ買収でmimic roboticsを獲得。Hugging Faceがコーディングエージェントの記憶を測るrecall-evalを公開。Nscaleは資金調達を待ってフラッグシップ拠点の建設を一時停止。 1. OpenAI、GPT-6.3 Astraを発表：音声動画のネイティブ理解と24時間の持続モード OpenAIは12月11日、新しいフラッグシップモデルGPT-6.3 Astraを公開した。目玉は二つ。第一に、Astraは初めて音声と動きを直接知覚できる。音声はテ"
+      },
+      {
+        "id": "qiita:566f331e583eec791ef690e0",
+        "source": "qiita",
+        "author_tags": [
+          "Rails",
+          "ActiveStorage",
+          "脆弱性",
+          "Ruby",
+          "Security"
+        ],
+        "url": "https://qiita.com/parsetree/items/d92e06278efce9b0e20e",
+        "title": "rails/all と Active Storage 脆弱性の告知：使っていないアプリで何が動いているか、外す5通り×2バージョンで数えた",
+        "author": "parsetree",
+        "published_at": "2026-12-12T07:09:12+09:00",
+        "excerpt": "rails/all のまま Active Storage を使っていないアプリでも、 rails new の既定では variant_processor が :vips になり、Gemfile.lock に ruby-vips が入り、Active Storage のルートが9本開いていました。Rails 8.1.3 と 8.1.4.1 の空のアプリを5通りずつ作り、2026-12-11 に測った結果です。 脆弱性の告知の条件と照らすときに見る物は、設定、lock、libvips 本体、ルートの4つでした。このうち libvips 本体は環境しだいで、測った Mac には入っていませんでした。lock から ruby-vips を消すだけなら、Gemfile の gem \"image_processing\" の1行を消せば足ります。activestorage まで lock から消えたのは、Gemfile を個別の gem に分けたときだけでした。 脆弱性に当たるかの判定はせず、判定に使う値の取り方を書きます。 この記事で分かること： rails"
+      },
+      {
         "id": "qiita:14268bcee2929b5e8e5456b2",
         "source": "qiita",
         "author_tags": [
@@ -90426,6 +90583,21 @@
         "excerpt": "この3週間で、スタートアップ11社のペネトレーションテストを行いました。見つかった問題の多くは、次の3つに分けられます。どれも巧妙な攻撃は必要ありませんでした。 1. AIで作られたシャドーIT 社員がAIエージェントで、サポートボット、データ分析のダッシュボード、小さな社内ポータルを自分で作ります。こうしたツールは資産の一覧に載らず、ログインの後ろにも置かれないことが多く、そのままインターネットに公開されています。 Oktaが2026年5月に出した調査では、経営層の92%が「自律型AIエージェントは社内で広く、またはある程度使われている」と答え、社員の52%が承認されていないAIツールを使っているとされています。 2. Dockerイメージとフロントエンドのバンドルに残る鍵 AWSのアクセスキー、S3やCloudflare R2のキー、GitHubのトークン、ZendeskやHubSpotの認証情報が見つかりました。見つかった場所は、社員のDocker Hub上のイメージや、フロントエンドのバンドルでした。 よくある流れはこうです。.env は"
       },
       {
+        "id": "qiita:9a580726f072118c52c44b2f",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AI駆動開発",
+          "devops",
+          "CICD"
+        ],
+        "url": "https://qiita.com/dsol_yamamoto/items/36dcbe388d170390900d",
+        "title": "AI駆動開発においてやっておいたほうがいいことN選",
+        "author": "dsol_yamamoto",
+        "published_at": "2026-12-11T10:34:27+09:00",
+        "excerpt": "この記事は NTTドコモソリューションズ Advent Calendar 2026 12日目の記事です。 はじめに こんにちは、NTTドコモソリューションズ株式会社在籍の山本です。社内で半年ほどAI駆動開発に従事した後、現在は米国カーネギーメロン大学のソフトウェア工学修士に在籍しています。 AI駆動開発においてやっておくと良さそうなことを思いついただけ羅列した結果、あんまりAI関係なくなってしまいました（というかAI関連すぐに危殆化するので書きづらい）。企業におけるローカル開発〜デプロイくらいを想定しています。要件定義/リリース工学/モニタリングはあまり知見がなく対象外です。 TL;DR 環境再現性・オブザーバビリティ・検証可能性を最初から仕込むことでAIの自律開発ループが回る。 暗黙知や制約を形式知化し、機械的にチェックできるものは徹底して自動化する。 品質保証・セキュリティ・デプロイには説明可能性も必要。AIだけに依存せず、従来のソフトウェア工学のプラクティスで構造的に担保する。 技術選定/実装 とりあえずコンテナ使う ポータブルに動かせるこ"
+      },
+      {
         "id": "qiita:a132a7ca9b25b2a9c708cfe1",
         "source": "qiita",
         "author_tags": [
@@ -91145,6 +91317,22 @@
         "excerpt": "FinShieldのラッパーポリシーでローカルの接続先を変えたとき、設定の保存と、新しく起動したプロセスへの適用を分けて確認しました。FinShieldの開発に関わっています。この記事は、2026年12月10日にmacOS 26.6.1（arm64）とFinShield CLI 0.11.48で行った小さな検証の記録です。 接続先を一つだけ切り替える 同じマシンの 127.0.0.1 で、無害な短い文字列を返すHTTPサーバーを二つ起動しました。ポートAとBの両方に、検証の前後で通常の方法で接続できることを確かめました。 既存の短時間実行向けラッパーでは network: none と degrade.allow_fallback: false を使い、 local_model_endpoints にポートAだけを指定しました。ポリシーのファイルやプログラム用の読み取り権限は、実行できる状態を保ちました。その後、この一つのポートをBに変えて、それぞれ新しいラッパー実行で確認しました。 finsafe --policy /path/to/polic"
       },
       {
+        "id": "qiita:8117d9e4eb42cc301436fe4e",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "AI",
+          "Security",
+          "ClaudeCode",
+          "Go"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/1584ceb1531d6208a54d",
+        "title": "agent ごとに使える MCP の tool を出し分ける ― namespace ごとの MCP gateway",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-10T17:04:28+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の12日目の記事です。 はじめに 12/3 と 12/4 の記事で、coding agent を namespace という箱に入れて、通信と認証情報を外側で制限する nsctl を紹介しました。 今日はその続きで、 MCP の話です。 MCP の server を agent につなぐと、その server が持つ tool が全部使えるようになります。GitHub の MCP server なら、ファイルを読むだけでなく、issue を作ったり PR をマージしたりする tool も入っています。調べものをさせたいだけの agent に、マージの tool まで渡したくはありません。 しかも MCP の server を agent に起動させると、server が要るトークンを agent の環境に置くことになります。12/3 の記事で書いた「agent に認証情報を持たせない」が崩れます。 そこで nsctl では、 MCP も namespace ごとの gate"
+      },
+      {
         "id": "qiita:6523eee8614b5b81994b563c",
         "source": "qiita",
         "author_tags": [
@@ -91714,6 +91902,22 @@
         "excerpt": "AI導入した際のよくある組織の悩み Claude に Slack や Box 、Salesforceをつなぎたい。そう思っても、組織の設定でコネクタが止められている会社は多いと思います。止める側の悩みは、たとえば次の5つです。 読むだけなら使わせたいが、全員に投稿まで許すのは怖い AI が、読んだ文面に紛れた指示に従って、勝手に書き込まないか 個人情報やカード番号が、AI を通って外へ出ないか 辞めた人や異動した人を、すぐ止められるか 誰が何を呼んだかを、後から追えるか 細かく絞る手段が手元に無いと、安全な答えは「全部止める」だけになります。現場は AI から業務のデータを使えないままです。 この悩みを Databricks の AI Gateway（画面の表記は Unity Gateway）で解けるかを試しました。Claude と Slack・Box・Outlook のあいだに置き、呼び出しを1回ずつ確かめてから通す構成です。AI の誤りも、読んだ文面に紛れた指示も、0にはできません。そこで、止める仕組みを AI の外に置きました。 設定してみ"
       },
       {
+        "id": "qiita:2ff00c3353e530f6ed6d3c15",
+        "source": "qiita",
+        "author_tags": [
+          "HTTP",
+          "HTTPS",
+          "TLS",
+          "Security",
+          "Network"
+        ],
+        "url": "https://qiita.com/chaochire/items/d368910cd1611258fab1",
+        "title": "HTTPSが当たり前の今、それでもHTTPが使われる場面とその理由",
+        "author": "chaochire",
+        "published_at": "2026-12-10T00:19:32+09:00",
+        "excerpt": "こんにちは。ソーイ株式会社の村上です。 2026年10月リリースのChrome 154から、「Always Use Secure Connections（常に安全な接続を使用する）」が 全ユーザーで既定オンになりました 。 HTTPSに対応していない公開サイトを初めて（またはしばらくぶりに）開くと、警告が表示され、アクセスしてよいか確認を求められるようになっています。 なお、警告が出ても、確認すればそのままアクセスはできます。 ただし、この警告の対象は 公開サイトだけ です。ルーターの管理画面や社内サーバー、イントラネットのような内部アドレスは対象外になっています。 つまり、HTTPSを強く推し進めているブラウザ自身も「HTTPがまだ残る場所がある」と認めている、ということなのだと考えます。 私の職場では、ローカルの開発環境もHTTPSにしているため、普段HTTPに触れる機会はほとんどありません。 そこで逆に、今どきHTTPが使われている場面は実際どこにあるのか、なぜHTTPのままでよいのかが気になりました。 勉強として、HTTPが使われている場"
+      },
+      {
         "id": "qiita:14d8f471debd368a4b9df2eb",
         "source": "qiita",
         "author_tags": [
@@ -91744,6 +91948,22 @@
         "author": "bizyutyu",
         "published_at": "2026-12-09T23:55:23+09:00",
         "excerpt": "こんにちは。Supership株式会社の @bizyutyu です。 AWS IAM Access Analyzer（以下、Access Analyzer）は、S3バケットなどに付いたポリシーを見て、外部からアクセスできるかを判定してくれます。 この判定の考え方を、SMTソルバーのZ3を使って小さく再現し、本物のAccess Analyzer（判定に同じ技術を使うカスタムポリシーチェック）と答え合わせしてみました。 Z3の書き方は、使う部分だけその都度説明します。 この記事は Supershipグループ Advent Calendar 2026 の10日目の記事です。 TL;DR IAM Access Analyzerは、ポリシーを 論理式 に変えて「信頼ゾーンの外から許可される リクエストが存在するか 」に相当する問いを解いている Z3で作ったモデルでは、条件に ForAllValues: を足すだけで unsat→sat にひっくり返り、本物のカスタムポリシーチェックでも PASS→FAIL になった。条件キーの打ち間違いは、本物では 誤検知"
+      },
+      {
+        "id": "qiita:981043abf10e01e37a8ee0cd",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "set",
+          "ソーシャルエンジニアリング",
+          "フィッシング",
+          "Kali"
+        ],
+        "url": "https://qiita.com/yut446/items/dcb09aa2d3058ce90370",
+        "title": "あなたが今日ログインした「本物そっくりのサイト」、本物ですか？ 〜Social-Engineer Toolkitで偽サイトを作ってみた体験記〜",
+        "author": "yut446",
+        "published_at": "2026-12-09T23:41:50+09:00",
+        "excerpt": "あなたが今日ログインした「本物そっくりのサイト」、本物ですか？ 〜 Social-Engineer Toolkit で\"偽サイト\"を作ってみた体験記 〜 目次 きっかけ：技術より\"人の隙\"を突くハッキング ソーシャルエンジニアリングとは何か 実験環境：攻撃者と被害者、そしてまな板の上のDVWA やってみた：SETで偽サイトを量産する5ステップ 画面の裏側で何が起きていたか ハマった2つの罠と、そこから得た教訓 結局、私たちはどう身を守ればいいのか おわりに 1. きっかけ：技術より\"人の隙\"を突くハッキング セキュリティと聞くと、ファイアウォールやら暗号化やら「技術で殴り合う」イメージを持っていないだろうか。私もそうだった。 でも、歴史上最も有名なハッカーの一人・ ケヴィン・ミトニック が得意としたのは、実はコードではなく 会話 だった。電話一本で社員になりすまし、パスワードを\"教えてもらう\"。技術的な脆弱性がゼロでも、人間という脆弱性は常に存在する——これがソーシャルエンジニアリングの本質である。 CSP2第11回では、この「人の隙を突く攻撃」"
       },
       {
         "id": "qiita:352bd0ab4e0e9a31bc20230a",
@@ -93823,6 +94043,20 @@
         "author": "loach",
         "published_at": "2026-12-07T14:40:51+09:00",
         "excerpt": "はじめに 2026年12月7日、OpenCode GoのIceman Contributor Freeを使用して通常の開発作業を行っていたところ、依頼内容と無関係な大量のテキストが出力されました。 学習データの再現も一つの可能性として考えられるため、発生事象と調査方法を整理します。原因は未特定で、学習データの流出を確認したものではありません。 発生環境と観測内容 項目 内容 エージェント OpenCode プロバイダー OpenCode Go モデル Iceman Contributor Free モデルID opencode-go/iceman-contributor-free 発生日 2026年12月7日 出力量 約12,300行 文書の種類 インドの過去試験問題とみられる文書 対象分野 看護学・社会学など 年代 2012〜2024年 特徴 LaTeX形式やOCRエラーに似た文字列 意図的な学習データ抽出実験ではありません。出力元や権利関係が不明なため、原文は掲載しません。 原因の候補 仮説 確認すべき内容 学習データの再現 既存文書との一致"
+      },
+      {
+        "id": "qiita:6ecb6038141e607f7f16d251",
+        "source": "qiita",
+        "author_tags": [
+          "セキュリティキャンプ",
+          "SECCAMP",
+          "Security"
+        ],
+        "url": "https://qiita.com/labpixel/items/c7eff98d26bd535d1efc",
+        "title": "セキュリティ・キャンプ2026ミニ（石川開催）参加記",
+        "author": "labpixel",
+        "published_at": "2026-12-07T13:36:26+09:00",
+        "excerpt": "最初に セキュリティ・キャンプ2026ミニ（石川開催）へ参加したので参加記を残します。 今回のセキュリティキャンプ2026ミニ（石川開催）は2026年11月28日に金沢工業大学のキャンパス内で開催されました。 また、本記事は「RWPL Advent Calendar 2026」の記事として作成されたものです✨ セキュリティキャンプとは？ セキュリティキャンプとは、独立行政法人情報処理推進機構（IPA）により開催されるセキュリティイベントであり、以下のように紹介されています。 「セキュリティ・キャンプ」は、学生に対して情報セキュリティに関する高度な技術教育を実施し、次代を担う情報セキュリティ人材を発掘・育成する事業です。 その中でもキャンプミニに関しては以下のように紹介されています。 全国における情報セキュリティ人材の早期発掘と育成を目的に、全国各地で演習を交えた専門講座を実施しています。 引用： https://www.ipa.go.jp/jinzai/security-camp/ より 講義紹介 今回の講義は合計で3つの講義が開催されました。 "
       },
       {
         "id": "qiita:c59f7d6e25356aabbbb6e42e",
@@ -96424,6 +96658,22 @@
         "author": "gtakairo",
         "published_at": "2026-12-04T13:40:23+09:00",
         "excerpt": "はじめに HTTPSやSSH、電子署名などで利用されるRSAと楕円曲線暗号（ECC）。 2026年11月末から、AIによる暗号解析の研究成果を巡り、RSAやECCの安全性にも注目が集まっている。 この記事では、両者の数学的な仕組み、鍵長の違い、耐量子暗号への移行について簡単に整理する。ニュースは2026年12月4日時点の公開情報に基づく。 1. RSAとは RSAは、開発者であるRivest、Shamir、Adlemanの頭文字を取った公開鍵暗号方式だ。 その安全性は、巨大な整数の素因数分解が困難であることと深く関係している。 例えば、以下の掛け算は簡単に計算できる。 $$ 61 \\times 53 = 3233 $$ しかし、3233という結果だけから元の素数を求めるには、逆方向の計算が必要になる。 実際のRSAでは非常に大きな素数を使う。RSA-2048の場合、通常は2つの大きな素数の積である法（modulus）のビット長が2048ビットになる。 この法を効率的に素因数分解できれば、公開鍵から秘密鍵を導出できる。 なお、素因数分解ができればR"
+      },
+      {
+        "id": "qiita:c448aca7a657d7eeefe91d0c",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "AIsecurity",
+          "ポエム",
+          "調査"
+        ],
+        "url": "https://qiita.com/ma333/items/4c8c2fda4885e179e33a",
+        "title": "2026年11月、新たなセキュリティ系AIサービスが出たので、全体像をAIと整理してみた",
+        "author": "ma333",
+        "published_at": "2026-12-04T12:51:02+09:00",
+        "excerpt": "2026年11月、新たな守りのAIサービスが相次いで登場した 2026年11月、3つの気になる守りのAIサービスが公開・リリースされました。3つに共通するのは、AIが「脆弱性を見つける」段階から、「止める・直す・運用する」段階へ進んできたことです。 11月17日、Microsoft の Perception が Ignite で一般提供（GA）になりました。役割の違う3つのエージェントが分担してセキュリティを強化します。 レッドチーム・エージェント：攻撃者に悪用される前に脆弱性を明らかにする ブルーチーム・エージェント：脅威を検出してトリアージし調査する グリーンチーム・エージェント：セキュリティ体制を是正し強化する 11月18日には、Google Labs が Stitch Loop を発表しました。GitHub と本番環境のメトリクスをつなぎ、セキュリティを含む改善を継続的に回すエージェントです。セキュリティのループが脆弱性を探し、根拠を添えた修正のプルリクエストを開きます。マージは人間が行います。 そして11月23日、OpenAIとCisc"
       },
       {
         "id": "qiita:ae99e5e314b8b99f16028d6b",
@@ -99724,6 +99974,22 @@
         "author": "biometric-vision",
         "published_at": "2026-11-29T13:29:53+09:00",
         "excerpt": "出典（ロシア語の原分析）: https://biometric.vision/ru/blog/odin-chelovek-pyat-zajmov-chto-kazahstanskie-pravila-uzhe-trebuyut-a-chto-ostavili-na-usmotrenie-kreditora 数値・条文は出典の範囲に限定しています。製品紹介ではなく、規制をシステム要件として読み解くためのメモです。 背景 規制要件をKYCフローに落とすとき、最初に決めるのは「どのイベントで、どの照合を必須にするか」です。カザフスタンでは2026年に生体認証のルールが整理されましたが、読み込むと「本人確認（1:1）」のトリガーは定義されている一方、「同一人物の重複登録」の検出は要件として定義されていないことがわかります。 要件1：銀行の初回登録（イベント駆動） 根拠：ARDFM理事会決議第99号・国立銀行理事会決議第72号の共同決議（司法省登録第39186号）、2026年7月12日施行。 第24項第4号：銀行のモバイルアプリおよび（または）インターネッ"
+      },
+      {
+        "id": "qiita:8a05f560769bbf89eff4e802",
+        "source": "qiita",
+        "author_tags": [
+          "DDoS",
+          "Network",
+          "TCP",
+          "Security",
+          "CEH"
+        ],
+        "url": "https://qiita.com/amu-kuroneko/items/96064c1022c4e5e6890b",
+        "title": "DoS/DDoS の3分類とボットネット・増幅攻撃の防ぎ方を整理する【CEH v13 復習ログ #12】",
+        "author": "amu-kuroneko",
+        "published_at": "2026-11-29T13:10:59+09:00",
+        "excerpt": "この記事は、CEH(Certified Ethical Hacker)v13 の講座で学んだ内容を 25 回に分けて整理する「CEH v13 復習ログ」アドベントカレンダーの #12 です。 はじめに 今回は CEH v13 のモジュール10「サービス拒否」を扱います。ここまでの「入り込む」「盗む」攻撃と違い、DoS はサービスを使えなくすること自体が目的です。 想定読者は、Web やインフラの開発経験はあるものの、DDoS を「大量アクセスで落ちること」くらいに捉えているエンジニアです。SYN フラッドと増幅攻撃が何を使い果たさせるのかを説明できなかった、CEH の講座を受ける少し前の私自身を思い浮かべています。 この記事を読み終えると、次のことが分かります。 DoS と DDoS の違いと、DDoS を支えるボットネットの仕組み 攻撃の3分類(ボリューム型・プロトコル・アプリケーション層)と、各攻撃が枯らす資源 SYN Cookie、レート制限、入口フィルタリング、スクラビングなどの対策がどの攻撃に効くか この記事で紹介する手法やツールは、自"
       },
       {
         "id": "qiita:047f965ac202e02077f6dd2c",
@@ -121368,6 +121634,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:efe00f2e8ae8f396f6072c20",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "macos",
+          "malware",
+          "threat-intelligence",
+          "reverse-engineering"
+        ],
+        "url": "https://medium.com/@seifreed/an-obfuscated-macos-backdoor-linked-to-a-malicious-pypi-package-bb9b4116e700",
+        "title": "An obfuscated macOS backdoor linked to a malicious PyPI package",
+        "author": "Marc Rivero",
+        "published_at": "2026-12-11T22:21:17+00:00",
+        "excerpt": "Continue reading on Medium »"
+      },
+      {
+        "id": "medium:968196574fcb599e5f2f8cbd",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "owasp",
+          "penetration-testing",
+          "api-security",
+          "web-security"
+        ],
+        "url": "https://medium.com/@reblinecybersec/mass-assignment-vulnerabilities-in-modern-apis-a-practical-security-testing-guide-a0a4c47ffb5a",
+        "title": "Mass Assignment Vulnerabilities in Modern APIs: A Practical Security Testing Guide",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-11T22:21:01+00:00",
+        "excerpt": "Understanding hidden API properties, unauthorized field modification, and privilege escalation through secure, authorized testing. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0db7167e55a4d5027ba773ad",
+        "source": "medium",
+        "author_tags": [
+          "vulnerability",
+          "nemesiis",
+          "exploitation",
+          "cve-2026-142748",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@deepanraj258/one-http-request-three-flaws-remote-code-execution-305285f377a3",
+        "title": "One HTTP Request. Three Flaws. Remote Code Execution.",
+        "author": "Deepan",
+        "published_at": "2026-12-11T21:31:50+00:00",
+        "excerpt": "NemesIIS Explained: How IIS, ASP.NET and the VB.NET Compiler Were Chained Into Pre-Authentication RCE Continue reading on Medium »"
+      },
       {
         "id": "medium:9a4163a39cb5cafccc8934c5",
         "source": "medium",
