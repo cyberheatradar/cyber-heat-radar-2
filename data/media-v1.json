@@ -1,9 +1,69 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T03:40:03.829574+00:00",
+  "source_snapshot_generated_at": "2026-12-11T04:40:03.757055+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:1d1647c1e6718105ff640236",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "migrate",
+          "データ移行",
+          "Dataiku",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/nttdata_tech/articles/89eb03c2faa578",
+        "title": "SASからDataikuへ！Migrate＋を使った移行を検証",
+        "author": "Dataiku NTTDATA Consulting",
+        "published_at": "2026-12-11T04:30:34.276000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bf306e02ce3e6eaa4b7136a1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "Security",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/kmn/articles/da99a895e09d26",
+        "title": "MCP導入で止まらない認証・権限設計シートの作り方",
+        "author": "KMN KMN",
+        "published_at": "2026-12-11T04:01:29.773000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f08a8fe143bb278d1f88d8f9",
+        "source": "zenn",
+        "author_tags": [
+          "API",
+          "Security",
+          "脆弱性",
+          "web開発"
+        ],
+        "url": "https://zenn.dev/hackbox_ai/articles/4a929c92a73703",
+        "title": "アタックサーフェス管理（attack surface management）: 台帳から漏れた入口",
+        "author": "Hackbox.ai",
+        "published_at": "2026-12-11T03:54:49.303000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:505c511f74eaca46aac99281",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "機械学習",
+          "個人開発"
+        ],
+        "url": "https://zenn.dev/satos_creator/articles/07b5f503b1841e",
+        "title": "未経験がAI作ってみた「MIB」#3",
+        "author": "satoscreator",
+        "published_at": "2026-12-11T03:51:32.666000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:ec7393d6e3e6db12485b0862",
         "source": "zenn",
@@ -87938,6 +87998,36 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e84bf6adb46662e236d05fc4",
+        "source": "qiita",
+        "author_tags": [
+          "Azure",
+          "SC-900",
+          "認定試験対策",
+          "Security"
+        ],
+        "url": "https://qiita.com/Hexiaolu1019/items/0d8d98f84c2ac74d48a1",
+        "title": "【SC-900合格体験記】2週間で877点を取得！勉強方法とおすすめ教材",
+        "author": "Hexiaolu1019",
+        "published_at": "2026-12-11T13:18:30+09:00",
+        "excerpt": "はじめに こんにちは、Xiaoluです！ これまで約2年間、主にAWSを利用したクラウドインフラの設計・構築に携わってきました。 今後はAWSに加えて、Azureやサイバーセキュリティに関する知識も深めていきたいと考え、Microsoftのセキュリティ基礎資格「SC-900」の学習を始めました。 そして本日、無事に 877点（合格ライン：700点） で合格することができました！ 学習を進める中で、Microsoftには似た名前のセキュリティサービスが多く、それぞれの役割や違いを理解するのに苦労しました。 そこで今回は、実際に使用した教材や勉強方法、合格に向けて押さえておきたいポイントを共有したいと思います。 1. SC-900とは SC-900は、Microsoftのクラウドサービスにおけるセキュリティ、コンプライアンス、ID管理の基礎知識を問う初級レベルの認定試験です。 取得できる認定資格は「Microsoft Certified: Security, Compliance, and Identity Fundamentals」です。 2. 受"
+      },
+      {
+        "id": "qiita:8211f4a2c2cab4431eb4d15d",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "ShellScript"
+        ],
+        "url": "https://qiita.com/yuu_ai_lab/items/6268132ba0819b036b6f",
+        "title": "Claude Codeの権限設定だけでは守れない領域を、SandboxとHookで塞ぐ",
+        "author": "yuu_ai_lab",
+        "published_at": "2026-12-11T12:40:38+09:00",
+        "excerpt": "はじめに Claude Codeに破壊的なコマンドを実行させないために、まず permissions.deny を追加する人は多いと思います。しかし、 denyルールだけでファイルシステム全体やネットワークを守れるわけではありません。 公式ドキュメントでは、権限ルール・Hook・Sandboxはそれぞれ別の層として説明されています。 権限ルール は、ツール呼び出しの前にClaude Codeが評価します。 PreToolUse Hook は、ツール呼び出しの前に任意のスクリプトを実行できます。 Sandbox は、Bash・PowerShell・Monitorコマンドとその子プロセスをOSレベルで制限します。 この記事では、 macOS・Linux・WSL2を対象に、次の3点を最小構成で設定します。 破壊的なGit操作をHookで拒否する Sandboxが起動できないときに非Sandbox実行へ戻らないようにする ネットワークを許可ドメインに制限する 2026年12月11日時点の公式ドキュメントを確認した内容です。設定キーや挙動は更新されるため、"
+      },
+      {
         "id": "qiita:6a8bb37be5e0e8ed826d533b",
         "source": "qiita",
         "author_tags": [
@@ -118936,6 +119026,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:d11f51a35110061d73500c94",
+        "source": "medium",
+        "author_tags": [
+          "phishing",
+          "infosec",
+          "cybersecurity",
+          "privacy",
+          "browser-extension"
+        ],
+        "url": "https://medium.com/@cybersafe.initiativeteen/why-teenagers-fail-phishing-alerts-under-urgency-data-from-65-simulated-attacks-a-client-side-f637210ea5cf",
+        "title": "Why Teenagers Fail Phishing Alerts Under Urgency: Data from 65+ Simulated Attacks & A Client-Side…",
+        "author": "Cybersafe Initiativeteen",
+        "published_at": "2026-12-11T04:24:29+00:00",
+        "excerpt": "Most browser security warnings assume users are calm, focused, and reading every character of the address bar. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e4322ecc908e2e61015f2cce",
+        "source": "medium",
+        "author_tags": [
+          "digital-literacy",
+          "taxes",
+          "cybersecurity",
+          "phishing",
+          "online-safety-tips"
+        ],
+        "url": "https://medium.com/@ayukartikaut/jangan-sampai-sial-karena-salah-klik-608b2212e72f",
+        "title": "Jangan Sampai Sial karena Salah Klik!",
+        "author": "Ayukwl",
+        "published_at": "2026-12-11T04:13:30+00:00",
+        "excerpt": "Kenali modus penipuan yang mengatasnamakan pajak dan 7 tips agar terhindar dari phishing. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4a3b6d29b7f463c6fd3a7ddf",
+        "source": "medium",
+        "author_tags": [
+          "technology",
+          "zero-tru",
+          "ai-architecture",
+          "cybersecurity",
+          "ai-agent"
+        ],
+        "url": "https://jhparmar.medium.com/zero-trust-segregation-of-duties-why-one-ai-agent-should-never-hold-all-the-keys-fd0fcd254146",
+        "title": "Zero-Trust Segregation of Duties: Why One AI Agent Should Never Hold All the Keys",
+        "author": "Jatinkumar Parmar",
+        "published_at": "2026-12-11T04:09:44+00:00",
+        "excerpt": "Most agentic AI failures don’t come from weak models — they come from unclear authority and unverified identities. Here’s how to architect… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3f62995e178ff42e452f40c2",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "cybersecurity",
+          "ethical-hacking",
+          "technology",
+          "artificial-intelligence"
+        ],
+        "url": "https://medium.com/@psaibtech/title-the-android-feature-that-lets-any-app-overwrite-your-files-8b53dce1e229",
+        "title": "Title: The Android “Feature” That Lets Any App Overwrite Your Files",
+        "author": "Prabhakar",
+        "published_at": "2026-12-11T04:05:12+00:00",
+        "excerpt": "It’s not a jailbreak trick. It’s not malware. It’s a bug hiding inside something Google itself recommends. Continue reading on Medium »"
+      },
       {
         "id": "medium:06516aa0a9c9f37bbe275919",
         "source": "medium",
