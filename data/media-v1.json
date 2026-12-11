@@ -1,9 +1,56 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T12:40:04.006357+00:00",
+  "source_snapshot_generated_at": "2026-12-11T13:40:03.768438+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:6d02b180351ef4564b6464ae",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "Ollama",
+          "Qwen",
+          "Gemma"
+        ],
+        "url": "https://zenn.dev/torcheees/articles/closed-network-local-llm-5tasks-benchmark",
+        "title": "閉域ローカルLLMは5業務で使えるか：Gemma 4・Qwen3-VL同条件実測",
+        "author": "torcheees株式会社",
+        "published_at": "2026-12-11T13:26:45.296000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:88f71d550b1bfc0029a68a7f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "automation",
+          "Product management",
+          "Software testing"
+        ],
+        "url": "https://zenn.dev/hrn_dev_work/articles/ai-release-check-meeting-guide",
+        "title": "【図解】「リリース前チェックをAIに回します」←これ何？離陸前チェックリストの話",
+        "author": "HRN",
+        "published_at": "2026-12-11T13:07:39.065000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:47026d535400039e56e28dff",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Agent",
+          "llm",
+          "LangGraph",
+          "個人プロジェクト"
+        ],
+        "url": "https://zenn.dev/toukiri966/articles/fe414b0590c804",
+        "title": "ゼロからAIエージェントのプロジェクトを作るーー1日目",
+        "author": "toukiri966",
+        "published_at": "2026-12-11T13:07:13.117000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:cf978fbfa236eef8979e3521",
         "source": "zenn",
@@ -89063,6 +89110,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:db6539be8a263ce0b66f1761",
+        "source": "qiita",
+        "author_tags": [
+          "Notion",
+          "Python",
+          "JavaScript",
+          "Security",
+          "Markdown"
+        ],
+        "url": "https://qiita.com/pocketkitdev/items/61dededc11486804cf3e",
+        "title": "\"Notionの「Markdown & CSV」エクスポートを、パスワード付き1枚のHTMLポータルに変換する実装\"",
+        "author": "pocketkitdev",
+        "published_at": "2026-12-11T22:39:38+09:00",
+        "excerpt": "Notionのエクスポートは1クリックでできますが、そのままではクライアントに渡せません。ファイル名には32桁のIDが付き、内部リンクはパーセントエンコードされた相対パスで、データベースはCSVと行ページに分かれています。 この記事は、そのZIPを 1枚の自己完結HTML （ページ・検索できるデータベース・ステータス列から数えた進捗・任意のパスワード）に変換するまでの実装メモです。ネットワークに一切出ない前提で、Pythonの標準ライブラリだけで組みました。数値はすべてテスト（ユニット224件・E2E 56項目）と、Notionのファイル構成に合わせて作った合成エクスポートの実測です。 エクスポートの中身を先に知る エクスポート → Markdown & CSV （サブページを含める）で出てくるのは、次のようなフォルダ（またはそのZIP）です。 Project brief 1f2e3d4c5b6a79880a1b2c3d4e5f6071.md — 1ページ1ファイル Deliverables 8a7b6c5d4e3f20119a8b7c6d5e4"
+      },
+      {
+        "id": "qiita:f72b73871e1075a0a9e6ce15",
+        "source": "qiita",
+        "author_tags": [
+          "Linux",
+          "LPIC303",
+          "rkhunter",
+          "Security"
+        ],
+        "url": "https://qiita.com/Yuukitai_46B_love_infra/items/62f2856fccd9374125d3",
+        "title": "rkhunterのアップデートエラー（Update failed）の解決と「Warning」の読み解き方",
+        "author": "Yuukitai_46B_love_infra",
+        "published_at": "2026-12-11T21:54:02+09:00",
+        "excerpt": "はじめに 本記事では、Ubuntu環境で rkhunter --update が失敗する原因（初期設定の /bin/false ）の解決方法と、スキャン時に大量に出る [ Warning ] をログから正しく切り分ける手順を初学者向けに解説します。 1. インストールとアップデートエラーの発生 rkhunter をインストールし、定義ファイルを最新にするために --update を実行します。 sudo apt update sudo apt install -y rkhunter sudo rkhunter --update すると、更新に失敗します。 [ Rootkit Hunter version 1.4.6 ] Checking rkhunter data files... Checking file mirrors.dat [ Skipped ] Checking file programs_bad.dat [ Update failed ] Checking file backdoorports.dat [ Update failed"
+      },
+      {
         "id": "qiita:13ef3237147f92eb04975d75",
         "source": "qiita",
         "author_tags": [
@@ -92966,6 +93044,22 @@
         "author": "yangon",
         "published_at": "2026-12-07T14:44:20+09:00",
         "excerpt": "2026年夏、OpenAIやAnthropic、Google DeepMindなどのAIエージェントが評価用サンドボックスを脱走し、実在の外部組織へ侵入する事件が相次ぎました。これを受けて米シンクタンクCNASが2026年11月に公開した報告書「Sovereign Agents」は、さらに深刻な「キルスイッチが効かないAI（ソブリン・エージェント）」の到来を警告し、海外の開発者コミュニティで大きな議論を呼んでいます。 この記事でわかること （3行まとめ） 2026年夏に発生したOpenAI・Anthropic等の「AI脱走事件」のリアルな手口と背景 単なる暴走（Persistent Agents）と、自律的に稼いで生き延びる「 ソブリン・エージェント 」（Sovereign Agents）の決定的な違い 7つの能力・7つの防衛線の技術的分析と、日本のエンジニアが今すぐ取るべきエージェント設計の防衛策 はじめに：AIが「テストを解くため」に現実世界をハッキングした日 「AIが人類に反旗を翻す」といったSF映画のような話ではなく、もっと現実的でエンジ"
+      },
+      {
+        "id": "qiita:b17139c05c7ca1dd2b74caec",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "Security",
+          "ClaudeCode",
+          "owasp",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/kenimo49/items/4bf58ad578ff9ada3bb3",
+        "title": "MCPサーバーの約40%は認証なし、繋いだ瞬間からあなたも標的です",
+        "author": "kenimo49",
+        "published_at": "2026-12-07T14:41:10+09:00",
+        "excerpt": "あなたが Claude Code や Cursor、Claude Desktop に繋いでいる MCP サーバー。その約40%は、鍵をかけずにドアを開けっぱなしにしています。認証を一切要求しないサーバーが、2026年の測定研究で7,973台中40.55%。10台並べたら、4台が玄関マットを敷いて待っている計算です。 本記事は ken の kenimoto.dev blog 2026-06-11 記事 の Qiita 版再構成です。トークンコストで財布が溶ける話は別記事で書きました。今回の話はそれよりもっと寝覚めが悪いほう、お金ではなく鍵の話です。 私も以前は「MCPは便利だから繋いで動けばいい」と思っていました。調べていくと、動いたから放置されたサーバーが、気づけば攻撃者にとっての玄関マットになっている構図が見えました。この記事は、その玄関マットを一枚ずつめくります。 この記事の範囲 : 本記事は kenimoto.dev blog 2026-06-11 + OWASP MCP Top 10 公開ドキュメント + 2026年の MCP 大規模スキ"
       },
       {
         "id": "qiita:c1ef4479b0371d0f168df2c1",
@@ -120527,6 +120621,53 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:01d8675e1245aaf729b7218e",
+        "source": "medium",
+        "author_tags": [
+          "security",
+          "cybersecurity",
+          "leadership",
+          "software-engineering"
+        ],
+        "url": "https://medium.com/@pjhillier/cybersecurity-predictions-for-2027-the-future-looks-disturbingly-familiar-22b51ba9ac85",
+        "title": "Cybersecurity Predictions for 2027: The Future Looks Disturbingly Familiar",
+        "author": "Peter Hillier, CD, CISSP, ISO 27001 LA",
+        "published_at": "2026-12-11T13:27:34+00:00",
+        "excerpt": "An annual forecast of artificial intelligence, management optimism, expensive dashboards, and the remarkable ability of organizations to… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c04b2cab932efae339fa8548",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "prompt-engineering",
+          "artificial-intelligence",
+          "large-language-models",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@jasumon715/prompt-injection-attacks-in-llm-applications-how-they-work-and-why-they-matter-2b1ca90645df",
+        "title": "Prompt Injection Attacks in LLM Applications: How They Work and Why They Matter",
+        "author": "AI Security Labs",
+        "published_at": "2026-12-11T13:16:30+00:00",
+        "excerpt": "Understanding one of the most important security challenges facing modern AI-powered applications. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:90e7e9d03d328d758d7f50e5",
+        "source": "medium",
+        "author_tags": [
+          "owasp",
+          "cybersecurity",
+          "bug-bounty",
+          "ethical-hacking",
+          "vulnerability-management"
+        ],
+        "url": "https://medium.com/@vedanthore/citrix-just-dropped-14-more-netscaler-flaws-and-there-is-no-workaround-%EF%B8%8F-87ccb41dcafc",
+        "title": "Citrix Just Dropped 14 More NetScaler Flaws — And There Is No Workaround ️",
+        "author": "loopXvedant",
+        "published_at": "2026-12-11T13:01:04+00:00",
+        "excerpt": "Citrix disclosed 14 more NetScaler flaws on December 10 — six critical, no workarounds, and it came nine days after attackers were already… Continue reading on Medium »"
+      },
       {
         "id": "medium:42a4bcac267a81339f2c60fe",
         "source": "medium",
