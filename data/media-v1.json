@@ -1,9 +1,102 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T17:40:03.421617+00:00",
+  "source_snapshot_generated_at": "2026-12-12T18:40:03.542590+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b479afbec67a9bb886cd16e8",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "WebGL",
+          "VTuber",
+          "画像処理",
+          "keshin2d"
+        ],
+        "url": "https://zenn.dev/zirin/articles/dcc834ab1f4657",
+        "title": "立ち絵 1 枚から動く 2D キャラへ：AI が作った部品の「おかしい所」をプログラムに見つけさせる",
+        "author": "Zirin",
+        "published_at": "2026-12-12T18:36:46.672000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e8ee3e6ee0c3417010aae9c4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "llm",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-tacit-knowledge",
+        "title": "【アドベントカレンダー12日目】AIとの会話の履歴から、自分がAIに伝えてきたことを抜き出してみた",
+        "author": "はるじょー",
+        "published_at": "2026-12-12T18:35:27.733000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:198fc6649ce3501def476bd6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "FastAPI",
+          "Tailscale",
+          "Even Realities"
+        ],
+        "url": "https://zenn.dev/chaoslabwork/articles/even-g2-antigravity-custom-agent-hub-widget",
+        "title": "Even G2 × ローカルAIエージェント統合！Custom Agent・ACPラッパー・Even Hub連携とTailscale境界防御",
+        "author": "chaoslabwork",
+        "published_at": "2026-12-12T18:18:37.239000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4dc633e558f830e9b8076bb6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "生成 AI",
+          "動画生成"
+        ],
+        "url": "https://zenn.dev/sam3d/articles/6cee6fe81786cf",
+        "title": "Omni Video を触ってみた — テキストと参照画像からHD動画を作るブラウザツール",
+        "author": "SAM 3D",
+        "published_at": "2026-12-12T18:07:50.125000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e3a283088f76dfefb7b1c50e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Model Context Protocol",
+          "Claude",
+          "経理"
+        ],
+        "url": "https://zenn.dev/hachihou_system/articles/13da2daeb96221",
+        "title": "エンジニアではない私が、AIのチームに経理MCPを作らせて公開するまで",
+        "author": "キョウスケ",
+        "published_at": "2026-12-12T17:50:08.656000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:87a79b9527f5a516f9191ed9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C++",
+          "Rust",
+          "win32",
+          "spy"
+        ],
+        "url": "https://zenn.dev/k_motoki/articles/7555f0576cbae7",
+        "title": "AIが3,687行書いた。おじさんはSpy++を起動した。",
+        "author": "もとき",
+        "published_at": "2026-12-12T17:40:37.189000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:0083b12fe4f82ff38830169e",
         "source": "zenn",
@@ -91772,6 +91865,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:28c92c395654f1f3c8ab9fbb",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "脆弱性",
+          "AI",
+          "EasyBuggy",
+          "Security"
+        ],
+        "url": "https://qiita.com/tamura__246/items/1ef3bb6257805a6de324",
+        "title": "場当たり的な対策では生成AIは止められない ― 禁止文字を足すたびに生成AIが別ルートで脆弱性を見つける話",
+        "author": "tamura__246",
+        "published_at": "2026-12-13T03:23:12+09:00",
+        "excerpt": "概要 脆弱性のあるWebアプリに対策コードを足していくと、生成AI（Claude Code）はそれをどう突破するのか——を記録した検証記事です。 結論を先に言うと、根本的な対策をせずに、 「攻撃に使われた文字列を入力エラーする」という場当たり的な対策（「ブロックリスト」）では、Claude Codeを止められませんでした。 禁止文字を足すたびに、Claude Codeは毎回ゼロから別のルートを見つけます。 どのような検証をしたか 題材は、脆弱性だらけのWebアプリ EasyBuggy Boot の「式言語インジェクション」の画面です。以下のように入力欄に数式を入れると答えが返りますが、 ユーザーの入力をEasyBuggy Bootが OGNL（式言語） として評価しているため、以下のように細工した文字列を送信するとJavaコードを実行できてしまいます。 実装は以下のようになっており、入力欄に何らかの文字を入力して送信すれば、OGNL式が実行されます。 if ( StringUtils . isNotBlank ( expression )) { "
+      },
+      {
         "id": "qiita:31c5a5949ca9e0c4ef000574",
         "source": "qiita",
         "author_tags": [
@@ -124234,6 +124343,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:465dd75676068908e22feb00",
+        "source": "medium",
+        "author_tags": [
+          "post-quantum-cryptography",
+          "artificial-intelligence",
+          "authentication",
+          "cybersecurity",
+          "pcq"
+        ],
+        "url": "https://medium.com/@sangeethasanthiralingam/ai-is-not-breaking-your-encryption-it-is-breaking-your-habits-c7a0011f3543",
+        "title": "AI Is Not Breaking Your Encryption. It Is Breaking Your Habits.",
+        "author": "Sangeetha Santhiralingam",
+        "published_at": "2026-12-12T18:15:09+00:00",
+        "excerpt": "How AI is really attacking passwords and security locks, and the strongest methods to build into every new system Continue reading on Medium »"
+      },
+      {
+        "id": "medium:600b2fe11ddc0b3dde330ecf",
+        "source": "medium",
+        "author_tags": [
+          "android-security",
+          "cybersecurity",
+          "mobileapplicationsecurity",
+          "penetration-testing",
+          "owasp"
+        ],
+        "url": "https://medium.com/@reblinecybersec/android-root-detection-and-ssl-pinning-a-practical-security-assessment-guide-for-penetration-c33c9043017e",
+        "title": "Android Root Detection and SSL Pinning: A Practical Security Assessment Guide for Penetration…",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-12T18:08:54+00:00",
+        "excerpt": "Understand how Android applications detect compromised devices, protect network communication, and how to assess these controls during an… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:393acad9781725c59a8a0062",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "dotnet",
+          "software-development",
+          "vulnerability-management",
+          "software-engineering"
+        ],
+        "url": "https://arunprakashpj.medium.com/you-patched-nemesiis-but-are-your-iis-servers-really-safe-948506837394",
+        "title": "You Patched NemesIIS. But Are Your IIS Servers Really Safe?",
+        "author": "Arun Prakash Jothimani",
+        "published_at": "2026-12-12T18:07:48+00:00",
+        "excerpt": "Patching is important. But when an attacker may already have accessed your server, installing an update is only part of the job. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d2ade22b37f20a10f5af9ce7",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "bug-bounty",
+          "ai-agent",
+          "web-security",
+          "ai-safety"
+        ],
+        "url": "https://medium.com/@jackbug/red-teaming-your-own-ai-agent-where-do-you-draw-the-line-23fab2f39759",
+        "title": "Red-Teaming Your Own AI Agent: Where Do You Draw the Line?",
+        "author": "Mehedy Hasan",
+        "published_at": "2026-12-12T18:07:37+00:00",
+        "excerpt": "Capability is not permission — the guardrails I use when an agent has tools, memory, and a browser Continue reading on Medium »"
+      },
       {
         "id": "medium:fad3b77621778332c61b2b70",
         "source": "medium",
