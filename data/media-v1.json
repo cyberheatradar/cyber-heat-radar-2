@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T12:40:04.163192+00:00",
+  "source_snapshot_generated_at": "2026-12-12T13:40:03.893007+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:e88b5aa3721462827c43e107",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "cryptography",
+          "quantum",
+          "PQC",
+          "mldsa"
+        ],
+        "url": "https://zenn.dev/qspprotocol/articles/390389305da289",
+        "title": "暗号技術の発見から検証可能な信頼へ ― QuantumShieldとQSVの共同技術文書を公開",
+        "author": "鈴木基弘 / Motohiro Suzuki | QSV/量子セキュリティ検証",
+        "published_at": "2026-12-12T13:09:11.255000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d09621011f591ad2753e2f4b",
+        "source": "zenn",
+        "author_tags": [
+          "Kubernetes",
+          "Security",
+          "Proxmox",
+          "自宅サーバー",
+          "ローカル LLM"
+        ],
+        "url": "https://zenn.dev/usia2525/articles/9c6e8b2d940593",
+        "title": "自宅インフラのAIセキュリティ監査に『学習』を入れる ― 誤検知を減らす評価ゲートの設計",
+        "author": "USIA2525",
+        "published_at": "2026-12-12T13:02:23.352000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ff9d73d3429f70865e01adcd",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TTS",
+          "Databricks",
+          "Air",
+          "irodori"
+        ],
+        "url": "https://zenn.dev/hiouchiy/articles/8edf2bc5158414",
+        "title": "日本語TTS Irodori-TTS v5をDatabricksのサーバーレスGPUで動かしてみた",
+        "author": "Hiroshi Ouchiyama (Databricks Japan)",
+        "published_at": "2026-12-12T12:54:47.421000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:46b8a9bb87a800e51f39d832",
         "source": "zenn",
@@ -13979,6 +14027,21 @@
         "title": "AIエージェントの鍵を失効させたあと、耐量子署名に切り替えるとどうなるか｜VATEで検証",
         "author": "Pokenushi｜ROGNALIA",
         "published_at": "2026-12-07T03:30:05.096000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:50cf735531c783fb47b58525",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "Model Context Protocol",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/devlog/articles/claude-code-exfiltration-map",
+        "title": "Claude Codeから秘密とデータが外へ出る経路を1枚の表にした",
+        "author": "Sato Kotaro",
+        "published_at": "2026-12-07T03:30:00+00:00",
         "excerpt": ""
       },
       {
@@ -91327,6 +91390,52 @@
     ],
     "qiita": [
       {
+        "id": "qiita:46b76d11541902c2485fad74",
+        "source": "qiita",
+        "author_tags": [
+          "Go",
+          "lean",
+          "lean4",
+          "形式検証",
+          "Security"
+        ],
+        "url": "https://qiita.com/kokeshiM0chi/items/6ae9bc92a1a4cc7c30f5",
+        "title": "Lean で仕様違反を検出する #2 Gin の API を go-lean で Lean に変換し、認可の仕様違反を PR で落とす",
+        "author": "kokeshiM0chi",
+        "published_at": "2026-12-12T22:28:57+09:00",
+        "excerpt": "連載「Lean で仕様違反を検出する」 仕様を破る PR を Lean 4 で落とす ― 税込価格の計算と API 認可（IDOR）の例 Gin の API を go-lean で Lean に変換し、認可の仕様違反を PR で落とす（この記事） はじめに 第1回 では、 「ユーザ A はユーザ B のドキュメントを読めない・書き換えられない」という認可の仕様を Lean の定理として書き、 仕様を破る PR を lake build で落としました。 ただし第1回で検証したのは Lean で書いた API のモデル で、本番のコードではありませんでした。 記事の最後にも「モデルと本番コードが一致していることは別途保証が必要」と書きました。 第2回では、この差を詰めます。 Go（Gin）で実際に動く API を書く。ログインしたユーザごとに、自分のドキュメントにしか触れないリソース境界を持たせる その認可のコアを、 go-lean で Go から Lean に自動変換 する 第1回の仕様を そのまま再利用 して、変換された Go のコードが仕様を"
+      },
+      {
+        "id": "qiita:516718133947c85a3f220c73",
+        "source": "qiita",
+        "author_tags": [
+          "IBM",
+          "量子コンピュータ",
+          "耐量子暗号",
+          "Security",
+          "暗号技術"
+        ],
+        "url": "https://qiita.com/onoyu1o12/items/76cbb7f8cc86920991cf",
+        "title": "なぜIBMがPQC（耐量子暗号）なのか？ IBM Quantum Safeを理解する",
+        "author": "onoyu1o12",
+        "published_at": "2026-12-12T22:13:10+09:00",
+        "excerpt": "はじめに 2026年12月に入り、AIや量子コンピューターの進展に伴う暗号セキュリティーへの関心が高まっています。 特に、ここ最近はPQC（Post-Quantum Cryptography：耐量子計算機暗号）に関する重要な発表が相次いでいます。 昨今のPQCを取り巻く動向 日付 発表主体 内容 2026/12/02 米国国家安全保障局（NSA） 国家安全保障システムにおけるPQCへの移行加速を要請 2026/12/02 大手テクノロジー企業 PQCへの移行に関する共同声明を発表 2026/12/05 OpenAI・Anthropic 暗号研究の進展に関する共同声明を発表。自社システムのPQC移行を2027年前半へ前倒し 2026/12/07 IBM 企業・政府機関のPQC移行を支援する取り組みを加速 2026/12/09 IBM・AWS エージェント型AIによる業務変革とPQC移行を支援するIBM AWS Transformation Group（IATG）の設立を発表 これまでPQCは、将来の量子コンピューターによる暗号解読リスクへの備えとい"
+      },
+      {
+        "id": "qiita:348b6f40f9b3b5d9b7eea72c",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "2026",
+          "Evidence-Driven"
+        ],
+        "url": "https://qiita.com/nozomi2025/items/cf08107df51f5a99747d",
+        "title": "2026年の重大セキュリティ事案から見るサイバー攻防の変容と現代の防御体系に関する調査報告書",
+        "author": "nozomi2025",
+        "published_at": "2026-12-12T22:02:26+09:00",
+        "excerpt": "はじめに：問題提起と分析の枠組み 2026年は、世界のサイバーセキュリティ史上において極めて重要な転換点（分水嶺）となった年です。年初に発生した数億件規模の認証情報流出に始まり、春には開発者向けオープンソースツールチェーンへの相次ぐサプライチェーン汚染、さらに下半期にはAI自律型エージェントによる欧州重要インフラへの侵入や、日米欧の政府機関・金融大手における中核業務の停止など、サイバー空間のリスク強度と被害の次元はいずれも過去最悪の水準を更新しました。 本報告書では、「実証駆動型（Evidence-Driven）」 の分析枠組みを採用し、 「事象の総括（2026年の重大セキュリティ事案） $\\rightarrow$ 法則の抽出（攻防態勢の世代間ギャップ） $\\rightarrow$ 打開策（変化に対応した現代的防御の再構築） $\\rightarrow$ 今後の展望」という論理的流れに沿って考察を進めます。新たな脅威の類型と実際に発生した重大事案を一つひとつ紐づけることで、従来の「境界型防御」が完全に機能不全に陥った根本原因を明らかにし、実践可能な"
+      },
+      {
         "id": "qiita:838d9a703f59f23f9b7adf5d",
         "source": "qiita",
         "author_tags": [
@@ -123571,6 +123680,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:1cdfbe0eb58cc2227adf17c4",
+        "source": "medium",
+        "author_tags": [
+          "scam",
+          "data-breach",
+          "doordash",
+          "cybersecurity",
+          "privacy"
+        ],
+        "url": "https://cuvvur.medium.com/273-million-emails-just-leaked-97a1e754968f",
+        "title": "273 Million Emails Just Leaked.",
+        "author": "Cuvvur",
+        "published_at": "2026-12-12T13:31:01+00:00",
+        "excerpt": "Names, phone numbers and the address your food arrives at. That’s everything a scammer needs for a text you’ll believe. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:9356f97da574e5397ea8145f",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty-writeup",
+          "bug-bounty",
+          "cybersecurity",
+          "bugbounty-tips",
+          "bugbounty-writeup"
+        ],
+        "url": "https://medium.com/@r3dd404/how-a-storefront-theme-editor-turned-into-ssti-and-a-xxxx-bounty-d0bd31fb95d5",
+        "title": "How a Storefront Theme Editor Turned Into SSTI and a $XXXX Bounty",
+        "author": "R3DD",
+        "published_at": "2026-12-12T13:13:40+00:00",
+        "excerpt": "An e-commerce SaaS platform let every merchant upload their own storefront templates. Those templates were rendered by the platform’s… Continue reading on Medium »"
+      },
       {
         "id": "medium:a80570db552dbb09107b60b6",
         "source": "medium",
