@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-12T20:04:28.523331+00:00",
-  "as_of": "2026-12-12T20:00:00+00:00",
+  "generated_at": "2026-12-12T21:04:39.036118+00:00",
+  "as_of": "2026-12-12T21:00:00+00:00",
   "catalog_count": 32815,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -105,7 +105,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T23:37:02.579584+09:00",
-      "heat_score": 65.0,
+      "heat_score": 58.5,
       "permalink_id": "article-url-15777dabaecf73c1b0c898ba",
       "primary_category": "ai_security",
       "public_article_id": "url:15777dabaecf73c1b0c898ba",
@@ -401,7 +401,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T23:37:02.579584+09:00",
-      "heat_score": 65.0,
+      "heat_score": 58.5,
       "permalink_id": "article-url-15777dabaecf73c1b0c898ba",
       "primary_category": "ai_security",
       "public_article_id": "url:15777dabaecf73c1b0c898ba",
@@ -576,31 +576,38 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T05:37:07.528266+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-1b26112c146fc375fa5d1501",
-      "primary_category": "incident",
-      "public_article_id": "url:1b26112c146fc375fa5d1501",
+      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2026-12-12T06:07:31.875565+09:00",
+      "heat_score": 56.77,
+      "permalink_id": "article-url-6dc92700d9d52e62c642ff58",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:6dc92700d9d52e62c642ff58",
       "public_tags": [
         {
           "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "orange",
+          "key": "kev",
+          "label": "KEV"
         }
       ],
-      "published_at": "2026-12-12T05:16:48+09:00",
+      "published_at": "2026-12-11T09:00:00+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
-      "summary_excerpt": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "seen_in_kev": true,
+      "source_class": "enrichment_kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
+      "summary_excerpt": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
       "threat_actors": [],
-      "title": "Ryanair data breach at payment provider impacts 500,000 passengers"
+      "title": "CVE-2026-140097: Vite Vite"
     }
   ],
   "rising": [],
@@ -956,25 +963,25 @@
     "【LATEST #3】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "【HOTTEST #3 / Heat 65】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "【LATEST #4】Mobile Apps Are on the Front Line of Financial Cybercrime",
-    "【HOTTEST #4 / Heat 65】Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "【HOTTEST #4 / Heat 58.5】Mobile Apps Are on the Front Line of Financial Cybercrime",
     "【LATEST #5】HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
     "【HOTTEST #5 / Heat 58.5】Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-09T20:00:00+00:00",
-    "last_as_of": "2026-12-12T20:00:00+00:00",
+    "first_as_of": "2026-12-09T21:00:00+00:00",
+    "last_as_of": "2026-12-12T21:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-12T20:00:00+00:00",
-  "heat_as_of": "2026-12-12T20:00:00+00:00",
+  "news_as_of": "2026-12-12T21:00:00+00:00",
+  "heat_as_of": "2026-12-12T21:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32815,
-  "last_published_at": "2026-12-13T05:04:43.466581+09:00",
-  "publication_slot_jst": "2026-12-13T05:00:00+09:00"
+  "last_published_at": "2026-12-13T06:04:53.576477+09:00",
+  "publication_slot_jst": "2026-12-13T06:00:00+09:00"
 }

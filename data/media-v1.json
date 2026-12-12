@@ -1,6 +1,6 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T19:40:03.510490+00:00",
+  "source_snapshot_generated_at": "2026-12-12T20:40:03.361332+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
@@ -91913,6 +91913,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:763df85f599c3bed3955bde9",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "ログ",
+          "環境変数"
+        ],
+        "url": "https://qiita.com/supportapp3/items/ff93226b7d94594ae0c9",
+        "title": "Claude Code が cat .env した結果は ~/.claude/projects の会話ログに平文で残る：cleanupPeriodDays: 0 は settings.json ごと無効になって deny も効かず、SKIP_PROMPT_HISTORY=1 ならログは作られなかった（Claude Code 2.1.346で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-13T05:35:44+09:00",
+        "excerpt": "cat .env の結果は、会話ログにそのまま入っていた Claude Code の Bash ツールで cat .env が動くと、その出力は ~/.claude/projects/<プロジェクト>/<セッションID>.jsonl に平文で書かれます。公式ドキュメントにも「ツールが .env を読んだりコマンドが資格情報を表示したりすると、その値は projects/<project>/<session>.jsonl に書かれる」とあります。 では、そのログはいつまで残り、どうすれば書かれないようにできるのか。 Claude Code 2.1.346 で、保存期間の設定 cleanupPeriodDays と、書き込みを止める CLAUDE_CODE_SKIP_PROMPT_HISTORY を試しました。 ダミーの .env を cat させると、キーは会話ログ（ -rw------- ）に 2 か所入り、モデル API への送信にも入った いちばん困った点：「残したくないから」と \"cleanupPeriodDays\": 0 と書くと、その "
+      },
+      {
         "id": "qiita:37e2e8913f4678c93b6ea087",
         "source": "qiita",
         "author_tags": [
@@ -124433,6 +124449,69 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:6f61c98cb8b2a587d7edde56",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "cyberattack",
+          "cybersecurity",
+          "threat-intelligence",
+          "intelligence"
+        ],
+        "url": "https://medium.com/@ahmedfaruktopuz06/from-the-intelligence-cycle-to-autonomous-agents-the-new-era-of-osint-and-threat-hunting-with-383ecbe7b877",
+        "title": "From the Intelligence Cycle to Autonomous Agents: The New Era of OSINT and Threat Hunting with…",
+        "author": "Ahmed Faruk Topuz",
+        "published_at": "2026-12-12T19:51:39+00:00",
+        "excerpt": "To read the original article in Turkish, click here: Continue reading on Medium »"
+      },
+      {
+        "id": "medium:335bb4c63ae55cb568d70ff0",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity-terms",
+          "cybersec-fundamentals",
+          "cybersecurity",
+          "intro-to-cybersecurity"
+        ],
+        "url": "https://cbarkinozer.medium.com/introduction-to-cybersecurity-4b2134c42f75",
+        "title": "Introduction to Cybersecurity",
+        "author": "Cahit Barkin Ozer",
+        "published_at": "2026-12-12T19:49:32+00:00",
+        "excerpt": "A Comprehensive Guide to Cybersecurity Principles, Threats, Attack Techniques, Defensive Strategies, and Modern Security Practices. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:22b873304b36230f4e205bc5",
+        "source": "medium",
+        "author_tags": [
+          "web-security",
+          "penetration-testing",
+          "ethical-hacking",
+          "owasp",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@reblinecybersec/http-security-headers-a-complete-penetration-testing-guide-to-weak-and-secure-configurations-138c5970fa6d",
+        "title": "HTTP Security Headers: A Complete Penetration Testing Guide to Weak and Secure Configurations",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-12T19:36:20+00:00",
+        "excerpt": "How penetration testers identify missing security headers, assess browser-side risks, validate weak configurations, and recommend secure… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0f05dd389251f20948477757",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "phishing",
+          "data-breach",
+          "scam",
+          "online-safety"
+        ],
+        "url": "https://medium.com/@cryptoinvestoragency/breaches-fake-emails-and-scam-sites-a-plain-english-defense-guide-2620cadfbe5f",
+        "title": "Breaches, Fake Emails and Scam Sites: A Plain-English Defense Guide",
+        "author": "Cryptoinvestoragency",
+        "published_at": "2026-12-12T19:31:54+00:00",
+        "excerpt": "Big breach headlines are unsettling, but for most people the next risk is smaller and closer: a convincing email, text or website that… Continue reading on Medium »"
+      },
       {
         "id": "medium:2dac2dfc3e0bf1e423ac9dcc",
         "source": "medium",
