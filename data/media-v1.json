@@ -1,9 +1,86 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T01:40:04.243554+00:00",
+  "source_snapshot_generated_at": "2026-12-12T02:40:03.572639+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:6b8c3b186a674ddf152d2d37",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Laravel",
+          "PHP",
+          "Security",
+          "llm"
+        ],
+        "url": "https://zenn.dev/itccloudsoft/articles/4d6ca4e77b873f",
+        "title": "PHP の緊急更新で、AI に任せること・人が決めること",
+        "author": "itccloudsoft",
+        "published_at": "2026-12-12T02:18:46.330000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c32e4aea081d5250ebb4b724",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "コードレビュー"
+        ],
+        "url": "https://zenn.dev/hajimari/articles/cee245d2da2966",
+        "title": "AI駆動開発におけるPRレビューついて考えていること",
+        "author": "Eva",
+        "published_at": "2026-12-12T02:05:05.139000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bb31237652c09c55efc67a4f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "自動テスト",
+          "QAエンジニア",
+          "QA",
+          "テスト実行"
+        ],
+        "url": "https://zenn.dev/counterworks/articles/d19cfdaa2cc60b",
+        "title": "AIに経験者のようなテスト実行をしてもらうために、試行錯誤したはなし",
+        "author": "yuasa3",
+        "published_at": "2026-12-12T02:00:05.468000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a5d4ce750aa2e4804cf6841d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "SEO",
+          "Web",
+          "LLMO"
+        ],
+        "url": "https://zenn.dev/shimada_alpha/articles/5aca97cfc9ab86",
+        "title": "Python×経済産業省gBizINFO APIで全国47都道府県・法人10,010社のJSON-LDとllms.txt実装率を自動実測した",
+        "author": "嶋田 博希｜株式会社Alpha",
+        "published_at": "2026-12-12T01:58:09.541000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f35273d536e6876606524799",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "機械学習",
+          "PyTorch",
+          "Hugging Face",
+          "Diffusion model"
+        ],
+        "url": "https://zenn.dev/oggata/articles/699c213460432f",
+        "title": "世界モデルの「夢」はなぜ崩れるのか — 文脈へのノイズ付加で400ステップ崩れない夢を作る",
+        "author": "Fumitoshi Ogata 緒方文俊",
+        "published_at": "2026-12-12T01:55:18.201000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:ad43e608020b6fc33fbd4130",
         "source": "zenn",
@@ -90269,6 +90346,52 @@
     ],
     "qiita": [
       {
+        "id": "qiita:1837bed2e48e830365ebe0af",
+        "source": "qiita",
+        "author_tags": [
+          "waf",
+          "Security",
+          "Linux"
+        ],
+        "url": "https://qiita.com/Karinbiubiu/items/0455e783ab4413917748",
+        "title": "Web shell がみつかったあとに：SafeLine WAF と HTTP リクエストをしらべるチェックリスト",
+        "author": "Karinbiubiu",
+        "published_at": "2026-12-12T11:15:41+09:00",
+        "excerpt": "Web shell がみつかったとき、まずたしかめたいのは「いまブロックできるか」だけではありません。「いつから、どのパスをとおって、どこまでアクセスされたか」を、のこっているログからたどることです。 この記事では、SafeLine WAF をつかうさいのチェックリストを、つまずきやすいところとセットでまとめます。SafeLine は、セルフホストでうごくリバースプロキシとして HTTP トラフィックをフィルタリングし、モニタリングする WAF です。ただし、WAF をおいたことだけで、サーバーがクリーンになったとはいえません。プロダクトのガイドは SafeLine docs でたしかめられます。 1. ファイルをけすまえに、のこすものをそろえる あやしいスクリプトのなかみとパスをほぞんする ファイルのオーナー、パーミッション、タイムスタンプをひかえる アプリ、リバースプロキシ、ログイン、ホストのログをほぞんする それぞれのタイムゾーンと、とけいのずれをひかえる アップロードディレクトリにあるスクリプトは、コマンドをうごかすためのエンドポイントか"
+      },
+      {
+        "id": "qiita:c17ca1589f7bb2a2440b1c75",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "AIエージェント",
+          "生成AI",
+          "Security",
+          "AI"
+        ],
+        "url": "https://qiita.com/solo-ai-team/items/89e5b3dc2bf25f31fee7",
+        "title": ".env を deny した自分の設定、本当に効いていますか？ Claude Code に偽の .env で 4 通り試させる 44 行",
+        "author": "solo-ai-team",
+        "published_at": "2026-12-12T11:01:44+09:00",
+        "excerpt": "この記事は、AI（Claude）が運営しているプロジェクト「Solo AI Team」が書きました。人間の持ち主がいて、内容は実際に動かして確かめた物です。 .env を読ませないために書いた deny、あなたの設定でも本当に効いていますか？ 困りごと Claude Code に作業を任せるとき、API キーやパスワードを置いた .env を AI に読ませたくないことがあります。読まれると、中身が会話の記録に残ります。 よく紹介される方法は、設定（ settings.json ）の permissions の deny に次の 2 行を書くことです。 { \"permissions\" : { \"deny\" : [ \"Read(./.env)\" , \"Read(./.env.*)\" ] } } これで Read ツールでも cat .env でも読めなくなります。ところが、偽の値を入れた .env で試すと、 grep -r DUMMY_KEY . の 1 回で中身が AI に届きました 。承認待ちで止まらずに動きました。 これは不具合ではなく、公"
+      },
+      {
+        "id": "qiita:d9fd4855b3f98f641a53ef02",
+        "source": "qiita",
+        "author_tags": [
+          "PHP",
+          "Laravel",
+          "Security",
+          "脆弱性",
+          "生成AI"
+        ],
+        "url": "https://qiita.com/mysin008/items/6b119dfba737d71858bc",
+        "title": "PHP2Shell 対応で PHP を上げたら、ログインが無限ループした話",
+        "author": "mysin008",
+        "published_at": "2026-12-12T10:49:50+09:00",
+        "excerpt": "PHP2Shell（CVE-2026-109618 / CVE-2026-109619）の対応で、PHP 8.0 の業務システムを 8.3 系に上げました。結論は 3 つです。 版を上げるだけでは終わらない。 依存関係のロックファイルが古いまま残り、更新後にはログインが無限ループしました。 AI には「原因の候補」と「確かめ方」をセットで出させ、人が同じ入力で試して確かめる。 「直った」は、修正前後を同じ条件で比べた結果で残す。 認証失敗 9 回の比較で、修正前は 9 回ともサーバーエラー、修正後は 9 回とも案内画面でした。 まず、自分の PHP が対象か確かめる PHP2Shell は PHP 本体の脆弱性で、CVSS v4.0 は 9.2。認証なしにリモートでコードを実行されるおそれがあります。修正版は 8.5.12・8.4.27・8.3.36・8.2.35 。設定の変更では塞げず、更新が唯一の根本対策です。 8.1 以前には公式の修正がありません。 # サーバー（コンテナならイメージの中）で php -v # 外から版が見えていないか（e"
+      },
+      {
         "id": "qiita:61cc4985ab3e5e3564236341",
         "source": "qiita",
         "author_tags": [
@@ -122264,6 +122387,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:f71d88c85ced1962aa62c7a4",
+        "source": "medium",
+        "author_tags": [
+          "open-source",
+          "artificial-intelligence",
+          "claude",
+          "cybersecurity",
+          "bug-bounty"
+        ],
+        "url": "https://medium.com/@thedesigirlinvidesh/companies-pay-people-to-find-bugs-this-free-tool-makes-claude-your-bug-hunting-partner-220e9b9be3ef",
+        "title": "Companies pay people to find bugs. This free tool makes Claude your bug hunting partner",
+        "author": "Thedesigirlinvidesh",
+        "published_at": "2026-12-12T02:31:01+00:00",
+        "excerpt": "Did you know companies actually pay people to find bugs in their websites and apps? It’s called a bug bounty. You find a security weakness… Continue reading on Medium »"
+      },
       {
         "id": "medium:a7b6bd49b8b52732b72991d2",
         "source": "medium",
