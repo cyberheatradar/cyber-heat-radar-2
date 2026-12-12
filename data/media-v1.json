@@ -1,9 +1,116 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-11T22:40:03.909312+00:00",
+  "source_snapshot_generated_at": "2026-12-11T23:40:04.115970+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:c354d45dadd7c588211b7853",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "video"
+        ],
+        "url": "https://zenn.dev/pmda3010/articles/c99d79e50d9e5b",
+        "title": "Short AI video pipeline: from prompt to export",
+        "author": "Duc Anh Phung Minh",
+        "published_at": "2026-12-11T23:32:55.244000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ec84aeee68e6e6701964258e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "hooks",
+          "SDD",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/dairab001/articles/sdd-harness-03-hook-over-prompt",
+        "title": "注意書きは17回破られた。AIへの禁止をhookで止めるまで",
+        "author": "電撃ＡＩラボ",
+        "published_at": "2026-12-11T23:30:09.117000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:21206057619c9b955288f955",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "llm",
+          "生成 AI",
+          "aiwatch"
+        ],
+        "url": "https://zenn.dev/dairab001/articles/ai-watch-2026-w50",
+        "title": "海外AI記事ウォッチ #2：承認と停止は、エージェントの外に置く",
+        "author": "電撃ＡＩラボ",
+        "published_at": "2026-12-11T23:30:07.427000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a65848ed4c00dc43c7bee493",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ゲーム開発",
+          "個人開発",
+          "音声合成",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/jackey_watawata/articles/90027d488905e1",
+        "title": "謝っても許してくれない上司の声を作る——40代・低音おじさんの「静かに怖い」怒り方",
+        "author": "Wataru Wyatt",
+        "published_at": "2026-12-11T23:02:33.047000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:00bc6546937b39567073bf5f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AWS",
+          "PowerPoint",
+          "Model Context Protocol",
+          "presentation"
+        ],
+        "url": "https://zenn.dev/aws_japan/articles/sdpm-practice-02",
+        "title": "ブリーフと構成案で伝えたいことを先に決める | Spec-Driven Presentation Maker (SDPM) 実践 #2",
+        "author": "Shintaro Okamoto",
+        "published_at": "2026-12-11T23:00:07.440000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:276f5e5765680c31475fbf65",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "prompt",
+          "ChatGPT",
+          "llm"
+        ],
+        "url": "https://zenn.dev/andyailab/articles/0c380969b0378a",
+        "title": "AI副業のSNS運用代行でトンマナを統一するカスタム指示の登録手順と出力ブレを防ぐテスト手法",
+        "author": "アンディ",
+        "published_at": "2026-12-11T22:52:08.232000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3d66f2a5dac74049b1e94e5a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Cloudflare",
+          "自動化",
+          "Workers AI"
+        ],
+        "url": "https://zenn.dev/hajimeru_steps/articles/af290533a6a2bf",
+        "title": "Cloudflare無料枠でAI秘書を組んで実測した｜AI推論は1回17.75ニューロン、「月0円」は本当か",
+        "author": "はじめる手順ノート",
+        "published_at": "2026-12-11T22:49:06.530000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:3eb800130a064f9b7c02aae1",
         "source": "zenn",
@@ -89809,6 +89916,35 @@
     ],
     "qiita": [
       {
+        "id": "qiita:cd4aef2f031924434ffedc04",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "AI",
+          "自動化",
+          "Security",
+          "Bash"
+        ],
+        "url": "https://qiita.com/joinclass/items/4807b386a0daa30ec01b",
+        "title": "/fewer-permission-prompts の使い方 — 過去のトランスクリプトから読み取り専用コマンドを抽出して settings.json の allow を作る（前後比較つき）",
+        "author": "joinclass",
+        "published_at": "2026-12-12T08:30:07+09:00",
+        "excerpt": "はじめに：許可ダイアログで手が止まる 当社（合同会社ジョインクラス）は、社員1人の会社を Claude Code と launchd のジョブ17個で回しています。夜間の無人ジョブは claude -p で動かし、昼は僕が対話セッションで指示を出します。 困っていたのは昼の対話セッションです。 git status 、 ls 、 cat のような 読むだけ のコマンドでも毎回「許可しますか？」と聞かれます。数十回 Enter を押すうちに中身を読まなくなりました。危ないのは、本当に止めるべき git push --force まで同じ調子で通してしまうことです。当社には実際に、AI が git push --force を実行してブランチを消した失敗があります。 許可ダイアログは数を減らしてこそ意味があります。この記事では Claude Code に同梱されているスキル /fewer-permission-prompts を使って、 過去の会話記録から読み取り専用の呼び出しを拾い、 .claude/settings.json の permissi"
+      },
+      {
+        "id": "qiita:a7dbc92d491f670e5fa96657",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "脆弱性"
+        ],
+        "url": "https://qiita.com/tarouuchida09/items/149a11493e54715c0c77",
+        "title": "2026-12-12 脆弱性情報と対象確認方法",
+        "author": "tarouuchida09",
+        "published_at": "2026-12-12T07:42:57+09:00",
+        "excerpt": "Vite（CVE-2026-140097） 概要: 出力エンコーディングの不備により、ネットワークに公開されたVite開発サーバーで、未認証の遠隔攻撃者がモジュール識別子を注入し、ローカルファイルの漏えいや開発サーバープロセスでの任意コード実行が可能（CVSS 9.1）。悪用確認あり。CISA KEV対応期限 2026-12-14。 対象確認方法: プロジェクトごとに、直接依存・間接依存を含めたVite / vite-plusのインストール済みバージョンを確認する。 対象バージョン: Vite 4.0.0〜6.4.5、7.0.0〜7.3.7、8.0.0〜8.1.6、8.2.0〜8.2.4、8.3.0〜8.3.6、vite-plus 1.5.0以前。 開発サーバーがネットワークに公開されているかを確認する（起動オプション --host 、設定ファイルの server.host 、待受アドレス）。localhostのみで待受している場合は外部からの到達はできない。 # Vite / vite-plus のインストール済みバージョン確認（間接依存を含む"
+      },
+      {
         "id": "qiita:2d13e30c72907142e055e48d",
         "source": "qiita",
         "author_tags": [
@@ -121634,6 +121770,53 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:df58f2810baff47c793f42b4",
+        "source": "medium",
+        "author_tags": [
+          "vulnerability-management",
+          "threat-hunting",
+          "cybersecurity",
+          "incident-response",
+          "web-security"
+        ],
+        "url": "https://medium.com/@jaswanthbommi/retro-hunting-microsoft-iis-investigating-cve-2026-142748-and-cve-2026-105519-145be78957b8",
+        "title": "Retro Hunting Microsoft IIS: Investigating CVE-2026–142748 and CVE-2026–105519",
+        "author": "Naga Jaswanth Bommi",
+        "published_at": "2026-12-11T23:01:02+00:00",
+        "excerpt": "In my previous article, NemesIIS: Understanding CVE-2026–142748 and the Risk to ASP.NET Applications, I covered the vulnerability, its… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3f04ec25e23f73ca428f6c83",
+        "source": "medium",
+        "author_tags": [
+          "prompt-engineering",
+          "linux",
+          "artificial-intelligence",
+          "cybersecurity",
+          "information-security"
+        ],
+        "url": "https://medium.com/@nyna19838/your-ai-assistant-is-now-part-of-your-attack-surface-1a172c6eaa00",
+        "title": "Your AI Assistant Is Now Part of Your Attack Surface",
+        "author": "Nyna",
+        "published_at": "2026-12-11T23:01:02+00:00",
+        "excerpt": "Prompt injection, AI-assisted attacks, and the one security habit that still works Continue reading on Medium »"
+      },
+      {
+        "id": "medium:8b35bfa5d0fa95634b7b8840",
+        "source": "medium",
+        "author_tags": [
+          "open-source",
+          "bug-bounty",
+          "linux",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@khdertayshoori022/how-i-discovered-a-local-data-disclosure-vulnerability-in-rclone-60e6cd8828cd",
+        "title": "How I Discovered a Local Data Disclosure Vulnerability in Rclone",
+        "author": "Khdertayshoori",
+        "published_at": "2026-12-11T23:00:26+00:00",
+        "excerpt": "From a simple file permission issue to an officially published security advisory. Continue reading on Medium »"
+      },
       {
         "id": "medium:efe00f2e8ae8f396f6072c20",
         "source": "medium",
