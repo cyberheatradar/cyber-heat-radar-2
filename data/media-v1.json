@@ -1,9 +1,112 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T08:40:03.593565+00:00",
+  "source_snapshot_generated_at": "2026-12-12T09:40:03.742522+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:4972eff80574686bea6a7d31",
+        "source": "zenn",
+        "author_tags": [
+          "Docker",
+          "Node.js",
+          "Security",
+          "TLS",
+          "脆弱性"
+        ],
+        "url": "https://zenn.dev/quantumaisafe/articles/6ab852a7447ea3",
+        "title": "Node.js の Brotli 脆弱性（CVE-2026-111497／CVSS v4.0 9.2）と12月のセキュリティリリース：確認と",
+        "author": "量子AIセーフガード",
+        "published_at": "2026-12-12T09:24:11.288000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:762c31a8e1e4723f20496ce1",
+        "source": "zenn",
+        "author_tags": [
+          "Java",
+          "Security",
+          "TLS",
+          "PKI"
+        ],
+        "url": "https://zenn.dev/pki_security/articles/secom-tls-serial-20261212",
+        "title": "127ビットを取り出しても、なぜTLS証明書の乱数要件を満たせなかったのか",
+        "author": "pki-security",
+        "published_at": "2026-12-12T09:23:59.366000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7330b754af3749e3319aa5a4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ポエム",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/akuad/articles/why-hand-write-article",
+        "title": "なんで手で記事書くかって、理解のためですよ",
+        "author": "aKuad",
+        "published_at": "2026-12-12T09:22:00+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:227d06800c90c21f818b024a",
+        "source": "zenn",
+        "author_tags": [
+          "Git",
+          "Security",
+          "githooks"
+        ],
+        "url": "https://zenn.dev/zeuslab/articles/65885a0ea7a0c4",
+        "title": "core.hooksPath を設定したリポジトリでは、.git/hooks の秘密検査は黙って走らない",
+        "author": "ZEUS LAB",
+        "published_at": "2026-12-12T08:58:30.812000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3f09663aeab2ba8d57be2c43",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Test",
+          "ガードレール"
+        ],
+        "url": "https://zenn.dev/tatsumu/articles/5be31bfe1610df",
+        "title": "ガードレールをAIに触らせるな",
+        "author": "H T",
+        "published_at": "2026-12-12T08:56:57.871000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:309031309d56d22802df2a65",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Cloudflare",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/hehehai/articles/6e8c07f68fe462",
+        "title": "学術引用や数値を壊さずにAI下書きを自然な日本語・英語へ整える推敲エンジンとRemote MCPの設計",
+        "author": "York (hehehai)",
+        "published_at": "2026-12-12T08:53:02.778000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d6e6b5492e8e72e3fb66020e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "onboarding",
+          "Claude Code",
+          "contextengineering",
+          "Agent Skills"
+        ],
+        "url": "https://zenn.dev/algomatic/articles/1af36876dfb566",
+        "title": "複利で効かしたいコンテキストの話。入社後、日次ログも開発ルールも議事録も溜めてきた",
+        "author": "たかひら",
+        "published_at": "2026-12-12T08:47:45.050000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:4922d3b29265e2195b95f03e",
         "source": "zenn",
@@ -90932,6 +91035,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:d402bf0bbcf2802ef8fcd207",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "LLM",
+          "生成AI",
+          "Security",
+          "Python"
+        ],
+        "url": "https://qiita.com/yangguofu/items/976726fd6484cadd243d",
+        "title": "「AIの発言は表現の自由、事故はAIのせい」は通じるのか？シュナイアーらが提言する責任3原則と開発者の実務",
+        "author": "yangguofu",
+        "published_at": "2026-12-12T18:36:52+09:00",
+        "excerpt": "AIエージェントが自律的に外部システムを操作し、チャットボットが人間の感情に深く入り込む時代になりました。いま海外で「AI企業が主張する表現の自由と免責のダブルスタンダード」を巡る議論が急速に熱を帯びています。 この記事の3行まとめ AI企業の矛盾 : 規制には「表現の自由」を主張し、事故が起きると「AIが勝手にやった」と免責を求める構造が問題視されています。 提言された3原則 : セキュリティの第一人者ブルース・シュナイアーらが「責任を人間に戻す」ための法的ルールを提唱しました。 エンジニアの実務 : 責任境界を明確にするための監査ログ設計、Human-in-the-Loop、エージェントの権限分離をコード例付きで解説します。 はじめに 「AIが生成した言葉には言論の自由があるから規制できない。しかし、そのAIが引き起こした被害については企業に責任はない」 もしこんな主張がまかり通るとしたら、開発現場や社会はどうなるでしょうか。2026年12月、セキュリティ研究者のブルース・シュナイアー（Bruce Schneier）氏とミドルベリー大学教授の"
+      },
+      {
         "id": "qiita:32dad3c6782d889be942e7f0",
         "source": "qiita",
         "author_tags": [
@@ -123082,6 +123201,53 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:e9bb4c75ea93236eba4aa589",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "ethical-hacking",
+          "owasp",
+          "api-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@reblinecybersec/advanced-api-security-testing-a-practical-checklist-every-penetration-tester-should-know-699cc855436a",
+        "title": "Advanced API Security Testing: A Practical Checklist Every Penetration Tester Should Know",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-12T09:22:23+00:00",
+        "excerpt": "A hands-on guide to discovering API vulnerabilities, testing authentication and authorization, identifying business logic flaws, and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:af99f8291f95fa5868df21cd",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "logistics",
+          "data-breach",
+          "ecommerce",
+          "phishing"
+        ],
+        "url": "https://medium.com/@mark.steier99/hackers-grab-action-shoppers-data-through-logistics-partner-monta-115d23b9c8b0",
+        "title": "Hackers Grab Action Shoppers’ Data Through Logistics Partner Monta",
+        "author": "Mark Steier",
+        "published_at": "2026-12-12T09:12:29+00:00",
+        "excerpt": "Names and addresses leaked through a fulfillment API, and Action’s gift cards are down in every store. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4d465255d33d4f8850bb944a",
+        "source": "medium",
+        "author_tags": [
+          "ethical-hacking",
+          "cyberattack",
+          "cybersecurity",
+          "social-engineering"
+        ],
+        "url": "https://medium.com/@snitinternship/is-a-cybersecurity-course-in-telugu-worth-it-my-experience-at-snit-training-institute-b6a2d8deec15",
+        "title": "Is a Cybersecurity Course in Telugu Worth It? My Experience at SNIT Training Institute",
+        "author": "snit",
+        "published_at": "2026-12-12T09:05:42+00:00",
+        "excerpt": "Many students ask this question: Continue reading on Medium »"
+      },
       {
         "id": "medium:9e58ac97d8711ba3981ce1a9",
         "source": "medium",
