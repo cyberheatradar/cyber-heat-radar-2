@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T18:40:03.542590+00:00",
+  "source_snapshot_generated_at": "2026-12-12T19:40:03.510490+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:0be4bb8eed5c3af00bd87a02",
+        "source": "zenn",
+        "author_tags": [
+          ".NET",
+          "AI",
+          "C#",
+          "Blazor",
+          "ASP.NET Core"
+        ],
+        "url": "https://zenn.dev/wkznyt/articles/e30295ad331017",
+        "title": ".NET 11の新しいBlazor AIコンポーネントとOllamaでチャット画面を作る",
+        "author": "yu",
+        "published_at": "2026-12-12T19:37:17.002000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:20dc8c6cb6653620cb8e8086",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ソフトウェア工学",
+          "形式手法",
+          "archsig",
+          "aat"
+        ],
+        "url": "https://zenn.dev/iroha1203/articles/6e545459a4aeef",
+        "title": "ArchSig: AI駆動開発と形式手法",
+        "author": "Hiroyuki Nakahata",
+        "published_at": "2026-12-12T19:30:40.400000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1ceb2b6265a275e59e4e0313",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub Copilot",
+          "AIエージェント",
+          "Coding agent",
+          "ハーネスエンジニアリング"
+        ],
+        "url": "https://zenn.dev/microsoft/articles/e7308ae0f7c0c7",
+        "title": "「AIに仕事を任せて飲みに行くぞ！🍻」→ 翌日「なにもできてないじゃん…🥺」をやめたい人に贈る歌",
+        "author": "D̷ELL",
+        "published_at": "2026-12-12T19:16:38.115000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:b479afbec67a9bb886cd16e8",
         "source": "zenn",
@@ -91865,6 +91913,48 @@
     ],
     "qiita": [
       {
+        "id": "qiita:37e2e8913f4678c93b6ea087",
+        "source": "qiita",
+        "author_tags": [
+          "PostgreSQL",
+          "Redis",
+          "Node.js",
+          "Security"
+        ],
+        "url": "https://qiita.com/Florian/items/66b89d03e16c8a6c0bfc",
+        "title": "Postgres に同意が記録されても、音声が許可されたとは限らない",
+        "author": "Florian",
+        "published_at": "2026-12-13T04:21:20+09:00",
+        "excerpt": "同意まわりのコードを読み返していて、Postgres に行があることと、音声を流してよいことを同じものとして扱いかけていました。二つは別の事実です。設計上も別のものとして扱っています。このノートでは、その分け方と、失敗したときにどちらへ倒すかを書きます。 関係するファイルは ConsentService.js と DataRetentionService.js の二つです。以下のコードブロックはすべて概略で、実際のソースではありません。 二つの書き込みは同じ事実を表していない 同意が得られると、サーバーは二か所に書き込みます。 一つは Postgres の consent_log です。これは監査用の証跡で、クライアント IP を平文で保存しています。後になって「いつ、どこから同意があったか」を説明するための行です。 もう一つは Redis です。音声を扱ってよいかを判定するとき、実際に参照されるのはこちらのキャッシュです。 consent_log の行は「過去に同意が記録された」ことを示します。Redis のキーは「いま音声を許可している」状態"
+      },
+      {
+        "id": "qiita:23be90b1cc6a8c9f49eca582",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ニュース"
+        ],
+        "url": "https://qiita.com/pitopito/items/17f6e1948c49618eb217",
+        "title": "2026/12/13主にITとかセキュリティの記事",
+        "author": "pitopito",
+        "published_at": "2026-12-13T04:20:50+09:00",
+        "excerpt": "OpenAI、最先端AIモデル「GPT-6.3 Astra」公開 映像･音を同時分析(12/12) https://www.nikkei.com/article/DGXZQOGN120180S6A211C2000000/ OpenAI「GPT-6.3 Astra」発表 音声・動画を直接処理、自律作業に「持続モード」導入(12/12) https://news.mynavi.jp/techplus/article/20261212-5533847/ オープンＡＩが主力モデル改良版発表 アンソロピックに対抗(12/12) https://www.reuters.com/jp/business/ma/DXNJAWBZDBMINGPOIEVJRAN67I-2026-12-12/ トライアル、決済アプリで再び情報漏洩 顧客情報1万人分(12/11) https://www.nikkei.com/article/DGXZQOUC115T00R11C26A2000000/ 楽天証券社長「漏洩規模大きく、会見まで時間かかった」 一問一答(12/11) https"
+      },
+      {
+        "id": "qiita:1c7966e970e0e5a7fe880ae7",
+        "source": "qiita",
+        "author_tags": [
+          "SSH",
+          "Security",
+          "Network"
+        ],
+        "url": "https://qiita.com/masato_y/items/cf3cc177d098ff639af9",
+        "title": "同じネットワークに他人を入れるリスクと、SSHが解決すること・しないこと",
+        "author": "masato_y",
+        "published_at": "2026-12-13T04:16:40+09:00",
+        "excerpt": "1. 前提知識：ポートは「ドア」 ポート番号とは ポート番号は、1台のPCの中で「 どのプログラム宛ての通信か 」を区別するための 部屋番号 のようなものです。0〜65535の、全部で65,536個あります。 番号 用途 22 SSH（サーバーへのリモート接続） 80 HTTP（暗号化なしのWebサイト） 443 HTTPS（暗号化ありのWebサイト） 445 Windowsのファイル共有 5432 PostgreSQL（データベース） プログラムが外からの接続を受け付けるとき、そのプログラムは決まった番号の**ドアを開けて待ち受け（Listen）**ます。 ドアは「誰に向けて」開いているかが重要 待ち受けるアドレス 意味 たとえ 127.0.0.1 / ::1 このPCの中からだけ 入れる 家の中の部屋のドア 0.0.0.0 / :: ネットワーク上の他の機器からも 入れる可能性がある 玄関のドア 0.0.0.0 で開いているドアでも、実際には**ファイアウォール（PCの門番）**が、許可されていない接続を止めています。 自分のPCで開いている"
+      },
+      {
         "id": "qiita:28c92c395654f1f3c8ab9fbb",
         "source": "qiita",
         "author_tags": [
@@ -124343,6 +124433,85 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:2dac2dfc3e0bf1e423ac9dcc",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "llm",
+          "cybersecurity",
+          "ai-agent",
+          "open-source"
+        ],
+        "url": "https://medium.com/@xzvdeveloper/why-prompt-injection-still-breaks-mcp-agents-and-how-actp-stops-it-at-the-broker-c99a17cc3321",
+        "title": "Why Prompt Injection Still Breaks MCP Agents (And How ACTP Stops It at the Broker)",
+        "author": "Xzvdeveloper",
+        "published_at": "2026-12-12T19:24:43+00:00",
+        "excerpt": "Introducing the Algebraic Capability Transport Protocol (ACTP): out-of-band capability memory, a total-functional plan language, and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c696d20bef30e4260c09e62e",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "cybersecurity",
+          "mobile-security",
+          "android-pentest",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@khalidelgazzar_32507/demystifying-android-widgets-how-they-work-and-how-to-pentest-them-63d96d1defae",
+        "title": "Demystifying Android Widgets: How They Work and How to Pentest Them.",
+        "author": "Khalid El Gazzar",
+        "published_at": "2026-12-12T19:20:23+00:00",
+        "excerpt": "Understanding how Home Screen Widgets work under the hood, how they use Broadcasts, and the security risks they introduce. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4290bfc2decc8de6c215318c",
+        "source": "medium",
+        "author_tags": [
+          "blue-team",
+          "network-analysis",
+          "wireshark",
+          "malware-analysis",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@busraileri/wireshark-ile-a%C4%9F-trafi%C4%9Fi-analizi-trojan-ve-shellcode-tespiti-c62f86de5f3d",
+        "title": "Wireshark ile Ağ Trafiği Analizi: Trojan ve Shellcode Tespiti",
+        "author": "Büşra İleri",
+        "published_at": "2026-12-12T18:52:59+00:00",
+        "excerpt": "Ağ trafiği analizi, bir siber saldırının adımlarını geriye dönük izlemek, enfekte olmuş sistemleri belirlemek ve zararlı içeriği ortaya… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:28c8044d9fcacc876c49ccfc",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "artificial-intelligence",
+          "github",
+          "technology",
+          "news"
+        ],
+        "url": "https://medium.com/@markkyle84/githubs-bug-bounty-passed-967k-in-2026-but-each-submission-is-worth-less-ae17c1dfa3a4",
+        "title": "GitHub’s Bug Bounty Passed $967K in 2026, but Each Submission Is Worth Less",
+        "author": "Markkyle",
+        "published_at": "2026-12-12T18:52:40+00:00",
+        "excerpt": "December 12, 2026 Continue reading on Medium »"
+      },
+      {
+        "id": "medium:43af05504d588548f12812bb",
+        "source": "medium",
+        "author_tags": [
+          "microsoft-365",
+          "cybersecurity",
+          "ransomware",
+          "small-business"
+        ],
+        "url": "https://medium.com/@mgsecurepodcast/onedrive-sync-is-not-a-backup-and-ransomware-knows-it-e50690544a9d",
+        "title": "OneDrive Sync Is Not a Backup — and Ransomware Knows It",
+        "author": "Managed & Secured",
+        "published_at": "2026-12-12T18:49:11+00:00",
+        "excerpt": "Ransomware crews have learned that a small business’s cloud files are only as safe as its weakest laptop, which is why ransomware… Continue reading on Medium »"
+      },
       {
         "id": "medium:465dd75676068908e22feb00",
         "source": "medium",
