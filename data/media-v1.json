@@ -1,9 +1,73 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T05:40:03.588289+00:00",
+  "source_snapshot_generated_at": "2026-12-12T06:40:03.540682+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:6b4e60b736f3fef9eb646b1f",
+        "source": "zenn",
+        "author_tags": [
+          ".NET",
+          "Security",
+          "Windows",
+          "IIS",
+          "CVE"
+        ],
+        "url": "https://zenn.dev/tetsurou/articles/cve-2026-142748-dotnet-framework-nemesiis",
+        "title": "【CVE-2026-142748】.NET Framework / IISのコードインジェクション脆弱性（NemesIIS）",
+        "author": "tetsurou",
+        "published_at": "2026-12-12T06:32:46.962000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c48821eb74c528d7f2d7df29",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "SaaS",
+          "Model Context Protocol",
+          "ChatGPT",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/agentok/articles/38f81f466f76b7",
+        "title": "日本で使われている300サービス、AIエージェントに公式の方法でつなげるのは何割か調べた",
+        "author": "AgentOK",
+        "published_at": "2026-12-12T06:27:29.133000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ef94406b378fa9cc8f70a3cd",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub Actions",
+          "Google",
+          "Playwright",
+          "Astro"
+        ],
+        "url": "https://zenn.dev/kreutzer000/articles/a932772cdac50f",
+        "title": "全自動でアプリ改善！？Google Stitch Loopをサイトに繋いだらCIが4.67倍速くなった。計測を壊しかねない提案も",
+        "author": "T.Kato @CData｜AI×マーケ／MCPウォッチ",
+        "published_at": "2026-12-12T06:08:54.568000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5b04226614b43387b4221f81",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ComfyUI",
+          "動画生成",
+          "Gemini",
+          "MiniMax H3"
+        ],
+        "url": "https://zenn.dev/jun1_nk/articles/1198a31adea1fa",
+        "title": "Geminiと共闘してComfyUI×MiniMax H3 FL2VAで静止画から鳴き声付き動画を作る",
+        "author": "junichi",
+        "published_at": "2026-12-12T06:02:02.198000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:9408a39386b699343b464734",
         "source": "zenn",
@@ -90669,6 +90733,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:724b71a651bd37cb688ddad7",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "GitHub",
+          "GitHubActions",
+          "セキュリティ対策",
+          "Terraform"
+        ],
+        "url": "https://qiita.com/Cafebabe_TimeLapse/items/b2afc7462a0c87a5c8b0",
+        "title": "HashiCorpインシデントから学ぶ、GitHub CI セキュリティ対策の総まとめ",
+        "author": "Cafebabe_TimeLapse",
+        "published_at": "2026-12-12T15:38:36+09:00",
+        "excerpt": "はじめに 2026年12月、Terraform や Vault を提供する HashiCorp で、重大なセキュリティインシデントが発生しました。攻撃者は GitHub 上の正規の自動化アカウント（bot アカウント）を悪用し、各リポジトリの CI からリリースや署名に関わる認証情報を抜き取ろうとしました。その後、同社のクラウドサービス（HCP Terraform）への不正アクセスも公表されています。 HashiCorp ほどセキュリティに敏感なチームですら、このような攻撃を受けてしまうこと自体が脅威ですが、この事故が恐ろしいのは、GitHub と CI/CD の正規の仕組みの組み合わせで攻撃が成立している点です。同じような CI/CD を持つ多くの組織で、同じ攻撃が通用しえます。 この記事では、まず何が起きたのかを整理し、本題として「自組織の GitHub の CI をどう守るか」をチェックリストにまとめます。インシデントについては、2026年12月11日時点の次の3つを参照しました。 HashiCorp 公式のインシデント報告 1 最初に報告"
+      },
+      {
+        "id": "qiita:2a2b0960c001b6e50f164aa5",
+        "source": "qiita",
+        "author_tags": [
+          "SCS評価制度",
+          "Security",
+          "初心者",
+          "情報処理安全確保支援士",
+          "図解"
+        ],
+        "url": "https://qiita.com/yamama_books/items/99cce364183407dbff50",
+        "title": "【図解】SCS評価制度って何すればいいの？（★3編）",
+        "author": "yamama_books",
+        "published_at": "2026-12-12T15:35:58+09:00",
+        "excerpt": "1.はじめに 経済産業省・IPAが推進する「 サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度） 」。 星3を取るために結局何すればいいの？という疑問に答えるため、今回は、IPAが公開する「★3・★4要求事項・評価基準 Ver.1.1（2026年10月28日）」を基に、★3の要求事項を整理し、全体像を図解にまとめてみました。 2.図 解 3.解説 ★3は、以下の7つの大分類、26の要求事項で構成されています。 1.ガバナンスの整備 2.取引先管理 3.リスクの特定 4.攻撃等の防御 5.攻撃等の検知 6.インシデントへの対応 7.インシデントからの復旧 今回、26の要求事項を実務目線で整理するため、次の4つの観点に分類しました。 ①ルール作り：​方針・規程・手順を定める。​ ②体制・仕組み整備​：管理体制・台帳・技術的対策を用意する。​ ③現状把握・合意：​資産・情報・取引先との関係を明確にする。​ ④運用・点検：​周知・実施・記録・定期点検を行う。​ ※①〜④の四つの軸は図解作成上の分類であり、公式分類ではありません。​ ("
+      },
+      {
+        "id": "qiita:630c44bc0d21a569896c2067",
+        "source": "qiita",
+        "author_tags": [
+          "jQuery",
+          "IE8",
+          "Security",
+          "xss",
+          "レガシーシステム"
+        ],
+        "url": "https://qiita.com/tukiyo3/items/243fb3ded6a6cd22706a",
+        "title": "既知の脆弱性を修正した jQuery 1.12.4 を用意しました",
+        "author": "tukiyo3",
+        "published_at": "2026-12-12T15:26:38+09:00",
+        "excerpt": "これまで jQuery 1.x 系は公式サポート終了（EOL）後、複数の既知の脆弱性が未修正のまま放置されている と言われていました。 そこで jQuery 1系最終版 1.12.4 を利用している既存システムの延命・セキュリティ診断対策として、 jQuery 1.12.4 の既知の脆弱性をバックポート修正したパッチ済版を用意しました。 リポジトリ: https://github.com/tukiyo/jquery-1.12.4-SecPatched.js バージョン表記: 1.12.4-SecPatched20261212 ライセンス: MIT License 配布ファイル ファイル サイズ 用途 jquery-1.12.4-SecPatched20261212.min.js 約 97 KB (97,039 bytes) 本番用（パッチ適用・IE8 互換ミニファイ・純 ASCII） jquery-1.12.4-SecPatched20261212.js 約 294 KB (294,140 bytes) 監査・差分確認用（非圧縮ソース） jque"
+      },
+      {
         "id": "qiita:635c5f56c0c1e8ae0b18b3aa",
         "source": "qiita",
         "author_tags": [
@@ -122741,6 +122853,83 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:a16cfeffc01ee545e4f569cc",
+        "source": "medium",
+        "author_tags": [
+          "infrastructure-as-code",
+          "cybersecurity",
+          "cloud-security",
+          "terraform",
+          "devops"
+        ],
+        "url": "https://medium.com/@sharansutrapu/inside-the-hashicorp-hcp-terraform-security-breach-hcsec-2026-64-what-happened-and-how-to-c0d3127e7982",
+        "title": "Inside the HashiCorp & HCP Terraform Security Breach (HCSEC-2026–64): What Happened and How to…",
+        "author": "Sharan Sutrapu",
+        "published_at": "2026-12-12T06:28:00+00:00",
+        "excerpt": "From compromised GitHub CI bots to a multi-day HCP Terraform blackout a complete technical breakdown of the December 2026 supply chain… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d6f46a715479746a7ce8179c",
+        "source": "medium",
+        "author_tags": [
+          "hacking",
+          "bug-bounty-tips",
+          "bug-bounty-writeup",
+          "cybersecurity",
+          "bug-bounty"
+        ],
+        "url": "https://medium.com/@gauravjha68535/2fa-bypass-techniques-how-attackers-break-multi-factor-authentication-2a1bd27e85cd",
+        "title": "2FA Bypass Techniques: How Attackers Break Multi-Factor Authentication",
+        "author": "Gaurav Jha",
+        "published_at": "2026-12-12T06:26:18+00:00",
+        "excerpt": "Multi-factor authentication is widely deployed as a security control, but it is also one of the most consistently misconfigured features… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ae8e2134ee8c87fe958f076e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ecommerce",
+          "web-security",
+          "security",
+          "data-breach"
+        ],
+        "url": "https://medium.com/@hackerme/ryanair-data-breach-6-checks-for-your-payment-vendors-73a1bedf2ce7",
+        "title": "Ryanair Data Breach: 6 Checks for Your Payment Vendors",
+        "author": "HackerMe",
+        "published_at": "2026-12-12T06:17:24+00:00",
+        "excerpt": "See what your website exposes to the outside. It only takes 7 minutes to know, and the quick scan is free. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:04a59c3e62971279f0066a60",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "nareshitjntu",
+          "technology",
+          "nareshitkphb",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@jntu/ai-agents-are-changing-cybersecurity-are-developers-ready-for-the-next-challenge-1257970956b5",
+        "title": "AI Agents Are Changing Cybersecurity. Are Developers Ready for the Next Challenge?",
+        "author": "Naresh IT JNTU",
+        "published_at": "2026-12-12T05:55:04+00:00",
+        "excerpt": "Why Python, Agentic AI, DevSecOps and security engineering are becoming increasingly relevant for technology professionals. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:acc5744e5ee4b3374beb9185",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@chiragpandat003/server-side-request-forgery-ssrf-when-an-attacker-makes-your-server-access-internal-resources-3fc10a98c1ee",
+        "title": "Server-Side Request Forgery (SSRF): When an Attacker Makes Your Server Access Internal Resources",
+        "author": "Amitra Kumar",
+        "published_at": "2026-12-12T05:47:40+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
       {
         "id": "medium:f011c216c5a34caa72f701f3",
         "source": "medium",
