@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T02:40:03.572639+00:00",
+  "source_snapshot_generated_at": "2026-12-12T03:40:03.463025+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b996659729cd28cc7b73a884",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "iOS",
+          "Swift",
+          "music",
+          "indiedev"
+        ],
+        "url": "https://zenn.dev/musicflow/articles/bandman-three-apps-into-one-band",
+        "title": "3 つのアプリに分けて出したジャズの AI バンドを、1 つに集めた——Bandman と、説明できる作りの続き",
+        "author": "MusicFlow",
+        "published_at": "2026-12-12T03:39:24.226000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e8f8f2be7a06502fde3f844d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Next.js",
+          "Python",
+          "個人開発",
+          "macOS"
+        ],
+        "url": "https://zenn.dev/moemidori/articles/macbook-neo-ai-dev-life",
+        "title": "MacBook Neo（8 GB）で個人開発：ローカル環境とAIエージェントの活用",
+        "author": "midori.bak",
+        "published_at": "2026-12-12T03:19:34.904000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:992d37a82e1ee43ab920674e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Hugging Face",
+          "llm",
+          "エッジAI"
+        ],
+        "url": "https://zenn.dev/matsushima_a/articles/day-073-cactus-local-tool-asr-vision",
+        "title": "ツール呼び出し・音声認識・画像説明が1つのpipパッケージでCPUだけで動くcactus-computeを試した",
+        "author": "matsu",
+        "published_at": "2026-12-12T03:04:02.017000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ea31d6cc110d1539b2c9f190",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ふりかえり",
+          "ローカル LLM",
+          "100日チャレンジ",
+          "DGX Spark"
+        ],
+        "url": "https://zenn.dev/saetag/articles/day21-act1-review",
+        "title": "【Day 21】DGX Sparkで20日遊んでわかったこと。ローカルAIの向き・不向きをふりかえる",
+        "author": "SAETAG",
+        "published_at": "2026-12-12T03:01:17.120000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a715ee51de1bebcaff529655",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "OAuth",
+          "認証",
+          "認可"
+        ],
+        "url": "https://zenn.dev/levtech/articles/870933d9e8c588",
+        "title": "認証基盤の実装で、アクセストークンの持ち込みをどう防いだか",
+        "author": "とーか",
+        "published_at": "2026-12-12T03:00:06.254000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:6b8c3b186a674ddf152d2d37",
         "source": "zenn",
@@ -90968,6 +91047,21 @@
         "excerpt": "Published 11 December 2026 by ITIO Innovex . A corrective action that still points at the failed control An ISO 27001 nonconformity is not finished when someone opens a ticket. The useful record is the one an auditor can open six months later and still see which control failed, who accepted the fix, and which file proves the fix stayed in place. A title such as \"update the process\" does not do that. This note is the minimum a security or engineering team should keep when an i"
       },
       {
+        "id": "qiita:eeac4f4770a707758692e8d7",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "AIエージェント",
+          "Security",
+          "waf"
+        ],
+        "url": "https://qiita.com/ys-yoshida/items/dd0ab2f0440ac11bb5c8",
+        "title": "AWS WAFでAIエージェントは止められるのか？",
+        "author": "ys-yoshida",
+        "published_at": "2026-12-11T19:47:18+09:00",
+        "excerpt": "はじめに 先日、Xで次のポストが話題になりました。 ポストの画像は、AmazonがMetaのショッピングエージェント「Muse」やClaudeからのアクセスに返しているとされる、静的な「シャドウバン」ページのHTMLソースです。 そのソースには、本来は外に出るはずのなかった社内向けのコメントが残っていた、という指摘でした。コメントには、ブロックした順番（Museが先で、Claudeが後）や社内のチケットID、法務の最終確認を待たずに公開されたことなどが書かれていました。 そこで、実際に自分のサイトで試すと、 AIがどの層で止まるのか、AWS WAFでどこまでできるのか が気になったので、自分で手を動かして確かめました。 サイト運営者の立場で確かめるものです。 検証はすべて自分のAWSアカウントと自分のテストサイトで行っています。 手法 具体的な対策は大きく2種類に分かれます。 依頼型 ：robots.txtで「来ないでください」と伝える。 強制型 ：WAFなどでサーバー側が判定して遮断する。 依頼型（robots.txt）から始めて、強制型（WA"
+      },
+      {
         "id": "qiita:16463deb479e9fecac58bafb",
         "source": "qiita",
         "author_tags": [
@@ -122387,6 +122481,53 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:72b2032f00bacee2a0c96bd9",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "bug-bounty",
+          "ethical-hacking",
+          "technology",
+          "programming"
+        ],
+        "url": "https://handevcode.medium.com/before-you-scan-that-website-the-5-minute-permission-check-every-beginner-hacker-skips-66adbd6ff761",
+        "title": "Before You Scan That Website: The 5 Minute Permission Check Every Beginner Hacker Skips",
+        "author": "Handev Code",
+        "published_at": "2026-12-12T03:22:56+00:00",
+        "excerpt": "Good intentions are not permission. Here is how to tell, in plain English, whether you are allowed to test a system Continue reading on Medium »"
+      },
+      {
+        "id": "medium:25bd6cb96e65c52f469c718c",
+        "source": "medium",
+        "author_tags": [
+          "cve",
+          "zero-day",
+          "cybersecurity",
+          "owa"
+        ],
+        "url": "https://medium.com/@jaseervk321/owa-zero-day-cve-2026-145693-understandings-db9e0ee0b2ec",
+        "title": "OWA Zero-Day — CVE-2026–145693 Understandings",
+        "author": "Jaseer VK",
+        "published_at": "2026-12-12T03:13:12+00:00",
+        "excerpt": "One email. One “open”. And an attacker may be reading your inbox as you. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:bc00a35eadf70f160d6cf54c",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "cybersecurity",
+          "careers",
+          "apple",
+          "python"
+        ],
+        "url": "https://medium.com/@munnaza.cyber/why-every-blue-team-analyst-should-understand-red-team-techniques-and-how-im-learning-both-1bb2e5eb0d06",
+        "title": "Why Every Blue Team Analyst Should Understand Red Team Techniques (And How I’m Learning Both).",
+        "author": "Munaza Cyber",
+        "published_at": "2026-12-12T02:59:41+00:00",
+        "excerpt": "Why Every Blue Team Analyst Should Understand Red Team Techniques (And How I’m Learning Both) Continue reading on Medium »"
+      },
       {
         "id": "medium:f71d88c85ced1962aa62c7a4",
         "source": "medium",
