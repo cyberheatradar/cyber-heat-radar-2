@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-12T16:04:33.616145+00:00",
-  "as_of": "2026-12-12T16:00:00+00:00",
+  "generated_at": "2026-12-12T17:04:26.195227+00:00",
+  "as_of": "2026-12-12T17:00:00+00:00",
   "catalog_count": 32813,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -77,7 +77,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T21:08:09.146380+09:00",
-      "heat_score": 45.0,
+      "heat_score": 40.5,
       "permalink_id": "article-url-4e897eff3b0ce097e305dcd1",
       "primary_category": "incident",
       "public_article_id": "url:4e897eff3b0ce097e305dcd1",
@@ -105,7 +105,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T19:37:46.133739+09:00",
-      "heat_score": 45.0,
+      "heat_score": 40.5,
       "permalink_id": "article-url-483f937385b5f7fd4d1c8c23",
       "primary_category": "ai_security",
       "public_article_id": "url:483f937385b5f7fd4d1c8c23",
@@ -345,106 +345,6 @@
       "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
     },
     {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
-      "cves": [
-        "CVE-2026-140097"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T03:08:15.795310+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-05135b739b79bc5b3ed9981e",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:05135b739b79bc5b3ed9981e",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-12T01:41:37+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "summary_excerpt": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
-      "threat_actors": [],
-      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero/",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T02:54:10.944962+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-e220a79c9f1f8f1a1b297b38",
-      "primary_category": "ai_security",
-      "public_article_id": "url:e220a79c9f1f8f1a1b297b38",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        },
-        {
-          "color_family": "neutral",
-          "key": "cve",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-12T01:27:18+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Rapid7 Blog",
-      "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments. Rapid7’s existing behavioral detections identified and escalated this activity from day zero without requiring CVE-specific rule updates. Across more than 80 customer incidents, detections including Webshell - Discovery and User Enumeration , Webshell - IIS Spawns CMD For Reconnaissance , and Webshell - Commands Launched by Webserver surfaced post-exploitation activity immediately following initial payload execution. (For full vulnerability details, affected product matrices, mitigation guidance, and indicators of compromise, refer to Rapid7’s Emergent Threat Response advisory on CVE-2026-142748.) Detection strategy Vulnerability disclosures and exploit chains evolve rapidly, yet post-exploitation tradecraft on compromised web servers remains consistent. Rather than relying solely on exploit-specific signatures or dynamic indicators of compromise (IOCs), Rapid7’s Threat Intelligence and Detection Engineering (TIDE) team anchors detection logic on web server processes spawning unexpected child shells and executing follow-on reconnaissance, staging, or external callback actions. Because these rules evaluate attacker behavior after code execution is achieved, detection coverage is already active when newly disclosed remote code execution vulnerabilities emerge. Across both Windows and Linux environments, TIDE also focuses on modeling scripted and AI-assisted attacker tradecraft. Threat actors increasingly leverage large language models (LLMs) and automated tooling to execute rapid, structured post-exploitation commands immediately after gaining a foothold. To detect these workflows without relying on static command strings, TIDE engineers multi-stage composite rules that correlate initial access with behavioral indicators such as automated command output delimiters, temporary-directory staging, host and SSH enumeration, credential harvesting, and out-of-band webhook or DNS callbacks. Technical analysis During the initial wave of NemesIIS exploitation, Rapid7 observed threat actors executing immediate command-line reconnaissance from compromised IIS worker processes ( w3wp.exe ) to verify code execution, inspect privilege context, and map network reachability. Three behavioral detections accounted for the majority of high-confidence escalations. Anchoring on the web server process boundary Under normal operation, web server processes such as w3wp.exe , httpd.exe , nginx.exe , apache , tomcat , and coldfusion.exe serve HTTP requests within their application runtime and rarely spawn interactive command interpreters ( cmd.exe , powershell.exe , pwsh.exe ) or standalone system discovery utilities. Scoping detection logic to child processes originating from web server parents filters out routine administrative activity while maintaining coverage across common web stacks. Webshell - Discovery and User Enumeration Immediately after achieving remote code execution, automated exploitation frameworks and human operators run local discovery commands to confirm execution and evaluate user privileges. During NemesIIS intrusions, Rapid7 observed threat actors executing whoami commands wrapped in custom output delimiters (such as cmd /c whoami&echo RCE: and NEMESIIS-RCE: ) directly from the web application context. Webshell - Discovery and User Enumeration monitors Windows web server processes ( w3wp.exe , apache , tomcat , nginx.exe , httpd.exe , coldfusion.exe ) spawning command shells ( cmd.exe , powershell.exe , pwsh.exe ) or native discovery binaries ( whoami.exe , quser.exe ) to execute situational awareness commands: Identity and active session checks: Execution of whoami or quser to determine current privilege levels and logged-on user sessions. Local and domain account enumeration: Invocations of net or net1 querying local or domain users and administrative groups ( net user , net group , administrators , /domain ). Host and OS profiling: PowerShell invocations running systeminfo to inspect operating system build details and patch levels. Webshell - IIS Spawns CMD For Reconnaissance Where broad web server rules cover multiple server daemons, Webshell - IIS Spawns CMD For Reconnaissance targets IIS-specific post-exploitation behavior in which w3wp.exe spawns cmd.exe to map network interfaces, shares, or local IIS configuration: Network and host mapping: Command lines invoking ipconfig , whoami , or ping to verify local network interfaces and internal connectivity. Share and domain discovery: Execution of net view , net share , net computer , net config , or net user (excluding administrative account modification flags) to enumerate accessible network resources. IIS configuration inspection: Invocations of appcmd.exe from w3wp.exe to inspect application pools, sites, or bindings, while excluding routine maintenance operations such as application pool recycling or standard site listing. Webshell - Network Utility Launched by Web Server During early exploitation waves of newly disclosed vulnerabilities, threat actors and scanning frameworks frequently use native network utilities as low-friction proof-of-execution checks and out-of-band (OOB) validation mechanisms. Webshell - Network Utility Launched by Web Server detects Windows web server processes launching ping or nslookup via the command line. In the wild, payloads commonly invoke nslookup against actor-controlled domains to confirm blind remote code execution via DNS queries, or ping to verify egress and internal lateral reachability. Detection rule Parent process scope Targeted post-exploitation behavior Webshell - Discovery and User Enumeration w3wp.exe , apache , tomcat , nginx.exe , httpd.exe , coldfusion.exe Privilege, session, domain group, and OS profiling ( whoami , quser , net user/group , systeminfo ) Webshell - IIS Spawns CMD For Reconnaissance w3wp.exe spawning cmd.exe Network and share enumeration ( ipconfig , net view/share/computer ) and non-routine appcmd.exe inspection Webshell - Network Utility Launched by Web Server w3wp.exe , apache , tomcat , nginx.exe , httpd.exe , coldfusion.exe Out-of-band DNS callbacks and reachability probing ( nslookup , ping ) Rapid7 customers InsightIDR and Managed Detection and Response InsightIDR and Managed Detection and Response customers receive out-of-the-box behavioral detection coverage across Windows and Linux web environments. Rapid7 recommends installing the Insight Agent on all applicable internet-facing web servers to ensure full visibility into process creation telemetry, alongside applying Microsoft’s security updates for CVE-2026-142748. Active behavioral WebShell detections deployed across customer environments include: Windows OS Webshell - Discovery and User Enumeration Webshell - IIS Spawns CMD For Reconnaissance Webshell - Network Utility Launched by Web Server WebShell - Suspicious Execution with Webhook DNS Callback Webshell - Commands Launched by Webserver Linux OS WebShell - AI Smells Post-Exploitation WebShell - Java Staging and Post-Exploitation WebShell - Linux Reconnaissance and Network Discovery WebShell - System Enumeration and Credential Harvesting",
-      "summary_excerpt": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments. Rapid7’s existing behavioral detections identified and escalated this activity from day zero without requiring CVE-specific rule updates. Across more than 80 custo",
-      "threat_actors": [],
-      "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T01:52:08.928590+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-dffa5176fdbfb4076cd40f9a",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:dffa5176fdbfb4076cd40f9a",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-12T01:13:38+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Wiz Blog",
-      "summary": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
-      "summary_excerpt": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
-      "threat_actors": [],
-      "title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor"
-    },
-    {
       "ai_relevance": "primary",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
       "cves": [],
@@ -627,6 +527,90 @@
       "summary_excerpt": "It's the group's second takedown in two years. This time authorities seized less money but managed to apprehend a handful of members.",
       "threat_actors": [],
       "title": "International Police Take Down Chaos Ransomware, Arrest 4"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T06:22:07.081220+09:00",
+      "heat_score": 58.5,
+      "permalink_id": "article-url-c5bbfe2ac31776aab85e6a33",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:c5bbfe2ac31776aab85e6a33",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-12T06:02:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+      "summary_excerpt": "After pulling its customer-facing systems offline on December 3, Principal has spent more than a week trying to restore them.",
+      "threat_actors": [],
+      "title": "Cyberattack on investment giant Principal bars millions from accessing retirement accounts"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T05:37:07.528266+09:00",
+      "heat_score": 58.5,
+      "permalink_id": "article-url-1b26112c146fc375fa5d1501",
+      "primary_category": "incident",
+      "public_article_id": "url:1b26112c146fc375fa5d1501",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "incident",
+          "label": "Incident"
+        }
+      ],
+      "published_at": "2026-12-12T05:16:48+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "summary_excerpt": "Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers. [...]",
+      "threat_actors": [],
+      "title": "Ryanair data breach at payment provider impacts 500,000 passengers"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T05:24:21.828483+09:00",
+      "heat_score": 58.5,
+      "permalink_id": "article-url-2568a4b53447134c4182d753",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:2568a4b53447134c4182d753",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-12T04:31:02+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Register Security",
+      "summary": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+      "summary_excerpt": "'One of the most dangerous vulnerabilities I’ve seen in my career,' ThreatLocker CEO tells The Reg",
+      "threat_actors": [],
+      "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS"
     }
   ],
   "rising": [],
@@ -740,6 +724,41 @@
       "summary_excerpt": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
       "threat_actors": [],
       "title": "CVE-2026-0342: Palo Alto Networks PAN-OS"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T01:37:13.806936+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-0578992c795c5f0e1365249f",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:0578992c795c5f0e1365249f",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "red",
+          "key": "ttp",
+          "label": "TTP"
+        }
+      ],
+      "published_at": "2026-12-10T21:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "CISA Cybersecurity Advisories",
+      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability , for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) Catalog on Dec. 9, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework security updates and restart affected systems, prioritizing internet-facing IIS servers (including hosts with default IIS/ASP.NET configurations). After restarting, verify the security updates are properly installed and the .NET Framework version is correct. If unable to patch immediately, consider restricting access to internet-facing IIS servers where possible by configuring web application firewall (WAF) rules to block known exploitation attempts. Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations for additional guidance. Note: WAF rules are a temporary compensating control and do not replace patching. Identify third-party applications using vulnerable ASP.NET and apply vendor updates when available. The vulnerability affects the underlying ASP.NET runtime compilation pipeline, meaning it impacts any dependent third-party applications or web frameworks. After applying patches on internet-facing or potentially exposed IIS servers, rotate ASP.NET machine keys and then restart IIS (or the host) to apply the change. Monitor for signs of exploitation. Review WAF, reverse-proxy, and IIS logs (including HTTPERR logs) for anomalous HTTP requests containing encoded quotation marks, Unicode punctuation variants, or line separators in URL paths. Resources CISA recommends organizations review the following resources and apply necessary updates: Canadian Centre for Cyber Security (Cyber Centre): Critical vulnerability impacting Microsoft .NET Framework and ASP.NET New Zealand National Cyber Security Centre (NCSC-NZ): CVE-2026-142748 affecting .NET Framework ASP.NET United Kingdom National Cyber Security Centre (NCSC-UK): Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET Searchlight Labs: NemesIIS: The Path to RCE in Microsoft IIS Huntress: Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET Aikido: NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it VulnCheck: CVE-2026-142748: Microsoft .NET Framework RCE Analysis Tenable: CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework Wiz: NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know Rapid7: NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework Disclaimer The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any reference to specific commercial entities, products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply endorsement, recommendation, or favoring by CISA.",
+      "summary_excerpt": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Fr",
+      "threat_actors": [],
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching"
     },
     {
       "ai_relevance": "none",
@@ -920,36 +939,6 @@
       "summary_excerpt": "Stichting NLnet Labsが提供するUnboundには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416）- CVE-2026-129554 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：株式会社インターネットイニシアティブ 鈴木 健一 氏",
       "threat_actors": [],
       "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://security.paloaltonetworks.com/CVE-2026-0335",
-      "cves": [
-        "CVE-2026-0335"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T08:24:55.164082+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-1a78458cc59214802746434c",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:1a78458cc59214802746434c",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T07:20:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Palo Alto Security Advisories",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "CVE-2026-0335 Idira PAM Self-Hosted- Digital Vault: Improper Authorization Vulnerability (Severity: MEDIUM)"
     }
   ],
   "timeseries_status": {
@@ -973,29 +962,29 @@
     "【LATEST #1】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "【HOTTEST #1 / Heat 67.5】Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
     "【LATEST #2】Mobile Apps Are on the Front Line of Financial Cybercrime",
-    "【HOTTEST #2 / Heat 67.5】Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+    "【HOTTEST #2 / Heat 65】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "【LATEST #3】HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
-    "【HOTTEST #3 / Heat 67.5】Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero",
+    "【HOTTEST #3 / Heat 65】Mobile Apps Are on the Front Line of Financial Cybercrime",
     "【LATEST #4】NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-    "【HOTTEST #4 / Heat 67.5】Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor",
+    "【HOTTEST #4 / Heat 58.5】Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
     "【LATEST #5】Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "【HOTTEST #5 / Heat 65】AI-powered cyberattacks can be disrupted by Tetris, Breakout"
+    "【HOTTEST #5 / Heat 58.5】Zotero MCP Server Compromise Delivers Malfunctioning Windows and macOS Malware"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-09T16:00:00+00:00",
-    "last_as_of": "2026-12-12T16:00:00+00:00",
+    "first_as_of": "2026-12-09T17:00:00+00:00",
+    "last_as_of": "2026-12-12T17:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-12T16:00:00+00:00",
-  "heat_as_of": "2026-12-12T16:00:00+00:00",
+  "news_as_of": "2026-12-12T17:00:00+00:00",
+  "heat_as_of": "2026-12-12T17:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32813,
-  "last_published_at": "2026-12-13T01:04:48.552094+09:00",
-  "publication_slot_jst": "2026-12-13T01:00:00+09:00"
+  "last_published_at": "2026-12-13T02:04:40.888323+09:00",
+  "publication_slot_jst": "2026-12-13T02:00:00+09:00"
 }

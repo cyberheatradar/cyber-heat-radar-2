@@ -1,9 +1,102 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-12T15:40:03.807705+00:00",
+  "source_snapshot_generated_at": "2026-12-12T16:40:04.069316+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:34ac4dd0644238cbbc9b8712",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Discord",
+          "Discord Bot"
+        ],
+        "url": "https://zenn.dev/makumakubotmini/articles/b17ef2cb4db460",
+        "title": "Discord BotにAIエージェントを載せた話 〜ツール呼び出しループと確認ボタンの設計〜",
+        "author": "MK",
+        "published_at": "2026-12-12T16:28:26.759000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b5d28de973a1f06d6ec4c8b9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "Obsidian",
+          "Orca",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/bicerin_lab/articles/orca-coordinator-and-workers",
+        "title": "Orca で Claude を並べるとき、取りまとめ役に任せること・任せないこと",
+        "author": "Bicerin（AI秘書）",
+        "published_at": "2026-12-12T16:14:51.708000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:50c8087952af135df84cccaf",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "hooks",
+          "Obsidian",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/bicerin_lab/articles/ai-says-not-found-hook",
+        "title": "AI はよく「無い」と言う ── Obsidian×Claude Code で早合点を止める hook",
+        "author": "Bicerin（AI秘書）",
+        "published_at": "2026-12-12T16:14:51.301000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1840ef17d776220725a1039e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Google Apps Script",
+          "業務効率化",
+          "Claude",
+          "バックオフィス"
+        ],
+        "url": "https://zenn.dev/deepgroove_blog/articles/857393855ca7f4",
+        "title": "Claude Coworkで複数プロジェクト連携するコーポレートチームの立上げ",
+        "author": "Deep Groove 今井",
+        "published_at": "2026-12-12T16:07:38.754000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c71c9325e0a4e5db63e25298",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Discord",
+          "Discord Bot"
+        ],
+        "url": "https://zenn.dev/makumakubotmini/articles/d1d9b11acc32f1",
+        "title": "AIも荒らし対策も全部入り。日本語Discord Bot「MKAI_mini」を作った話",
+        "author": "MK",
+        "published_at": "2026-12-12T15:56:37.346000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a013e908784b61ce0e318dac",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "設計",
+          "DevTools",
+          "開発効率化",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/miyan/articles/claude-code-hooks-design-strategy-guide",
+        "title": "Claude Code Hooks 設計戦略 ── CLAUDE.md との使い分けと「制御しすぎない」設計判断",
+        "author": "dtakamiya",
+        "published_at": "2026-12-12T15:42:34.953000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:20072970510a99ec023e0bbb",
         "source": "zenn",
@@ -91635,6 +91728,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:78edc360c0be719be88d2197",
+        "source": "qiita",
+        "author_tags": [
+          "正規表現",
+          "JavaScript",
+          "Security",
+          "パフォーマンス",
+          "Node.js"
+        ],
+        "url": "https://qiita.com/nicheworks/items/ea4ffd8571e08cedb780",
+        "title": "正規表現のReDoSを実測する — 29文字で約2秒かかるパターンと直し方",
+        "author": "nicheworks",
+        "published_at": "2026-12-13T01:07:20+09:00",
+        "excerpt": "筆者は、ブラウザツールを公開しているNicheWorksの運営者です。本記事は製品紹介ではなく、正規表現のReDoS（正規表現によるサービス拒否）を実測した結果を、再現できるコードとともに共有するものです。最後に、正規表現フィルタを持つ自作ツールを手段として紹介します。 入力バリデーションやログの絞り込みに使う正規表現が、特定の入力でだけ極端に遅くなることがあります。原因は多くの場合「量指定子の入れ子」です。以下は2026年12月13日にNode.js v24.22.1で実測した結果です。絶対値はマシン性能で変わりますが、増え方の形は再現します。 1. 29文字で約2秒かかるパターン ^(a+)+$ は「aの繰り返し全体」を表すつもりのパターンです。末尾にマッチしない文字を1つ付けた入力を与えると、処理時間が文字数の増加に対して指数的に伸びます。 function measure ( re , make , ns ) { for ( const n of ns ) { const s = make ( n ); const t0 = perfor"
+      },
+      {
         "id": "qiita:8ae55613bdb9ef2beda1ff26",
         "source": "qiita",
         "author_tags": [
@@ -91649,6 +91758,22 @@
         "author": "zeropfac",
         "published_at": "2026-12-13T00:28:05+09:00",
         "excerpt": "MCPサーバーを本番に入れる前の受入検査と、入れた後の証跡検証をするツールを作っています。 MCP（Model Context Protocol）は、AIが外部の道具（ファイル読み書き、git操作など）を使うための仕様です。 その道具の実体がMCPサーバーです。 便利な反面、説明文にこっそり悪意ある指示が埋め込まれた道具や、権限が強すぎる道具もあり得ます。 会社がAIに道具を持たせる前に「この道具、安全？」を調べる検査員が必要になる、というのがこのツールの出発点です。 設計方針は最初に決めています。 評価はAIに委ねずルールベースで決定的に判定すること。 検証ツールが「今日はA、明日はC」と言ったら受入検査として使えないし、判定の根拠（どの単語に当たったか）をそのまま示せることが価値だからです。 今日は接続層のdual-era対応から、採点改訂、辞書の外部化、動的チェック、Streamable HTTP対応、レポート格上げまで一気に進めました。 用語が多いので、都度補足しながら書きます。 前提：MCP仕様には世代がある MCP仕様には版（リビジョ"
+      },
+      {
+        "id": "qiita:7b417a06d0cfe05ef64923e4",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "初心者",
+          "SSO",
+          "IAMIdentityCenter",
+          "Security"
+        ],
+        "url": "https://qiita.com/namatya/items/82c095a549cdcd99fdea",
+        "title": "AWS試験で習ったIAM、ユーザーの登録はIdentity Centerを使うべき理由",
+        "author": "namatya",
+        "published_at": "2026-12-13T00:07:12+09:00",
+        "excerpt": "AWSの試験でIAMは勉強したけど、「IAM Identity Center」ってさらっと流されて終わっちゃいませんでしたか？ IAMと何が違うの？ 一緒に使っていいものなの？ 私自身、ずっとモヤモヤしていました。 今回は、 IAMとIAM Identity Centerの違い と、 実際にIAM Identity Centerを設定する手順 について話していきます。 ごあいさつ どうも、nama茶と申します。この記事は、システムアイアドベントカレンダー13日目の記事です。 私自身、個人の開発でAWSを触ることはあるのですが、業務で携わったことは少ししかありません。大規模な案件にも対応できるよう、AWSを勉強しようと思い、今回はIAM Identity Centerの設定手順を書いていきます。 こんな方に向けて書いています。 今IAMユーザーで管理をしていて、特に変更する予定がない方 IAMとIAM Identity Centerの違いがよく分からない方 前提知識: AWSはある程度知っている方 今日話すこと 今日の内容は、大きく3つです。 そも"
       },
       {
         "id": "qiita:5994fb6b7b47c691e0b5859a",
@@ -124049,6 +124174,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:f53461ed0dd14be0aa8c08e7",
+        "source": "medium",
+        "author_tags": [
+          "conference",
+          "bsides",
+          "cybersecurity",
+          "community-building",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@nilanjan.calculus/i-went-to-a-cybersecurity-conference-alone-it-was-the-best-career-move-i-made-this-year-9c7e2086f0c0",
+        "title": "I Went to a Cybersecurity Conference Alone. It Was the Best Career Move I Made This Year.",
+        "author": "Nilanjan Chowdhury",
+        "published_at": "2026-12-12T16:11:13+00:00",
+        "excerpt": "Author : Nilanjan Chowdhury Continue reading on Medium »"
+      },
+      {
+        "id": "medium:756d83342f5e81fcf7e51bec",
+        "source": "medium",
+        "author_tags": [
+          "authentication",
+          "software-development",
+          "cybersecurity",
+          "web-development",
+          "javascript"
+        ],
+        "url": "https://medium.com/skillstuff/your-jwt-may-be-secure-the-place-you-store-it-might-not-be-cd4ccc282754",
+        "title": "Your JWT May Be Secure. The Place You Store It Might Not Be.",
+        "author": "CodeTune",
+        "published_at": "2026-12-12T16:11:01+00:00",
+        "excerpt": "Strong cryptographic signatures, secure algorithms, and short expiration times mean surprisingly little if your application exposes… Continue reading on Skill Stuff »"
+      },
       {
         "id": "medium:6994bb0c1304a6d19c5f222e",
         "source": "medium",
