@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T10:04:54.898588+00:00",
-  "as_of": "2026-12-13T10:00:00+00:00",
+  "generated_at": "2026-12-13T11:04:36.117362+00:00",
+  "as_of": "2026-12-13T11:00:00+00:00",
   "catalog_count": 32818,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -210,7 +210,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T21:08:09.146380+09:00",
-      "heat_score": 40.5,
+      "heat_score": 32.4,
       "permalink_id": "article-url-4e897eff3b0ce097e305dcd1",
       "primary_category": "incident",
       "public_article_id": "url:4e897eff3b0ce097e305dcd1",
@@ -238,7 +238,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T19:37:46.133739+09:00",
-      "heat_score": 40.5,
+      "heat_score": 32.4,
       "permalink_id": "article-url-483f937385b5f7fd4d1c8c23",
       "primary_category": "ai_security",
       "public_article_id": "url:483f937385b5f7fd4d1c8c23",
@@ -707,36 +707,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/cve-2026-131530-cisco-email-gateway-exploitation/",
-      "cves": [
-        "CVE-2026-131530"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T19:40:01.748872+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-10bbbb4ed55e82097bf888ca",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:10bbbb4ed55e82097bf888ca",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T19:33:53+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530) appeared first on Help Net Security .",
-      "summary_excerpt": "Attackers are exploiting a vulnerability (CVE-2026-131530) in Cisco Secure Email Gateway that lets them run commands as root by sending a specially crafted email through the appliance, Cisco has warned. CVE-2026-131530 stems from weak safeguards in the code that the Anti-Spam engine of Cisco AsyncOS, the software that powers Secure Email Gateway, uses to parse email headers. “This vulnerability is due to insufficient protections in the email headers parsing logic. An attacker could exploit this … More → The post Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-20",
-      "threat_actors": [],
-      "title": "Attackers exploit Cisco Secure Email Gateway flaw that enables root access (CVE-2026-131530)"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
       "cves": [
         "CVE-2026-142748"
@@ -857,6 +827,36 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T19:37:32.776657+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-2db36b2ba0a762b68d1ca945",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:2db36b2ba0a762b68d1ca945",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T19:30:49+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, exploitation could expose sensitive … More → The post Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519) appeared first on Help Net Security .",
+      "summary_excerpt": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, exploitation could expose sensitive … More → The post Microsoft rushes out emergency patch for new ex",
+      "threat_actors": [],
+      "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://blog.talosintelligence.com/microsoft-oob-cve-2026-105519/",
       "cves": [
         "CVE-2026-105519"
@@ -947,19 +947,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T10:00:00+00:00",
-    "last_as_of": "2026-12-13T10:00:00+00:00",
+    "first_as_of": "2026-12-10T11:00:00+00:00",
+    "last_as_of": "2026-12-13T11:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T10:00:00+00:00",
-  "heat_as_of": "2026-12-13T10:00:00+00:00",
+  "news_as_of": "2026-12-13T11:00:00+00:00",
+  "heat_as_of": "2026-12-13T11:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32818,
-  "last_published_at": "2026-12-13T19:05:10.099349+09:00",
-  "publication_slot_jst": "2026-12-13T19:00:00+09:00"
+  "last_published_at": "2026-12-13T20:04:50.540317+09:00",
+  "publication_slot_jst": "2026-12-13T20:00:00+09:00"
 }

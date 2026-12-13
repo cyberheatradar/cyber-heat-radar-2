@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T09:40:04.692935+00:00",
+  "source_snapshot_generated_at": "2026-12-13T10:40:03.674063+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:e8d00aef4c032cc5458bd027",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Test",
+          "QA",
+          "Claude",
+          "リグレッションテスト"
+        ],
+        "url": "https://zenn.dev/kauche/articles/8bf74bb1e73085",
+        "title": "リグレッションテストほぼ自動化したやで (^_^)v",
+        "author": "亀井亮介@カウシェ",
+        "published_at": "2026-12-13T10:28:48.136000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bdb54212b29c0f61300592d4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Windows",
+          "Ollama",
+          "Qwen",
+          "ローカル LLM"
+        ],
+        "url": "https://zenn.dev/justin66/articles/fce4dba13abcb7",
+        "title": "私はAIに、暇な時間まで実装してしまった。完全オフラインAI「JPT」",
+        "author": "Justin",
+        "published_at": "2026-12-13T10:10:00+00:00",
+        "excerpt": "AIを使うのではなく、AIと暮らすことはできないだろうか。 そんなことを考えて、自分のPCの中にAIを住まわせました。名前は「JPT」。仕事を頼めばコードを書き、ファイルを読み書きし、画像まで描いてくれます。頭脳となるモデルは7Bから27Bまで、用途に合わせて選べます。しかも、インターネットに繋ぐ必要はありません。 そもそものきっかけは、ClaudeやChatGPT、ほかにもいろいろなAIを使っていく中で、「自分オリジナルの対話型AIが欲しい」と思うようになったことでした。 そして、仕事を頼んでいないときは、画面の中を歩き回っています。暇になると勝手にスロットを回しに行き、当たれば喜び、..."
+      },
+      {
+        "id": "zenn:59215c6849019f5158f51d98",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "情シス",
+          "業務効率化",
+          "Model Context Protocol",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/chukidx_dev/articles/mcp-client-safety-check",
+        "title": "Claude Code で MCP サーバーを使う前に確かめる5点 — 設定の置き場所・許可の出し方・渡る情報",
+        "author": "中小DXラボ(chukidx)",
+        "published_at": "2026-12-13T09:46:58.648000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:93981a65dd20fa72724a1715",
         "source": "zenn",
@@ -93294,6 +93342,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:7de8a3e4ab4b894848ea358f",
+        "source": "qiita",
+        "author_tags": [
+          "etcd",
+          "分散システム",
+          "Security",
+          "インフラ",
+          "設計"
+        ],
+        "url": "https://qiita.com/kinop3/items/ab3f357225f6e8a82f60",
+        "title": "【設計＆構築：443/TCP GW_1】443/TCP 多重化 × etcd 証明書同期 × Keepalived 冗長化の本番構成（選定理由・セキュリティ・反映設計）",
+        "author": "kinop3",
+        "published_at": "2026-12-13T19:08:24+09:00",
+        "excerpt": "皆さまこんにちは。初見の方は、初めまして。普段はマネジメントや別事業をしつつ、インフラからアプリまで何でもこなす現場のIT何でも屋です。 本記事は「そのまま本番で使える構成」を自分の備忘録も兼ねて整理する 【設計＆構築】シリーズ の第1回です。 第1回では なぜこの構成・選定にしたのかという設計思想とセキュリティ を深掘りします。 第0回で構築した sslh ＋ H2O （ Keepalived 2ノード冗長化）＋ etcd （3ノード mTLS/RBAC） 構成について、 コンポーネントの選定理由、セキュリティ設計、無停止反映ルール、法人利用時の現実的な補完点 を解説します。 1. 主要コンポーネントの選定理由 1.1 入口判別： sslh vs HAProxy sslh を採用した理由 接続の先頭バイトを見てプロトコル（SSH / OpenVPN / TLS 等）を判別する単一目的・軽量な設計で、設定がシンプルに保てます。 HAProxy との棲み分け HAProxy は SNI 判別や L7 ルーティング、ヘルスチェックに強い反面、入口のプ"
+      },
+      {
         "id": "qiita:0befa7eeb716bbbfe315d023",
         "source": "qiita",
         "author_tags": [
@@ -126516,6 +126580,52 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:4528f8250ed36b03b4fae387",
+        "source": "medium",
+        "author_tags": [
+          "zitadel",
+          "cve2026110796",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@denizhalil/cve-2026-110796-critical-authentication-bypass-in-zitadel-explained-2850248674de",
+        "title": "CVE-2026–110796: Critical Authentication Bypass in ZITADEL Explained",
+        "author": "Deniz Halil",
+        "published_at": "2026-12-13T10:11:31+00:00",
+        "excerpt": "Identity and Access Management (IAM) systems sit at the very heart of modern cloud-native security. When an IAM platform suffers from a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3a9558ebda5b87c860d007d9",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "quantum-computing",
+          "technology",
+          "ai",
+          "careers"
+        ],
+        "url": "https://taimurcloud123.medium.com/5-cybersecurity-trends-you-cannot-ignore-in-2027-0bbd07fdd15d",
+        "title": "5 Cybersecurity Trends You Cannot Ignore in 2027 ..",
+        "author": "Taimur Ijlal",
+        "published_at": "2026-12-13T10:10:13+00:00",
+        "excerpt": "From autonomous cyberattacks to quantum risk, here is how I believe the cybersecurity industry will evolve in 2027 .. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:aedf5ab1e96a9765e6c5c12e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "docker",
+          "postgresql",
+          "machine-learning",
+          "phishing"
+        ],
+        "url": "https://medium.com/@240404026/g%C3%BCvenlink-bir-linke-t%C4%B1klamadan-sahte-olup-olmad%C4%B1%C4%9F%C4%B1n%C4%B1-anlamak-1d4be3654dba",
+        "title": "GüvenLink: Bir Linke Tıklamadan Sahte Olup Olmadığını Anlamak",
+        "author": "Fatma Yegit",
+        "published_at": "2026-12-13T09:55:09+00:00",
+        "excerpt": "GüvenLink ile sahte linkleri tıklamadan tanımak Continue reading on Medium »"
+      },
       {
         "id": "medium:91c371d2d82dcb8ce30f70f1",
         "source": "medium",
