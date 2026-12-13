@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T03:40:03.378838+00:00",
+  "source_snapshot_generated_at": "2026-12-13T04:40:03.272508+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:06800e975640add6c3f0324c",
+        "source": "zenn",
+        "author_tags": [
+          "Rails",
+          "Cloud Run",
+          "個人開発",
+          "Security",
+          "rackattack"
+        ],
+        "url": "https://zenn.dev/hiiragi/articles/rack_attack_cloud_run_ip",
+        "title": "口コミにレート制限を入れたら、別々のユーザーが同じIP扱いになった。",
+        "author": "柊",
+        "published_at": "2026-12-13T04:38:39.936000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ad738b1495211a8821031b3c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "プロンプト",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/qwerewq/articles/ec8809168f1a8d",
+        "title": "プロンプトエンジニアリングの鉄則 ― 課題解決・バイブコーディング・作業のスキル化",
+        "author": "モスクラブバーガー",
+        "published_at": "2026-12-13T04:12:54.513000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:51ebaeaf3efb11011cfad0d1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "Google Cloud",
+          "Vertex AI",
+          "Gemini"
+        ],
+        "url": "https://zenn.dev/unote/articles/verify-ai-detectcontent-ga",
+        "title": "Vertex AIの「Verify AI」がGA。AI生成画像とC2PA来歴を1発で判定する",
+        "author": "Unote",
+        "published_at": "2026-12-13T04:10:36.579000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:77dc82751a518c96fa46d7a8",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Node.js",
+          "video",
+          "Model Context Protocol",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/texthuman/articles/9eae6488f1edf9",
+        "title": "AI動画のキャラクター置換（Character Swap）でチラつきを防ぐ事前監査＆プロンプト設計をゼロ依存MCPサーバーで作ってみた",
+        "author": "TextHuman",
+        "published_at": "2026-12-13T03:59:27.753000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:dd2b893bc78789a53fc00fcd",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "開発生産性",
+          "Agent",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/aiwatch_jp/articles/agent-flow-adoption",
+        "title": "AIエージェント導入の判断基準──任せていい仕事、まだ任せない仕事",
+        "author": "AIウォッチ",
+        "published_at": "2026-12-13T03:45:10.301000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:298150f74b71feeb3c9aa21e",
         "source": "zenn",
@@ -92813,6 +92892,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:db1db4924cc0d29006a9b970",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "Python",
+          "Security",
+          "個人開発",
+          "AI"
+        ],
+        "url": "https://qiita.com/zeropfac/items/26d02e4344ff6885d826",
+        "title": "MCP検証ツール：実在サーバー15件を検査したら、FAILの半分は自分のツールのせいだった",
+        "author": "zeropfac",
+        "published_at": "2026-12-13T13:11:08+09:00",
+        "excerpt": "MCPサーバーを本番に入れる前の受入検査と、入れた後の証跡検証をするツールを作っています。 MCP（Model Context Protocol）は、AIが外部の道具（ファイル読み書き、git操作など）を使うための仕様で、道具の差し込み口の規格です。 その道具の実体がMCPサーバーです。 前々回の記事では採点の誤検知を直し、 前回は「実在サーバーを検査する前に、安全ガードを付けた話」を書きました。 今回はその続きで、実際に実在サーバー15件を検査してみて、何に気づいて、何を改善したか、という話です。 検証の進め方 前回決めた安全原則どおり、検証はこうしました。 オープンソースのMCPサーバーを自分のPC（WSL AlmaLinux）に持ってきて、ローカルで起動して検査する 閉じたリモートサービスにはtools/list（道具の一覧取得）による静的チェックのみ。 ツールを呼び出さない 静的チェックというのは、ツールを実行せずに、 説明文や申告（annotations：そのツールが読み取り専用か、破壊的か、といった自己申告）を読んで評価する検査です。"
+      },
+      {
+        "id": "qiita:a6283c4dac7f5f0e4050a8b0",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "Python",
+          "Security",
+          "個人開発",
+          "AI"
+        ],
+        "url": "https://qiita.com/zeropfac/items/39cb4e94224287c59a8f",
+        "title": "MCP検証ツール：実在サーバーを検査する前に、安全ガードを付けた話",
+        "author": "zeropfac",
+        "published_at": "2026-12-13T13:05:39+09:00",
+        "excerpt": "MCPサーバーを本番に入れる前の受入検査と、入れた後の証跡検証をするツールを作っています。 MCP（Model Context Protocol）は、AIが外部の道具（ファイル読み書き、git操作など）を使うための仕様で、道具の差し込み口の規格です。 その道具の実体がMCPサーバーです。 前回の記事では、採点の誤検知を直した話を書きました。 今回はその続きで、「実在のMCPサーバー20件を検査してみよう」と始めたところで立ち止まり、検証の進め方自体を見直した話です。 きっかけ：「これ、相手のサーバーで実行してない？」 実在サーバーの実測を始めたとき、ふと不安になりました。 このツールは3層モデルです。 第1層：入れる前の審査（説明文や申告を読む静的チェック。tools/listで道具の一覧を取得するだけ） 第2層：入れた後の振る舞い確認（実際にツールを呼び出す動的チェック） 第3層：記録の正しさ確認（ハッシュチェーンによる証跡検証） 第2層は「実際にツールを呼び出す」検査です。 自分の環境で起動したサーバーなら問題ありません。 でも、第三者が運用"
+      },
+      {
         "id": "qiita:fca6d86e0fa5ccf478eb811c",
         "source": "qiita",
         "author_tags": [
@@ -125720,6 +125831,50 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:2a8f8665b46ffe103e7ff3a2",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "mac",
+          "apple",
+          "malware",
+          "macos"
+        ],
+        "url": "https://medium.com/macoclock/your-mac-thinks-a-second-monitor-is-plugged-in-a-hacker-put-it-there-57814ee963fe",
+        "title": "Your Mac Thinks a Second Monitor Is Plugged In. A Hacker Put It There.",
+        "author": "Anup Karanjkar",
+        "published_at": "2026-12-13T04:20:40+00:00",
+        "excerpt": "LawfulRAT poses as a trading app and signs in to your accounts from your own Mac. Five Terminal checks show if it’s on yours. Continue reading on Mac O’Clock »"
+      },
+      {
+        "id": "medium:85de463436aedfef968ae69b",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "programming",
+          "artificial-intelligence",
+          "software-development",
+          "github"
+        ],
+        "url": "https://medium.com/@kdjayakody/github-repos-are-hiding-ai-agent-malware-check-yours-6864fa667966",
+        "title": "GitHub Repos Are Hiding AI Agent Malware. Check Yours",
+        "author": "KD Jayakody",
+        "published_at": "2026-12-13T03:55:32+00:00",
+        "excerpt": "A campaign called AI Hulud plants files that Claude Code, Gemini CLI and Cursor run when you open a folder. Here’s what to look for first. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:eb1f4d8d2b791ecb5cfc879f",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@Divarizkyalfitrah/lab-16-cors-vulnerability-eksploitasi-basic-origin-reflection-untuk-pencurian-api-key-8411daa58f3c",
+        "title": "Lab 16 CORS Vulnerability: Eksploitasi Basic Origin Reflection untuk Pencurian API Key",
+        "author": "Diva Rizky Alfitrah",
+        "published_at": "2026-12-13T03:27:27+00:00",
+        "excerpt": "Disclaimer Continue reading on Medium »"
+      },
       {
         "id": "medium:dcee367b636582b8d3b7b1bf",
         "source": "medium",
