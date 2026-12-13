@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T12:04:43.828344+00:00",
-  "as_of": "2026-12-13T12:00:00+00:00",
+  "generated_at": "2026-12-13T13:04:52.057317+00:00",
+  "as_of": "2026-12-13T13:00:00+00:00",
   "catalog_count": 32818,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -16,7 +16,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-13T16:37:39.105322+09:00",
-      "heat_score": 65.0,
+      "heat_score": 58.5,
       "permalink_id": "article-url-69e168621df9b11b8fb1f7cf",
       "primary_category": "threat_campaign",
       "public_article_id": "url:69e168621df9b11b8fb1f7cf",
@@ -49,7 +49,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-13T15:22:16.359275+09:00",
-      "heat_score": 65.0,
+      "heat_score": 58.5,
       "permalink_id": "article-url-75349585bb01691b23f64ee5",
       "primary_category": "other",
       "public_article_id": "url:75349585bb01691b23f64ee5",
@@ -303,7 +303,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-13T16:37:39.105322+09:00",
-      "heat_score": 65.0,
+      "heat_score": 58.5,
       "permalink_id": "article-url-69e168621df9b11b8fb1f7cf",
       "primary_category": "threat_campaign",
       "public_article_id": "url:69e168621df9b11b8fb1f7cf",
@@ -336,7 +336,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-13T15:22:16.359275+09:00",
-      "heat_score": 65.0,
+      "heat_score": 58.5,
       "permalink_id": "article-url-75349585bb01691b23f64ee5",
       "primary_category": "other",
       "public_article_id": "url:75349585bb01691b23f64ee5",
@@ -612,41 +612,6 @@
   "persistent_hot": [
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T01:37:13.806936+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-0578992c795c5f0e1365249f",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:0578992c795c5f0e1365249f",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "red",
-          "key": "ttp",
-          "label": "TTP"
-        }
-      ],
-      "published_at": "2026-12-10T21:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CISA Cybersecurity Advisories",
-      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Framework versions, depending on the underlying Windows release: .NET Framework 3.5, 4.6.2, 4.7, 4.7.1, 4.7.2, 4.8, and 4.8.1. Consult Microsoft’s guidance, .NET Framework Remote Code Execution Vulnerability , for additional information on identifying affected versions and security updates. CISA added CVE-2026-142748 to its Known Exploited Vulnerabilities (KEV) Catalog on Dec. 9, 2026. Actions to Take CISA urges organizations to immediately take the following actions to help defend their networks: Apply Dec. 8, 2026 .NET Framework security updates and restart affected systems, prioritizing internet-facing IIS servers (including hosts with default IIS/ASP.NET configurations). After restarting, verify the security updates are properly installed and the .NET Framework version is correct. If unable to patch immediately, consider restricting access to internet-facing IIS servers where possible by configuring web application firewall (WAF) rules to block known exploitation attempts. Consult Microsoft’s Addressing CVE-2026-142748: upgrade guidance and Azure WAF mitigations for additional guidance. Note: WAF rules are a temporary compensating control and do not replace patching. Identify third-party applications using vulnerable ASP.NET and apply vendor updates when available. The vulnerability affects the underlying ASP.NET runtime compilation pipeline, meaning it impacts any dependent third-party applications or web frameworks. After applying patches on internet-facing or potentially exposed IIS servers, rotate ASP.NET machine keys and then restart IIS (or the host) to apply the change. Monitor for signs of exploitation. Review WAF, reverse-proxy, and IIS logs (including HTTPERR logs) for anomalous HTTP requests containing encoded quotation marks, Unicode punctuation variants, or line separators in URL paths. Resources CISA recommends organizations review the following resources and apply necessary updates: Canadian Centre for Cyber Security (Cyber Centre): Critical vulnerability impacting Microsoft .NET Framework and ASP.NET New Zealand National Cyber Security Centre (NCSC-NZ): CVE-2026-142748 affecting .NET Framework ASP.NET United Kingdom National Cyber Security Centre (NCSC-UK): Active exploitation of vulnerability affecting Microsoft .NET Framework ASP.NET Searchlight Labs: NemesIIS: The Path to RCE in Microsoft IIS Huntress: Exploitation of NemesIIS (CVE-2026-142748) Targets IIS Servers Running ASP.NET Aikido: NemesIIS: Critical IIS and ASP.NET RCE, affected versions and how to fix it VulnCheck: CVE-2026-142748: Microsoft .NET Framework RCE Analysis Tenable: CVE-2026-142748 (NemesIIS): Frequently Asked Questions About Remote Code Execution in Microsoft IIS and ASP.NET Framework Wiz: NemesIIS - Critical ASP.NET Remote Code Execution Vulnerability (CVE-2026-142748): Everything you need to know Rapid7: NemesIIS (CVE-2026-142748): Critical Unauthenticated Remote Code Execution In Microsoft .NET Framework Disclaimer The information in this report is being provided “as is” for informational purposes only. CISA does not endorse any commercial entity, product, company, or service, including any entities, products, or services linked within this document. Any reference to specific commercial entities, products, processes, or services by service mark, trademark, manufacturer, or otherwise, does not constitute or imply endorsement, recommendation, or favoring by CISA.",
-      "summary_excerpt": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Fr",
-      "threat_actors": [],
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
       "cves": [
         "CVE-2026-142748"
@@ -704,36 +669,6 @@
       "summary_excerpt": "株式会社GROWIが提供するGROWIには、次の脆弱性が存在します。 権限チェックの欠如（CWE-862）- CVE-2026-144686 この脆弱性情報は、下記の方が製品開発者に直接報告し、製品開発者との調整を経て、製品利用者への周知を目的にJVNでの公表に至りました。 報告者：木部 昌平 氏",
       "threat_actors": [],
       "title": "GROWIにおける権限チェックの欠如の脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
-      "cves": [
-        "CVE-2026-142748"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T21:52:33.434713+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-1afb1c647d327862f90bb3a9",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:1afb1c647d327862f90bb3a9",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T21:24:19+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748) appeared first on Help Net Security .",
-      "summary_excerpt": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that o",
-      "threat_actors": [],
-      "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)"
     },
     {
       "ai_relevance": "none",
@@ -914,6 +849,66 @@
       "summary_excerpt": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
       "threat_actors": [],
       "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T14:24:03.519845+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-95ba4e296d00127534af754a",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:95ba4e296d00127534af754a",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T14:03:54+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "summary_excerpt": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
+      "threat_actors": [],
+      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T03:52:35.466462+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-9c4e2559dc9615d91183f36e",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:9c4e2559dc9615d91183f36e",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T03:44:25+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "summary_excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
+      "threat_actors": [],
+      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
     }
   ],
   "timeseries_status": {
@@ -935,9 +930,9 @@
   },
   "ticker_items": [
     "【LATEST #1】China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "【HOTTEST #1 / Heat 65】China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "【HOTTEST #1 / Heat 58.5】China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
     "【LATEST #2】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
-    "【HOTTEST #2 / Heat 65】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
+    "【HOTTEST #2 / Heat 58.5】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
     "【LATEST #3】退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
     "【HOTTEST #3 / Heat 58.5】EVE Online data breach exposes players' real-world identities",
     "【LATEST #4】EVE Online data breach exposes players' real-world identities",
@@ -947,19 +942,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T12:00:00+00:00",
-    "last_as_of": "2026-12-13T12:00:00+00:00",
+    "first_as_of": "2026-12-10T13:00:00+00:00",
+    "last_as_of": "2026-12-13T13:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T12:00:00+00:00",
-  "heat_as_of": "2026-12-13T12:00:00+00:00",
+  "news_as_of": "2026-12-13T13:00:00+00:00",
+  "heat_as_of": "2026-12-13T13:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32818,
-  "last_published_at": "2026-12-13T21:04:58.956564+09:00",
-  "publication_slot_jst": "2026-12-13T21:00:00+09:00"
+  "last_published_at": "2026-12-13T22:05:06.901295+09:00",
+  "publication_slot_jst": "2026-12-13T22:00:00+09:00"
 }
