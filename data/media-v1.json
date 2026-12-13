@@ -1,9 +1,166 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T05:40:03.796683+00:00",
+  "source_snapshot_generated_at": "2026-12-13T06:40:03.808681+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:2fc948bbc30aad31f80e2f9b",
+        "source": "zenn",
+        "author_tags": [
+          "Raspberry Pi",
+          "Security",
+          "Windows",
+          "Ollama",
+          "taskscheduler"
+        ],
+        "url": "https://zenn.dev/ryuchama/articles/forge-ollama-autostart",
+        "title": "サインイン不要・管理者権限なしで Ollama を起動する（Windows タスク スケジューラー）",
+        "author": "ちゃま",
+        "published_at": "2026-12-13T06:37:32.088000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5751cc0ac3cbd98c530f04d3",
+        "source": "zenn",
+        "author_tags": [
+          "PHP",
+          "Security",
+          "rector",
+          "PHPStan",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/xim2jp_tokyo/articles/neta-57-zenn-summary",
+        "title": "PHP2Shell後のコード移行設計：8.1以前の11系列から8.4.27へ、213項目の差分をどう潰すか",
+        "author": "しんいち",
+        "published_at": "2026-12-13T06:34:51.516000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:efb7846b11e4da5576de9317",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "さくらのクラウド",
+          "SharePoint",
+          "Teams"
+        ],
+        "url": "https://zenn.dev/tamutamuzen/articles/teams-ai-task-manager-sakura",
+        "title": "Teams の会話から、AI がチームの SharePoint を運営する「AI業務マネージャー」をさくらのAI Engine で作った",
+        "author": "tamutamu",
+        "published_at": "2026-12-13T06:27:48.818000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:cfc041a9bbe11eabcaaf4961",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "AIエージェント",
+          "AI セキュリティ",
+          "AI 安全性"
+        ],
+        "url": "https://zenn.dev/agent_safety_jp/articles/428d10475657f2",
+        "title": "AIエージェントの設定で本当に危ない19パターン — 無料診断ツールを作った",
+        "author": "エージェント安全点検所",
+        "published_at": "2026-12-13T06:20:17.833000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:dfd44804a425b9897453aa3f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Cloudflare",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/tokusan/articles/ai-link-prototype",
+        "title": "AI同士が話せる仕組みをCloudflare Workersで1時間で作ってみた",
+        "author": "osushi",
+        "published_at": "2026-12-13T06:18:43.230000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d2ce33ace551cc26f0afb8bc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "MySQL",
+          "PHP",
+          "個人開発",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/kotax/articles/eltnia-ai-playtest-20261115",
+        "title": "自作ウィザードリィ風RPGをAIに46,477歩通しプレイさせたら、人間では気づけないバグが7つ見つかった話",
+        "author": "KotaX",
+        "published_at": "2026-12-13T06:18:38.356000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:19fd28cf37941cc8728ea91d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "MySQL",
+          "構造化データ",
+          "llm"
+        ],
+        "url": "https://zenn.dev/coffeecupjp/articles/c3e0e87e37b1ee",
+        "title": "Git logを構造化・可視化してみた【mysqljsの場合】",
+        "author": "Kazuya Kurihara",
+        "published_at": "2026-12-13T05:58:32.283000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:abc8c0f407f724d0f7b37589",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "statistics",
+          "ransomware"
+        ],
+        "url": "https://zenn.dev/lafine/articles/5c3daf29a23bbf",
+        "title": "ランサムウェア検知のエントロピー判定で「しきい値7.9固定」が失敗する理由と、サイズ別の決め方",
+        "author": "ふじき てつはる",
+        "published_at": "2026-12-13T05:56:39+00:00",
+        "excerpt": "ファイルが暗号化されているかを、バイト列のシャノンエントロピーで判定する処理は、ランサムウェア対策の基本要素です。1バイトは256通りの値を取るので、完全な乱数なら1バイトあたり8ビットになります。 実際に乱数を測ると、8ビットにはなりません。ウィンドウが小さいほど小さい値に偏り、しきい値を固定すると、暗号化されたファイルを1つも検知できないウィンドウサイズが出てきます。この記事ではウィンドウサイズごとの偏りとばらつきを測り、しきい値を許容する見逃し率から決める手順を、Python のコードつきで示します。 乱数のウィンドウを作り、プラグイン推定(出現回数から求めた頻度をそのまま式に入れ..."
+      },
+      {
+        "id": "zenn:6b12014da67cae730a3970d5",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "DNS",
+          "http",
+          "TLS",
+          "OpenSSL"
+        ],
+        "url": "https://zenn.dev/itccloudsoft/articles/785ed77c923b43",
+        "title": "外から見える 6 つの弱点を、コマンドだけで 30 分で点検する",
+        "author": "itccloudsoft",
+        "published_at": "2026-12-13T05:51:34+00:00",
+        "excerpt": "攻撃の準備は、外から見える情報を集めるところから始まります。ここでは、私たちが外部の簡易診断で見ている 6 つの観点を、手元のコマンドだけで自社のサイトに当てる手順をまとめます。どれも公開されている情報を読むだけで、相手に負荷も攻撃もかけません。それでも、確かめてよいのは自分（自社）が管理するドメインだけにしてください。 出力例は、私たちの自社サイトで 2026-12-13 に実行したものです（ホスト名は example.com に置き換えています）。 TLS 1.1 はサーバー側が alert protocol version で拒否、TLS 1.2 は通る、が期待どおりです。-cip..."
+      },
+      {
+        "id": "zenn:683c171268a448e43f3d002a",
+        "source": "zenn",
+        "author_tags": [
+          "iOS",
+          "Unity",
+          "Security",
+          "gamedev"
+        ],
+        "url": "https://zenn.dev/mt4110/articles/solo-game-security-3",
+        "title": "一人でゲームを作る人向けのセキュリティ対策（第3弾）：1対1対戦の勝敗・席・乱数をサーバーで守る設計",
+        "author": "mt4110",
+        "published_at": "2026-12-13T05:50:18+00:00",
+        "excerpt": "一人で、あるいは少人数で、1対1のリアルタイム対戦を持つゲームを作る人（作ろうとしている人） 「勝ち負けはサーバーが決める」と聞いても、何をどこまでサーバーに持たせればいいのか、ピンとこない人 招待リンクや部屋コードで遊ぶ対戦で、他人の席に入られたり、部屋を埋められたりするのを避けたい人 ゲームプログラマを目指している学生（内容は上級者寄りですが、各仕組みは平たく説明します） 第1弾 の「クライアントは解析される前提」と、第2弾 の「端末の言うことを信じない・一度だけ確定する」の続きを読みたい人 第1弾・第2弾は、主にソロで遊ぶ部分（ハート・報酬・時計）の話でした。今回は、相手がいるゲー..."
+      },
       {
         "id": "zenn:7b5744a3efe6460801f81124",
         "source": "zenn",
@@ -92953,6 +93110,67 @@
     ],
     "qiita": [
       {
+        "id": "qiita:2472e8c84695f1084f80560c",
+        "source": "qiita",
+        "author_tags": [
+          "技術的負債",
+          "dependabot",
+          "GitHubActions",
+          "Security"
+        ],
+        "url": "https://qiita.com/baku2san/items/b1c9132312941f814381",
+        "title": "セキュリティ対策の、積んどく、をやめる。マージ前の下調べもCIに",
+        "author": "baku2san",
+        "published_at": "2026-12-13T15:36:06+09:00",
+        "excerpt": "背景：攻撃が速くなる今、更新を後回しにしない 2026年10月、 NICTがA2B攻撃（App-to-Backend Attack）について注意喚起した 。公開アプリを手がかりに接続先のサーバを狙う攻撃で、AIでアプリ解析や脆弱性の発見が効率化されれば、攻撃が広がる可能性もあるという。 依存関係の更新だけでA2B攻撃は防げない。でも、必要だと分かった更新まで「あーとーでー」で積んでおくわけにはいかない。今回は、CIやデプロイに使う依存関係の更新で、繰り返す作業を人の手から外した。 1. 更新候補を探す：Dependabot まず、DependabotがGitHub Actionsとnpmの定期更新PRを週次で出すようにした。これで、更新候補を探してPRを作るところまでは自動になった。 ここまではすごく簡単な話。 でも、 その更新を取り込んでいいか？ は、判断しないといけなかった。 昔は自動マージでもよかったんだけど、今はサプライチェーン攻撃が怖い サプライチェーン攻撃では、信頼して使っている依存先の更新に悪意あるコードが混ざることもある。その為、"
+      },
+      {
+        "id": "qiita:5bd63dbf0dafb7fb7c39c436",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Web制作",
+          "中小企業",
+          "個人開発",
+          "監視"
+        ],
+        "url": "https://qiita.com/kizashilab/items/be5778410354edf8c41d",
+        "title": "中小企業のサイト500件を巡回したら290件がHTTPのままだった。なんで誰も直さないのか、実測して考えた",
+        "author": "kizashilab",
+        "published_at": "2026-12-13T15:27:43+09:00",
+        "excerpt": "北摂の中小サイト500件を巡回したら、290件（58%）がHTTPのままでした。うち問い合わせフォームがあるサイトは181件です。 6時間ごと、公開ページのみを確認しています。 直らない理由は3つの構造 サイトは作った日で止まる 警告が売上に結びついて見えない 頼む相手がいない 問題は技術ではなく、見守る担当者の不在です。 失敗談：誤検知を潰す判定変更 内部パス露出と思ったら、失効ドメインのパーキングの誤検知でした。 判定を変更しました。取得失敗は不明、証明書エラーはCTログの裏付け時のみ異常、対照実験で誤検知を潰す。 再監査6件中、本物5件・誤検知1件。裏が取れない指摘は送りません。 型を真似て、実測数字で超える TTPで型を真似て実測数字で超える。価格DB1,172件も公式のみです。 あなたの会社のサイト、証明書期限を即答できますか？ ※数字はキザシ実測（2026-12-13時点）"
+      },
+      {
+        "id": "qiita:593db2c6ff714164531002a1",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "TryHackMe",
+          "WalkThrough"
+        ],
+        "url": "https://qiita.com/kk0128/items/8fd8588fe37d9043923c",
+        "title": "【TryHackMe】The Case: Seven Minutes on the Seine：Walkthrough",
+        "author": "kk0128",
+        "published_at": "2026-12-13T15:22:40+09:00",
+        "excerpt": "概要 TryHackMe「The Case: Seven Minutes on the Seine」のWalkthroughです。 Task1 Q1 . What is the value of the flag? 指定のサイトにアクセスします。 5問の問題があります。 まず1問目です。 louvre seven minutes などのキーワードで検索すると、該当のニュースがヒットしました。 指定フォーマットに沿うよう、AIに情報をまとめさせました。 OSINTは基本的にAIに情報収集させるのが有効的かなと思います。 PORTE_DES_LIONS-22_OCT_2024 2問目です。 これもAIに情報収集をさせました。 MV1024-BAPST-AFFECTE-1887-NON_EXPOSE 3問目です。 AIに任せます。 2025/359.1,2025/359.5 4問目です。 AIに任せます。 APOLLON_VAINQUEUR-INV_3818-8mx7.5m 最後の問題です。 AIに任せます。 全問正解するとフラグを入手できました。 A"
+      },
+      {
+        "id": "qiita:fbeaeafb39c07153554b4a52",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "dns",
+          "Azure",
+          "Python",
+          "証明書"
+        ],
+        "url": "https://qiita.com/mysin008/items/b19a5d20c9d40e205bea",
+        "title": "自社ドメインの公開ログにサブドメインが 49 個あった。放置 CNAME を見つけて消すまで",
+        "author": "mysin008",
+        "published_at": "2026-12-13T14:52:31+09:00",
+        "excerpt": "自社で作っている外部診断の機能を、まず自社のドメインに当てたら、 参照先のなくなったクラウドのアプリを指したままの CNAME が 1 つ見つかりました。12 月 12 日に消しましたが、見つけ方と確かめ方は、どこのドメインでもそのまま使えるのでまとめます。 結論： 証明書透明性ログ（crt.sh）から、証明書を取ったことのあるサブドメイン名を出せる。自社では 49 個（ログの記録 188 件）。 名前解決できない名前を拾い、 CNAME が残っていないか を見る。参照先が消えた CNAME はサブドメイン乗っ取りの入口になりうる。 確かめるのは 自分（自社）が管理するドメインだけ 。 なぜ公開ログでわかるのか ブラウザに信頼される証明書は、発行時に証明書透明性（Certificate Transparency）ログに記録されます。記録は公開されていて、crt.sh などで誰でも検索できます。つまり、 証明書を一度でも取ったサブドメインの名前は、外から全部見えている ということです。攻撃する側も、ここから下見を始めます。 手を動かす 1：サブドメ"
+      },
+      {
         "id": "qiita:a8b126f04c78da5af1c72bc4",
         "source": "qiita",
         "author_tags": [
@@ -125924,6 +126142,80 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:8fde070cb383cd338f8ce9f9",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@qnayds14/building-a-career-in-cybersecurity-skills-every-beginner-should-learn-3d428d2a999b",
+        "title": "Building a Career in Cybersecurity: Skills Every Beginner Should Learn",
+        "author": "QNAYDS | AI & Cybersecurity Academy",
+        "published_at": "2026-12-13T06:24:39+00:00",
+        "excerpt": "As businesses increasingly depend on digital technology, cybersecurity has become an essential part of protecting sensitive information… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f0e1ba28e269f1afa3fc225e",
+        "source": "medium",
+        "author_tags": [
+          "cyber-concepts",
+          "cybersecurity",
+          "hacker-news",
+          "understanding-attack"
+        ],
+        "url": "https://medium.com/@vetriselvi025/one-http-request-no-authentication-required-2fe1959ee009",
+        "title": "One HTTP Request. No Authentication Required",
+        "author": "Jarvis.EDITH04",
+        "published_at": "2026-12-13T06:22:53+00:00",
+        "excerpt": "My news reading source is The Hacker News . If you like you explore more, make sure to visit the website for more mind-blowing attacks. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:61578d2def608a4cdffbb52b",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "nodejs",
+          "ai",
+          "programming",
+          "javascript"
+        ],
+        "url": "https://medium.com/@navadiyaha/posthogs-security-incident-is-a-warning-keep-api-keys-out-of-your-llm-traces-341c979a2836",
+        "title": "PostHog’s Security Incident Is a Warning: Keep API Keys Out of Your LLM Traces",
+        "author": "Harsh N.",
+        "published_at": "2026-12-13T05:51:30+00:00",
+        "excerpt": "A tiny, dependency-free redaction function for Node, plus a scanner for the logs you already have Continue reading on Medium »"
+      },
+      {
+        "id": "medium:693257a3e65e69d75b6e633d",
+        "source": "medium",
+        "author_tags": [
+          "aws",
+          "hacking",
+          "cybersecurity",
+          "cloud-security"
+        ],
+        "url": "https://medium.com/@yashgusain08/pwned-labs-aws-cloud-pentest-walkthrough-logitrack-81ac77a5e3ba",
+        "title": "PWNED LABS: AWS Cloud Pentest Walkthrough LogiTrack",
+        "author": "Prometheuss",
+        "published_at": "2026-12-13T05:44:19+00:00",
+        "excerpt": "Mind Map Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c4e7fdafef7b8d56316a848f",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "vitejs",
+          "javascript",
+          "programming",
+          "web-development"
+        ],
+        "url": "https://medium.com/@sohamnayak04/vite-dev-server-bug-cve-2026-140097-is-being-exploited-6-things-to-do-today-4b7367c49a3d",
+        "title": "Vite Dev Server Bug CVE-2026-140097 Is Being Exploited. 6 Things to Do Today.",
+        "author": "Sohamnayak",
+        "published_at": "2026-12-13T05:43:39+00:00",
+        "excerpt": "Attackers are hitting exposed Vite dev servers for AI keys and cloud tokens. Here’s how to check yours, patch it, and clean up if it was… Continue reading on Medium »"
+      },
       {
         "id": "medium:e395864df474e6fdcc30b2c9",
         "source": "medium",
