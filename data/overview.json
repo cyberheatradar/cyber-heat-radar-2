@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T17:04:44.573508+00:00",
-  "as_of": "2026-12-13T17:00:00+00:00",
+  "generated_at": "2026-12-13T18:04:41.537819+00:00",
+  "as_of": "2026-12-13T18:00:00+00:00",
   "catalog_count": 32819,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -121,7 +121,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-13T03:07:46.353826+09:00",
-      "heat_score": 58.5,
+      "heat_score": 46.8,
       "permalink_id": "article-url-5c6824066ad9658c236c64c3",
       "primary_category": "incident",
       "public_article_id": "url:5c6824066ad9658c236c64c3",
@@ -149,7 +149,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-13T03:54:17.398996+09:00",
-      "heat_score": 40.5,
+      "heat_score": 32.4,
       "permalink_id": "article-url-8527323b3e8551f3efe73630",
       "primary_category": "defense_ops",
       "public_article_id": "url:8527323b3e8551f3efe73630",
@@ -344,34 +344,6 @@
       "summary_excerpt": "全日本空輸（ANA）の会員プログラム「ANAマイレージクラブ（AMC）」のシステムが2026年12月12日午前から停止している。同社広報は「不正アクセスの検知に伴い一時停止した」と説明しており、会員向けサービスは13日午後2時時点で利用できない状態が続いている。",
       "threat_actors": [],
       "title": "ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-13T03:07:46.353826+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-5c6824066ad9658c236c64c3",
-      "primary_category": "incident",
-      "public_article_id": "url:5c6824066ad9658c236c64c3",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-12-13T02:50:56+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "summary_excerpt": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
-      "threat_actors": [],
-      "title": "EVE Online data breach exposes players' real-world identities"
     },
     {
       "ai_relevance": "none",
@@ -598,6 +570,36 @@
       "summary_excerpt": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
       "threat_actors": [],
       "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
+      "cves": [
+        "CVE-2026-105519"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T19:37:32.776657+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-2db36b2ba0a762b68d1ca945",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:2db36b2ba0a762b68d1ca945",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T19:30:49+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, exploitation could expose sensitive … More → The post Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519) appeared first on Help Net Security .",
+      "summary_excerpt": "Admins who patched their Internet Information Services (IIS) servers against NemesIIS this week have another urgent update to install, because attackers are exploiting a separate IIS flaw that got an out-of-band fix on Thursday, Microsoft has warned. The vulnerability, CVE-2026-105519 (CVSS score 8.1), is a path equivalence bug that lets an unauthenticated attacker get around application access restrictions by sending a specially crafted request. “Depending on how an application is configured, exploitation could expose sensitive … More → The post Microsoft rushes out emergency patch for new ex",
+      "threat_actors": [],
+      "title": "Microsoft rushes out emergency patch for new exploited IIS vulnerability (CVE-2026-105519)"
     }
   ],
   "rising": [],
@@ -691,36 +693,6 @@
       "summary_excerpt": "[脆弱性の内容] 日立ディスクアレイシステムにおける管理ソフトウェア(Storage Navigator)に、権限昇格の脆弱性(CVE-2025-9480)が存在し、ストレージシステムの管理/保守に影響する可能性があります。",
       "threat_actors": [],
       "title": "日立ディスクアレイシステムにおける権限昇格の脆弱性(CVE-2025-9480)について"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T02:37:05.357531+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-2ae754d780f21b5551cbd949",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:2ae754d780f21b5551cbd949",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-11T02:14:11+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "summary_excerpt": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
-      "threat_actors": [],
-      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks"
     },
     {
       "ai_relevance": "none",
@@ -901,6 +873,36 @@
       "summary_excerpt": "株式会社キーエンスが提供するKV STUDIOおよびKV REPLAY VIEWERには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416） - CVE-2026-143798 この脆弱性情報は、下記の方がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：Michael Heinzl 氏",
       "threat_actors": [],
       "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.elastic.co/security-labs/threat-command/nemesiis-post-exploitation-hunting-iis",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T05:38:15.147305+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-c9cbe8a2c9c6c8d843e96f4f",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:c9cbe8a2c9c6c8d843e96f4f",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T05:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Elastic Security Blog",
+      "summary": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
+      "summary_excerpt": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
+      "threat_actors": [],
+      "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild"
     }
   ],
   "timeseries_status": {
@@ -926,27 +928,27 @@
     "【LATEST #2】China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
     "【HOTTEST #2 / Heat 58.5】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
     "【LATEST #3】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
-    "【HOTTEST #3 / Heat 58.5】EVE Online data breach exposes players' real-world identities",
+    "【HOTTEST #3 / Heat 56.77】CVE-2026-140097: Vite Vite",
     "【LATEST #4】退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
-    "【HOTTEST #4 / Heat 56.77】CVE-2026-140097: Vite Vite",
+    "【HOTTEST #4 / Heat 54】Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance",
     "【LATEST #5】EVE Online data breach exposes players' real-world identities",
-    "【HOTTEST #5 / Heat 54】Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
+    "【HOTTEST #5 / Heat 54】Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T17:00:00+00:00",
-    "last_as_of": "2026-12-13T17:00:00+00:00",
+    "first_as_of": "2026-12-10T18:00:00+00:00",
+    "last_as_of": "2026-12-13T18:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T17:00:00+00:00",
-  "heat_as_of": "2026-12-13T17:00:00+00:00",
+  "news_as_of": "2026-12-13T18:00:00+00:00",
+  "heat_as_of": "2026-12-13T18:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32819,
-  "last_published_at": "2026-12-14T02:04:59.358643+09:00",
-  "publication_slot_jst": "2026-12-14T02:00:00+09:00"
+  "last_published_at": "2026-12-14T03:04:56.056882+09:00",
+  "publication_slot_jst": "2026-12-14T03:00:00+09:00"
 }
