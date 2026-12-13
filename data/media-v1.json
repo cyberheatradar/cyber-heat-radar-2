@@ -1,9 +1,23 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T06:40:03.808681+00:00",
+  "source_snapshot_generated_at": "2026-12-13T07:40:03.945584+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:d83b3c08363b528b9fa25ca6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "API"
+        ],
+        "url": "https://zenn.dev/beatapi/articles/f37b2b8b45eb07",
+        "title": "Seedance 2.6 予告スペックと現行 HappyWan（45秒・70参照）・Seedance 2.5 API の実務設計比較",
+        "author": "BeatAPI",
+        "published_at": "2026-12-13T07:05:35.949000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:2fc948bbc30aad31f80e2f9b",
         "source": "zenn",
@@ -93110,6 +93124,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:09a1472f7dfc8722910bdecf",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "waf",
+          "ALB",
+          "http2",
+          "Security"
+        ],
+        "url": "https://qiita.com/gtakairo/items/ac0c6cb698b7ede33a70",
+        "title": "AWS WAFはTLS終端しない ― ALB・NLBとHTTP/2の関係を整理する",
+        "author": "gtakairo",
+        "published_at": "2026-12-13T16:04:57+09:00",
+        "excerpt": "はじめに AWS WAFを導入していれば、TLSやHTTP/2の実装に関する脆弱性も防げるのでしょうか。 この疑問を解消するには、AWS WAF・ALB・NLBがそれぞれどのような処理を担当しているのかを理解する必要があります。 1. AWS WAF自体にはTLS終端機能がない AWS WAF（Web Application Firewall）は、HTTPリクエストを検査し、ルールに基づいて通信の許可・遮断などを行うサービスです。 AWS WAF自体がTLS接続を確立したり、暗号化された通信を復号したりするわけではありません。 ALBと組み合わせる場合、TLS終端はALBが担当します。 ※論理的な処理関係を示した図です。 AWS WAFは、HTTPヘッダー、URI、クエリ文字列、リクエストボディなどを検査します。 独立したリバースプロキシではなく、ALBやCloudFrontなどと連携するリクエスト検査サービスとして理解するのが適切です。 2. TLS終端とHTTP/2の終端は別物 ALB（Application Load Balancer）とN"
+      },
+      {
+        "id": "qiita:823cda75d5238aadd440ff21",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "LLM",
+          "検証",
+          "Security",
+          "実測"
+        ],
+        "url": "https://qiita.com/dgtl_chika/items/e344f4164a8510480593",
+        "title": "今週の検証まとめ｜「本当だった」ものと、条件が付いたもの（2026年12月7日〜12月13日）",
+        "author": "dgtl_chika",
+        "published_at": "2026-12-13T15:59:33+09:00",
+        "excerpt": "今週（2026年12月7日〜12月13日）にXへ投稿した検証をまとめます📝 結論を先に書きます。 今週は「公称どおりだった」検証が多くありました。 ただ、ほとんどに条件が付きました。 速さの数字が本当でも、途中で打ち切られる仕様があったり、無料枠が残っていても中身のモデルが替わっていたりします。 測っていないことは、測っていないと書きます。 今週の検証ランキング 第1位｜RTK（出力圧縮） AIに渡すコマンド出力を圧縮する道具を、同じコマンドで比べました🧪 6コマンドの合計で、出力は73.9%減りました git log は98.4%減、find は97.2%減、grep は69.8%減でした 一方で、ファイルをそのまま読む read は0%減でした 条件もあります。git log は最新50件までで、マージコミットが告知なしに外れます 道具自身の節約表示（rtk gain）は今回の実測とは一致しませんでした 元ポスト： https://x.com/dgtl_chika/status/2130058539473473679 第2位｜Claude C"
+      },
+      {
+        "id": "qiita:380bb5cceaa1c282450058cc",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "SSL",
+          "TLS",
+          "Let’sEncrypt",
+          "AWS"
+        ],
+        "url": "https://qiita.com/gtakairo/items/11ba8a5ac166e9bd236e",
+        "title": "有料のSSL/TLS証明書は本当に必要なのか？ DV・OV・EVの違いと2029年の47日ルール",
+        "author": "gtakairo",
+        "published_at": "2026-12-13T15:49:13+09:00",
+        "excerpt": "はじめに SSL/TLSサーバー証明書には、Let's Encryptのように無料で取得できるものから、年間数万円、十数万円するものまで存在します。 しかし、高額な証明書を利用することで、HTTPS通信の安全性は向上するのでしょうか。 また、2029年にはパブリックTLSサーバー証明書の最大有効期間が47日まで短縮されます。 今回は、DV・OV・EV証明書の技術的な違いと、今後の証明書管理について整理します。 1. DV・OV・EV証明書の違い SSL/TLSサーバー証明書は、認証局（CA：Certificate Authority）が行う審査の内容によって、主に以下の3種類に分類されます。 項目 DV OV EV 正式名称 Domain Validation Organization Validation Extended Validation 日本語名称 ドメイン認証 組織認証 拡張認証 ドメイン管理権限の確認 ○ ○ ○ 組織の実在性確認 × ○ ○ より厳格な組織審査 × × ○ 通信の暗号化強度※ 同等 同等 同等 無料での取得 可能 "
+      },
+      {
         "id": "qiita:2472e8c84695f1084f80560c",
         "source": "qiita",
         "author_tags": [
@@ -126142,6 +126204,69 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:2dcb633e170c8855e759d24b",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "bug-bounty",
+          "desktop-app",
+          "hacks",
+          "appsec"
+        ],
+        "url": "https://gauravkdeore.medium.com/reading-isnt-obeying-until-it-is-how-an-ai-email-assistant-leaked-mail-data-without-sending-a-452400003c52",
+        "title": "Reading isn’t obeying, until it is: how an AI email assistant leaked mail data without sending a…",
+        "author": "gaurav kailas deore",
+        "published_at": "2026-12-13T07:14:12+00:00",
+        "excerpt": "One polite email, one AI inbox assistant, and three quiet ways mail data walked out the door without a single email being sent. Target and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ce7070c00030faa5517f9e59",
+        "source": "medium",
+        "author_tags": [
+          "patch-management",
+          "cybersecurity",
+          "microsoft",
+          "ransomware",
+          "ii"
+        ],
+        "url": "https://nexgentech.medium.com/iis-patch-order-nemesiis-iis2bleed-and-cve-2026-105519-e7abab548c1a",
+        "title": "IIS Patch Order: NemesIIS, IIS2Bleed and CVE-2026–105519",
+        "author": "Logesh",
+        "published_at": "2026-12-13T07:14:06+00:00",
+        "excerpt": "Ransomware now rides NemesIIS. Which update fixes which flaw, what order to use, and a script that ranks your servers Continue reading on Medium »"
+      },
+      {
+        "id": "medium:74a9e10d73954849a187a6de",
+        "source": "medium",
+        "author_tags": [
+          "zero-knowledge-proofs",
+          "security",
+          "cybersecurity",
+          "now-reading",
+          "web3"
+        ],
+        "url": "https://medium.com/@pasanmadhuranga333/end-to-end-cyber-defense-web3-threat-intelligence-system-hardening-reference-c40246bc420a",
+        "title": "End-to-End Cyber Defense, Web3 Threat Intelligence & System Hardening Reference",
+        "author": "Pasan Madhuranga",
+        "published_at": "2026-12-13T07:09:21+00:00",
+        "excerpt": "Security Reference · 2026 Continue reading on Medium »"
+      },
+      {
+        "id": "medium:78be042383e28eaaf03621fa",
+        "source": "medium",
+        "author_tags": [
+          "data-recovery",
+          "cybersecurity",
+          "incident-response",
+          "ransomware"
+        ],
+        "url": "https://tungtek.medium.com/sorry-ransomware-in-vietnam-preserve-evidence-before-you-restore-8aafb8effd96",
+        "title": ".SORRY Ransomware in Vietnam: Preserve Evidence Before You Restore",
+        "author": "TUNGTEK Tùng 0963509115",
+        "published_at": "2026-12-13T06:55:00+00:00",
+        "excerpt": "TUNGTEK received four recent intake reports involving files with a .SORRY extension. That count describes our own intake, not a nationwide… Continue reading on Medium »"
+      },
       {
         "id": "medium:8fde070cb383cd338f8ce9f9",
         "source": "medium",
