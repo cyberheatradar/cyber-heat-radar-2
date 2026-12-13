@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T03:04:33.548525+00:00",
-  "as_of": "2026-12-13T03:00:00+00:00",
+  "generated_at": "2026-12-13T04:04:52.124504+00:00",
+  "as_of": "2026-12-13T04:00:00+00:00",
   "catalog_count": 32816,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -246,7 +246,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T14:09:12.704422+09:00",
-      "heat_score": 40.5,
+      "heat_score": 32.4,
       "permalink_id": "article-url-a8f80b84465a8b236d363e1b",
       "primary_category": "ai_security",
       "public_article_id": "url:a8f80b84465a8b236d363e1b",
@@ -787,36 +787,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000193.html",
-      "cves": [
-        "CVE-2026-129554"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-10T17:09:54.157099+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-17b7794ce50660c2badca23f",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:17b7794ce50660c2badca23f",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-10T12:07:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "Stichting NLnet Labsが提供するUnboundには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416）- CVE-2026-129554 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：株式会社インターネットイニシアティブ 鈴木 健一 氏",
-      "summary_excerpt": "Stichting NLnet Labsが提供するUnboundには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416）- CVE-2026-129554 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：株式会社インターネットイニシアティブ 鈴木 健一 氏",
-      "threat_actors": [],
-      "title": "Stichting NLnet Labs製Unboundにおけるサービス運用妨害（DoS）につながる脆弱性"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/10/nemesiis-cve-2026-142748-exploitation/",
       "cves": [
         "CVE-2026-142748"
@@ -934,6 +904,36 @@
       "summary_excerpt": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
       "threat_actors": [],
       "title": "Fortinet warns of critical FortiManager flaw exploited in attacks"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1250/",
+      "cves": [
+        "CVE-2026-136817"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:55:00.668055+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-319daace1e8a5520a7cde728",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:319daace1e8a5520a7cde728",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "summary_excerpt": "This vulnerability allows remote attackers to execute arbitrary code on affected installations of Arista NG Firewall. Authentication is required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.2. The following CVEs are assigned: CVE-2026-136817.",
+      "threat_actors": [],
+      "title": "ZDI-26-1250: Arista NG Firewall upload Command Injection Remote Code Execution Vulnerability"
     }
   ],
   "timeseries_status": {
@@ -967,19 +967,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T03:00:00+00:00",
-    "last_as_of": "2026-12-13T03:00:00+00:00",
+    "first_as_of": "2026-12-10T04:00:00+00:00",
+    "last_as_of": "2026-12-13T04:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T03:00:00+00:00",
-  "heat_as_of": "2026-12-13T03:00:00+00:00",
+  "news_as_of": "2026-12-13T04:00:00+00:00",
+  "heat_as_of": "2026-12-13T04:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32816,
-  "last_published_at": "2026-12-13T12:04:49.494412+09:00",
-  "publication_slot_jst": "2026-12-13T12:00:00+09:00"
+  "last_published_at": "2026-12-13T13:05:06.670392+09:00",
+  "publication_slot_jst": "2026-12-13T13:00:00+09:00"
 }
