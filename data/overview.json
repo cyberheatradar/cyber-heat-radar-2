@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T15:04:50.960690+00:00",
-  "as_of": "2026-12-13T15:00:00+00:00",
-  "catalog_count": 32818,
+  "generated_at": "2026-12-13T16:05:00.647588+00:00",
+  "as_of": "2026-12-13T16:00:00+00:00",
+  "catalog_count": 32819,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,34 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://isc.sans.edu/diary/33618",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-14T00:22:08.045946+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-4b0046fd2c114ef17151b024",
+      "primary_category": "ai_security",
+      "public_article_id": "url:4b0046fd2c114ef17151b024",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-14T00:02:32+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SANS Internet Storm Center",
+      "summary": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+      "summary_excerpt": "ARTEX illustrates the emergence of AI-orchestrated intrusion activity, in which reconnaissance, exploitation, and follow-on decisions can be coordinated with limited human intervention. The central defensive question is how to observe and disrupt these adaptive sequences before they reach production systems.",
+      "threat_actors": [],
+      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
@@ -149,7 +177,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-13T00:37:04.693603+09:00",
-      "heat_score": 58.5,
+      "heat_score": 46.8,
       "permalink_id": "article-url-ae974a2158d68d1270d25445",
       "primary_category": "ai_security",
       "public_article_id": "url:ae974a2158d68d1270d25445",
@@ -259,41 +287,6 @@
       "summary_excerpt": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
       "threat_actors": [],
       "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T19:37:46.280908+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-1522aea5f2ad1804d47fb366",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:1522aea5f2ad1804d47fb366",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        },
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-12T18:44:28+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-      "summary_excerpt": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat",
-      "threat_actors": [
-        "Turla"
-      ],
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory"
     }
   ],
   "hottest": [
@@ -379,39 +372,6 @@
       "summary_excerpt": "Icelandic video game developer Fenris Creations warns it suffered a data breach affecting EVE Online players that allows a threat actor to link their in-game characters to their real-world identities. [...]",
       "threat_actors": [],
       "title": "EVE Online data breach exposes players' real-world identities"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-13T00:37:04.693603+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-ae974a2158d68d1270d25445",
-      "primary_category": "ai_security",
-      "public_article_id": "url:ae974a2158d68d1270d25445",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-13T00:16:54+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "summary_excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "threat_actors": [],
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
     },
     {
       "ai_relevance": "none",
@@ -608,6 +568,36 @@
       "summary_excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and req",
       "threat_actors": [],
       "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/",
+      "cves": [
+        "CVE-2026-0342"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T19:52:04.789958+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-d24086132230d1b12e2ca711",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:d24086132230d1b12e2ca711",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T19:42:05+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
+      "summary_excerpt": "CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS). The post Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability"
     }
   ],
   "rising": [],
@@ -931,32 +921,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+    "【LATEST #1】ArtexPot: Defensive Deception, (Sun, Dec 13th)",
     "【HOTTEST #1 / Heat 58.5】China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
-    "【LATEST #2】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
+    "【LATEST #2】China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
     "【HOTTEST #2 / Heat 58.5】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
-    "【LATEST #3】退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
+    "【LATEST #3】ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中",
     "【HOTTEST #3 / Heat 58.5】EVE Online data breach exposes players' real-world identities",
-    "【LATEST #4】EVE Online data breach exposes players' real-world identities",
-    "【HOTTEST #4 / Heat 58.5】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-    "【LATEST #5】Pwned as intended: weaponizing documentation at scale",
-    "【HOTTEST #5 / Heat 56.77】CVE-2026-140097: Vite Vite"
+    "【LATEST #4】退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
+    "【HOTTEST #4 / Heat 56.77】CVE-2026-140097: Vite Vite",
+    "【LATEST #5】EVE Online data breach exposes players' real-world identities",
+    "【HOTTEST #5 / Heat 54】Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T15:00:00+00:00",
-    "last_as_of": "2026-12-13T15:00:00+00:00",
+    "first_as_of": "2026-12-10T16:00:00+00:00",
+    "last_as_of": "2026-12-13T16:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T15:00:00+00:00",
-  "heat_as_of": "2026-12-13T15:00:00+00:00",
+  "news_as_of": "2026-12-13T16:00:00+00:00",
+  "heat_as_of": "2026-12-13T16:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 32818,
-  "last_published_at": "2026-12-14T00:05:04.811169+09:00",
-  "publication_slot_jst": "2026-12-14T00:00:00+09:00"
+  "news_catalog_count": 32819,
+  "last_published_at": "2026-12-14T01:05:14.668876+09:00",
+  "publication_slot_jst": "2026-12-14T01:00:00+09:00"
 }
