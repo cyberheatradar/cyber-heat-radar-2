@@ -1,9 +1,114 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T12:40:03.765008+00:00",
+  "source_snapshot_generated_at": "2026-12-13T13:40:03.742816+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:bda57f8114756b6f97f5baf6",
+        "source": "zenn",
+        "author_tags": [
+          "Flutter",
+          "Deno",
+          "API",
+          "Security",
+          "Supabase"
+        ],
+        "url": "https://zenn.dev/crs/articles/hitoiki-19-supabase-block-error-response-no-leak",
+        "title": "「ブロックしたことは相手に知らせない」を、APIのエラー応答で守る：内部の理由と、画面に返す理由を分ける",
+        "author": "CenterRiverStudio",
+        "published_at": "2026-12-13T13:37:21.885000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:015cf2a7067ea55b0ec79044",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "YouTube",
+          "スライド",
+          "動画編集"
+        ],
+        "url": "https://zenn.dev/suzuki_hoge/articles/2026-12-ai-youtube-bc8c9500f59b0c",
+        "title": "AI と CLI で動画編集をして YouTube に公開した",
+        "author": "ほげさん",
+        "published_at": "2026-12-13T13:37:15.075000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:af6e2a4b86955d2eac42728b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "HTML",
+          "Python",
+          "WordPress",
+          "UX"
+        ],
+        "url": "https://zenn.dev/narasuzume/articles/e19de64c7e748c",
+        "title": "第四弾 Bee Admin 開発記録",
+        "author": "奈良すずめ",
+        "published_at": "2026-12-13T13:19:41.184000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b693ac602485fb55853cd416",
+        "source": "zenn",
+        "author_tags": [
+          "Git",
+          "Security",
+          "CTF",
+          "writeup",
+          "OverTheWire"
+        ],
+        "url": "https://zenn.dev/mkyut321/articles/otw-bandit-writeup-part5",
+        "title": "OverTheWire Bandit writeup Part5：Git と $0（Level 27〜33）",
+        "author": "mkyUt321",
+        "published_at": "2026-12-13T12:56:07.464000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d70faece0521a86125448035",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "設計",
+          "llm",
+          "multiagent",
+          "古事記"
+        ],
+        "url": "https://zenn.dev/cosmopanda/articles/kojiki-multi-agent",
+        "title": "古事記はアマテラス中心のマルチエージェントシステムでは？",
+        "author": "コスパン",
+        "published_at": "2026-12-13T12:46:52.274000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:190cb917c66fd3cebea6fc4b",
+        "source": "zenn",
+        "author_tags": [
+          "AI"
+        ],
+        "url": "https://zenn.dev/crukky/articles/6fdc7b61f5f5c4",
+        "title": "Attention Is All You Needを読んでみた",
+        "author": "CR",
+        "published_at": "2026-12-13T12:42:16.721000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3de7918d25f616639f79a211",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "画像処理",
+          "faceswap"
+        ],
+        "url": "https://zenn.dev/livefaceswap/articles/4a1488fe7e20bf",
+        "title": "写真・アニメ・肖像画の5枚で見る、顔交換動画の仕上がり",
+        "author": "LiveFaceSwapVideo",
+        "published_at": "2026-12-13T12:40:11.297000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:d5519eda4f599c406b364ac1",
         "source": "zenn",
@@ -93610,6 +93715,19 @@
     ],
     "qiita": [
       {
+        "id": "qiita:057a4b7a9e006a7514258e83",
+        "source": "qiita",
+        "author_tags": [
+          "GitHub",
+          "Security"
+        ],
+        "url": "https://qiita.com/ohakutsu/items/3c5b110ff5f5fe6beea7",
+        "title": "GitHubのSSHキーとアクセストークンを仕事用と個人用で分ける",
+        "author": "ohakutsu",
+        "published_at": "2026-12-13T21:54:34+09:00",
+        "excerpt": "個人開発と仕事で同じGitHubアカウントを使っている方は多いのではないでしょうか。私もその一人です。 その場合、GitHubアカウントに紐づけているSSHキーやアクセストークンの権限を、使う環境に応じて必要最小限に絞れているか、考えておく必要があります。 具体的には、 会社のPCと個人のPCから、それぞれどのリポジトリにアクセスできるか です。たとえば、個人開発にしか使わないPCから、会社のプライベートリポジトリにアクセスできる必要はありません。 昨今、セキュリティインシデントが相次いでいます。こうした身近な設定にも、一人ひとりが意識を向けていく必要があるのかもしれません。 個人開発の環境に仕事の認証情報があると何が起きるか 2026年6月2日に、CAMPFIREが 不正アクセス事案にかかる調査結果 を公表しました。 この発表によると、従業員が発行したGitHubの認証情報が、個人開発で使っていたサーバーに意図せずアップロードされ、第三者に不正利用されたそうです。さらに、GitHub上で閲覧できた情報をもとに、社内業務で使っていたクラウド環境の"
+      },
+      {
         "id": "qiita:5a7254ce88240632b80fb61c",
         "source": "qiita",
         "author_tags": [
@@ -126924,6 +127042,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:d68b86a101ec30e7639b61f3",
+        "source": "medium",
+        "author_tags": [
+          "learning",
+          "technology",
+          "cybersecurity",
+          "information-security",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@haslinfathima83/what-made-me-curious-about-cybersecurity-01595f2829d8",
+        "title": "What Made me Curious About Cybersecurity?",
+        "author": "Haslinfathima",
+        "published_at": "2026-12-13T13:22:01+00:00",
+        "excerpt": "I’ve always been curious about how things work behind the scenes, especially when it comes to technology. We use the internet almost every… Continue reading on Medium »"
+      },
       {
         "id": "medium:84faf4ec49a1a0937f70e6cd",
         "source": "medium",
