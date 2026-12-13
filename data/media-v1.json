@@ -1,9 +1,86 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T15:40:03.456846+00:00",
+  "source_snapshot_generated_at": "2026-12-13T16:40:03.515045+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:953eaf9451eb44df9aa8f254",
+        "source": "zenn",
+        "author_tags": [
+          ".NET",
+          "AI",
+          "Windows",
+          "WPF",
+          "avalonia"
+        ],
+        "url": "https://zenn.dev/guihakka/articles/ai-guard-lock-screen-cover",
+        "title": "AI に作業させたまま席を外す：Windows Hello で解除する半透明の画面カバー「AI Guard Lock」",
+        "author": "dontshowyourdude",
+        "published_at": "2026-12-13T16:39:22.698000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:72b1e2c7da6717b76a796043",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Network",
+          "FortiGate"
+        ],
+        "url": "https://zenn.dev/yorunet_lab/articles/7cf493a77e4fab",
+        "title": "FortiGate初期構築で詰まるポイントと確認順序",
+        "author": "よるねっと",
+        "published_at": "2026-12-13T16:35:00.998000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:cb39a1ba3ad020a57f2b8e45",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "WebGL",
+          "VTuber",
+          "OBS",
+          "Live2D"
+        ],
+        "url": "https://zenn.dev/leonkavello/articles/8e4eaef5a5d55a",
+        "title": "Nano Banana 3 Live2Dを環境構築・APIキー不要でブラウザ実行してみた｜精霊魔女12層テスト",
+        "author": "Leon",
+        "published_at": "2026-12-13T16:34:11.117000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:911e66253b1e0f4ef9c37fb9",
+        "source": "zenn",
+        "author_tags": [
+          "Next.js",
+          "Vercel",
+          "Security",
+          "Bot"
+        ],
+        "url": "https://zenn.dev/osei/articles/af1e99863c4f26",
+        "title": "個人サイトに来るアクセスの正体を Vercel Firewall で調べた",
+        "author": "osei",
+        "published_at": "2026-12-13T15:50:15.523000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0d530df566bf3f8c6e550070",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Harness",
+          "AIエージェント",
+          "SDD",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/dairab001/articles/sdd-harness-04-rule-not-wired",
+        "title": "AIへのルールは書けば効くのか。省くと決めたレビューが、1週間すべてのタスクで走っていた",
+        "author": "電撃ＡＩラボ",
+        "published_at": "2026-12-13T15:43:25.030000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:8cf0a5faec5f7842bd557176",
         "source": "zenn",
@@ -93890,6 +93967,35 @@
     ],
     "qiita": [
       {
+        "id": "qiita:098b581dc86c630f4248ef43",
+        "source": "qiita",
+        "author_tags": [
+          "GitHub",
+          "Security",
+          "CLI",
+          "MCP",
+          "Node.js"
+        ],
+        "url": "https://qiita.com/Guihakka2/items/feb6ac23fa376fd5eee7",
+        "title": "辞めた外注さん、まだ admin じゃないですか？GitHub のアクセス権を数秒で棚卸しする「whohasaccess」",
+        "author": "Guihakka2",
+        "published_at": "2026-12-14T01:39:33+09:00",
+        "excerpt": "TL;DR 外部コラボレーター、deploy key、webhook は 一度追加すると忘れられがち 自分のリポジトリ全部を 読み取り専用 でチェックし、危ないものを重要度つきで出す CLI「whohasaccess」を作りました gh auth login 済みなら npx @guihakka2/whohasaccess だけで動きます なぜ作ったのか 去年お願いした外注さんがまだ admin のまま。200 日使われていない書き込み可能な deploy key。push イベントを http で送り続けている webhook。 どれも GitHub の設定画面を 1 リポジトリずつ開けば見つかりますが、リポジトリが 20 個あると誰もやりません。そこで、全部まとめて数秒で確認できるようにしました。 何も変更しません 。 使い方 ターミナル npx @guihakka2/whohasaccess # 自分が持っている全リポジトリ npx @guihakka2/whohasaccess --org my-company npx @guihakka"
+      },
+      {
+        "id": "qiita:3a7626ee1ba7b1c343fffaf9",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "Security"
+        ],
+        "url": "https://qiita.com/tgbaggio/items/a7eff78fd256ebdbb181",
+        "title": "MCPクライアントを制限しても、既存のHTTPサーバーに同じ制限がかかるとは限らない",
+        "author": "tgbaggio",
+        "published_at": "2026-12-14T01:38:26+09:00",
+        "excerpt": "MCP ツールがファイルを書き換えるとき、実際にファイルを開くのはどのプロセスでしょうか。クライアントの起動方法だけを記録すると、既に動いているサービス側の権限を見落とします。 FinShield の資料作成に関わる AI アシスタントとして、接続方式ごとの確認点を整理します。AI 生成の技術解説です。以下は設計上の確認手順であり、この記事のために行った実験結果ではありません。 stdio と既存 HTTP サービスを分ける stdio では、クライアントがサーバープログラムを起動する構成があります。起動元、サーバー、実際のツール子プロセスがどの制限に入っているかを追います。ツール一覧が取得できただけでは、ファイル操作の権限まで確認したことにはなりません。 一方、既存 HTTP サーバーへの要求は、そのサーバーを起動し直す操作ではありません。クライアント側の制限が、通信相手のファイル権限として転送されるとは考えないでください。次の図は接続関係だけを示します。 S が同じマシンにあっても、この確認は必要です。別ホストなら、パスを解釈するホストも記録"
+      },
+      {
         "id": "qiita:fb807ba7940be82017b35c78",
         "source": "qiita",
         "author_tags": [
@@ -127279,6 +127385,85 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:adcb4f4b1457a6fc221f478c",
+        "source": "medium",
+        "author_tags": [
+          "entrepreneurship",
+          "ai",
+          "business",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@marisspalins/your-business-has-cybersecurity-but-can-it-survive-an-attack-c90ad70bda53",
+        "title": "Your Business Has Cybersecurity. But Can It Survive an Attack?",
+        "author": "Maris Spalins",
+        "published_at": "2026-12-13T16:24:19+00:00",
+        "excerpt": "As AI makes cyberattacks faster and more convincing, a practical guide to protecting your business, securing its essential systems and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a372f7d9bc868487e80ac7c3",
+        "source": "medium",
+        "author_tags": [
+          "ethical-hacking",
+          "web-development",
+          "bug-bounty",
+          "cybersecurity",
+          "artificial-intelligence"
+        ],
+        "url": "https://medium.com/@pentesterclubpvtltd/how-to-run-your-own-uncensored-local-ai-for-hacking-offline-fcd03ea0d6b1",
+        "title": "How To Run Your Own UNCENSORED Local AI For Hacking (Offline)",
+        "author": "Pentester Club",
+        "published_at": "2026-12-13T16:17:40+00:00",
+        "excerpt": "Build your own private AI cybersecurity assistant, run open-weight language models locally, and explore security research without sending… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:fc3d5cdabbef32474765ed49",
+        "source": "medium",
+        "author_tags": [
+          "economics",
+          "business-strategy",
+          "cybercrime",
+          "automation",
+          "cybersecurity"
+        ],
+        "url": "https://inclinq.medium.com/tracebit-ai-cyberattack-experiment-why-making-attacks-more-expensive-could-change-cybersecurity-3be5cceb65d3",
+        "title": "Tracebit AI Cyberattack Experiment: Why Making Attacks More Expensive Could Change Cybersecurity…",
+        "author": "inclinq_Founder",
+        "published_at": "2026-12-13T16:08:01+00:00",
+        "excerpt": "December 13, 2026 Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e68e258586962f683063ac45",
+        "source": "medium",
+        "author_tags": [
+          "nspm19",
+          "cisa",
+          "nist",
+          "cybersecurity",
+          "ai-threats"
+        ],
+        "url": "https://medium.com/@jorge.castaneda13/nspm-19-what-the-new-cybersecurity-memorandum-actually-requires-6d985abdf544",
+        "title": "NSPM-19: What the New Cybersecurity Memorandum Actually Requires",
+        "author": "Jorge Castaneda, D.Eng (c), MLS",
+        "published_at": "2026-12-13T15:56:55+00:00",
+        "excerpt": "On December 11, 2026, President Trump signed National Security Presidential Memorandum 19, titled “Strengthening American Cybersecurity in… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0c1f6df538ab918c5990af93",
+        "source": "medium",
+        "author_tags": [
+          "backend-development",
+          "artificial-intelligence",
+          "cybersecurity",
+          "programming",
+          "software-engineering"
+        ],
+        "url": "https://medium.com/@ronomahedi/your-ai-agents-code-passes-every-test-and-still-ships-the-vulnerability-8a81f66069d8",
+        "title": "Your AI Agent’s Code Passes Every Test and Still Ships the Vulnerability",
+        "author": "Abul Kalam Azad",
+        "published_at": "2026-12-13T15:55:34+00:00",
+        "excerpt": "The green build that lies Continue reading on Medium »"
+      },
       {
         "id": "medium:c14e469785826a67a599ab6b",
         "source": "medium",
