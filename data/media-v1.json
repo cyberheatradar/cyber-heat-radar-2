@@ -1,9 +1,40 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T19:40:03.275683+00:00",
+  "source_snapshot_generated_at": "2026-12-13T20:40:03.716868+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:70c8b3658b9940e9801a621d",
+        "source": "zenn",
+        "author_tags": [
+          "Node.js",
+          "CLI",
+          "Security",
+          "url",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/wassim_azi/articles/4305c8ce4f6eff",
+        "title": "Antigravity CLI のステータスライン設定を URL の「#」で共有する：取り込みを安全にする 5 つの決めごと",
+        "author": "Wassim AZI",
+        "published_at": "2026-12-13T20:27:24.035000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e8f2c0e250628f8b3ebc0a94",
+        "source": "zenn",
+        "author_tags": [
+          "Azure",
+          "Security",
+          "llm",
+          "RAG"
+        ],
+        "url": "https://zenn.dev/shokozou/articles/99d069f0150e65",
+        "title": "ローカルLLMとクラウドLLMの『いいとこ取り』を、セキュリティ設計から考える",
+        "author": "しょこぞう",
+        "published_at": "2026-12-13T20:20:25.166000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:262bc5daca2212556eb2f1f4",
         "source": "zenn",
@@ -94043,6 +94074,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:86a441aabcd82d7be1892888",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "ログ",
+          "環境変数"
+        ],
+        "url": "https://qiita.com/supportapp3/items/b1bb87ae6392ec96ca48",
+        "title": "Claude Code の手元に残ったキーを探して消すコマンド集（コピペ用）：6か所を「探す1行・消し方・残さない設定」で整理、SKIP_PROMPT_HISTORY だけでは file-history が残った（Claude Code 2.1.346で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-14T05:28:37+09:00",
+        "excerpt": "先に結論 Claude Code を使っていて「さっき貼ったキー、どこかに残っていないか」と思ったときに、上から順にコピペで使えるコマンド集です。保存先ごとに 探す1行 → 消す手順 → 次から残さない設定 をそろえ、今日の最新版 Claude Code 2.1.346 で、ダミーキーを残す → 探して見つかる → 消す → もう一度探して0件 → 設定を入れて同じ操作をしても残らない、までを通しで確かめました。 1回の対話セッションで、ダミーキーは 6か所 に残りました（会話ログ・ history.jsonl ・ file-history ・ /export のファイル・ settings.local.json の許可ルール・ /heapdump の出力） 下の「消す手順」で6か所とも0件になり、そのあと Claude Code も普通に起動しました claude purge は前半3か所を消しましたが、 /export のファイル・ settings.local.json ・ .heapsnapshot は残りました 困った点： CLAUDE"
+      },
+      {
         "id": "qiita:dda4584fad0a13b0b64a1615",
         "source": "qiita",
         "author_tags": [
@@ -127520,6 +127567,37 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:c6239fff1a59a70bd67dd9be",
+        "source": "medium",
+        "author_tags": [
+          "hacking",
+          "cloud-security",
+          "bug-bounty",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@1sherlok/your-private-videos-could-be-stored-in-the-cloud-and-anyone-might-be-able-to-access-them-2a3ef0b463c9",
+        "title": "Your Private Videos Could Be Stored in the Cloud — And Anyone Might Be Able to Access Them",
+        "author": "1sherlok",
+        "published_at": "2026-12-13T19:43:54+00:00",
+        "excerpt": "Hello everyone, I’m Sherlok. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:13808d65dd7285228efea510",
+        "source": "medium",
+        "author_tags": [
+          "network-security",
+          "perimeter-logs",
+          "splunk",
+          "cybersecurity",
+          "soc"
+        ],
+        "url": "https://medium.com/@awaismansha/network-security-essentials-tryhackme-writeup-perimeter-logs-2a20ce2f20b4",
+        "title": "Network Security Essentials | TryHackMe Writeup | Perimeter Logs",
+        "author": "Muhammad Awais",
+        "published_at": "2026-12-13T19:40:33+00:00",
+        "excerpt": "A step-by-step walkthrough of how reconnaissance, VPN brute-forcing, lateral movement, C2 beaconing, and data exfiltration can all be… Continue reading on Medium »"
+      },
       {
         "id": "medium:83813f760005a92a1cb066f0",
         "source": "medium",
