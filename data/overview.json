@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T14:04:43.830466+00:00",
-  "as_of": "2026-12-13T14:00:00+00:00",
+  "generated_at": "2026-12-13T15:04:50.960690+00:00",
+  "as_of": "2026-12-13T15:00:00+00:00",
   "catalog_count": 32818,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -182,7 +182,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-12T23:37:02.579584+09:00",
-      "heat_score": 58.5,
+      "heat_score": 46.8,
       "permalink_id": "article-url-15777dabaecf73c1b0c898ba",
       "primary_category": "ai_security",
       "public_article_id": "url:15777dabaecf73c1b0c898ba",
@@ -414,34 +414,6 @@
       "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
     },
     {
-      "ai_relevance": "material",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T23:37:02.579584+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-15777dabaecf73c1b0c898ba",
-      "primary_category": "ai_security",
-      "public_article_id": "url:15777dabaecf73c1b0c898ba",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-12T23:10:19+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "summary_excerpt": "AI is helping cybercriminals reverse-engineer mobile apps at scale to uncover credentials, API endpoints, and opportunities for fraud. Digital.ai examines the growing threat to financial services applications and why security protections must extend beyond development and into deployed apps. [...]",
-      "threat_actors": [],
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime"
-    },
-    {
       "ai_relevance": "none",
       "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-140097",
       "cves": [
@@ -606,22 +578,19 @@
       "summary_excerpt": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
       "threat_actors": [],
       "title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor"
-    }
-  ],
-  "rising": [],
-  "persistent_hot": [
+    },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
+      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "cves": [
-        "CVE-2026-142748"
+        "CVE-2026-140097"
       ],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-11T00:07:40.902071+09:00",
+      "first_seen_at": "2026-12-12T06:07:31.449782+09:00",
       "heat_score": 54.0,
-      "permalink_id": "article-url-07d2bfde15b0670fe68ff0d4",
+      "permalink_id": "article-url-747319368ff03fcda81bb446",
       "primary_category": "vulnerability",
-      "public_article_id": "url:07d2bfde15b0670fe68ff0d4",
+      "public_article_id": "url:747319368ff03fcda81bb446",
       "public_tags": [
         {
           "color_family": "neutral",
@@ -629,17 +598,20 @@
           "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-10T23:00:57+09:00",
+      "published_at": "2026-12-11T21:00:00+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
-      "summary_excerpt": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was",
+      "source_name": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "summary_excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and req",
       "threat_actors": [],
-      "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts"
-    },
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+    }
+  ],
+  "rising": [],
+  "persistent_hot": [
     {
       "ai_relevance": "none",
       "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000196.html",
@@ -909,6 +881,36 @@
       "summary_excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
       "threat_actors": [],
       "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047471.html",
+      "cves": [
+        "CVE-2026-143798"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T18:09:01.216951+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-a2b5061987e7d9a79608c62f",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:a2b5061987e7d9a79608c62f",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T13:34:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "株式会社キーエンスが提供するKV STUDIOおよびKV REPLAY VIEWERには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416） - CVE-2026-143798 この脆弱性情報は、下記の方がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：Michael Heinzl 氏",
+      "summary_excerpt": "株式会社キーエンスが提供するKV STUDIOおよびKV REPLAY VIEWERには、次の脆弱性が存在します。 解放済みメモリの使用（CWE-416） - CVE-2026-143798 この脆弱性情報は、下記の方がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：Michael Heinzl 氏",
+      "threat_actors": [],
+      "title": "キーエンス製KV STUDIOおよびKV REPLAY VIEWERにおける解放済みメモリ使用の脆弱性"
     }
   ],
   "timeseries_status": {
@@ -938,23 +940,23 @@
     "【LATEST #4】EVE Online data breach exposes players' real-world identities",
     "【HOTTEST #4 / Heat 58.5】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "【LATEST #5】Pwned as intended: weaponizing documentation at scale",
-    "【HOTTEST #5 / Heat 58.5】Mobile Apps Are on the Front Line of Financial Cybercrime"
+    "【HOTTEST #5 / Heat 56.77】CVE-2026-140097: Vite Vite"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T14:00:00+00:00",
-    "last_as_of": "2026-12-13T14:00:00+00:00",
+    "first_as_of": "2026-12-10T15:00:00+00:00",
+    "last_as_of": "2026-12-13T15:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T14:00:00+00:00",
-  "heat_as_of": "2026-12-13T14:00:00+00:00",
+  "news_as_of": "2026-12-13T15:00:00+00:00",
+  "heat_as_of": "2026-12-13T15:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32818,
-  "last_published_at": "2026-12-13T23:04:58.624713+09:00",
-  "publication_slot_jst": "2026-12-13T23:00:00+09:00"
+  "last_published_at": "2026-12-14T00:05:04.811169+09:00",
+  "publication_slot_jst": "2026-12-14T00:00:00+09:00"
 }
