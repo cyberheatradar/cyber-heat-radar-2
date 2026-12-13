@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T18:40:03.304976+00:00",
+  "source_snapshot_generated_at": "2026-12-13T19:40:03.275683+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:262bc5daca2212556eb2f1f4",
+        "source": "zenn",
+        "author_tags": [
+          "Next.js",
+          "Security",
+          "個人開発",
+          "Supabase",
+          "Cursor"
+        ],
+        "url": "https://zenn.dev/myai/articles/vibecoding-local-security-audit",
+        "title": "バイブコーディングで作ったNext.js＋Supabaseアプリ、公開前に「ローカルAI×静的解析」で穴を潰す仕組みを作った",
+        "author": "myai",
+        "published_at": "2026-12-13T18:58:49.430000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:d271e7c9b192dfa4c3893221",
         "source": "zenn",
@@ -94027,6 +94043,35 @@
     ],
     "qiita": [
       {
+        "id": "qiita:dda4584fad0a13b0b64a1615",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ニュース"
+        ],
+        "url": "https://qiita.com/pitopito/items/64d7582f1d8ee5fc3aac",
+        "title": "2026/12/14主にITとかセキュリティの記事",
+        "author": "pitopito",
+        "published_at": "2026-12-14T04:17:34+09:00",
+        "excerpt": "退会者情報も、テスト環境の顧客データも狙われる AI時代に開発者が捨てるべき「安全神話」(12/13) https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html ANAマイレージ会員サイトが停止、予約・変更に支障 サイバー攻撃の可能性も調査(12/12) https://finance.biggo.jp/news/efa9900a-31f8-40d3-931b-087d0c8338e7 OpenAI財団理事「1年以内に政府転覆可能なAIが登場」開発中断を要請(12/13) https://finance.biggo.jp/news/d15471ef-ccdc-408e-93b8-94c7f73a0df8 OpenAIが一夜で数学手稿12本を公開、拡張リーマン予想とabc予想の証明を主張(12/13) https://finance.biggo.jp/news/d612e1d9-c799-49a4-ae85-a53fb0ceefe5 LedgerのTaproot欠陥、6,300"
+      },
+      {
+        "id": "qiita:13868b56724c4e06afe10b12",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Python",
+          "CLI",
+          "ClaudeCode",
+          "codex"
+        ],
+        "url": "https://qiita.com/dgtl_chika/items/8dafaa0768859bf0fd3d",
+        "title": "AIエージェントのセッション記録に秘密が残っていないか調べる読み取り専用スキャナ「trace-leftover」",
+        "author": "dgtl_chika",
+        "published_at": "2026-12-14T03:50:19+09:00",
+        "excerpt": "はじめに AIコーディングエージェント（Codex CLI、Claude Code、Gemini CLI など）は、セッションの記録を丸ごとディスクに保存します。プロンプトも、ツール呼び出しも、途中で貼り付けた内容も全部です。 もしその中に APIキーやトークンを貼ったことがあったら、それはセッションを画面上で「削除」した後も、ファイルの中に平文で残っているかもしれません。 それを確かめるために作った読み取り専用スキャナが trace-leftover です。 実測で分かったこと 2026-11-29、ダミーの目印文字列を使って2台のマシン（Linux の Codex CLI 0.164.0-alpha.9、Windows の Codex CLI 0.172.0）で測りました。 セッションに貼った目印は、 ~/.codex/sessions の記録と SQLite データベースの両方に平文で残っていた codex delete でセッションを消しても、目印は両方の SQLite データベース（WAL を含む）に残っていた --ephemeral "
+      },
+      {
         "id": "qiita:3f739f58fbfcf95c273828b3",
         "source": "qiita",
         "author_tags": [
@@ -127475,6 +127520,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:83813f760005a92a1cb066f0",
+        "source": "medium",
+        "author_tags": [
+          "blue-team",
+          "tryhackme",
+          "security-operation-center",
+          "cybersecurity",
+          "siem"
+        ],
+        "url": "https://medium.com/@angelinemariettacharley/advent-of-cyber-2026-neighbourhood-watch-tryhackme-walkthrough-37599a867330",
+        "title": "Advent of Cyber 2026: Neighbourhood Watch, TryHackMe Walkthrough",
+        "author": "Angeline Marietta Charley",
+        "published_at": "2026-12-13T19:26:51+00:00",
+        "excerpt": "Day 13 of TryHackMe Advent of Cyber 2026. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:aa7f7cfa704f1f484ed55d7c",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "online-safety",
+          "technology",
+          "cybersecurity",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@faysal0175120/cybersecurity-in-the-digital-age-why-online-security-matters-more-than-ever-84e4c7e53821",
+        "title": "Cybersecurity in the Digital Age: Why Online Security Matters More Than Ever",
+        "author": "Faysal",
+        "published_at": "2026-12-13T19:19:50+00:00",
+        "excerpt": "By Faysal Ahmed Continue reading on Medium »"
+      },
       {
         "id": "medium:9db23b02a75efb42a550d4cb",
         "source": "medium",
