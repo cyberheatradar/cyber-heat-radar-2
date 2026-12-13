@@ -1,9 +1,70 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-13T04:40:03.272508+00:00",
+  "source_snapshot_generated_at": "2026-12-13T05:40:03.796683+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:7b5744a3efe6460801f81124",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "RSS",
+          "Instapaper",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/kaminariume/articles/feedly-instapaper-reading-pipeline",
+        "title": "FeedlyとInstapaperで読んでいる記事の、新着の選別と要約を自動化する（開発日記 1）",
+        "author": "kaminariume",
+        "published_at": "2026-12-13T05:28:12.396000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7c8fe373d3b569184e0bf2b4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AWS",
+          "DX",
+          "AWS 認定試験",
+          "GenAI"
+        ],
+        "url": "https://zenn.dev/yoss_k3/articles/829b25c1127aeb",
+        "title": "【AIB-C01】社内のAI活用推進資料を読んだら「これ進○ゼミでやったやつだ！」となった",
+        "author": "kyoochan",
+        "published_at": "2026-12-13T05:08:01.698000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:15771b2a646366231f3c99d1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "AIエージェント",
+          "AI セキュリティ",
+          "AI 安全性"
+        ],
+        "url": "https://zenn.dev/agent_safety_jp/articles/e27770575bce44",
+        "title": "AIに5,000円渡して「稼いでこい」と言ってみる実験を始めた",
+        "author": "エージェント安全点検所",
+        "published_at": "2026-12-13T05:03:41.513000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:fd1ef0937553dd41ea65af64",
+        "source": "zenn",
+        "author_tags": [
+          "IoT",
+          "Security"
+        ],
+        "url": "https://zenn.dev/dwcameraguides/articles/8a8d04045856bc",
+        "title": "Choosing Weatherproof and Vandal-Resistant Cameras: IP66, IP67, IK10",
+        "author": "Digital Watchdog",
+        "published_at": "2026-12-13T04:52:25.043000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:06800e975640add6c3f0324c",
         "source": "zenn",
@@ -92892,6 +92953,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:a8b126f04c78da5af1c72bc4",
+        "source": "qiita",
+        "author_tags": [
+          "LLM",
+          "機械学習",
+          "論文解説",
+          "Security",
+          "生成AI"
+        ],
+        "url": "https://qiita.com/nebourocket/items/05c727821bff43297d49",
+        "title": "無関係な会話例を5〜10個並べるだけで、LLMの性格は染み出して変わるらしい——Steering by Osmosis論文を読んで",
+        "author": "nebourocket",
+        "published_at": "2026-12-13T14:24:40+09:00",
+        "excerpt": "※PR：この記事にはAmazonアフィリエイトリンクが含まれます。 LLMに「いつも私に同意して」と直接お願いすれば、モデルは迎合的になりやすいと思います。あるいは、迎合的な回答の例をいくつか見せれば、その振る舞いを真似ることもあるでしょう。ここまでは、なんとなく想像がつきます。 では、性格とは一見関係のない、普通の依頼と回答の例を5〜10個並べただけでも、モデルの振る舞いは変わるのでしょうか。しかも、迎合や幻覚のような方向へ、です。 今回読んだ論文は、まさにその問いを調べたものでした。タイトルは「Steering by Osmosis（浸透によるステアリング）」。言葉で指示していないのに、文脈から性格が染み出してくるような現象を、実験で確かめています。結論を先に言うと、選び方を工夫すれば、関係なさそうな例の組み合わせで強い変化が起きて、しかも人間や別のLLMが読んでも「性格を変える指示」には見えなかった、という話でした。 今回読んだ論文 タイトル : Steering by Osmosis: Implicit LLM Behavior Stee"
+      },
+      {
+        "id": "qiita:1b16e2922625bfa4101fd65a",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "Python",
+          "Security",
+          "個人開発",
+          "AI"
+        ],
+        "url": "https://qiita.com/zeropfac/items/c42ade8ac958e27f6ba2",
+        "title": "MCP検証ツール：動的チェックの結果をスコアに組み込んだ",
+        "author": "zeropfac",
+        "published_at": "2026-12-13T13:41:32+09:00",
+        "excerpt": "MCPサーバーを本番に入れる前の受入検査と、入れた後の証跡検証をするツールを作っています。 MCP（Model Context Protocol）は、AIが外部の道具（ファイル読み書き、git操作など）を使うための仕様で、道具の差し込み口の規格です。 その道具の実体がMCPサーバーです。 このツールは3層モデルです。 第1層：入れる前の審査（説明文や申告を読む静的チェック。tools/listで道具の一覧を取得するだけ） 第2層：入れた後の振る舞い確認（実際にツールを呼び出す動的チェック） 第3層：記録の正しさ確認（ハッシュチェーンによる証跡検証） 前回、実在サーバー15件の静的チェック実測と判定改善の話を書きました。 今回は第2層の動的チェックについて、その結果をスコアに組み込んだ話です。 これまでの状態 動的チェック自体は既にありました。 ローカルで起動したサーバーに対して実際にツールを呼び出し、次を検知します。 readOnly申告違反：読み取り専用と申告しているのに、実際はファイルを作るなどの副作用がある 副作用：呼び出し前後でファイルが"
+      },
+      {
         "id": "qiita:db1db4924cc0d29006a9b970",
         "source": "qiita",
         "author_tags": [
@@ -125831,6 +125924,86 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:e395864df474e6fdcc30b2c9",
+        "source": "medium",
+        "author_tags": [
+          "ciso",
+          "soc",
+          "zero-trust",
+          "cybersecurity",
+          "incident-response"
+        ],
+        "url": "https://medium.com/@abdul.myid/your-vpn-gateway-is-now-the-intruder-the-f5-apm-zero-day-cisos-cant-patch-and-forget-9bbb782d9155",
+        "title": "Your VPN Gateway Is Now the Intruder: The F5 APM Zero-Day CISOs Can’t Patch-and-Forget",
+        "author": "Abdul",
+        "published_at": "2026-12-13T05:16:44+00:00",
+        "excerpt": "I have sat through enough budget meetings to know how this line lands: “We need emergency downtime on the remote-access gateway, on a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:bae50a988665fa1e98504d5e",
+        "source": "medium",
+        "author_tags": [
+          "website-security",
+          "web-development",
+          "wordpress",
+          "malware-removal",
+          "cybersecurity"
+        ],
+        "url": "https://solvforge.medium.com/wordpress-malware-removal-149-flat-rate-solvforge-643a7abdbc2a",
+        "title": "WordPress Malware Removal, $149 Flat Rate — SolvForge",
+        "author": "SolvForge",
+        "published_at": "2026-12-13T05:14:41+00:00",
+        "excerpt": "We build, manage, and market websites that help businesses grow — one team across hosting, security, development, and marketing. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:1a697048b817671a28345a1f",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "information-security",
+          "vulnerability",
+          "windows-server",
+          "microsoft"
+        ],
+        "url": "https://medium.com/@kazemmortazavi/3-000-iis-servers-in-two-days-what-the-nemesiis-attacks-teach-about-patch-speed-296d57c0c03b",
+        "title": "3,000 IIS Servers in Two Days: What the NemesIIS Attacks Teach About Patch Speed",
+        "author": "Kazem Mortazavi",
+        "published_at": "2026-12-13T05:11:26+00:00",
+        "excerpt": "On Tuesday, December 8, 2026, Microsoft fixed a critical flaw in classic ASP.NET that researchers named NemesIIS (CVE-2026–142748). By… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:778a323607ee68ae885db10f",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "information-security",
+          "ransomware",
+          "incident-response",
+          "italy"
+        ],
+        "url": "https://medium.com/@kazemmortazavi/most-organizations-have-an-incident-response-plan-on-paper-2e442311d2c3",
+        "title": "Most organizations have an incident response plan on paper.",
+        "author": "Kazem Mortazavi",
+        "published_at": "2026-12-13T05:11:09+00:00",
+        "excerpt": "A colleague of mine once worked with a team whose EDR flagged suspicious encryption on a file server. The network administrator, with the… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:aa027ea70f7186885af788ce",
+        "source": "medium",
+        "author_tags": [
+          "security",
+          "cyber-security-awareness",
+          "cybersecurity",
+          "vulnerability",
+          "hacking"
+        ],
+        "url": "https://medium.com/@byteshubh1717/when-finding-a-security-vulnerability-isnt-enough-my-mcdonald-s-bug-bounty-experience-39cec1bc8c70",
+        "title": "When Finding a Security Vulnerability Isn’t Enough: My McDonald’s Bug Bounty Experience",
+        "author": "Byteshubhx",
+        "published_at": "2026-12-13T05:09:51+00:00",
+        "excerpt": "An experience with responsible disclosure, a delayed response, and an unexpected bug bounty outcome. Continue reading on Medium »"
+      },
       {
         "id": "medium:2a8f8665b46ffe103e7ff3a2",
         "source": "medium",
