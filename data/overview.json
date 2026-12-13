@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T00:04:44.026955+00:00",
-  "as_of": "2026-12-13T00:00:00+00:00",
-  "catalog_count": 32815,
+  "generated_at": "2026-12-13T01:04:40.423423+00:00",
+  "as_of": "2026-12-13T01:00:00+00:00",
+  "catalog_count": 32816,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,28 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/13/news004.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-13T09:07:50.433567+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-d8d568b269383f8ebd0b0423",
+      "primary_category": "other",
+      "public_article_id": "url:d8d568b269383f8ebd0b0423",
+      "public_tags": [],
+      "published_at": "2026-12-13T08:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "@IT Security & Trust",
+      "summary": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
+      "summary_excerpt": "退会した顧客の情報が残っている。本番データをテスト環境にコピーしている。開発現場では珍しくないこうした判断が、情報漏えいの被害を拡大させています。AIによる攻撃が効率化される今、「見つからない」「使わないから大丈夫」という発想は通用しません。相次ぐ情報漏えい事例から、開発者が見直すべき設計と実装の盲点を探ります。",
+      "threat_actors": [],
+      "title": "退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
@@ -272,34 +294,6 @@
       "summary_excerpt": "Windowsのインターネットインフォメーションサービス（IIS）に2つ目の脆弱性が見つかり、リモートからの任意のコードを挿入される恐れが判明した。",
       "threat_actors": [],
       "title": "「Windows」に緊急セキュリティパッチ、米主要機関では12月13日までに適用義務"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.cybersecuritydive.com/news/trump-cybersecurity-memorandum-ai-networks-grants-incident-response/877160/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T07:37:30.456144+09:00",
-      "heat_score": 32.4,
-      "permalink_id": "article-url-d81438f621d56ff342a5df8e",
-      "primary_category": "ai_security",
-      "public_article_id": "url:d81438f621d56ff342a5df8e",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-12T07:30:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Cybersecurity Dive",
-      "summary": "Many efforts outlined in Trump’s directive are already underway and remain mostly unfulfilled.",
-      "summary_excerpt": "Many efforts outlined in Trump’s directive are already underway and remain mostly unfulfilled.",
-      "threat_actors": [],
-      "title": "Trump memo stresses unmet cyber defenses amid AI-fueled attack surge"
     }
   ],
   "hottest": [
@@ -464,151 +458,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
-      "cves": [
-        "CVE-2026-105519"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T06:07:15.351180+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-33f7b6cca17a672af46a10fe",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:33f7b6cca17a672af46a10fe",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-      "summary_excerpt": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-      "threat_actors": [],
-      "title": "CVE-2026-105519: Microsoft Windows"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858",
-      "cves": [
-        "CVE-2026-136858"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T00:52:17.884727+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-2c482bd2d5840c7a95f66f4e",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:2c482bd2d5840c7a95f66f4e",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
-      "summary_excerpt": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
-      "threat_actors": [],
-      "title": "CVE-2026-136858: JetBrains TeamCity"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577",
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T00:52:17.876203+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-9e3ed6b32a44da7eef2288c1",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:9e3ed6b32a44da7eef2288c1",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "summary_excerpt": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "threat_actors": [],
-      "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
-      "cves": [
-        "CVE-2026-0342"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T00:52:17.867438+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-c3999faf7b4153b003593acb",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:c3999faf7b4153b003593acb",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "summary_excerpt": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "threat_actors": [],
-      "title": "CVE-2026-0342: Palo Alto Networks PAN-OS"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/",
       "cves": [
         "CVE-2026-105519",
@@ -637,27 +486,54 @@
       "summary_excerpt": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
       "threat_actors": [],
       "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
-    }
-  ],
-  "rising": [],
-  "persistent_hot": [
+    },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-136858",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
       "cves": [
-        "CVE-2026-136858"
+        "CVE-2026-140097"
       ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T00:52:17.884727+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-2c482bd2d5840c7a95f66f4e",
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T03:08:15.795310+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-05135b739b79bc5b3ed9981e",
       "primary_category": "vulnerability",
-      "public_article_id": "url:2c482bd2d5840c7a95f66f4e",
+      "public_article_id": "url:05135b739b79bc5b3ed9981e",
       "public_tags": [
         {
           "color_family": "neutral",
           "key": "vulnerability",
           "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-12T01:41:37+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "summary_excerpt": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "threat_actors": [],
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+    },
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://www.rapid7.com/blog/post/ra-exploit-agnostic-webshell-detections-how-rapid7-caught-nemesiis-cve-2026-142748-on-day-zero/",
+      "cves": [
+        "CVE-2026-142748"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T02:54:10.944962+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-e220a79c9f1f8f1a1b297b38",
+      "primary_category": "ai_security",
+      "public_article_id": "url:e220a79c9f1f8f1a1b297b38",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
         },
         {
           "color_family": "cyan",
@@ -665,127 +541,85 @@
           "label": "Agentic Security"
         },
         {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
+          "color_family": "neutral",
+          "key": "cve",
+          "label": "Vulnerability"
         }
       ],
-      "published_at": "2026-12-10T09:00:00+09:00",
+      "published_at": "2026-12-12T01:27:18+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
-      "summary_excerpt": "JetBrains TeamCity On-Premises contains an authorization bypass through user-controlled key vulnerability in build-agent registration that allows an unauthenticated remote attacker to impersonate and take over an authorized build agent. Successful exploitation may allow an attacker to intercept builds, access build secrets, and tamper with build results and artifacts.",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Rapid7 Blog",
+      "summary": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments. Rapid7’s existing behavioral detections identified and escalated this activity from day zero without requiring CVE-specific rule updates. Across more than 80 customer incidents, detections including Webshell - Discovery and User Enumeration , Webshell - IIS Spawns CMD For Reconnaissance , and Webshell - Commands Launched by Webserver surfaced post-exploitation activity immediately following initial payload execution. (For full vulnerability details, affected product matrices, mitigation guidance, and indicators of compromise, refer to Rapid7’s Emergent Threat Response advisory on CVE-2026-142748.) Detection strategy Vulnerability disclosures and exploit chains evolve rapidly, yet post-exploitation tradecraft on compromised web servers remains consistent. Rather than relying solely on exploit-specific signatures or dynamic indicators of compromise (IOCs), Rapid7’s Threat Intelligence and Detection Engineering (TIDE) team anchors detection logic on web server processes spawning unexpected child shells and executing follow-on reconnaissance, staging, or external callback actions. Because these rules evaluate attacker behavior after code execution is achieved, detection coverage is already active when newly disclosed remote code execution vulnerabilities emerge. Across both Windows and Linux environments, TIDE also focuses on modeling scripted and AI-assisted attacker tradecraft. Threat actors increasingly leverage large language models (LLMs) and automated tooling to execute rapid, structured post-exploitation commands immediately after gaining a foothold. To detect these workflows without relying on static command strings, TIDE engineers multi-stage composite rules that correlate initial access with behavioral indicators such as automated command output delimiters, temporary-directory staging, host and SSH enumeration, credential harvesting, and out-of-band webhook or DNS callbacks. Technical analysis During the initial wave of NemesIIS exploitation, Rapid7 observed threat actors executing immediate command-line reconnaissance from compromised IIS worker processes ( w3wp.exe ) to verify code execution, inspect privilege context, and map network reachability. Three behavioral detections accounted for the majority of high-confidence escalations. Anchoring on the web server process boundary Under normal operation, web server processes such as w3wp.exe , httpd.exe , nginx.exe , apache , tomcat , and coldfusion.exe serve HTTP requests within their application runtime and rarely spawn interactive command interpreters ( cmd.exe , powershell.exe , pwsh.exe ) or standalone system discovery utilities. Scoping detection logic to child processes originating from web server parents filters out routine administrative activity while maintaining coverage across common web stacks. Webshell - Discovery and User Enumeration Immediately after achieving remote code execution, automated exploitation frameworks and human operators run local discovery commands to confirm execution and evaluate user privileges. During NemesIIS intrusions, Rapid7 observed threat actors executing whoami commands wrapped in custom output delimiters (such as cmd /c whoami&echo RCE: and NEMESIIS-RCE: ) directly from the web application context. Webshell - Discovery and User Enumeration monitors Windows web server processes ( w3wp.exe , apache , tomcat , nginx.exe , httpd.exe , coldfusion.exe ) spawning command shells ( cmd.exe , powershell.exe , pwsh.exe ) or native discovery binaries ( whoami.exe , quser.exe ) to execute situational awareness commands: Identity and active session checks: Execution of whoami or quser to determine current privilege levels and logged-on user sessions. Local and domain account enumeration: Invocations of net or net1 querying local or domain users and administrative groups ( net user , net group , administrators , /domain ). Host and OS profiling: PowerShell invocations running systeminfo to inspect operating system build details and patch levels. Webshell - IIS Spawns CMD For Reconnaissance Where broad web server rules cover multiple server daemons, Webshell - IIS Spawns CMD For Reconnaissance targets IIS-specific post-exploitation behavior in which w3wp.exe spawns cmd.exe to map network interfaces, shares, or local IIS configuration: Network and host mapping: Command lines invoking ipconfig , whoami , or ping to verify local network interfaces and internal connectivity. Share and domain discovery: Execution of net view , net share , net computer , net config , or net user (excluding administrative account modification flags) to enumerate accessible network resources. IIS configuration inspection: Invocations of appcmd.exe from w3wp.exe to inspect application pools, sites, or bindings, while excluding routine maintenance operations such as application pool recycling or standard site listing. Webshell - Network Utility Launched by Web Server During early exploitation waves of newly disclosed vulnerabilities, threat actors and scanning frameworks frequently use native network utilities as low-friction proof-of-execution checks and out-of-band (OOB) validation mechanisms. Webshell - Network Utility Launched by Web Server detects Windows web server processes launching ping or nslookup via the command line. In the wild, payloads commonly invoke nslookup against actor-controlled domains to confirm blind remote code execution via DNS queries, or ping to verify egress and internal lateral reachability. Detection rule Parent process scope Targeted post-exploitation behavior Webshell - Discovery and User Enumeration w3wp.exe , apache , tomcat , nginx.exe , httpd.exe , coldfusion.exe Privilege, session, domain group, and OS profiling ( whoami , quser , net user/group , systeminfo ) Webshell - IIS Spawns CMD For Reconnaissance w3wp.exe spawning cmd.exe Network and share enumeration ( ipconfig , net view/share/computer ) and non-routine appcmd.exe inspection Webshell - Network Utility Launched by Web Server w3wp.exe , apache , tomcat , nginx.exe , httpd.exe , coldfusion.exe Out-of-band DNS callbacks and reachability probing ( nslookup , ping ) Rapid7 customers InsightIDR and Managed Detection and Response InsightIDR and Managed Detection and Response customers receive out-of-the-box behavioral detection coverage across Windows and Linux web environments. Rapid7 recommends installing the Insight Agent on all applicable internet-facing web servers to ensure full visibility into process creation telemetry, alongside applying Microsoft’s security updates for CVE-2026-142748. Active behavioral WebShell detections deployed across customer environments include: Windows OS Webshell - Discovery and User Enumeration Webshell - IIS Spawns CMD For Reconnaissance Webshell - Network Utility Launched by Web Server WebShell - Suspicious Execution with Webhook DNS Callback Webshell - Commands Launched by Webserver Linux OS WebShell - AI Smells Post-Exploitation WebShell - Java Staging and Post-Exploitation WebShell - Linux Reconnaissance and Network Discovery WebShell - System Enumeration and Credential Harvesting",
+      "summary_excerpt": "Overview On December 8, 2026, Microsoft published a security advisory for CVE-2026-142748 (NemesIIS), a critical unauthenticated remote code execution vulnerability affecting ASP.NET on Microsoft .NET Framework (CVSSv3.1 9.8, CWE-94). Following reports of in-the-wild exploitation on December 9 and its addition to the CISA Known Exploited Vulnerabilities (KEV) catalog, Rapid7 observed active exploitation across customer environments. Rapid7’s existing behavioral detections identified and escalated this activity from day zero without requiring CVE-specific rule updates. Across more than 80 custo",
       "threat_actors": [],
-      "title": "CVE-2026-136858: JetBrains TeamCity"
+      "title": "Exploit-Agnostic WebShell Detections: How Rapid7 Caught NemesIIS (CVE-2026-142748) on Day Zero"
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-105519",
+      "canonical_url": "https://www.wiz.io/blog/blocking-active-nemesiis-exploitation-with-the-wiz-sensor",
       "cves": [
-        "CVE-2026-105519"
+        "CVE-2026-142748"
       ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T06:07:15.351180+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-33f7b6cca17a672af46a10fe",
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T01:52:08.928590+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-dffa5176fdbfb4076cd40f9a",
       "primary_category": "vulnerability",
-      "public_article_id": "url:33f7b6cca17a672af46a10fe",
+      "public_article_id": "url:dffa5176fdbfb4076cd40f9a",
       "public_tags": [
         {
           "color_family": "neutral",
           "key": "vulnerability",
           "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
         }
       ],
-      "published_at": "2026-12-10T09:00:00+09:00",
+      "published_at": "2026-12-12T01:13:38+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
-      "summary_excerpt": "Microsoft Windows Internet Information Services (IIS) contains an improper resolution of path equivalence vulnerability that allows an unauthenticated attacker to execute code over a network. Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint.",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Wiz Blog",
+      "summary": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
+      "summary_excerpt": "Stop active NemesIIS exploitation attempts in real time and keep your IIS workloads online while your team patches and reboots.",
       "threat_actors": [],
-      "title": "CVE-2026-105519: Microsoft Windows"
+      "title": "Preventing Active NemesIIS (CVE-2026-142748) Exploitation with the Wiz Runtime Sensor"
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-147577",
+      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
       "cves": [
-        "CVE-2026-147577"
+        "CVE-2026-140097"
       ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T00:52:17.876203+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-9e3ed6b32a44da7eef2288c1",
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T06:07:31.449782+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-747319368ff03fcda81bb446",
       "primary_category": "vulnerability",
-      "public_article_id": "url:9e3ed6b32a44da7eef2288c1",
+      "public_article_id": "url:747319368ff03fcda81bb446",
       "public_tags": [
         {
           "color_family": "neutral",
           "key": "vulnerability",
           "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
         }
       ],
-      "published_at": "2026-12-10T09:00:00+09:00",
+      "published_at": "2026-12-11T21:00:00+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
-      "summary_excerpt": "Fortinet FortiAnalyzer and FortiManager contain an improper authentication vulnerability that allows an unauthenticated attacker to execute administrative commands on the affected device via crafted HTTP or HTTPS requests.",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "summary_excerpt": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and req",
       "threat_actors": [],
-      "title": "CVE-2026-147577: Fortinet FortiAnalyzer and FortiManager"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-0342",
-      "cves": [
-        "CVE-2026-0342"
-      ],
-      "document_form": "advisory",
-      "first_seen_at": "2026-12-11T00:52:17.867438+09:00",
-      "heat_score": 56.77,
-      "permalink_id": "article-url-c3999faf7b4153b003593acb",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:c3999faf7b4153b003593acb",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "orange",
-          "key": "kev",
-          "label": "KEV"
-        }
-      ],
-      "published_at": "2026-12-10T09:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": true,
-      "source_class": "enrichment_kev",
-      "source_name": "CISA Known Exploited Vulnerabilities",
-      "summary": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "summary_excerpt": "Palo Alto Networks PAN-OS contains an improper verification of cryptographic signature vulnerability in SAML authentication that allows an unauthenticated attacker to cause a denial of service or cause the affected firewall to make unauthorized requests to internal services.",
-      "threat_actors": [],
-      "title": "CVE-2026-0342: Palo Alto Networks PAN-OS"
-    },
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog"
+    }
+  ],
+  "rising": [],
+  "persistent_hot": [
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
@@ -820,6 +654,46 @@
       "summary_excerpt": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote code execution by sending a specially crafted HTTP request to an affected IIS/ASP.NET server, including default applications. Successful exploitation of this vulnerability could result in cyber threat actors stealing data and causing disruptions to online services. This vulnerability is present in the following .NET Fr",
       "threat_actors": [],
       "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1263/",
+      "cves": [
+        "CVE-2026-149731"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T09:24:39.524479+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-058bc4b76ec9b268f64b3192",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:058bc4b76ec9b268f64b3192",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "neutral",
+          "key": "ics",
+          "label": "ICS"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cisa_ics_advisory",
+          "label": "ICS Advisory"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149731.",
+      "summary_excerpt": "This vulnerability allows local attackers to escalate privileges on affected installations of Philips Hue Bridge Pro. An attacker must first obtain the ability to execute low-privileged code within a container on the target system in order to exploit this vulnerability. The ZDI has assigned a CVSS rating of 7.8. The following CVEs are assigned: CVE-2026-149731.",
+      "threat_actors": [],
+      "title": "ZDI-26-1263: (Pwn2Own) Philips Hue Bridge Pro Zigbee Firmware Fetcher Link Following Local Privilege Escalation Vulnerability"
     },
     {
       "ai_relevance": "none",
@@ -970,6 +844,96 @@
       "summary_excerpt": "As predicted, it didn’t take long for opportunistic attackers to start probing and lobbing NemesIIS (CVE-2026-142748) exploits at vulnerable internet-facing hosts. Exploitation attempts began less than a day after Microsoft released fixes for the critical ASP.NET flaw, with some attackers going after machine keys and other secrets that will let them return even after the servers are patched. About NemesIIS (CVE-2026-142748) CVE-2026-142748 chains three logic flaws to achieve remote code execution, and a single crafted, … More → The post Attackers hit IIS servers via NemesIIS, steal keys that o",
       "threat_actors": [],
       "title": "Attackers hit IIS servers via NemesIIS, steal keys that outlast the patch (CVE-2026-142748)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1246/",
+      "cves": [
+        "CVE-2026-140192"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-10T15:54:50.144415+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-1d06c8f7da4af246dd44d0ce",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:1d06c8f7da4af246dd44d0ce",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+      "summary_excerpt": "This vulnerability allows remote attackers to disclose sensitive information on affected installations of Adobe Acrobat Reader DC. User interaction is required to exploit this vulnerability in that the target must visit a malicious page or open a malicious file. The ZDI has assigned a CVSS rating of 3.3. The following CVEs are assigned: CVE-2026-140192.",
+      "threat_actors": [],
+      "title": "ZDI-26-1246: Adobe Acrobat Reader DC Annotation Use-After-Free Information Disclosure Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.zerodayinitiative.com/advisories/ZDI-26-1255/",
+      "cves": [
+        "CVE-2026-149722"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T06:54:32.492451+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-20c6e7c846efaa9e2f6f1206",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:20c6e7c846efaa9e2f6f1206",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-10T15:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "Zero Day Initiative Published Advisories",
+      "summary": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-149722.",
+      "summary_excerpt": "This vulnerability allows network-adjacent attackers to create a denial-of-service condition on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The ZDI has assigned a CVSS rating of 6.5. The following CVEs are assigned: CVE-2026-149722.",
+      "threat_actors": [],
+      "title": "ZDI-26-1255: Philips Hue Bridge Pro NULL Pointer Dereference Denial-of-Service Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "cves": [
+        "CVE-2026-147577"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T02:37:05.357531+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-2ae754d780f21b5551cbd949",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:2ae754d780f21b5551cbd949",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T02:14:11+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "summary_excerpt": "Fortinet is warning customers that hackers are exploiting a critical authentication bypass vulnerability (CVE-2026-147577) in FortiManager and FortiAnalyzer. [...]",
+      "threat_actors": [],
+      "title": "Fortinet warns of critical FortiManager flaw exploited in attacks"
     }
   ],
   "timeseries_status": {
@@ -990,32 +954,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】EVE Online data breach exposes players' real-world identities",
+    "【LATEST #1】退会者情報も、テスト環境の顧客データも狙われる　AI時代に開発者が捨てるべき「安全神話」",
     "【HOTTEST #1 / Heat 58.5】EVE Online data breach exposes players' real-world identities",
-    "【LATEST #2】Pwned as intended: weaponizing documentation at scale",
+    "【LATEST #2】EVE Online data breach exposes players' real-world identities",
     "【HOTTEST #2 / Heat 58.5】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-    "【LATEST #3】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+    "【LATEST #3】Pwned as intended: weaponizing documentation at scale",
     "【HOTTEST #3 / Heat 58.5】Mobile Apps Are on the Front Line of Financial Cybercrime",
-    "【LATEST #4】Mobile Apps Are on the Front Line of Financial Cybercrime",
+    "【LATEST #4】AI-powered cyberattacks can be disrupted by Tetris, Breakout",
     "【HOTTEST #4 / Heat 58.5】Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
-    "【LATEST #5】HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+    "【LATEST #5】Mobile Apps Are on the Front Line of Financial Cybercrime",
     "【HOTTEST #5 / Heat 56.77】CVE-2026-140097: Vite Vite"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T00:00:00+00:00",
-    "last_as_of": "2026-12-13T00:00:00+00:00",
+    "first_as_of": "2026-12-10T01:00:00+00:00",
+    "last_as_of": "2026-12-13T01:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T00:00:00+00:00",
-  "heat_as_of": "2026-12-13T00:00:00+00:00",
+  "news_as_of": "2026-12-13T01:00:00+00:00",
+  "heat_as_of": "2026-12-13T01:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 32815,
-  "last_published_at": "2026-12-13T09:04:58.619693+09:00",
-  "publication_slot_jst": "2026-12-13T09:00:00+09:00"
+  "news_catalog_count": 32816,
+  "last_published_at": "2026-12-13T10:04:55.869184+09:00",
+  "publication_slot_jst": "2026-12-13T10:00:00+09:00"
 }
