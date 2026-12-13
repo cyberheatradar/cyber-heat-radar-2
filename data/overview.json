@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-13T18:04:41.537819+00:00",
-  "as_of": "2026-12-13T18:00:00+00:00",
+  "generated_at": "2026-12-13T19:04:53.446822+00:00",
+  "as_of": "2026-12-13T19:00:00+00:00",
   "catalog_count": 32819,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -606,6 +606,36 @@
   "persistent_hot": [
     {
       "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+      "cves": [
+        "CVE-2026-140097"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T03:08:15.795310+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-05135b739b79bc5b3ed9981e",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:05135b739b79bc5b3ed9981e",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-12T01:41:37+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "summary_excerpt": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve",
+      "threat_actors": [],
+      "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000196.html",
       "cves": [
         "CVE-2026-144686"
@@ -756,36 +786,6 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "cves": [
-        "CVE-2026-0342"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T03:52:35.586760+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-7439ef6d511e00b43fa8f060",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:7439ef6d511e00b43fa8f060",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-11T03:18:28+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
-      "summary_excerpt": "Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. \"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an",
-      "threat_actors": [],
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls"
-    },
-    {
-      "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
       "cves": [
         "CVE-2026-105519"
@@ -813,36 +813,6 @@
       "summary_excerpt": "Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. \"Successful exploitation requires an affected application to use ASP.NET Forms",
       "threat_actors": [],
       "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-      "cves": [
-        "CVE-2026-147577"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-11T03:52:35.466462+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-9c4e2559dc9615d91183f36e",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:9c4e2559dc9615d91183f36e",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-11T03:44:25+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
-      "summary_excerpt": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. \"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated",
-      "threat_actors": [],
-      "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation"
     },
     {
       "ai_relevance": "none",
@@ -903,6 +873,36 @@
       "summary_excerpt": "Following widespread NemesIIS (CVE-2026-142748) exploitation attempts, Elastic Security Labs examines observed post-exploitation activity and shares practical hunting queries, indicators of compromise, and guidance for ASP.NET machine-key recovery.",
       "threat_actors": [],
       "title": "Beyond the exploit: Hunting NemesIIS post-exploitation in the wild"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-047485.html",
+      "cves": [
+        "CVE-2026-34868"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-11T18:09:00.304346+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-d13f6e66b69c30ff24d227c8",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:d13f6e66b69c30ff24d227c8",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-11T13:43:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "[脆弱性の内容] 日立ディスクアレイシステムにおける管理ソフトウェア(Storage Navigator)に、権限管理の脆弱性(CVE-2026-34868)が存在し、ユーザが本来付与されている権限範囲を超えた操作を実行できてしまう問題があります。",
+      "summary_excerpt": "[脆弱性の内容] 日立ディスクアレイシステムにおける管理ソフトウェア(Storage Navigator)に、権限管理の脆弱性(CVE-2026-34868)が存在し、ユーザが本来付与されている権限範囲を超えた操作を実行できてしまう問題があります。",
+      "threat_actors": [],
+      "title": "日立ディスクアレイシステムにおける権限管理の脆弱性(CVE-2026-34868)について"
     }
   ],
   "timeseries_status": {
@@ -936,19 +936,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-10T18:00:00+00:00",
-    "last_as_of": "2026-12-13T18:00:00+00:00",
+    "first_as_of": "2026-12-10T19:00:00+00:00",
+    "last_as_of": "2026-12-13T19:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-13T18:00:00+00:00",
-  "heat_as_of": "2026-12-13T18:00:00+00:00",
+  "news_as_of": "2026-12-13T19:00:00+00:00",
+  "heat_as_of": "2026-12-13T19:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 32819,
-  "last_published_at": "2026-12-14T03:04:56.056882+09:00",
-  "publication_slot_jst": "2026-12-14T03:00:00+09:00"
+  "last_published_at": "2026-12-14T04:05:07.787025+09:00",
+  "publication_slot_jst": "2026-12-14T04:00:00+09:00"
 }
