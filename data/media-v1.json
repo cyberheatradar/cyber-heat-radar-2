@@ -1,9 +1,105 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-14T14:40:03.859488+00:00",
+  "source_snapshot_generated_at": "2026-12-14T15:40:04.347069+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:9bdb419089264d5619d426a9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Docker",
+          "TypeScript",
+          "CTF",
+          "llm"
+        ],
+        "url": "https://zenn.dev/coxlessspcond/articles/c4f8e1a9d20b73",
+        "title": "クラウドAPI+ローカルの無検閲モデルのCTF向けハイブリッドハーネスを作りたかった",
+        "author": "Coxless",
+        "published_at": "2026-12-14T15:34:48.210000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5e4786981fea58f3d48f651a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AWS",
+          "Security",
+          "権限",
+          "脆弱性管理"
+        ],
+        "url": "https://zenn.dev/cscloud_blog/articles/d273ed8f501090",
+        "title": "【AWS re:Invent 2026】AI時代のセキュアな開発、権限、管理を考える",
+        "author": "Mr.YY",
+        "published_at": "2026-12-14T15:05:05.207000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bffda3aaa749960211089cbc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Test",
+          "codereview",
+          "CodeRabbit",
+          "Kiro"
+        ],
+        "url": "https://zenn.dev/genda_jp/articles/8102f053e82759",
+        "title": "AIのコードレビューで最後まで見抜けないコメントの誤り：読むだけのレビューの限界とテストを実行させる指示",
+        "author": "ikenyal",
+        "published_at": "2026-12-14T15:01:05.209000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d40538442587c3fe1c445b13",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "voice",
+          "benchmark",
+          "llm",
+          "Gemini"
+        ],
+        "url": "https://zenn.dev/satohjohn/articles/gemini-4-live-vs-3-8-live-measure",
+        "title": "Gemini 4 Live は 3.8 Live の 3 倍速いのか。速さ、ツール、映像を同じ入力で比べる",
+        "author": "佐藤慧太",
+        "published_at": "2026-12-14T15:00:08.163000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c1f44f99f1362541851e5a35",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "CLI",
+          "Agentic Coding",
+          "Antigravity",
+          "Google Antigravity"
+        ],
+        "url": "https://zenn.dev/buddypia/articles/6b090e6649d0e4",
+        "title": "結局どれを使う？Google Antigravityのマルチエージェント5機能を仕組みから整理してみた",
+        "author": "buddypia",
+        "published_at": "2026-12-14T15:00:07.631000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:63e414319c6f4c2677471161",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AWS",
+          "Agent",
+          "SDD",
+          "Kiro"
+        ],
+        "url": "https://zenn.dev/rhirahira/articles/kiro-sdd-harness-02-specs",
+        "title": "SDDの基本 ― requirements / design / tasks を人が直す(Kiro SDD × ハーネス構築 第2回)",
+        "author": "ひらひらりんりん",
+        "published_at": "2026-12-14T14:49:25.186000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:cef780bdd235d2186f2b1dc7",
         "source": "zenn",
@@ -96531,6 +96627,35 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e2b7aa1893af372adfa91224",
+        "source": "qiita",
+        "author_tags": [
+          "Terraform",
+          "AWS",
+          "IaC",
+          "cognito",
+          "Security"
+        ],
+        "url": "https://qiita.com/ham-nao/items/cdccce13c34488de42db",
+        "title": "【Terraform×AWS】Cognitoユーザープールでログイン機能の土台を作る：あとから変えられない設定に注意",
+        "author": "ham-nao",
+        "published_at": "2026-12-15T00:38:26+09:00",
+        "excerpt": "Web アプリにログイン機能を付けるとき、パスワードの保存、メールアドレスの確認、パスワードを忘れたときの再設定、多要素認証などを自前で作るのは大変です。しかも、作り方を誤るとそのままセキュリティの穴になります。 Amazon Cognito のユーザープールを使うと、こうした機能をまとめて任せられます。この記事では、Terraform でユーザープールとアプリクライアントを作り、アプリから使える状態にするまでを解説します。コードは説明用に簡略化しています。 Cognito ユーザープールとは ユーザープールは、アプリのユーザーを登録・管理し、ログインを処理するためのサービスです。 ユーザーの登録とログイン ：メールアドレスとパスワードでのサインアップ・サインインを処理する メールアドレスの確認 ：登録時に確認コードを送り、本人のアドレスかを確かめる パスワードの再設定 ：確認済みのメールアドレスを使って、パスワードを再設定できる 多要素認証（MFA） ：認証アプリのワンタイムパスワードなどを追加できる トークンの発行 ：ログインに成功すると、I"
+      },
+      {
+        "id": "qiita:06edf1a91618762c2b59890d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "PDF"
+        ],
+        "url": "https://qiita.com/shannonllc/items/ebcdc3a8c268ee8656d3",
+        "title": "PDF にパスワードを設定する方法：システムで発行する帳票に宛先ごとのパスワードをかける",
+        "author": "shannonllc",
+        "published_at": "2026-12-15T00:10:15+09:00",
+        "excerpt": "この記事は DocRelay に掲載したものです。 PDF のパスワードは、開くときに入力を求める「開くときのパスワード」と、印刷・コピー・編集の権限を変えるための「権限のパスワード」の 2 つに分かれます。給与明細や請求書を PDF で配るとき、1 通ずつ手作業でパスワードをかけていると、件数が増えるにつれて作業とかけ忘れが増えます。この記事では、2 つのパスワードの役割と、システムで発行するときに宛先ごとのパスワードをかける方法を説明します。 2 つのパスワード 種類 役割 知らない人ができないこと 開くときのパスワード PDF の中身を暗号にし、開くときに入力を求める 中身を読む 権限のパスワード 印刷・コピー・編集を許すかの指定を守らせ、その指定を変えるときに入力を求める 権限の指定を変える 開くときのパスワードをかけた PDF は、パスワードを知らない人には中身が読めません。宛先の本人だけに読ませたい書類には、こちらを使います。 権限の指定は、PDF リーダーが守る決まりです。開くときのパスワードを知っている人が、権限を守らないソフトで"
+      },
+      {
         "id": "qiita:0afac08422c20272f6bcf5fe",
         "source": "qiita",
         "author_tags": [
@@ -131127,6 +131252,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:51e18ac4741f4dd9603b339a",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "hacking",
+          "cybersecurity",
+          "ethical-hacking",
+          "web-development"
+        ],
+        "url": "https://medium.com/@pentesterclubpvtltd/php2shell-understanding-two-critical-php-remote-code-execution-vulnerabilities-21fb319e6710",
+        "title": "PHP2Shell: Understanding Two Critical PHP Remote Code Execution Vulnerabilities",
+        "author": "Pentester Club",
+        "published_at": "2026-12-14T15:33:19+00:00",
+        "excerpt": "How CVE-2026–109618 and CVE-2026–109619 expose serious weaknesses in PHP memory management Continue reading on Medium »"
+      },
+      {
+        "id": "medium:96ca9461ffde77e9b7e2983e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "hackathons",
+          "competition",
+          "soc-analyst",
+          "hacking"
+        ],
+        "url": "https://medium.com/@sahilpunia54hil/soc-arena-cybersecurity-workshop-hackathon-for-students-hands-on-soc-siem-training-b693c7be1ee3",
+        "title": "SOC Arena: Cybersecurity Workshop & Hackathon for Students (Hands-On SOC & SIEM Training)",
+        "author": "Sahilpunia",
+        "published_at": "2026-12-14T15:25:50+00:00",
+        "excerpt": "By Sahil Punia, Founder, Curious Rabit Continue reading on Medium »"
+      },
+      {
+        "id": "medium:51b19c08e6b30c9c003fb0a9",
+        "source": "medium",
+        "author_tags": [
+          "microsoft",
+          "incident-response",
+          "cybersecurity",
+          "vulnerability-management",
+          "information-security"
+        ],
+        "url": "https://medium.com/@muhammed-abdelnasser/nemesiis-81-government-servers-in-13-hours-05aae0745f1c",
+        "title": "NemesIIS: 81 government servers in 13 hours",
+        "author": "0xHunt",
+        "published_at": "2026-12-14T15:25:21+00:00",
+        "excerpt": "CVE-2026-142748 in the ASP.NET runtime compilation pipeline. The update shipped on 8 December and a working exploit was public the same… Continue reading on Medium »"
+      },
       {
         "id": "medium:8f56fc6345e43d3a25d26ada",
         "source": "medium",
