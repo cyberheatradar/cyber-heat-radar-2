@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-14T15:40:04.347069+00:00",
+  "source_snapshot_generated_at": "2026-12-14T16:40:03.275958+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:2271c2cb32002a7017bc97e1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "API",
+          "音声認識",
+          "検証",
+          "AmiVoice"
+        ],
+        "url": "https://zenn.dev/kirbykaito/articles/c2beef67237c8d",
+        "title": "騒音が声と同じ大きさでも地名・事業者名は2か所→10か所に残った——AmiVoice APIの単語登録を検証する",
+        "author": "kirbykaito",
+        "published_at": "2026-12-14T15:51:00.650000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:9bdb419089264d5619d426a9",
         "source": "zenn",
@@ -96627,6 +96643,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:8d706683c6f9872bfe927ae5",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "Bash",
+          "GAS",
+          "個人開発"
+        ],
+        "url": "https://qiita.com/nn-nissy1010/items/ad4e8bcf733701e7a349",
+        "title": "納品前に、APIキーと個人情報の残りを5分で探す — Claude Code のスキル1本と bash の網",
+        "author": "nn-nissy1010",
+        "published_at": "2026-12-15T01:12:59+09:00",
+        "excerpt": "業務の自動化やアプリを受けて作っていると、納品の直前にいちばん怖いのが「合鍵（APIキー・Webhook の URL・パスワード）がコードに直書きのまま残っていないか」と「試しに使った本物の名前や電話番号が残っていないか」です。 この記事では、その点検を Claude Code のスキル1本＋ bash の小さな道具（scan.sh） でやる手順を書きます。手元のフォルダでそのまま試せます。 この点検でやること 自動の網 : scan.sh が、合鍵らしき書き方・個人情報らしき書き方・渡してはいけないファイル・git の履歴を探す。 見つけた値は画面に出さず、「ファイル名:行」と種類だけ を出す 目で確かめる : 出た行を1つずつ「本物／見本／問題なし」に分ける 判定を残す : 結果を jutaku/07_check.md に書く 値を画面に出さないのは、点検の結果をそのままチャットや報告に貼っても、合鍵が二次的に漏れないようにするためです。 1. 試すためのフォルダを作る まず、わざと「やらかした」フォルダを作ります（値はすべてダミーです）。 "
+      },
+      {
         "id": "qiita:e2b7aa1893af372adfa91224",
         "source": "qiita",
         "author_tags": [
@@ -131252,6 +131284,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:edaf33c5000f28a4ef511c86",
+        "source": "medium",
+        "author_tags": [
+          "database",
+          "data-protection",
+          "cybersecurity",
+          "data-breach-disclosure",
+          "payroll"
+        ],
+        "url": "https://medium.com/@reblinecybersec/deloitte-payroll-breach-why-employee-data-needs-strong-protection-156059e5c790",
+        "title": "Deloitte Payroll Breach: Why Employee Data Needs Strong Protection",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-14T16:33:38+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:8fcdb23504a462dae94c6e61",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "mailbird",
+          "incident-response",
+          "malware-analysis",
+          "supply-chain"
+        ],
+        "url": "https://medium.com/@reblinecybersec/when-software-installers-become-malware-delivery-channels-b49ab668ac54",
+        "title": "When Software Installers Become Malware Delivery Channels",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-14T16:30:34+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d895e5419e08efe35788e625",
+        "source": "medium",
+        "author_tags": [
+          "servers",
+          "exploitation",
+          "api-security",
+          "blockchain",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@reblinecybersec/etherscan-server-compromise-lessons-from-iis-exploitation-08fe22776ca7",
+        "title": "Etherscan Server Compromise: Lessons From IIS Exploitation",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-14T16:26:38+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d979f8de93cbe211c135a448",
+        "source": "medium",
+        "author_tags": [
+          "vites",
+          "cybersecurity",
+          "cve",
+          "ai-agent",
+          "vapt"
+        ],
+        "url": "https://medium.com/@reblinecybersec/vite-vulnerability-how-attackers-target-ai-coding-credentials-cbb417a16dc2",
+        "title": "Vite Vulnerability: How Attackers Target AI Coding Credentials",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-14T16:20:51+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
       {
         "id": "medium:51e18ac4741f4dd9603b339a",
         "source": "medium",
