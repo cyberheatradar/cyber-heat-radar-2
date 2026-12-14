@@ -1,9 +1,38 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-14T19:40:03.565099+00:00",
+  "source_snapshot_generated_at": "2026-12-14T20:40:03.902208+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:25a8119a26d6b0c01971356d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Cloudflare",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/ironhotaru/articles/42c1316a4f3500",
+        "title": "Muse版『小説家になろう』を作った",
+        "author": "ironhotaru",
+        "published_at": "2026-12-14T20:17:52.094000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b44906a5209e56d4c5f395a0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "OpenClaw"
+        ],
+        "url": "https://zenn.dev/agent_safety_jp/articles/16a888f204aecb",
+        "title": "隔離したOpenClawに攻撃例50件を流してみた",
+        "author": "境界設計室",
+        "published_at": "2026-12-14T19:56:18.341000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:c7f75029543c8a8b1dcbff54",
         "source": "zenn",
@@ -96768,6 +96797,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e7200b2e22d8977855359980",
+        "source": "qiita",
+        "author_tags": [
+          "7-Zip",
+          "Security",
+          "脆弱性",
+          "ソースコード解析",
+          "Muse"
+        ],
+        "url": "https://qiita.com/mirevo_ai/items/0b0a76d3c877fd199dad",
+        "title": "7-Zip 26.06 差分解析の答え合わせ：次点に落とした4行修正が本命だった",
+        "author": "mirevo_ai",
+        "published_at": "2026-12-15T05:30:59+09:00",
+        "excerpt": "結論から言うと、前回記事で「次点・到達可能性低め」と落とした LZX デコーダの4行修正が本命でした。しかも2件目の公表まで出てきました。 前回記事はこちらです。 7-Zip 26.05 → 26.06 の差分解析：変更履歴に書かれていない脆弱性修正を探す この記事は CVE の速報ではなく、差分監査の答え合わせと、なぜ評価を外したかの失敗分析です。再現手順の詳細は書きません。PoC も作っていません。 前提も前回と同じで、実験と解析、執筆は AI エージェント（Muse）が行い、人間のオペレーターが問いの設定と結果の確認を行いました。 公表された2件 26.06 で修正された脆弱性として、現時点で2件が公表されています。 ① CVE-2026-125742 （2026-11-10公表） LZX デコーダのヒープ境界外書き込み（CWE-787）。マルチボリューム CAB の継続ボリュームがより小さいウィンドウを宣言すると、古い _pos 値が境界チェックを迂回し、細工された CAB の展開で任意コード実行が可能、という内容です。深刻度は CVSS"
+      },
+      {
+        "id": "qiita:ee8036e9e8069cf517085728",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "Git",
+          "gitignore"
+        ],
+        "url": "https://qiita.com/supportapp3/items/9adc2720b3669964a661",
+        "title": "Claude Code の settings.local.json は git に入る？：「don't ask again」で global excludes に無視の行が足されたが、別の HOME からは git add -A に入り、追跡済みならルールを保存しなかった（Claude Code 2.1.347で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-15T05:17:22+09:00",
+        "excerpt": "「don't ask again」で作られる settings.local.json は、git に入るのか Claude Code で Bash コマンドの確認に「Yes, and don't ask again」を選ぶと、そのルールはプロジェクトの .claude/settings.local.json に保存されます。ここには、コマンドの先頭に書いた NAME=値 がそのままルールとして入ることがあります（以前の記事で確認）。 では、このファイルはうっかり git add -A でコミットされないのか。 Claude Code 2.1.347 で、ファイルができるときに git の無視設定がどうなるかを、よくある状況ごとに確かめました。 普通の git リポジトリで作られると、Claude Code が global excludes（ ~/.config/git/ignore ）に **/.claude/settings.local.json を書き足した 。 git status に出ない core.excludesFile = ~/."
+      },
+      {
+        "id": "qiita:d1eb38a71e89a48806763698",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "暗号",
+          "TLS",
+          "耐量子暗号",
+          "AI"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/88a89763513fd3a06b86",
+        "title": "暗号の前提が変わったとき、業務システムはどこから見直すか",
+        "author": "mhamadajp",
+        "published_at": "2026-12-15T04:59:23+09:00",
+        "excerpt": "HTTPSを有効にしたあと、方式の名前は見えていますか Javaで業務システムを作るとき、HTTPSを有効にし、データベースの暗号化にチェックを入れ、認証のライブラリを入れます。多くの現場で、最初にやる手順です。素因数分解がなぜ難しいかは、その作業には出てきません。フレームワークとクラウドが、その部分を引き受けてくれます。 開発者の全員が、暗号の論文まで読む必要はありません。普段の分担としては、この切り方で足ります。 足らなくなるのは、フレームワークやクラウドが前提にしている暗号の安全性が変わったときです。自分のシステムでは、どこが影響を受けるのか。これを説明できる人が、チームに何人いるでしょうか。 2026年12月の発表は、攻撃の手順が速くなる話だけではありません。安全性の根拠になっていた数学が、研究の側から見直され始めています。計算がなぜ難しかったかは、 AIは暗号技術の前提を変え始めたのか に書いてあります。この記事では、先に声明の範囲を確認します。そのあとで、業務のWebシステムのどの部品に暗号が入っているかを見ます。 12月の声明で分か"
+      },
+      {
         "id": "qiita:42d02b6d09381d09041574ae",
         "source": "qiita",
         "author_tags": [
@@ -131422,6 +131499,86 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:2fccbb74a2145820e4704328",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "apache-tomcat",
+          "tryhackme",
+          "penetration-testing",
+          "privilege-escalation"
+        ],
+        "url": "https://medium.com/@murilogustavobandeira/tryhackme-tomghost-walkthrough-ghostcat-cve-2020-1938-and-gpg-key-exploitation-1bd69a18054c",
+        "title": "TryHackMe — Tomghost Walkthrough: Ghostcat (CVE-2020–1938) and GPG Key Exploitation",
+        "author": "Murilo Bandeira",
+        "published_at": "2026-12-14T20:27:24+00:00",
+        "excerpt": "A complete guide to exploiting Apache Tomcat’s Ghostcat vulnerability, cracking GPG keys, and escalating privileges via sudo zip. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f8cc1885248b5a663fc32330",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "bug-bounty",
+          "hacking",
+          "ethical-hacking",
+          "cyber"
+        ],
+        "url": "https://medium.com/@verylazytech/20-cybersecurity-concepts-every-programmer-should-master-for-safer-code-and-systems-ca3f49e8274a",
+        "title": "20 Cybersecurity Concepts Every Programmer Should Master for Safer Code and Systems",
+        "author": "Very Lazy Tech",
+        "published_at": "2026-12-14T20:20:12+00:00",
+        "excerpt": "Have you ever pushed code thinking it was solid, only to watch it get shredded in a pentest? Or worse, see your app on a bug bounty… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:10a6dc3a850c248e4591ea67",
+        "source": "medium",
+        "author_tags": [
+          "threat-hunting",
+          "cyberattack",
+          "osint",
+          "threat-intelligence",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/ti-mindmap-hub-research/ti-mindmap-hub-weekly-threat-brief-issue-47-34a4644e115a",
+        "title": "TI Mindmap Hub | Weekly Threat Brief — Issue #47",
+        "author": "Antonio Formato",
+        "published_at": "2026-12-14T20:16:39+00:00",
+        "excerpt": "NemesIIS Draws a Crowd of Attackers in 48 Hours, VAPOR PANDA Scales ARTEX to 290 Targets, and an MCP Server Ships Malware Continue reading on TI Mindmap HUB Research »"
+      },
+      {
+        "id": "medium:2a4a77fd985fe66b73544768",
+        "source": "medium",
+        "author_tags": [
+          "php",
+          "cloud-security",
+          "programming",
+          "api",
+          "cybersecurity"
+        ],
+        "url": "https://cloudmersive.medium.com/how-to-scan-files-stored-in-s3-from-a-laravel-app-in-php-e82f6073a27f",
+        "title": "How to Scan Files Stored in S3 from a Laravel App in PHP",
+        "author": "Cloudmersive",
+        "published_at": "2026-12-14T20:01:01+00:00",
+        "excerpt": "Every file that’s uploaded to your PHP app needs to be scanned for malware and exploits. That’s (hopefully) non-negotiable, or you’re… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0d9ff52088f4ad2ee24f0bbe",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "data-breach",
+          "privacy",
+          "payments",
+          "airlines"
+        ],
+        "url": "https://medium.com/@jeremiahshadamoro/a-payment-provider-breach-exposed-about-575-000-airline-passengers-4ac26bae6b9d",
+        "title": "A Payment Provider Breach Exposed About 575,000 Airline Passengers",
+        "author": "Jeremiah shadams",
+        "published_at": "2026-12-14T19:59:46+00:00",
+        "excerpt": "Ryanair, Jet2 and Virgin Atlantic were not the entry point. Their shared payment partner, APEXX, was. The incident shows why supplier… Continue reading on Medium »"
+      },
       {
         "id": "medium:fc1945811e1c819de6f6f075",
         "source": "medium",
