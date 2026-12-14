@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-14T17:05:09.857856+00:00",
-  "as_of": "2026-12-14T17:00:00+00:00",
-  "catalog_count": 33073,
+  "generated_at": "2026-12-14T18:05:19.811164+00:00",
+  "as_of": "2026-12-14T18:00:00+00:00",
+  "catalog_count": 33080,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,100 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-15T02:37:22.937157+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-44f76aa0187c8dc9c48545ba",
+      "primary_category": "ai_security",
+      "public_article_id": "url:44f76aa0187c8dc9c48545ba",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-15T02:16:25+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Cloudflare Blog Security",
+      "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "summary_excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+      "threat_actors": [],
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/akira-ransomware-takedown",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-15T02:23:22.976066+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-a4dc86bc650702884526c74c",
+      "primary_category": "ransomware",
+      "public_article_id": "url:a4dc86bc650702884526c74c",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-15T02:09:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+      "summary_excerpt": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+      "threat_actors": [],
+      "title": "International law enforcement maneuver takes down Akira ransomware gang"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-15T02:23:20.254632+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-646246ec03c29b2bf3a88e58",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:646246ec03c29b2bf3a88e58",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        }
+      ],
+      "published_at": "2026-12-15T01:57:52+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Rapid7 Blog",
+      "summary": "Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the findings left behind. Your vulnerability data stays in line with your environment, and asset history is maintained. What is an orphaned vulnerability? An orphaned vulnerability is an open finding that can no longer be re-checked, because the network interface it was recorded on has disappeared from the asset. Rapid7 vulnerability management solutions track each finding down to the network interface, port, and protocol where it was found. That precision helps you determine exactly where a vulnerability exists, even as the environment changes, which is especially useful in situations where a service is vulnerable on one interface but not on another. Interfaces change identity in everyday operations, for example when: The operating system renames an interface, such as eth0 becoming ens5. A Windows network adapter’s ID (GUID) changes. A laptop moves to a different docking station or USB network adapter. A network card is replaced or removed. After such a change, scan results are recorded against the interface that exists now, while the finding on the old interface has nothing left to be checked against. The NIC Inventory Model closes that gap. Why it matters to security leaders Every remediation SLA, risk score, and board report starts from the same place: the list of open findings. When that list carries findings from interfaces that no longer exist, teams spend investigating findings no scan can re-check, instead of reducing risk.\" The NIC Inventory Model keeps that list aligned with each asset’s current network interfaces, and introduces the following benefits: More accurate counts Vulnerability counts, risk scores and dashboards no longer carry findings from interfaces that are gone. SLA reporting that reflects current interfaces Findings on interfaces that no longer exist close instead of aging into SLA exceptions. History that stays intact There’s no need to delete and rescan assets because scan history and tags are preserved. A cleaner baseline for leadership reporting The metrics your program reports on start from findings that reflect today’s interfaces. What it means for your team Vulnerability management administrators can stop deleting and rescanning assets, or raising SLA exceptions, to clear findings left on interfaces that no longer exist. Security analysts can enjoy fewer stale findings in your queue, so attention goes to findings that reflect the current environment. Risk and compliance teams enjoy SLA reporting without exceptions raised for findings on interfaces that no longer exist. IT and infrastructure teams see that findings left behind by OS upgrades, hardware refreshes and docking-station swaps close on the next authenticated scan. How does the NIC Inventory Model work? The scan engine reports every interface. During an authenticated scan, it l ists the network interfaces on the asset (virtual, loopback, bonded and disabled included) and reports whether the list is complete . The Security Console compares that list with the interfaces it has on record for the asset. Findings on interfaces that are no longer present are closed. Interfaces still reported with an IPv4 address keep their findings, except in the closed-port case below. It also resolves two related cases: Closed ports If a port is no longer open on the asset’s primary interface (the interface whose address was scanned), findings on that port are closed. Duplicate findings A finding recorded with no interface, typically from mixing unauthenticated and authenticated scans, is closed when the same vulnerability is recorded on a named interface with the same port and protocol. There are no new screens, statuses or reports. Closed findings drop out of your existing vulnerability lists, dashboards, reports and risk scores. Findings are closed, not deleted, so the asset’s history is preserved. How does it avoid closing real vulnerabilities? When in doubt, findings stay open. The NIC Inventory Model closes findings only during an authenticated scan, and only when the evidence is complete. It is built to favor keeping a stale finding open over closing one that is still real. Findings are closed only after an authenticated scan confirms a complete interface list. If a credential fails or the list is incomplete, nothing is closed. No closures from unauthenticated scans, either, because they can’t see an asset’s full interface list. In addition, each interface is evaluated separately – a finding on one interface is never closed because it is missing from another interface on the same port. Finally, failures are contained. If a closure fails, those closures are rolled back and the scan still completes. They are evaluated again on the next authenticated scan. Every closure stores the reason it happened, which Rapid7 Support can retrieve. What does the NIC Inventory Model cover? Scenario Behavior Interface renamed, replaced, removed, or given a new Windows adapter ID Findings on the old interface are closed. Applies to primary and additional interfaces. Port closed on the asset’s primary interface Findings on that port are closed Duplicate findings from mixing unauthenticated and authenticated scans The duplicate is closed Port closed on an additional (non-primary) interface Findings stay open Service listening on all interfaces (0.0.0.0 or ::) Findings stay open Asset with more than 256 network interfaces Findings stay open Rapid7 Agent findings are not recorded per network interface, so they don’t create this kind of orphan, and the NIC Inventory Model does not apply to them. How do I get Rapid7's NIC Inventory Model? The NIC Inventory Model is included in release 8.64 of the Security Console and Scan Engine. It is generally available and turned off by default. Already using InsightVM or Nexpose? Upgrade to 8.64 and contact Rapid7 Support to get steps to turn it on for your Security Console. Once it is turned on, existing orphaned findings close on each asset’s next authenticated scan. There is no bulk cleanup job, and the cleanup itself needs no maintenance window. Assets that are not rescanned with authentication keep their existing findings.",
+      "summary_excerpt": "Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the findings left behind. Your vulnerability data stays in line with your environment, and asset history is main",
+      "threat_actors": [],
+      "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
@@ -179,109 +273,31 @@
     },
     {
       "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/",
+      "canonical_url": "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/",
       "cves": [],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-15T00:07:54.451192+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-391332787282f5859d633076",
-      "primary_category": "ransomware",
-      "public_article_id": "url:391332787282f5859d633076",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-15T00:01:11+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-      "summary_excerpt": "Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems. Kaseya explains why MSPs must treat backups as a core security control and how integrating prevention, detection, and recovery can improve client resilience in 2027. [...]",
-      "threat_actors": [],
-      "title": "Backup is now a security control: Building the 2027 MSP stack"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/14/akira-ransomware-takedown-europol/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T00:37:21.128412+09:00",
+      "first_seen_at": "2026-12-15T02:23:14.035096+09:00",
       "heat_score": 65.0,
-      "permalink_id": "article-url-20d7d80ac2c9bd23159bfd4f",
-      "primary_category": "ransomware",
-      "public_article_id": "url:20d7d80ac2c9bd23159bfd4f",
+      "permalink_id": "article-url-8c385c266692f0aed0c60110",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:8c385c266692f0aed0c60110",
       "public_tags": [
         {
           "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
+          "key": "threat_campaign",
+          "label": "Campaign"
         }
       ],
-      "published_at": "2026-12-14T23:51:36+09:00",
+      "published_at": "2026-12-15T00:13:15+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December operation seized or disrupted over 300 servers and domains and led to the arrest in Romania of a suspect who allegedly provided bulletproof hosting to Akira and other cybercrime groups. Bulletproof hosting services keep criminal servers online … More → The post Police disrupt over 300 servers and domains used by Akira ransomware appeared first on Help Net Security .",
-      "summary_excerpt": "Akira, a ransomware group linked to thousands of attacks on businesses, schools, healthcare organizations and government bodies, has been targeted in its first broadly coordinated police action, Europol announced on Monday. Seizure notice (Source: Europol) The 9 December operation seized or disrupted over 300 servers and domains and led to the arrest in Romania of a suspect who allegedly provided bulletproof hosting to Akira and other cybercrime groups. Bulletproof hosting services keep criminal servers online … More → The post Police disrupt over 300 servers and domains used by Akira ransomwa",
+      "source_name": "Cybersecurity Dive",
+      "summary": "Employees at major companies including American Express and Fidelity National Financial can’t access their 401(k) accounts.",
+      "summary_excerpt": "Employees at major companies including American Express and Fidelity National Financial can’t access their 401(k) accounts.",
       "threat_actors": [],
-      "title": "Police disrupt over 300 servers and domains used by Akira ransomware"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T00:22:25.272044+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-17d571d1721aeda6d19fccea",
-      "primary_category": "other",
-      "public_article_id": "url:17d571d1721aeda6d19fccea",
-      "public_tags": [],
-      "published_at": "2026-12-14T23:45:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
-      "summary_excerpt": "The incident unfolded on Saturday evening when unidentified hackers replaced the university’s homepage with a list of demands, accusing the instructor of using his position to pursue sexual relationships with first-year female students, pressuring them to send intimate photographs and sending them explicit images of himself.",
-      "threat_actors": [],
-      "title": "Moscow film school suspends instructor after hackers expose sexual harassment allegations"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-14T23:38:22.266621+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-0c426a0648776f235ec13719",
-      "primary_category": "ransomware",
-      "public_article_id": "url:0c426a0648776f235ec13719",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-14T23:31:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Register Security",
-      "summary": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-      "summary_excerpt": "Researchers uncover evidence of US government compromises as crims exploit critical .NET flaw",
-      "threat_actors": [],
-      "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in"
+      "title": "Principal Financial cyberattack aftermath drags into second week"
     }
   ],
   "hottest": [
@@ -433,6 +449,36 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+      "cves": [
+        "CVE-2026-123158"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-15T02:08:41.079706+09:00",
+      "heat_score": 67.5,
+      "permalink_id": "article-url-2cb8353f5de7c388b582f41b",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:2cb8353f5de7c388b582f41b",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-14T16:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Fortinet PSIRT Advisories",
+      "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux. Revised on 2026-12-14 00:00:00",
+      "summary_excerpt": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux. Revised on 2026-12-14 00:00:00",
+      "threat_actors": [],
+      "title": "SSHole password authentication bypass (CVE-2026-123158)"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-000197.html",
       "cves": [
         "CVE-2026-138572"
@@ -460,6 +506,67 @@
       "summary_excerpt": "サイボウズ株式会社が提供するサイボウズ リモートサービスには、次の脆弱性が存在します。 [CyVDB-4318]重要な機能に対する認証の欠如（CWE-306）- CVE-2026-138572 これら脆弱性情報は、製品利用者への周知を目的に、開発者がJPCERT/CCに報告し、JPCERT/CCが開発者との調整を行いました。",
       "threat_actors": [],
       "title": "サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/akira-ransomware-takedown",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-15T02:23:22.976066+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-a4dc86bc650702884526c74c",
+      "primary_category": "ransomware",
+      "public_article_id": "url:a4dc86bc650702884526c74c",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-15T02:09:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+      "summary_excerpt": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+      "threat_actors": [],
+      "title": "International law enforcement maneuver takes down Akira ransomware gang"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-15T02:23:20.254632+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-646246ec03c29b2bf3a88e58",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:646246ec03c29b2bf3a88e58",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        }
+      ],
+      "published_at": "2026-12-15T01:57:52+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Rapid7 Blog",
+      "summary": "Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the findings left behind. Your vulnerability data stays in line with your environment, and asset history is maintained. What is an orphaned vulnerability? An orphaned vulnerability is an open finding that can no longer be re-checked, because the network interface it was recorded on has disappeared from the asset. Rapid7 vulnerability management solutions track each finding down to the network interface, port, and protocol where it was found. That precision helps you determine exactly where a vulnerability exists, even as the environment changes, which is especially useful in situations where a service is vulnerable on one interface but not on another. Interfaces change identity in everyday operations, for example when: The operating system renames an interface, such as eth0 becoming ens5. A Windows network adapter’s ID (GUID) changes. A laptop moves to a different docking station or USB network adapter. A network card is replaced or removed. After such a change, scan results are recorded against the interface that exists now, while the finding on the old interface has nothing left to be checked against. The NIC Inventory Model closes that gap. Why it matters to security leaders Every remediation SLA, risk score, and board report starts from the same place: the list of open findings. When that list carries findings from interfaces that no longer exist, teams spend investigating findings no scan can re-check, instead of reducing risk.\" The NIC Inventory Model keeps that list aligned with each asset’s current network interfaces, and introduces the following benefits: More accurate counts Vulnerability counts, risk scores and dashboards no longer carry findings from interfaces that are gone. SLA reporting that reflects current interfaces Findings on interfaces that no longer exist close instead of aging into SLA exceptions. History that stays intact There’s no need to delete and rescan assets because scan history and tags are preserved. A cleaner baseline for leadership reporting The metrics your program reports on start from findings that reflect today’s interfaces. What it means for your team Vulnerability management administrators can stop deleting and rescanning assets, or raising SLA exceptions, to clear findings left on interfaces that no longer exist. Security analysts can enjoy fewer stale findings in your queue, so attention goes to findings that reflect the current environment. Risk and compliance teams enjoy SLA reporting without exceptions raised for findings on interfaces that no longer exist. IT and infrastructure teams see that findings left behind by OS upgrades, hardware refreshes and docking-station swaps close on the next authenticated scan. How does the NIC Inventory Model work? The scan engine reports every interface. During an authenticated scan, it l ists the network interfaces on the asset (virtual, loopback, bonded and disabled included) and reports whether the list is complete . The Security Console compares that list with the interfaces it has on record for the asset. Findings on interfaces that are no longer present are closed. Interfaces still reported with an IPv4 address keep their findings, except in the closed-port case below. It also resolves two related cases: Closed ports If a port is no longer open on the asset’s primary interface (the interface whose address was scanned), findings on that port are closed. Duplicate findings A finding recorded with no interface, typically from mixing unauthenticated and authenticated scans, is closed when the same vulnerability is recorded on a named interface with the same port and protocol. There are no new screens, statuses or reports. Closed findings drop out of your existing vulnerability lists, dashboards, reports and risk scores. Findings are closed, not deleted, so the asset’s history is preserved. How does it avoid closing real vulnerabilities? When in doubt, findings stay open. The NIC Inventory Model closes findings only during an authenticated scan, and only when the evidence is complete. It is built to favor keeping a stale finding open over closing one that is still real. Findings are closed only after an authenticated scan confirms a complete interface list. If a credential fails or the list is incomplete, nothing is closed. No closures from unauthenticated scans, either, because they can’t see an asset’s full interface list. In addition, each interface is evaluated separately – a finding on one interface is never closed because it is missing from another interface on the same port. Finally, failures are contained. If a closure fails, those closures are rolled back and the scan still completes. They are evaluated again on the next authenticated scan. Every closure stores the reason it happened, which Rapid7 Support can retrieve. What does the NIC Inventory Model cover? Scenario Behavior Interface renamed, replaced, removed, or given a new Windows adapter ID Findings on the old interface are closed. Applies to primary and additional interfaces. Port closed on the asset’s primary interface Findings on that port are closed Duplicate findings from mixing unauthenticated and authenticated scans The duplicate is closed Port closed on an additional (non-primary) interface Findings stay open Service listening on all interfaces (0.0.0.0 or ::) Findings stay open Asset with more than 256 network interfaces Findings stay open Rapid7 Agent findings are not recorded per network interface, so they don’t create this kind of orphan, and the NIC Inventory Model does not apply to them. How do I get Rapid7's NIC Inventory Model? The NIC Inventory Model is included in release 8.64 of the Security Console and Scan Engine. It is generally available and turned off by default. Already using InsightVM or Nexpose? Upgrade to 8.64 and contact Rapid7 Support to get steps to turn it on for your Security Console. Once it is turned on, existing orphaned findings close on each asset’s next authenticated scan. There is no bulk cleanup job, and the cleanup itself needs no maintenance window. Assets that are not rescanned with authentication keep their existing findings.",
+      "summary_excerpt": "Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the findings left behind. Your vulnerability data stays in line with your environment, and asset history is main",
+      "threat_actors": [],
+      "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks"
     },
     {
       "ai_relevance": "none",
@@ -510,95 +617,6 @@
       "summary_excerpt": "ウェブアプリケーションの開発ツール「Vite」の脆弱性を悪用し、マルウェアを展開する攻撃が確認された。米当局も注意を呼びかけている。",
       "threat_actors": [],
       "title": "開発環境狙う攻撃、「Vite」脆弱性を悪用 - マルウェア展開"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.infosecurity-magazine.com/news/vite-flaw-ai-coding-tool-logins/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T01:37:56.147569+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-cb1200511d444237f2214562",
-      "primary_category": "ai_security",
-      "public_article_id": "url:cb1200511d444237f2214562",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-15T01:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Infosecurity Magazine",
-      "summary": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
-      "summary_excerpt": "A hidden backdoor planted through a critical Vite bug went after developers' AI tool logins",
-      "threat_actors": [],
-      "title": "Vite Flaw Exploited to Steal AI Coding Tool Logins"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.infosecurity-magazine.com/news/law-enforcement-operation-akira/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T00:53:55.873320+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-7375ce848d8acc3d911740dc",
-      "primary_category": "ransomware",
-      "public_article_id": "url:7375ce848d8acc3d911740dc",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-15T00:43:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Infosecurity Magazine",
-      "summary": "The operation resulted in the seizure of over 300 servers used for hosting Akira’s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group",
-      "summary_excerpt": "The operation resulted in the seizure of over 300 servers used for hosting Akira’s operations and the arrest of an individual suspected of providing bulletproof hosting services to the group",
-      "threat_actors": [],
-      "title": "Global Law Enforcement Operation Targets Akira Ransomware Gang"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://cyberscoop.com/akira-ransomware-gangs-infrastructure-seized-in-12-country-crackdown/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T00:53:47.801741+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-fa118c2deab6860b7301d812",
-      "primary_category": "ransomware",
-      "public_article_id": "url:fa118c2deab6860b7301d812",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-15T00:35:45+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CyberScoop",
-      "summary": "Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down. The post Akira ransomware gang’s infrastructure seized in 12-country crackdown appeared first on CyberScoop .",
-      "summary_excerpt": "Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down. The post Akira ransomware gang’s infrastructure seized in 12-country crackdown appeared first on CyberScoop .",
-      "threat_actors": [],
-      "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown"
     }
   ],
   "rising": [],
@@ -633,34 +651,6 @@
       "summary_excerpt": "Microsoft is tracking active exploitation of CVE-2026-142748 (ASP.NET on .NET Framework) and CVE-2026-105519 (IIS). Learn how the attacks work and how to patch, investigate, and detect them with Microsoft Defender. The post Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance appeared first on Microsoft Security Blog .",
       "threat_actors": [],
       "title": "Critical ASP.NET and IIS vulnerabilities: Exploitation, mitigation, and Microsoft guidance"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-12T02:37:03.422558+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-0d050d0a2e1157bddd6e4c0e",
-      "primary_category": "ransomware",
-      "public_article_id": "url:0d050d0a2e1157bddd6e4c0e",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-12T02:09:20+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "summary_excerpt": "In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown. [...]",
-      "threat_actors": [],
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit"
     },
     {
       "ai_relevance": "none",
@@ -892,6 +882,34 @@
       "summary_excerpt": "We decided to move the Infocon back to \"Green\". As always, we use the Infocon to alert to changes and to draw attention to issues requiring immediate action. At this point, \"NemesIIS\", \"IIS2Bleed,\" and related issues have reached \"steady state\". We will keep monitoring and may move back to \"Yellow\" if there are significant new developments.",
       "threat_actors": [],
       "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-12T06:52:35.522832+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-86f65183bf9fd4b7354aa5de",
+      "primary_category": "ransomware",
+      "public_article_id": "url:86f65183bf9fd4b7354aa5de",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-12T06:13:30+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Dark Reading",
+      "summary": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
+      "summary_excerpt": "It's the second takedown of the group in two years. This time, authorities seized less money but managed to apprehend a handful of members.",
+      "threat_actors": [],
+      "title": "International Police Take Down Chaos Ransomware, Arrest 4"
     }
   ],
   "timeseries_status": {
@@ -912,32 +930,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Akira ransomware disrupted in global takedown of 300 servers, domains",
+    "【LATEST #1】Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
     "【HOTTEST #1 / Heat 75】Critical Vite Vulnerability Exploited Before CVE Publication",
-    "【LATEST #2】A Major Security Event Every Ten Days: Why It's Time to Patch by Exposure, Not by CVE",
+    "【LATEST #2】International law enforcement maneuver takes down Akira ransomware gang",
     "【HOTTEST #2 / Heat 75】NemesIIS attacks escalate to ransomware, AI-driven intrusions at US government servers",
-    "【LATEST #3】開発環境狙う攻撃、「Vite」脆弱性を悪用 - マルウェア展開",
+    "【LATEST #3】NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks",
     "【HOTTEST #3 / Heat 67.5】Etherscan Says Attackers Exploited ASP.NET and IIS Flaws to Breach Some Servers",
-    "【LATEST #4】Vite Flaw Exploited to Steal AI Coding Tool Logins",
+    "【LATEST #4】Akira ransomware disrupted in global takedown of 300 servers, domains",
     "【HOTTEST #4 / Heat 67.5】Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
-    "【LATEST #5】Global Law Enforcement Operation Targets Akira Ransomware Gang",
-    "【HOTTEST #5 / Heat 67.5】サイボウズ リモートサービスにおける重要な機能に対する認証の欠如の脆弱性"
+    "【LATEST #5】A Major Security Event Every Ten Days: Why It's Time to Patch by Exposure, Not by CVE",
+    "【HOTTEST #5 / Heat 67.5】SSHole password authentication bypass (CVE-2026-123158)"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-11T17:00:00+00:00",
-    "last_as_of": "2026-12-14T17:00:00+00:00",
+    "first_as_of": "2026-12-11T18:00:00+00:00",
+    "last_as_of": "2026-12-14T18:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-14T17:00:00+00:00",
-  "heat_as_of": "2026-12-14T17:00:00+00:00",
+  "news_as_of": "2026-12-14T18:00:00+00:00",
+  "heat_as_of": "2026-12-14T18:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 33073,
-  "last_published_at": "2026-12-15T02:05:24.295522+09:00",
-  "publication_slot_jst": "2026-12-15T02:00:00+09:00"
+  "news_catalog_count": 33080,
+  "last_published_at": "2026-12-15T03:05:34.521386+09:00",
+  "publication_slot_jst": "2026-12-15T03:00:00+09:00"
 }

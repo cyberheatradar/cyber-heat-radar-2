@@ -1,5 +1,99 @@
 [
   {
+    "ai_relevance": "material",
+    "canonical_url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-15T02:37:22.937157+09:00",
+    "heat_score": 45.0,
+    "permalink_id": "article-url-44f76aa0187c8dc9c48545ba",
+    "primary_category": "ai_security",
+    "public_article_id": "url:44f76aa0187c8dc9c48545ba",
+    "public_tags": [
+      {
+        "color_family": "cyan",
+        "key": "ai_security",
+        "label": "AI Security"
+      },
+      {
+        "color_family": "neutral",
+        "key": "cloud_security",
+        "label": "Cloud Security"
+      }
+    ],
+    "published_at": "2026-12-15T02:16:25+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "material",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Cloudflare Blog Security",
+    "summary": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "summary_excerpt": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "threat_actors": [],
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://therecord.media/akira-ransomware-takedown",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-15T02:23:22.976066+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-a4dc86bc650702884526c74c",
+    "primary_category": "ransomware",
+    "public_article_id": "url:a4dc86bc650702884526c74c",
+    "public_tags": [
+      {
+        "color_family": "red",
+        "key": "ransomware",
+        "label": "Ransomware"
+      }
+    ],
+    "published_at": "2026-12-15T02:09:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "The Record",
+    "summary": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+    "summary_excerpt": "A three-year operation by multiple countries disrupted the Akira ransomware gang, one of the most effective cybercrime groups since emerging in 2023.",
+    "threat_actors": [],
+    "title": "International law enforcement maneuver takes down Akira ransomware gang"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.rapid7.com/blog/post/pt-nic-inventory-model-vulnerability-data-keeps-pace-with-changing-networks/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-15T02:23:20.254632+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-646246ec03c29b2bf3a88e58",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:646246ec03c29b2bf3a88e58",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "cyan",
+        "key": "agentic_security",
+        "label": "Agentic Security"
+      }
+    ],
+    "published_at": "2026-12-15T01:57:52+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Rapid7 Blog",
+    "summary": "Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the findings left behind. Your vulnerability data stays in line with your environment, and asset history is maintained. What is an orphaned vulnerability? An orphaned vulnerability is an open finding that can no longer be re-checked, because the network interface it was recorded on has disappeared from the asset. Rapid7 vulnerability management solutions track each finding down to the network interface, port, and protocol where it was found. That precision helps you determine exactly where a vulnerability exists, even as the environment changes, which is especially useful in situations where a service is vulnerable on one interface but not on another. Interfaces change identity in everyday operations, for example when: The operating system renames an interface, such as eth0 becoming ens5. A Windows network adapter’s ID (GUID) changes. A laptop moves to a different docking station or USB network adapter. A network card is replaced or removed. After such a change, scan results are recorded against the interface that exists now, while the finding on the old interface has nothing left to be checked against. The NIC Inventory Model closes that gap. Why it matters to security leaders Every remediation SLA, risk score, and board report starts from the same place: the list of open findings. When that list carries findings from interfaces that no longer exist, teams spend investigating findings no scan can re-check, instead of reducing risk.\" The NIC Inventory Model keeps that list aligned with each asset’s current network interfaces, and introduces the following benefits: More accurate counts Vulnerability counts, risk scores and dashboards no longer carry findings from interfaces that are gone. SLA reporting that reflects current interfaces Findings on interfaces that no longer exist close instead of aging into SLA exceptions. History that stays intact There’s no need to delete and rescan assets because scan history and tags are preserved. A cleaner baseline for leadership reporting The metrics your program reports on start from findings that reflect today’s interfaces. What it means for your team Vulnerability management administrators can stop deleting and rescanning assets, or raising SLA exceptions, to clear findings left on interfaces that no longer exist. Security analysts can enjoy fewer stale findings in your queue, so attention goes to findings that reflect the current environment. Risk and compliance teams enjoy SLA reporting without exceptions raised for findings on interfaces that no longer exist. IT and infrastructure teams see that findings left behind by OS upgrades, hardware refreshes and docking-station swaps close on the next authenticated scan. How does the NIC Inventory Model work? The scan engine reports every interface. During an authenticated scan, it l ists the network interfaces on the asset (virtual, loopback, bonded and disabled included) and reports whether the list is complete . The Security Console compares that list with the interfaces it has on record for the asset. Findings on interfaces that are no longer present are closed. Interfaces still reported with an IPv4 address keep their findings, except in the closed-port case below. It also resolves two related cases: Closed ports If a port is no longer open on the asset’s primary interface (the interface whose address was scanned), findings on that port are closed. Duplicate findings A finding recorded with no interface, typically from mixing unauthenticated and authenticated scans, is closed when the same vulnerability is recorded on a named interface with the same port and protocol. There are no new screens, statuses or reports. Closed findings drop out of your existing vulnerability lists, dashboards, reports and risk scores. Findings are closed, not deleted, so the asset’s history is preserved. How does it avoid closing real vulnerabilities? When in doubt, findings stay open. The NIC Inventory Model closes findings only during an authenticated scan, and only when the evidence is complete. It is built to favor keeping a stale finding open over closing one that is still real. Findings are closed only after an authenticated scan confirms a complete interface list. If a credential fails or the list is incomplete, nothing is closed. No closures from unauthenticated scans, either, because they can’t see an asset’s full interface list. In addition, each interface is evaluated separately – a finding on one interface is never closed because it is missing from another interface on the same port. Finally, failures are contained. If a closure fails, those closures are rolled back and the scan still completes. They are evaluated again on the next authenticated scan. Every closure stores the reason it happened, which Rapid7 Support can retrieve. What does the NIC Inventory Model cover? Scenario Behavior Interface renamed, replaced, removed, or given a new Windows adapter ID Findings on the old interface are closed. Applies to primary and additional interfaces. Port closed on the asset’s primary interface Findings on that port are closed Duplicate findings from mixing unauthenticated and authenticated scans The duplicate is closed Port closed on an additional (non-primary) interface Findings stay open Service listening on all interfaces (0.0.0.0 or ::) Findings stay open Asset with more than 256 network interfaces Findings stay open Rapid7 Agent findings are not recorded per network interface, so they don’t create this kind of orphan, and the NIC Inventory Model does not apply to them. How do I get Rapid7's NIC Inventory Model? The NIC Inventory Model is included in release 8.64 of the Security Console and Scan Engine. It is generally available and turned off by default. Already using InsightVM or Nexpose? Upgrade to 8.64 and contact Rapid7 Support to get steps to turn it on for your Security Console. Once it is turned on, existing orphaned findings close on each asset’s next authenticated scan. There is no bulk cleanup job, and the cleanup itself needs no maintenance window. Assets that are not rescanned with authentication keep their existing findings.",
+    "summary_excerpt": "Networks don’t stand still. Operating systems rename interfaces, laptops move between docking stations, and network adapters get replaced. Each change can leave a vulnerability finding attached to an interface that no longer exists: an orphaned vulnerability. With the 8.64 release, Rapid7 vulnerability management introduces the NIC Inventory Model. On every authenticated scan, it refreshes each asset’s inventory of network interfaces, recognizes when an interface is gone, and closes the findings left behind. Your vulnerability data stays in line with your environment, and asset history is main",
+    "threat_actors": [],
+    "title": "NIC Inventory Model: Vulnerability Data that Keeps Pace with Changing Networks"
+  },
+  {
     "ai_relevance": "none",
     "canonical_url": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
     "cves": [],
@@ -165,6 +259,34 @@
     "summary_excerpt": "Europol and Eurojust led the operation, which led to one arrest in Romania and more than 300 servers and domains taken down. The post Akira ransomware gang’s infrastructure seized in 12-country crackdown appeared first on CyberScoop .",
     "threat_actors": [],
     "title": "Akira ransomware gang’s infrastructure seized in 12-country crackdown"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cybersecuritydive.com/news/principal-financial-cyberattack-second-week-401k/877211/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-15T02:23:14.035096+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-8c385c266692f0aed0c60110",
+    "primary_category": "threat_campaign",
+    "public_article_id": "url:8c385c266692f0aed0c60110",
+    "public_tags": [
+      {
+        "color_family": "red",
+        "key": "threat_campaign",
+        "label": "Campaign"
+      }
+    ],
+    "published_at": "2026-12-15T00:13:15+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Cybersecurity Dive",
+    "summary": "Employees at major companies including American Express and Fidelity National Financial can’t access their 401(k) accounts.",
+    "summary_excerpt": "Employees at major companies including American Express and Fidelity National Financial can’t access their 401(k) accounts.",
+    "threat_actors": [],
+    "title": "Principal Financial cyberattack aftermath drags into second week"
   },
   {
     "ai_relevance": "none",
@@ -894,11 +1016,39 @@
   },
   {
     "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-15T02:22:52.623710+09:00",
+    "heat_score": 45.0,
+    "permalink_id": "article-url-8034c732c0f930c3d74cad48",
+    "primary_category": "defense_ops",
+    "public_article_id": "url:8034c732c0f930c3d74cad48",
+    "public_tags": [
+      {
+        "color_family": "blue",
+        "key": "defense_ops",
+        "label": "Defense & Ops"
+      }
+    ],
+    "published_at": "2026-12-14T21:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "material",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "CISA Cybersecurity Advisories",
+    "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise. The statement highlights cybersecurity initiatives, resources, and tools used across G7 partner countries that can help strengthen SME cybersecurity. These include cyber hygiene guidance, cybersecurity maturity assessment tools, certifications, trusted service providers, secure products, insurance and banking incentives, and financial support programs. The statement calls for a collaborative, whole-of-ecosystem approach that provides SMEs with practical cybersecurity resources, recognizes and rewards stronger cybersecurity practices, and promotes Secure by Design technologies. SMEs implementing cybersecurity measures may experience reputational and commercial benefits—including increased customer trust, business continuity, financial resilience, and reduced legal and regulatory exposure. Visit CISA’s resources for small and medium businesses .",
+    "summary_excerpt": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. Cyber incidents affecting SMEs can disrupt business operations, harm economic stability, and reduce organizational resilience. SMEs face increasing cyber threats while navigating resource constraints, limited cybersecurity expertise, and digital dependencies that increase exposure and potential compromise. The statement",
+    "threat_actors": [],
+    "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities"
+  },
+  {
+    "ai_relevance": "none",
     "canonical_url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/",
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-14T21:11:54.870176+09:00",
-    "heat_score": 45.0,
+    "heat_score": 40.5,
     "permalink_id": "article-url-9715289c95729577b3a71057",
     "primary_category": "other",
     "public_article_id": "url:9715289c95729577b3a71057",
@@ -920,7 +1070,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-14T21:12:26.653428+09:00",
-    "heat_score": 65.0,
+    "heat_score": 58.5,
     "permalink_id": "article-url-0e220d4db0b0d3d492f5f0be",
     "primary_category": "ransomware",
     "public_article_id": "url:0e220d4db0b0d3d492f5f0be",
@@ -948,7 +1098,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-14T21:12:41.192021+09:00",
-    "heat_score": 45.0,
+    "heat_score": 40.5,
     "permalink_id": "article-url-497dd2db72b427f02b250b9a",
     "primary_category": "ransomware",
     "public_article_id": "url:497dd2db72b427f02b250b9a",
@@ -976,7 +1126,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-14T20:22:46.871836+09:00",
-    "heat_score": 45.0,
+    "heat_score": 40.5,
     "permalink_id": "article-url-d029fc5cf6d24c43449102ee",
     "primary_category": "ai_security",
     "public_article_id": "url:d029fc5cf6d24c43449102ee",
@@ -1009,7 +1159,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-15T01:22:16.351573+09:00",
-    "heat_score": 65.0,
+    "heat_score": 58.5,
     "permalink_id": "article-url-278dfd0670425dc24f9985d3",
     "primary_category": "threat_campaign",
     "public_article_id": "url:278dfd0670425dc24f9985d3",
@@ -1528,6 +1678,36 @@
     "summary_excerpt": "AiSOC is an open-source platform for running a security operations center (SOC). It uses AI agents to sort, group and investigate alerts, and it logs each step of their work so an analyst can review it later. AiSOC takes in data from the security products an organization already runs and checks it against detection rules. It groups related alerts into incidents and hands each incident to an AI agent, which gathers context and proposes a … More → The post AiSOC: Open-source AI security operations center appeared first on Help Net Security .",
     "threat_actors": [],
     "title": "AiSOC: Open-source AI security operations center"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://fortiguard.fortinet.com/psirt/FG-IR-26-297",
+    "cves": [
+      "CVE-2026-123158"
+    ],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-15T02:08:41.079706+09:00",
+    "heat_score": 67.5,
+    "permalink_id": "article-url-2cb8353f5de7c388b582f41b",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:2cb8353f5de7c388b582f41b",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      }
+    ],
+    "published_at": "2026-12-14T16:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Fortinet PSIRT Advisories",
+    "summary": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux. Revised on 2026-12-14 00:00:00",
+    "summary_excerpt": "CVSSv3 Score: 8.1 CVE-2026-123158sshd in OpenSSH before 10.6p2 on Linux, when musl libc is used without PAM, lacks a workaround for a password authentication bypass (related to misinterpretation of whether a string is intended to be a password hash). For some configurations of accounts, any password between 256 and 1024 characters succeeds. An example of a platform using musl libc without PAM is Alpine Linux. Revised on 2026-12-14 00:00:00",
+    "threat_actors": [],
+    "title": "SSHole password authentication bypass (CVE-2026-123158)"
   },
   {
     "ai_relevance": "primary",
@@ -5322,6 +5502,28 @@
   },
   {
     "ai_relevance": "none",
+    "canonical_url": "https://www.security-next.com/194015",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-15T02:37:25.918002+09:00",
+    "heat_score": 58.5,
+    "permalink_id": "article-url-47f8aa73d75176227366c4c7",
+    "primary_category": "other",
+    "public_article_id": "url:47f8aa73d75176227366c4c7",
+    "public_tags": [],
+    "published_at": "2026-12-14T11:24:20+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Security NEXT",
+    "summary": "ニッセンは、通信販売サイト「ニッセンオンライン」が不正アクセスを受け、顧客の個人情報が流出したことを明らかにした。",
+    "summary_excerpt": "ニッセンは、通信販売サイト「ニッセンオンライン」が不正アクセスを受け、顧客の個人情報が流出したことを明らかにした。",
+    "threat_actors": [],
+    "title": "ニッセンの通販サイトに不正アクセス - 顧客の個人情報流出"
+  },
+  {
+    "ai_relevance": "none",
     "canonical_url": "https://japan.zdnet.com/pickup/chrome_enterprise_premium_tu_18/35255055/",
     "cves": [],
     "document_form": "single_story",
@@ -6919,7 +7121,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-12T03:07:46.223573+09:00",
-    "heat_score": 32.4,
+    "heat_score": 22.5,
     "permalink_id": "article-url-4e4babceed0bc230df5707f9",
     "primary_category": "vulnerability",
     "public_article_id": "url:4e4babceed0bc230df5707f9",
@@ -6947,7 +7149,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-12T02:37:03.422558+09:00",
-    "heat_score": 46.8,
+    "heat_score": 32.5,
     "permalink_id": "article-url-0d050d0a2e1157bddd6e4c0e",
     "primary_category": "ransomware",
     "public_article_id": "url:0d050d0a2e1157bddd6e4c0e",
@@ -52280,7 +52482,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-08T03:54:36.808641+09:00",
-    "heat_score": 22.5,
+    "heat_score": 6.75,
     "permalink_id": "article-url-c70e756845d948e9cdbc3210",
     "primary_category": "ai_security",
     "public_article_id": "url:c70e756845d948e9cdbc3210",
@@ -52313,7 +52515,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-08T02:52:31.100433+09:00",
-    "heat_score": 22.5,
+    "heat_score": 6.75,
     "permalink_id": "article-url-615d38ca14ae823693e79e93",
     "primary_category": "other",
     "public_article_id": "url:615d38ca14ae823693e79e93",
@@ -181337,33 +181539,5 @@
     "summary_excerpt": "ランサムウェア攻撃や情報漏えいの増加で、インシデント調査を外部に委託する企業が増えている。だが初めて被害に遭った組織は、調査の妥当性や収束の判断に迷いやすい。JPCERT/CCが公開したチェックリストでは何を確認するのか。",
     "threat_actors": [],
     "title": "“初めてのインシデント調査”に備えられる　JPCERT/CCがチェックリストを無償公開"
-  },
-  {
-    "ai_relevance": "primary",
-    "canonical_url": "https://www.bleepingcomputer.com/news/security/cursor-confirms-security-breach-led-to-malicious-claude-code-extension/",
-    "cves": [],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-15T02:37:06.745332+09:00",
-    "heat_score": 6.75,
-    "permalink_id": "article-url-2396f465be9396c94b74ec08",
-    "primary_category": "ai_security",
-    "public_article_id": "url:2396f465be9396c94b74ec08",
-    "public_tags": [
-      {
-        "color_family": "cyan",
-        "key": "ai_security",
-        "label": "AI Security"
-      }
-    ],
-    "published_at": "2026-11-15T02:27:25+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "material",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "BleepingComputer",
-    "summary": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-    "summary_excerpt": "Cursor confirmed it suffered a security breach that let hackers distribute a malicious Claude Code extension through its marketplace after stealing credentials from AI infrastructure provider Fireworks AI. [...]",
-    "threat_actors": [],
-    "title": "Cursor confirms security breach led to malicious Claude Code extension"
   }
 ]
