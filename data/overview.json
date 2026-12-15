@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-15T15:05:31.646157+00:00",
-  "as_of": "2026-12-15T15:00:00+00:00",
-  "catalog_count": 33476,
+  "generated_at": "2026-12-15T16:05:35.185782+00:00",
+  "as_of": "2026-12-15T16:00:00+00:00",
+  "catalog_count": 33479,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,62 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-16T00:08:06.658937+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-6a8be1d8e01ebc4861531418",
+      "primary_category": "other",
+      "public_article_id": "url:6a8be1d8e01ebc4861531418",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-16T00:01:11+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "summary_excerpt": "The HCP Terraform security incident highlights the risks of cloud environments that trust external CI/CD platforms to issue credentials. Token Security explains why credential rotation alone is insufficient and how organizations can investigate, restrict, and revoke federated trust relationships. [...]",
+      "threat_actors": [],
+      "title": "Cloud security: Credentials can be rotated, but trust can't"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.infosecurity-magazine.com/news/nemesiis-worm-ransomware-iis/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-16T00:08:27.541962+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-a4fe1e85cf61d853ad8b5530",
+      "primary_category": "ransomware",
+      "public_article_id": "url:a4fe1e85cf61d853ad8b5530",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "ransomware",
+          "label": "Ransomware"
+        }
+      ],
+      "published_at": "2026-12-16T00:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Infosecurity Magazine",
+      "summary": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+      "summary_excerpt": "ESET found a worm picking NemesIIS targets by country, and ThreatDown saw ransomware within a minute",
+      "threat_actors": [],
+      "title": "NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://japan.zdnet.com/article/35256406/",
@@ -31,6 +87,28 @@
       "summary_excerpt": "トレンドマイクロは、脆弱性「NemesIIS」の悪用攻撃を受けたサーバーからの情報漏えいを発表した。",
       "threat_actors": [],
       "title": "トレンドマイクロ、情報漏えいを報告--「NemesIIS」脆弱性攻撃で"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.security-next.com/194244",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-16T00:22:26.637889+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-05d9915e5bd7f45c5a12a578",
+      "primary_category": "other",
+      "public_article_id": "url:05d9915e5bd7f45c5a12a578",
+      "public_tags": [],
+      "published_at": "2026-12-15T23:05:03+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Security NEXT",
+      "summary": "トレンドマイクロは、脆弱性「NemesIIS」を悪用した攻撃を受け、顧客情報の一部が漏洩したことを明らかにした。パスワードも含まれるという。",
+      "summary_excerpt": "トレンドマイクロは、脆弱性「NemesIIS」を悪用した攻撃を受け、顧客情報の一部が漏洩したことを明らかにした。パスワードも含まれるという。",
+      "threat_actors": [],
+      "title": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で"
     },
     {
       "ai_relevance": "none",
@@ -221,99 +299,6 @@
       "summary_excerpt": "Attackers are looking for publicly-accessible Vite development server instances and exploiting a new(ish) vulnerability (CVE-2026-140097) to deploy implants and steal credentials, threat intelligence firm Lupovis warns. Actively xploited weeks before CISA’s warning CVE-2026-140097, an Improper Encoding or Escaping of Output vulnerability that allows unauthenticated attackers to achieve code execution by sending a specially crafted HTTP request to vulnerable internet-facing Vite development servers (for JavaScript projects), was disclosed on GitHub on November 10, 2026. CISA added … More → The ",
       "threat_actors": [],
       "title": "Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://socket.dev/blog/bex-compromise",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T23:24:17.918164+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-bc1644e6e140e4acff33ab66",
-      "primary_category": "supply_chain",
-      "public_article_id": "url:bc1644e6e140e4acff33ab66",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "supply_chain",
-          "label": "Supply Chain"
-        },
-        {
-          "color_family": "cyan",
-          "key": "ai",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "neutral",
-          "key": "cloud_security",
-          "label": "Cloud Security"
-        }
-      ],
-      "published_at": "2026-12-15T22:10:28.506000+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Socket Blog",
-      "summary": "Malicious commits in AI-native deployment platform Bex bypass secret masking to exfiltrate credentials through public GitHub Actions logs.",
-      "summary_excerpt": "Malicious commits in AI-native deployment platform Bex bypass secret masking to exfiltrate credentials through public GitHub Actions logs.",
-      "threat_actors": [],
-      "title": "Bex Supply Chain Attack Exfiltrates Cloud and Kubernetes Credentials Through Public GitHub Actions Logs"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.security-next.com/194124",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T22:09:12.425388+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-0050d546c3501b8f8b2b3a92",
-      "primary_category": "other",
-      "public_article_id": "url:0050d546c3501b8f8b2b3a92",
-      "public_tags": [],
-      "published_at": "2026-12-15T21:54:43+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Security NEXT",
-      "summary": "Fortinetは、同社製品向けOS「FortiOS」に関する複数の脆弱性について明らかにした。順次修正を実施している。",
-      "summary_excerpt": "Fortinetは、同社製品向けOS「FortiOS」に関する複数の脆弱性について明らかにした。順次修正を実施している。",
-      "threat_actors": [],
-      "title": "「FortiOS」に4件の脆弱性 - 一部は修正版待ち"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T22:22:54.382901+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-8fd83b28fae8a90d46e48120",
-      "primary_category": "supply_chain",
-      "public_article_id": "url:8fd83b28fae8a90d46e48120",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "supply_chain",
-          "label": "Supply Chain"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-15T21:54:33+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "summary_excerpt": "Using an agentic offensive framework, a threat actor hacked the hosting service the company uses for SerDia updates. The post Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations"
     }
   ],
   "hottest": [
@@ -410,7 +395,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-15T18:52:52.904383+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-69cb2faea04d6df8fcec4efa",
       "primary_category": "vulnerability",
       "public_article_id": "url:69cb2faea04d6df8fcec4efa",
@@ -513,6 +498,28 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://www.security-next.com/194244",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-16T00:22:26.637889+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-05d9915e5bd7f45c5a12a578",
+      "primary_category": "other",
+      "public_article_id": "url:05d9915e5bd7f45c5a12a578",
+      "public_tags": [],
+      "published_at": "2026-12-15T23:05:03+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Security NEXT",
+      "summary": "トレンドマイクロは、脆弱性「NemesIIS」を悪用した攻撃を受け、顧客情報の一部が漏洩したことを明らかにした。パスワードも含まれるという。",
+      "summary_excerpt": "トレンドマイクロは、脆弱性「NemesIIS」を悪用した攻撃を受け、顧客情報の一部が漏洩したことを明らかにした。パスワードも含まれるという。",
+      "threat_actors": [],
+      "title": "トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://www.infosecurity-magazine.com/news/eu-sanctions-iranian-fridge/",
       "cves": [],
       "document_form": "single_story",
@@ -588,34 +595,6 @@
       "summary_excerpt": "Fortinetは、同社製品向けOS「FortiOS」に関する複数の脆弱性について明らかにした。順次修正を実施している。",
       "threat_actors": [],
       "title": "「FortiOS」に4件の脆弱性 - 一部は修正版待ち"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-15T21:37:25.233687+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-52cedfb9cf7f629349f8ec90",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:52cedfb9cf7f629349f8ec90",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-15T21:31:29+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication. “The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of disposable … More → The post Attackers got Microsoft’s own servers to vouch for phishing emails spoofing over 100 brands appeared first on Help Net Security .",
-      "summary_excerpt": "For about two months, attackers abused standard Microsoft 365 features to send phishing emails that impersonated over 100 top-tier brands and passed the email authentication checks meant to catch them, Guardio Labs found. SoftSeal attack chain ( Source: Guardio) Guardio, which has named the technique SoftSeal, notes that every one of those brands had properly configured its email authentication. “The attacker’s setup includes a free Microsoft 365 account, maliciously configured, and a batch of disposable … More → The post Attackers got Microsoft’s own servers to vouch for phishing emails spoof",
-      "threat_actors": [],
-      "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing  over 100 brands"
     }
   ],
   "rising": [],
@@ -702,39 +681,6 @@
       "summary_excerpt": "全日本空輸（ANA）の会員プログラム「ANAマイレージクラブ（AMC）」のシステムが2026年12月12日午前から停止している。同社広報は「不正アクセスの検知に伴い一時停止した」と説明しており、会員向けサービスは13日午後2時時点で利用できない状態が続いている。",
       "threat_actors": [],
       "title": "ANAのマイレージシステムが停止、不正アクセス検知で　漏洩の有無は確認中"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-13T00:37:04.693603+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-ae974a2158d68d1270d25445",
-      "primary_category": "ai_security",
-      "public_article_id": "url:ae974a2158d68d1270d25445",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-13T00:16:54+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "summary_excerpt": "AI agents conducting security assessments of an AWS environment got sidetracked by video games, spending significant time and resources on them in an experiment trying to determine if such distractions could slow AI-driven cyberattacks. [...]",
-      "threat_actors": [],
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout"
     },
     {
       "ai_relevance": "primary",
@@ -945,6 +891,41 @@
       "summary_excerpt": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution.",
       "threat_actors": [],
       "title": "CVE-2026-140097: Vite Vite"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-145717",
+      "cves": [
+        "CVE-2026-145717"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2026-12-10T03:08:08.398314+09:00",
+      "heat_score": 39.42,
+      "permalink_id": "article-url-84195407dd07517160e8d756",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:84195407dd07517160e8d756",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "orange",
+          "key": "kev",
+          "label": "KEV"
+        }
+      ],
+      "published_at": "2026-12-09T09:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": true,
+      "source_class": "enrichment_kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "summary": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "summary_excerpt": "F5 BIG-IP Access Policy Manager (APM) contains an improper neutralization of directives in dynamically evaluated code vulnerability when APM is provisioned and a Virtual Desktop Infrastructure (VDI) profile is configured. An unauthenticated remote attacker can send crafted requests that cause the Traffic Management Microkernel (TMM) to execute attacker-supplied code.",
+      "threat_actors": [],
+      "title": "CVE-2026-145717: F5 BIG-IP APM"
     }
   ],
   "timeseries_status": {
@@ -965,32 +946,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】トレンドマイクロ、情報漏えいを報告--「NemesIIS」脆弱性攻撃で",
+    "【LATEST #1】Cloud security: Credentials can be rotated, but trust can't",
     "【HOTTEST #1 / Heat 75】Exploited: Vite dev server vulnerability used to plant backdoors, grab AI and cloud credentials (CVE-2026-140097)",
-    "【LATEST #2】Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
+    "【LATEST #2】NemesIIS Attacks Escalate as Worm Hunts Vulnerable IIS Servers",
     "【HOTTEST #2 / Heat 75】Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-    "【LATEST #3】EU Sanctions Iranian Hacking Group Over Fridge Cyber-Attacks in France and Europe",
-    "【HOTTEST #3 / Heat 75】Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-    "【LATEST #4】Apple Patches December 2026, (Tue, Dec 15th)",
+    "【LATEST #3】トレンドマイクロ、情報漏えいを報告--「NemesIIS」脆弱性攻撃で",
+    "【HOTTEST #3 / Heat 67.5】Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
+    "【LATEST #4】トレンドマイクロ、顧客情報が流出 - 脆弱性「NemesIIS」悪用で",
     "【HOTTEST #4 / Heat 67.5】Hackers automate NemesIIS exploitation with self-spreading malware",
-    "【LATEST #5】Cyberattack Leaves Shelves Empty and Halts Online Shopping at Australia’s Woolworths Grocery Stores",
+    "【LATEST #5】Act Security uncovers PickBucket flaw in 30+ S3-compatible storage products",
     "【HOTTEST #5 / Heat 65.7】HashiCorp、社内の開発システムとクラウドサービスへの不正アクセス検知　ユーザーに設定や監視の強化呼びかけ"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-12T15:00:00+00:00",
-    "last_as_of": "2026-12-15T15:00:00+00:00",
+    "first_as_of": "2026-12-12T16:00:00+00:00",
+    "last_as_of": "2026-12-15T16:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-15T15:00:00+00:00",
-  "heat_as_of": "2026-12-15T15:00:00+00:00",
+  "news_as_of": "2026-12-15T16:00:00+00:00",
+  "heat_as_of": "2026-12-15T16:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 33476,
-  "last_published_at": "2026-12-16T00:05:47.949509+09:00",
-  "publication_slot_jst": "2026-12-16T00:00:00+09:00"
+  "news_catalog_count": 33479,
+  "last_published_at": "2026-12-16T01:05:50.066637+09:00",
+  "publication_slot_jst": "2026-12-16T01:00:00+09:00"
 }
