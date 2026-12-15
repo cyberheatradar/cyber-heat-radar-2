@@ -1,9 +1,102 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-15T11:40:03.949624+00:00",
+  "source_snapshot_generated_at": "2026-12-15T12:40:03.973368+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:8894f5f225cc8648a8e05b88",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "開発生産性",
+          "生成 AI",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/z_maruhira/articles/ai-scale-work",
+        "title": "AIでエンジニアの仕事をスケールさせるには",
+        "author": "y-hirakaw",
+        "published_at": "2026-12-15T12:29:26.418000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9baf5f1c043705fd2c9dcc96",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "チーム開発",
+          "開発生産性",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/jigjp_engineer/articles/a54edccbdacbd5",
+        "title": "社内リポジトリのAI適用度を点数評価して底上げする",
+        "author": "じん",
+        "published_at": "2026-12-15T12:18:54.421000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f374fdb2bc7d28d15eb6355e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "opensource",
+          "Model Context Protocol",
+          "llm"
+        ],
+        "url": "https://zenn.dev/cardmove/articles/2404e4d05cb27e",
+        "title": "認証不要Remote MCP v1.3.0で八宅風水・本命卦・2027飛星・144通り干支相性を確定計算（立春＆Agent Skills）",
+        "author": "CardMove",
+        "published_at": "2026-12-15T12:11:05.559000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:05bb772d5e6a68cd067c6933",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C++",
+          "ESP32",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/uguisu_blog/articles/5fb87f5f9dbfd4",
+        "title": "AI時代のWebエンジニアはもっと気軽に物理デバイスを作っていい ― ESP32でSlack連携カメラを作ってみた",
+        "author": "Kouki Nakae",
+        "published_at": "2026-12-15T11:49:04.331000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ff0cfbd940f2858112a735f7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "デザイン",
+          "automation",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/agent_dev_field/articles/c90e9ac22d140c",
+        "title": "複数のAIに作業を渡すとき、共有文書に何を書くか",
+        "author": "AKI HM",
+        "published_at": "2026-12-15T11:47:15.386000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:91f55c324223ed191cb08b28",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "troubleshooting",
+          "OpenAI",
+          "ChatGPT",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/ayai_dev/articles/631c5fea86e98d",
+        "title": "GPT-6.3 Astra時代のChatGPT Plus決済エラー(Payment was not approved)と電話番号認証スキップ",
+        "author": "AYai Dev",
+        "published_at": "2026-12-15T11:41:24.640000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f5eab98599247d3b6f668c4a",
         "source": "zenn",
@@ -98895,6 +98988,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e716cdfde79aa91c22a9b65d",
+        "source": "qiita",
+        "author_tags": [
+          "Java",
+          "Security",
+          "AWS",
+          "S3",
+          "owasp"
+        ],
+        "url": "https://qiita.com/maees/items/a7521c0dba0d75df3f5a",
+        "title": "S3を1回上書きするとスキャン済みが別物になる――Javaの状態遷移",
+        "author": "maees",
+        "published_at": "2026-12-15T21:12:45+09:00",
+        "excerpt": "マルウェアスキャンの結果は、ファイル名ではなく「検査したバイト列」に結ぶ必要がある。DBにS3のキーと READY だけを持つと、同じキーへ再びPUTされた後の最新オブジェクトまで検査済みに見える。キーを不変にし、version IDとSHA-256を状態遷移の条件に入れれば、このすり替わりを止められる。 拡張子や保存先の話は ファイル名に../が入ると保存先の外に書ける――UUID名と範囲内検査で防ぐ で扱った。今回はその後段、非同期スキャンが終わってから配布するまでの話である。OWASPも、アップロードされたファイルを別ホスト等へ置くことや、可能ならアンチウイルス／サンドボックスを通すことを挙げている。ただし「スキャンした」という事実だけでは、今から配るものが同じ内容だとまでは言えない。 DBが持つもの 同じキーへ再PUTされた後 キー、 READY 最新の別内容を配りうる キー、version ID、 READY 検査した版を指定して読める キー、version ID、SHA-256、 READY スキャン結果の取り違えも弾ける 上記＋条件"
+      },
+      {
+        "id": "qiita:4af8b85e2a197ce5e83fe6c8",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ASP.NET",
+          "IIS",
+          "脆弱性",
+          "PowerShell"
+        ],
+        "url": "https://qiita.com/savor-speedup-dotage/items/0a0373efd2a4bd31b0b8",
+        "title": "IIS/ASP.NETを狙う自動拡散型ワーム「NemesIIS」緊急対策チュートリアル：脆弱性（CVE-2026-142748）の特定と検知・隔離手順",
+        "author": "savor-speedup-dotage",
+        "published_at": "2026-12-15T21:00:17+09:00",
+        "excerpt": "概要 2026年12月、Microsoft ASP.NET / IISサーバーに影響を与えるリモートコード実行（RCE）の重大な脆弱性（CVE-2026-142748、CVSS v3スコア: 9.8、通称「NemesIIS」）を悪用した、自動拡散型ワーム（Self-Spreading Worm）の攻撃が観測されています。 本脆弱性は、修正パッチがリリースされているものの、公開された概念実証（PoC）や自動化ツールにより、インターネット上で脆弱なサーバーを自動スキャンし、侵入後に別のサーバーへ自己拡散を試みる攻撃が活発化しています。組織のWebアプリケーション基盤や内部ネットワークに配備されたIISサーバーが一度踏み台にされると、内部ネットワーク間での横移動（Lateral Movement）を引き起こす危険性があります。 本記事では、インフラエンジニアやSOC/CSIRTアナリスト向けに、CVE-2026-142748による影響を受けるIIS / ASP.NET環境の検出手順、ワーム挙動の検知、およびパッチ適用と隔離を行うための具体的な運用・実装"
+      },
+      {
+        "id": "qiita:31036d7ff2431b9502c5fa65",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Network",
+          "エンドポイント",
+          "sase"
+        ],
+        "url": "https://qiita.com/cruel_summer/items/a2ec24fe375c9bd67a94",
+        "title": "スケールあるEDRとSASE統合という試み",
+        "author": "cruel_summer",
+        "published_at": "2026-12-15T20:58:01+09:00",
+        "excerpt": "世界各国で数え切れないほどの不正アクセスで機密情報が抜かれまくっている昨今、サイバーセキュリティ関連で驚きのニュースが駆け巡った。 CrowdstrikeがZscalerの買収が決定した、という。 買収完了は1年後 あくまで買収が決定しただけであって、企業間の買収完了となるのは遅くとも2028年になるかならないかあたりを予定している。 買収規模はおよそ440億ドル、日本円にして7兆円と国家予算レベルのお金が動く特大スケールのお話である。 つい昨年までは精鋭しか名を連ねることができないNASDAQ100の構成員だったZscalerが買収される。SASEプラットフォームの第一人者ともいえるZscalerとCrowdstrikeが統合されるインパクトは本当に大きなものだ。 買収の狙い Crowdstrikeはなぜ、あそこまでの大金を使ってまでZscalerを買収したのか。 それはエンドポイントとネットワークをセキュリティ統合させるためだ。 CrowdstrikeがEDRを中心とした端末側(エンドポイント)のセキュリティに大きな強みを持つのは多くの人たち"
+      },
+      {
         "id": "qiita:cb5169b72e6f71d2d3292f7b",
         "source": "qiita",
         "author_tags": [
@@ -134490,6 +134630,69 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:c5c9c1e1a7772824d9385453",
+        "source": "medium",
+        "author_tags": [
+          "security-engineering",
+          "github",
+          "application-security",
+          "cybersecurity",
+          "devsecops"
+        ],
+        "url": "https://medium.com/@somnath.bhunia1/secret-scanning-is-the-easy-part-building-a-remediation-driven-security-program-556c14cadbf2",
+        "title": "Secret Scanning Is the Easy Part: Building a Remediation-Driven Security Program",
+        "author": "Somnath Bhunia",
+        "published_at": "2026-12-15T12:22:45+00:00",
+        "excerpt": "Why finding exposed credentials is easy, but establishing ownership, prioritisation and effective remediation is the real engineering… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5e6f6ae3e96bd5d19cb0a563",
+        "source": "medium",
+        "author_tags": [
+          "risk-management",
+          "business-operations",
+          "small-business",
+          "it-support",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@technijian/a-cybersecurity-proposal-needs-an-after-hours-decision-test-88e3783ce5d1",
+        "title": "A Cybersecurity Proposal Needs an After-Hours Decision Test",
+        "author": "Technijian",
+        "published_at": "2026-12-15T12:07:31+00:00",
+        "excerpt": "Ask a prospective provider to show who can act when an alert arrives and your usual contact is unavailable. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:dd027d3ac664ff0d961fc167",
+        "source": "medium",
+        "author_tags": [
+          "vulnerability-management",
+          "cybersecurity",
+          "information-security",
+          "risk-management"
+        ],
+        "url": "https://medium.com/@ilan_mintz/between-vulnerability-assessment-vulnerability-management-bb234febd83f",
+        "title": "Between Vulnerability Assessment & Vulnerability Management",
+        "author": "Ilan Mintz",
+        "published_at": "2026-12-15T12:01:46+00:00",
+        "excerpt": "TL;DR Continue reading on Medium »"
+      },
+      {
+        "id": "medium:6504d85879b186a559fcd54d",
+        "source": "medium",
+        "author_tags": [
+          "javascript",
+          "cybersecurity",
+          "web-security",
+          "authentication",
+          "frontend-development"
+        ],
+        "url": "https://medium.com/@fardee.useng/httponly-secure-samesite-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3-%E0%B9%80%E0%B8%82%E0%B9%89%E0%B8%B2%E0%B9%83%E0%B8%88-cookie-security-bc967ce316aa",
+        "title": "HttpOnly, Secure, SameSite คืออะไร? เข้าใจ Cookie Security",
+        "author": "Fardee Useng",
+        "published_at": "2026-12-15T12:01:02+00:00",
+        "excerpt": "Continue reading on Medium »"
+      },
       {
         "id": "medium:9d1db4c3b48a47e87f3613df",
         "source": "medium",
