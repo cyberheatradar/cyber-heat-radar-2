@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-15T19:40:03.343989+00:00",
+  "source_snapshot_generated_at": "2026-12-15T20:40:03.697342+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:a7b5f807e5c6580ad7915808",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "Claude",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/timnish/articles/200-tool-calls-and-no-commit",
+        "title": "ツールを 200 回呼び出して何もコミットしなかったエージェントは、なぜ止まらなかったのか",
+        "author": "timnish",
+        "published_at": "2026-12-15T20:27:33.790000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:90c850c47c19efab2a551dbb",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C++",
+          "Python",
+          "lint",
+          "llm"
+        ],
+        "url": "https://zenn.dev/kisaburo_y/articles/llint-design-changed-by-poc",
+        "title": "論理 Lint を作ってみたら、設計が変わった ―― LLint の構想から PoC まで",
+        "author": "山田喜三郎@半角斎",
+        "published_at": "2026-12-15T20:11:54.510000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:ccbf4df2d9c7ec1774c30e0d",
         "source": "zenn",
@@ -99687,6 +99719,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:82318ed7341ec16bdb8c99d2",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AIエージェント",
+          "オープンウェイト",
+          "ゼロトラスト",
+          "脆弱性管理"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/4bf454c32198abc91f11",
+        "title": "「攻撃者はAIを使うのか」を様子見する段階は終わった。オープンウェイトと自律エージェントで見直す防御の前提",
+        "author": "mhamadajp",
+        "published_at": "2026-12-16T05:30:45+09:00",
+        "excerpt": "APIを止めても、手元のモデルは動いたまま リリース判定の会議で、こんな発言が出たとします。サイバー向けの最先端モデルは、AnthropicやOpenAIが利用者と用途を絞っている。クラウドのAPIには、不審な入力の検知もある。だから、高度な攻撃への悪用は、まだ簡単ではない。 クラウドのAPIについては、その発言で足りています。モデルが提供企業の管理下にあるなら、アカウントは止められます。危険な入力も拒否できます。足りなくなるのは、学習済みの重みを取得して、別の環境で動かし始めたときです。 この種類のモデルを、 オープンウェイト と呼びます。学習データや学習コードまで公開されるとは限りません。提供企業が公開後に止められる範囲は、 公開した重みは回収できない。オープンウェイトの安全性は、公開前の評価と実行環境で決める に表があります。ここから先は、その重みが侵入の作業につながったとき、開発とインフラの確認がどう変わるかです。 では、手元のモデルは、商用のサイバーモデルよりまだだいぶ弱いのでしょうか。英国のAI Security Instituteは"
+      },
+      {
+        "id": "qiita:713ac8ea569ffda45aa47ea0",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "apiキー",
+          "Anthropic"
+        ],
+        "url": "https://qiita.com/supportapp3/items/4b0b9394885eee8a1736",
+        "title": "Claude Code で承認した ANTHROPIC_API_KEY は ~/.claude.json に何が残る？：キー全体は残らず末尾20文字だけだったが、断ったキーも入れ替えた古いキーも消えず、backups にも入った（Claude Code 2.1.347で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-16T05:19:20+09:00",
+        "excerpt": "ANTHROPIC_API_KEY を「Yes」で承認すると、何がどこに残るのか Claude Code を ANTHROPIC_API_KEY を入れたシェルから対話モードで起動すると、最初に「このキーを使うか」を聞かれます。公式ドキュメントには「選んだ答えは記憶される」とありますが、今回読んだページ（Authentication・Environment variables）には、どこに何が記録されるかは書かれていませんでした。 そこで Claude Code 2.1.347 で、ダミーのキーを使って、承認・拒否・キーの入れ替えのあとに ~/.claude.json と ~/.claude/backups/ に何が残るかを確かめました。 キー全体はどのファイルにも残らなかった 。残ったのは 末尾20文字 だけで、 ~/.claude.json の customApiKeyResponses に入った 「No」で断ったキーも、末尾20文字が rejected に入った 困った点：キーを入れ替えても、古いキーの末尾20文字は消えずに approve"
+      },
+      {
         "id": "qiita:da5f835910dc26547ff7e5dc",
         "source": "qiita",
         "author_tags": [
@@ -135480,6 +135544,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:53724d7b54a73742c1e8db87",
+        "source": "medium",
+        "author_tags": [
+          "wazuh",
+          "xdr",
+          "siem",
+          "cybersecurity",
+          "soc-analyst"
+        ],
+        "url": "https://medium.com/@mshoaibshafqat2/wazuh-5-0-0-is-here-this-is-not-a-small-update-this-changes-how-a-soc-works-7263333cf295",
+        "title": "Wazuh 5.0.0 Is Here. This Is Not a Small Update. This Changes How a SOC Works.",
+        "author": "Muhammad Shoaib Shafqat",
+        "published_at": "2026-12-15T19:47:32+00:00",
+        "excerpt": "Every SOC analyst knows this feeling. You open the dashboard, and thousands of alerts are waiting for you. Most of them are noise… Continue reading on Medium »"
+      },
       {
         "id": "medium:10839fe1012a94b404bfebbd",
         "source": "medium",
