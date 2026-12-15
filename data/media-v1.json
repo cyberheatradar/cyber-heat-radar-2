@@ -1,9 +1,97 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-15T05:40:03.675999+00:00",
+  "source_snapshot_generated_at": "2026-12-15T06:40:03.756539+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:17b8b803fa183de06c57b5d5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Transformer",
+          "llm",
+          "MoE",
+          "Mamba"
+        ],
+        "url": "https://zenn.dev/snafkin547/articles/agentic-arch-03-llm-architectures",
+        "title": "【第3回】LLMアーキテクチャ比較：Transformer・MoE・Mamba・Hybridのメモリ設計",
+        "author": "snafkin547",
+        "published_at": "2026-12-15T06:24:20.517000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:38f7105808a48000eb95a7fc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "Loop engineering"
+        ],
+        "url": "https://zenn.dev/codinglabrador/articles/12b7758592ed91",
+        "title": "AIコーディングエージェントを「プログラムから回す」Loop Engineering: Tidy Up",
+        "author": "Coding Labrador",
+        "published_at": "2026-12-15T06:23:17.453000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:28f7f6437e8556d081888df6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "Loop engineering"
+        ],
+        "url": "https://zenn.dev/codinglabrador/articles/0ac1964869b09b",
+        "title": "AIコーディングエージェントを「プログラムから回す」Loop Engineering: サンドボックス化",
+        "author": "Coding Labrador",
+        "published_at": "2026-12-15T06:22:52.183000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d5d656c6427f8192620e70db",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Snowflake",
+          "semanticview"
+        ],
+        "url": "https://zenn.dev/nttdata_tech/articles/39d038be4de685",
+        "title": "Snowflake Semantic Viewで識別子をどう守る？Projection Policyとハッシュ化を比較してみた",
+        "author": "Kana Yamatoda",
+        "published_at": "2026-12-15T06:21:26.231000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2c0d389d71a2ba7af354f220",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Test",
+          "QA",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kantenworks/articles/3d71f22d5bbabb",
+        "title": "0円でAIにブラウザを操作させたら、スクショが消えた ― NanobrowserでQAの探索的テストを試した",
+        "author": "Kanten Works",
+        "published_at": "2026-12-15T06:09:06.999000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0e1b0bc0c9a06206731bae0e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "音声認識",
+          "Whisper",
+          "llm"
+        ],
+        "url": "https://zenn.dev/mamemarc/articles/ecf935289eec78",
+        "title": "取材音声は外に出さない。文字おこしはローカルWhisper、台本化だけクラウドに渡すハイブリッド構成",
+        "author": "マメマルク工廠",
+        "published_at": "2026-12-15T05:43:50.005000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:5ce1cc69578e3bba7c9caf32",
         "source": "zenn",
@@ -98224,6 +98312,86 @@
     ],
     "qiita": [
       {
+        "id": "qiita:56bf5b439b7dcd4d987f8e2c",
+        "source": "qiita",
+        "author_tags": [
+          "Zscaler",
+          "ZPA",
+          "CBI",
+          "zerotrust",
+          "Security"
+        ],
+        "url": "https://qiita.com/pocop/items/474c0356076e4169cbde",
+        "title": "【Zscaler】ZPAで利用中の社内システムに「CBI経由のアクセス経路」を追加する（設定編）",
+        "author": "pocop",
+        "published_at": "2026-12-15T15:14:18+09:00",
+        "excerpt": "はじめに 社内システムをすでに Zscaler Private Access（ZPA） 経由で利用している環境に、 Cloud Browser Isolation（CBI）経由のアクセス経路を追加する ときの設定のうち、少しトリッキーな Browser Access を有効にした Application Segment の設定を説明します。 この記事で扱う設定 記号 設定オブジェクト 役割 A Application Segment（Browser Access 有効） 利用者のブラウザ → CBI の入口 A は、Client Connector を入れていない端末のブラウザからアクセスさせる 入口 です。F: Isolation Policy で A へのアクセスを CBI にまわし、CBI からは B: Application Segment（Browser Access 無効）経由で社内アプリへ通信します。 本記事で使う名前（例） 種類 名前（例） 備考 Application Segment A AS-CBI-Entry-App01 B"
+      },
+      {
+        "id": "qiita:b25f66451b884f7520db52e8",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "スパム",
+          "Network",
+          "dns",
+          "debug"
+        ],
+        "url": "https://qiita.com/myipscan/items/65f499237cd4375599a3",
+        "title": "止まったボットネットの C2 を「Listed」と赤く表示していた話",
+        "author": "myipscan",
+        "published_at": "2026-12-15T15:07:37+09:00",
+        "excerpt": "自分で作っている IP アドレスのブロックリストチェッカーに、おかしな表示がありました。Emotet ボットネットの C2 サーバーとして記録されていたアドレスが、真っ赤な「Listed」で表示されていたのです。 おかしいのは、そのサーバーが2026年3月から止まっていたことです。Feodo Tracker のデータにも status=offline とはっきり書いてありました。今は動いていないサーバーを、今まさに悪さをしているかのように見せていたことになります。 なぜ「Listed」になったのか Feodo Tracker は abuse.ch が運営しているプロジェクトで、Emotet や QakBot などのボットネットの C2 サーバーを追跡しています。公開データの各レコードには、IP アドレスやポートのほかに、最初に見つかった日時（first_seen）、最後にオンラインだった日時（last_online）、現在の状態（status）、マルウェアの種類などが入っています。 ところが、うちの表示は status を反映していませんでした。"
+      },
+      {
+        "id": "qiita:f0c180d17c7bb966da1face9",
+        "source": "qiita",
+        "author_tags": [
+          "Zscaler",
+          "ZPA",
+          "CBI",
+          "zerotrust",
+          "Security"
+        ],
+        "url": "https://qiita.com/pocop/items/59f40ebd2c9ed0bc475c",
+        "title": "【Zscaler】ZPAで利用中の社内システムに「CBI経由のアクセス経路」を追加する（概念編）",
+        "author": "pocop",
+        "published_at": "2026-12-15T15:03:38+09:00",
+        "excerpt": "はじめに 社内システムをすでに Zscaler Private Access（ZPA） 経由で利用している環境に、 Cloud Browser Isolation（CBI）経由のアクセス経路を追加する ときの考え方をまとめます。 想定しているユースケースは次のとおりです。 管理端末（Zscaler Client Connector導入済み）：今までどおり ZPA で直接アクセス 非管理端末・委託先端末・BYOD ：Client Connector なしで、 ブラウザだけ で CBI 経由のアクセスを許可したい そのとき、 コピー&ペースト・ダウンロード・印刷などを制限 して情報持ち出しを防ぎたい 💡 Zscaler では近年 CBI を「 Zero Trust Browser / Cloud Browser （旧 Zscaler Isolation）」という名称で提供しています。管理コンソールのメニュー名もテナントやリリース時期によって異なるので、適宜読み替えてください。本記事では慣れた呼び方の「CBI」を使います。 Cloud Browser "
+      },
+      {
+        "id": "qiita:6e62c6c62a8dfc4db8c2b507",
+        "source": "qiita",
+        "author_tags": [
+          "Elasticsearch",
+          "EDR",
+          "waf",
+          "Security",
+          "多層防御"
+        ],
+        "url": "https://qiita.com/D_Siaka/items/96a566bfd763d7a2a175",
+        "title": "WAFをすり抜けた攻撃はEDRで検知できるのか？Elastic Defendで実践検証【Part 1】",
+        "author": "D_Siaka",
+        "published_at": "2026-12-15T15:01:42+09:00",
+        "excerpt": "🎉 はじめに WAFをすり抜けた攻撃は、EDRで検知できるのでしょうか？ Webアプリケーションを保護するために、WAF（Web Application Firewall）は重要な役割を果たします。 しかし、WAFですべての攻撃を防げるとは限りません。 検知ルールの不足、設定ミス、未知の攻撃手法などによって、攻撃がWebアプリケーションに到達してしまう可能性があります。 WAFがHTTPリクエストを監視する一方で、EDR（Endpoint Detection and Response）は、エンドポイント上で発生するプロセス、ファイル、ネットワーク通信などの振る舞いを監視します。 では、WAFで攻撃を防げず、Webサーバー上で不審なコマンドが実行された場合、EDRはその挙動を検知・防御できるのでしょうか？ 今回は、意図的に脆弱性を持たせたWebアプリケーションであるDVWA（Damn Vulnerable Web Application）とElastic Defendを使って検証します。 WAFを通過した攻撃を想定したエンドポイントでの検知・防御 "
+      },
+      {
+        "id": "qiita:8656621091b2d255b0a3d11d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "脆弱性",
+          "cve",
+          "kubernetes",
+          "Linux"
+        ],
+        "url": "https://qiita.com/wakaru_security/items/cbed0eb77c5beaea5d3d",
+        "title": "今週のKEVと高深刻度まとめ（2026-12-15）— Vite悪用でAI認証情報窃取、NemesIIS、Linux TCP/IP公開エクスプロイト、containerd、Kubernetes GC",
+        "author": "wakaru_security",
+        "published_at": "2026-12-15T14:57:07+09:00",
+        "excerpt": "セキュリティの最新情報を追っている中の人です。ここでは専門用語のまま、週1回、その週のKEV追加と高深刻度の脆弱性をまとめます。 1. Vite開発サーバー CVE-2026-140097（CVSS 9.1、KEV期限 12/14） Vite 4.0.0〜6.4.5 / 7.0.0〜7.3.7 / 8.0.0〜8.1.6 / 8.2.0〜8.2.4 / 8.3.0〜8.3.6、vite-plus 1.5.0以前。 --host や server.host でネットワーク公開された開発サーバーに、未認証でコード注入が可能。 今週の新しい動きは悪用の手口で、公開された開発サーバーにバックドアを仕掛け、Claude Code / Codex / Gemini CLI などのAIコーディング用認証情報を窃取する事例が報じられています。開発環境にはクラウド・Kubernetes・Dockerの秘密情報も集まるため、影響は開発基盤全体に及びます。 対応: 外部公開を止めるか、6.4.6 / 7.3.8 / 8.1.7 / 8.2.5 / 8.3.7 の該当系"
+      },
+      {
         "id": "qiita:7c6376f12a60a733c1b959bb",
         "source": "qiita",
         "author_tags": [
@@ -133595,6 +133763,34 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:3ac69ef74e881b2ccbcb7ca2",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@qnayds14/why-cybersecurity-skills-matter-in-todays-digital-world-39800fd5effe",
+        "title": "Why Cybersecurity Skills Matter in Today’s Digital World",
+        "author": "QNAYDS | AI & Cybersecurity Academy",
+        "published_at": "2026-12-15T06:28:39+00:00",
+        "excerpt": "As technology continues to grow, cyber threats are becoming more common. Businesses and individuals need skilled cybersecurity… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5b19c07859ac8de7c1ef0ab9",
+        "source": "medium",
+        "author_tags": [
+          "cyber-security-awareness",
+          "manufacturing-plant",
+          "ot-security",
+          "cybersecurity",
+          "operational-technology"
+        ],
+        "url": "https://medium.com/@netwitness/what-should-i-look-for-in-ot-cybersecurity-for-a-manufacturing-plant-dc5fd2ce2146",
+        "title": "What Should I Look for in OT Cybersecurity for a Manufacturing Plant?",
+        "author": "NetWitness",
+        "published_at": "2026-12-15T06:23:44+00:00",
+        "excerpt": "Manufacturing units are gradually implementing smart systems, industrial automation, connected machines, and Industrial Internet of Things… Continue reading on Medium »"
+      },
       {
         "id": "medium:1775c66a3593e9fc83605a20",
         "source": "medium",
