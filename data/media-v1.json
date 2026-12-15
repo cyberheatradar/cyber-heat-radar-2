@@ -1,9 +1,71 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-15T08:40:03.522022+00:00",
+  "source_snapshot_generated_at": "2026-12-15T09:40:03.775397+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b7d60297139dbcbb24738fa8",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "マネジメント",
+          "学習",
+          "メンター",
+          "新人教育"
+        ],
+        "url": "https://zenn.dev/yossuli/articles/ai-era-need-programing-school-mentor",
+        "title": "AI時代、プログラマが最もすべき研修はプログラミング教室の講師なのではないか？",
+        "author": "yossuli",
+        "published_at": "2026-12-15T09:26:52.150000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6d4eb7144ab2d0a13b3618ef",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "資格",
+          "試験対策",
+          "GitHub Copilot"
+        ],
+        "url": "https://zenn.dev/tanakaakira1014/articles/689b3c10aeee7d",
+        "title": "GH-300(GitHub Copilot認定)の勉強法:2026年8月改定の出題範囲と公式の無料教材",
+        "author": "田中あきら",
+        "published_at": "2026-12-15T09:21:26.614000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b2164a173bcae7f6adb1bf26",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Cloudflare Workers",
+          "cloudfrare"
+        ],
+        "url": "https://zenn.dev/ikuosaito1989/articles/90c223df87a69b",
+        "title": "CloudflareのStatic Assetsだけで無限にアクセスできる行政オープンデータAPIを作りました。あまり上手くいかなかった",
+        "author": "ikuosaito1989",
+        "published_at": "2026-12-15T09:11:18.760000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:38298854e78a146b0a30f13a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "iOS",
+          "React Native",
+          "Expo",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/satto_workspace/articles/2ce64d779f4e9c",
+        "title": "Expo Simulators で iOS の動作確認をクラウドに移し、AI エージェントの並行開発を回す",
+        "author": "うえしま",
+        "published_at": "2026-12-15T08:56:13.351000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:fc9e57da3e7a9a6bc4400b96",
         "source": "zenn",
@@ -10207,6 +10269,22 @@
           "Claude Code"
         ],
         "url": "https://zenn.dev/clearether/articles/9c4b931506926d",
+        "title": "SSHからAIツールを起動するときの1Password CLI：Touch IDが押せない場面で、セッショントークンをAIに残さない",
+        "author": "clearether",
+        "published_at": "2026-12-11T08:15:35.069000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:29c2baa5002efdef2f7be292",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Zsh",
+          "Model Context Protocol",
+          "1Password",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/no9_dev/articles/9c4b931506926d",
         "title": "SSHからAIツールを起動するときの1Password CLI：Touch IDが押せない場面で、セッショントークンをAIに残さない",
         "author": "clearether",
         "published_at": "2026-12-11T08:15:35.069000+00:00",
@@ -98577,6 +98655,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:59f46af6717ba5a4ef00f46a",
+        "source": "qiita",
+        "author_tags": [
+          "LLM",
+          "プロンプトインジェクション",
+          "Security",
+          "Python",
+          "生成AI"
+        ],
+        "url": "https://qiita.com/maisonagents/items/c1fb6f31595ee2d4aa8b",
+        "title": "人からもらったプロンプトやスキルファイルを、使う前にチェックする方法",
+        "author": "maisonagents",
+        "published_at": "2026-12-15T18:37:27+09:00",
+        "excerpt": "はじめに 最近は、プロンプトや Claude のスキル（SKILL.md）、GPTs の指示文などを、人から受け取って使う機会がだいぶ増えてきました。社内で誰かが作ったものが回ってくることもありますし、ネットで配られているものを使うこともあると思います。 どれも中身はただのテキストなので、つい「読めば分かるだろう」と思ってしまうのですが、実は目で読んでいるだけでは気づけないものがいくつかあります。たとえば、次のようなものです。 画面には何も表示されないのに、モデルにはちゃんと届いてしまう文字が混ざっていることがあります Markdown のプレビューでは消えてしまうけれど、モデルにはそのまま渡っている部分があることがあります エージェントが手順書に書かれたコマンドを、そのまま実行してしまうことがあります こういうものは見落としやすいので、自分は「機械でチェックして1件でも引っかかったら、そのままでは使わないようにする」と決めています。この記事では、そのチェックの中身を紹介したいと思います。 チェックする項目 いまのところ、次の7つを見るようにして"
+      },
+      {
         "id": "qiita:598b92e6c210abc177714942",
         "source": "qiita",
         "author_tags": [
@@ -134044,6 +134138,64 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:bf0aea86033387c586c0e202",
+        "source": "medium",
+        "author_tags": [
+          "zero-trust-architecture",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@ellen.smith_3544/what-is-zero-trust-architecture-and-why-does-it-matter-for-modern-businesses-9a4a26da7f18",
+        "title": "What Is Zero Trust Architecture and Why Does It Matter for Modern Businesses?",
+        "author": "Ellen Smith",
+        "published_at": "2026-12-15T09:28:41+00:00",
+        "excerpt": "A login from an employee’s laptop should not automatically give that device access to every company system. The same applies to a remote… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3bea221dde592992f7e8bd2e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "hackthebox",
+          "hackthebox-walkthrough"
+        ],
+        "url": "https://medium.com/@yakuko/cross-site-scripting-xss-skills-assessment-walkthrough-bcd4e8012a7f",
+        "title": "Cross-Site Scripting (XSS) — Skills Assessment Walkthrough",
+        "author": "Yakuko",
+        "published_at": "2026-12-15T09:26:11+00:00",
+        "excerpt": "This one turned out to be a surprisingly quick assessment — under 15 minutes from opening the target to having the flag in hand. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:caaba0324e063274bbb9730f",
+        "source": "medium",
+        "author_tags": [
+          "cyber-security-awareness",
+          "information-security",
+          "cybersecurity",
+          "security"
+        ],
+        "url": "https://medium.com/@letshackit/freshers-soc-analyst-resume-7-mistakes-that-will-cost-you-interview-calls-1386cd2025e0",
+        "title": "Freshers SOC Analyst Resume: 7 Mistakes That Will Cost You Interview Calls",
+        "author": "Manubhav Sharma",
+        "published_at": "2026-12-15T09:24:23+00:00",
+        "excerpt": "You got the certs. You have used the tools. Still no calls are coming through. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e3fa2a8748ddfeded456465b",
+        "source": "medium",
+        "author_tags": [
+          "ai-in-cybersecurity",
+          "agentic-ai",
+          "cybersecurity",
+          "vulnerability",
+          "genai"
+        ],
+        "url": "https://medium.com/@thenambikav/gen-ai-vs-agentic-ai-in-cybersecurity-whats-the-difference-06261a775aee",
+        "title": "Gen AI vs Agentic AI in Cybersecurity: What’s the Difference?",
+        "author": "Techhunter",
+        "published_at": "2026-12-15T09:23:50+00:00",
+        "excerpt": "AI is changing how cybersecurity teams work. But Generative AI and Agentic AI serve different purposes. Continue reading on Medium »"
+      },
       {
         "id": "medium:1c8c0df878b315fbc7645dc1",
         "source": "medium",
