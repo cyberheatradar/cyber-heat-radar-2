@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-16T18:40:04.353673+00:00",
+  "source_snapshot_generated_at": "2026-12-16T19:40:03.433769+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:2ffb55a1e7e2e5c49dd0fb18",
+        "source": "zenn",
+        "author_tags": [
+          "AWS",
+          "Security",
+          "IAM",
+          "Bedrock",
+          "AgentCore"
+        ],
+        "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+        "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+        "author": "伊賀 裕展",
+        "published_at": "2026-12-16T19:38:54.898000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:900c1402e083f1989ba4f158",
+        "source": "zenn",
+        "author_tags": [
+          "Go",
+          "CLI",
+          "Security",
+          "Bot",
+          "OSS"
+        ],
+        "url": "https://zenn.dev/webdecoy/articles/11adb34793d9f7",
+        "title": "自分のサイトにボットを送って、ボット対策の効き目を確かめる（BotRange）",
+        "author": "Chris Portscheller | WebDecoy",
+        "published_at": "2026-12-16T19:13:36.326000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a17a0c0c8d272544bceb6ab3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Sakana AI",
+          "AIエージェント",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/kamijoharuto/articles/advent-2026-sakana-code",
+        "title": "【アドベントカレンダー16日目】国産エージェントSakana Codeを、Claude Code・Codexと同じ課題で比べてみた話",
+        "author": "はるじょー",
+        "published_at": "2026-12-16T18:47:14.760000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:4bd5f25fe4f4f701efb28a2b",
         "source": "zenn",
@@ -102350,6 +102398,36 @@
     ],
     "qiita": [
       {
+        "id": "qiita:7c5d2cbf3e60c95d3fd9f9d8",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ブロックチェーン",
+          "チート対策"
+        ],
+        "url": "https://qiita.com/kutaisb01/items/092404d8bfc609c5c119",
+        "title": "ブロックチェーンゲームのセキュリティを学びたい",
+        "author": "kutaisb01",
+        "published_at": "2026-12-17T04:11:50+09:00",
+        "excerpt": "0. はじめに SecHack365 にて自作ゲームエンジンを展示している際に、トレーナーの方から「ブロックチェーンやハッシュチェーンも活用できるのでは？」とご提案頂きました。「ブロックチェーン×ゲーム」を考えたことがなかったため調べてみると、ブロックチェーンゲームというジャンルの存在や、ゲームのガチャ・対人ゲームでの初期位置の決定等の応用例があると分かりました。 どのような処理で不正を防いでいるのかが気になったので、基礎を学んで、具体的に使用されているらしい『Aavegotchi』と『Dark Forest』の2作品を軸に調べてみました。 （ブロックチェーンの入りとして分かりやすいと感じたものを余談で書いておきます） 1. ブロックチェーンゲームとは ブロックチェーンは、「取引の履歴を複数のコンピューターで共有し検証する仕組み」であり、それを活用するゲームが「ブロックチェーンゲーム」です。 ただ、定義は文献によって異なります。 CESA・JOGA・MCFが策定した「 ブロックチェーンゲームに関するガイドライン 」では、トークンを介したデジタルデ"
+      },
+      {
+        "id": "qiita:100b96b1d561eac42e3221e5",
+        "source": "qiita",
+        "author_tags": [
+          "Go",
+          "Security",
+          "bot",
+          "CLI",
+          "OSS"
+        ],
+        "url": "https://qiita.com/webdecoy/items/7f684a5728db8841d291",
+        "title": "自分のサイトのボット対策は本当に効いている？5種類のボットを送って確かめるOSS CLI「BotRange」",
+        "author": "webdecoy",
+        "published_at": "2026-12-17T04:06:07+09:00",
+        "excerpt": "ボット対策のダッシュボードが「保護されています」と表示していても、curl で叩いたときにログインページが実際に何を返すのかは、ダッシュボードからは分かりません。検知だけしてブロックしていない、ブラウザには反応するのに単純なスクリプトは素通り、といったことは珍しくありません。 確かめる一番確実な方法は、自分でボットを送ってみることです。そのために作ったのが BotRange です（Go 製、Apache 2.0）。 インストール macOS / Linux（ARM64・x64）に対応しています。 brew install webdecoy/tap/botrange # またはチェックサム検証付きのインストールスクリプト curl -fsSL https://raw.githubusercontent.com/WebDecoy/botrange/main/install.sh | sh # または npm npm install -g botrange 使い方 botrange check https://staging.example.com 1"
+      },
+      {
         "id": "qiita:b78e3ec2c9bd3e8c47b58031",
         "source": "qiita",
         "author_tags": [
@@ -138980,6 +139058,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:9bb0bcd05813bbfd96a17111",
+        "source": "medium",
+        "author_tags": [
+          "programming",
+          "technology",
+          "security",
+          "cybersecurity",
+          "authentication"
+        ],
+        "url": "https://dzentota.medium.com/your-authenticator-code-isnt-random-that-s-why-it-works-b6817ce742ce",
+        "title": "Your Authenticator Code Isn’t Random. That’s Why It Works.",
+        "author": "Alex Tatulchenkov",
+        "published_at": "2026-12-16T19:08:01+00:00",
+        "excerpt": "Google Authenticator doesn’t receive a code from the server. It calculates the same code, offline, from a secret and the clock. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:54be98142c33fbdbb576bdc4",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "goland",
+          "pentesting",
+          "infosec",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@denizhalil/vanguardhttp-v1-1-0-0-rethinking-web-fingerprinting-across-10-recon-channels-20574ba8061b",
+        "title": "VanguardHTTP v1.1.0.0: Rethinking Web Fingerprinting Across 10 Recon Channels",
+        "author": "Deniz Halil",
+        "published_at": "2026-12-16T19:02:23+00:00",
+        "excerpt": "In modern web reconnaissance and bug bounty hunting, knowing a host is alive is only the baseline. Identifying the exact reverse proxy… Continue reading on Medium »"
+      },
       {
         "id": "medium:27cd2293c28a3d8952194de4",
         "source": "medium",
