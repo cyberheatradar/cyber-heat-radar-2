@@ -1,6 +1,6 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-16T16:40:03.746793+00:00",
+  "source_snapshot_generated_at": "2026-12-16T17:40:04.354211+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
@@ -102320,6 +102320,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:b78e3ec2c9bd3e8c47b58031",
+        "source": "qiita",
+        "author_tags": [
+          "microCMS",
+          "imgix",
+          "exif",
+          "Security",
+          "画像処理"
+        ],
+        "url": "https://qiita.com/rtkjm22/items/0cd44447bd2c8f073df6",
+        "title": "【microCMS】アップロードした写真の位置情報は消えるん？を確かめてみた",
+        "author": "rtkjm22",
+        "published_at": "2026-12-17T02:28:29+09:00",
+        "excerpt": "はじめに スマホで撮った写真を、そのまま microCMS に入稿していませんか？ 「CMS がいい感じに処理してくれるでしょ」 「位置情報なんて、勝手に消えるんじゃないの？」 私はそう思っていました……。 でも実は、 URL にパラメータが付いているかどうかで、位置情報が残るかどうかが変わるんです！！ つまり、読者はやり方によっては簡単に画像から位置情報を取得できてしまいます！ 公式ドキュメントには書かれていない挙動だったので、今回はmicroCMSの挙動と画像処理で使用されている imgix の仕様を実測で確かめてみました！ もしよかったら読んでみてください！！ そもそも EXIF とは？ EXIF は、写真ファイルに埋め込まれる撮影情報です。 撮影日時、機種、レンズ、写真の向き GPS の緯度・経度（位置情報オンで撮った場合） 自宅で撮った写真なら、自宅の場所がそのまま入ります。地味に怖いですね……。 中身は exiftool で確認できます。 以下添付画像のように、画像の緯度経度が詳細に取得できてしまいます。 exiftool \"-GPS"
+      },
+      {
+        "id": "qiita:479e7571275fb6f60920316f",
+        "source": "qiita",
+        "author_tags": [
+          "Go",
+          "設計",
+          "認証",
+          "アーキテクチャ",
+          "Security"
+        ],
+        "url": "https://qiita.com/Imohiyoko/items/42bfc82abe6e33b255ce",
+        "title": "使う機能だけを入れた認証基盤のバイナリを作る ― build tag を使わず go build -overlay で組み立てる",
+        "author": "Imohiyoko",
+        "published_at": "2026-12-17T02:01:15+09:00",
+        "excerpt": "この記事は imohiyoko Advent Calendar 2026 の15日目の記事です。 はじめに 12/10、12/13 に続いて、自作の認証基盤 iam の話です。今日は設計の土台になっている2つの決めごとを書きます。 外部の製品をポート & アダプタで切り離し、必須の製品を持たない 機能をフィーチャーに分け、使うものだけをバイナリに入れる 2つ目には、「バイナリから機能を抜いたのに、DB にはその機能のデータが残っている」という事故がついてきます。それをどう防いだかも書きます。 必須の製品を持たない（ADR 0003） 最初は PostgreSQL と Redis を必須にするつもりでした。ただ、セルフホストする人の環境はさまざまです。特定の製品を必須にすると、それだけで導入の壁になります。 そこで、外とつながる部分をすべて Go のインターフェース（ポート）にして、実装（アダプタ）を外に置きました。 ポート: DB、キャッシュ、通知、鍵の管理、イベントの出力、時刻 必須のポートは Storage だけ。SQLite とインメモリな"
+      },
+      {
         "id": "qiita:02420f8dad2e67e78bf57bd1",
         "source": "qiita",
         "author_tags": [
@@ -138918,6 +138950,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:61348f6e891af7c6be655a68",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "software-engineering",
+          "cyber-security-awareness",
+          "security",
+          "software-development"
+        ],
+        "url": "https://liu-111.medium.com/top-10-cloud-security-posture-tools-40b5e111cef3",
+        "title": "Top 10 Cloud Security Posture Tools",
+        "author": "Jesse L",
+        "published_at": "2026-12-16T17:13:09+00:00",
+        "excerpt": "Hi everyone, welcome back. Today, I will be going over cloud security posture tools — Prowler, Cloud Custodian, Cartography… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:85ea32778f779fea9009a718",
+        "source": "medium",
+        "author_tags": [
+          "grc",
+          "career-change",
+          "cybersecurity-careers",
+          "cybersecurity",
+          "compliance"
+        ],
+        "url": "https://medium.com/@christianaho169/how-to-become-a-grc-analyst-in-2027-a-step-by-step-roadmap-for-beginners-598eed5fa507",
+        "title": "How to Become a GRC Analyst in 2027: A Step-by-Step Roadmap for Beginners",
+        "author": "Christianah Olaitan",
+        "published_at": "2026-12-16T17:06:32+00:00",
+        "excerpt": "You’ve heard GRC is one of the more accessible ways into cybersecurity. You’ve watched a few videos, maybe saved a dozen LinkedIn posts… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a078ab5c8f640591ddce9964",
+        "source": "medium",
+        "author_tags": [
+          "data-science",
+          "ai",
+          "cybersecurity",
+          "artificial-intelligence",
+          "software-development"
+        ],
+        "url": "https://edge-case.medium.com/enterprise-security-engineering-for-ai-responsible-ai-ai-safety-b3136ba66655",
+        "title": "Enterprise Security Engineering for AI [Responsible AI & AI Safety]",
+        "author": "Edge Case",
+        "published_at": "2026-12-16T17:01:47+00:00",
+        "excerpt": "Imagine training an AI model on a trillion words scraped from public websites. Continue reading on Medium »"
+      },
       {
         "id": "medium:ceec0330fe65335526873485",
         "source": "medium",
