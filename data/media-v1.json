@@ -1,9 +1,83 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-16T02:40:03.844686+00:00",
+  "source_snapshot_generated_at": "2026-12-16T03:40:08.395165+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:426fe3e564ecb3eeb2b4f225",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "JavaScript",
+          "Markdown",
+          "Playwright",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/uki27/articles/1a0716c2850c2b",
+        "title": "Markdownの調査メモをスライドにせず触れるWebレポートにしてみた",
+        "author": "ukimaru",
+        "published_at": "2026-12-16T03:06:53.174000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6eeaed207124e66beb1b231c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "動画",
+          "字幕"
+        ],
+        "url": "https://zenn.dev/nucoz/articles/181d203854d724",
+        "title": "焼き込み字幕を消す：CleanVideoTextを試した記録",
+        "author": "Nuco Z",
+        "published_at": "2026-12-16T03:02:39.900000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7fce319761ad5dbca7c498e0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Chatbot",
+          "llm",
+          "RAG",
+          "GovTech"
+        ],
+        "url": "https://zenn.dev/penguin_2026/articles/4cb5386a858149",
+        "title": "照合できなかったことも記録したら、分母が見えるようになった",
+        "author": "ペンギン",
+        "published_at": "2026-12-16T03:02:20.401000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:14fde68ab91119342dd6a623",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "チーム開発",
+          "Advent calendar",
+          "新卒エンジニア"
+        ],
+        "url": "https://zenn.dev/kubell/articles/cd0f4728a5e65b",
+        "title": "AIを並列で回して思考停止した26新卒が、パンクの果てに学んだ「知る勇気」",
+        "author": "やまねこさんち",
+        "published_at": "2026-12-16T03:00:07.425000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c33f1025881200266fad74ce",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security"
+        ],
+        "url": "https://zenn.dev/hackbox_ai/articles/2b39bc6e43aeaf",
+        "title": "vulnerability prioritization: 9.8 が最初の修正にならない理由",
+        "author": "Hackbox.ai",
+        "published_at": "2026-12-16T02:49:48.481000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:9705737dc295c44bafc8f54d",
         "source": "zenn",
@@ -100539,6 +100613,34 @@
     ],
     "qiita": [
       {
+        "id": "qiita:bf76be0b5c9edf4e58de9bd4",
+        "source": "qiita",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://qiita.com/shu_shu/items/dd96a55342223a1a3e9c",
+        "title": "OSコマンドインジェクションを試してみる！",
+        "author": "shu_shu",
+        "published_at": "2026-12-16T12:37:44+09:00",
+        "excerpt": "OSコマンドインジェクションを試してみる！ 1. 概要 本レポートでは、OWASP-BWA上で稼働するDVWA(Damn Vulnerable Web Application)の「Command Execution(コマンドインジェクション)」機能を対象に、脆弱性の有無と、DVWAのセキュリティレベル(Low / Medium / High)による対策の違いを検証する。 2. 検証環境 攻撃側: Kali Linux 標的側: OWASP-BWA(IPv4: 192.168.64.4) 対象アプリケーション: DVWA( http://192.168.64.4/dvwa/ ) DVWAログイン情報: ユーザー名 admin / パスワード password 対象機能: 「Command Execution」(Ping機能) ![OWASP-BWAのIPアドレス確認] OWASP-BWA起動後、 ip addr show でIPv4アドレス(192.168.64.4)を確認した。 3. 脆弱性の原理 DVWAの「Command Execution」"
+      },
+      {
+        "id": "qiita:8d3a9d849bbd324007dcf9a1",
+        "source": "qiita",
+        "author_tags": [
+          "Snyk",
+          "Security",
+          "PHP",
+          "脆弱性",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/SokoP/items/eb6cd4f891571749f471",
+        "title": "AI が書きがちな IDOR: ログインチェックはあるのに、ID を変えるだけで他人の注文が見える",
+        "author": "SokoP",
+        "published_at": "2026-12-16T12:34:35+09:00",
+        "excerpt": "はじめに AI コーディングエージェントに「注文を ID で返す API を書いて」と頼むと、ログインの確認も、データがないときの 404 も、ちゃんと入ったコードが返ってきます。コンパイルも通り、レビューでもぱっと見は問題ありません。 それでも、 その注文が呼び出した本人のものか を確かめる処理が抜けていることがよくあります。URL の ID を 1 つ変えるだけで、ログインしている誰でも他人の注文が見えてしまいます。 この種の脆弱性は IDOR(Insecure Direct Object Reference)や BOLA(Broken Object Level Authorization)と呼ばれます。どちらも「ID を書き換えるだけで、他人のデータを見たり変えたりできる」状態のことです。 この記事では、意図的に脆弱に作られた EC サイト「 TaintedPort 」(PHP + Next.js)を題材に、IDOR の実例と直し方、見つけ方を紹介します。TaintedPort 自体は AI が書いたアプリではありませんが、AI が書きがち"
+      },
+      {
         "id": "qiita:26ca908c185370ef5e612aaf",
         "source": "qiita",
         "author_tags": [
@@ -112252,6 +112354,20 @@
         "author": "yuuudaiiiiii",
         "published_at": "2026-12-03T18:50:52+09:00",
         "excerpt": "こんばんは！ うるるのゆうだいです！ 今日は、セキュリティ対策を行っている際に知った「WAF や nginx でパスを条件に IP 制限をかけていたのに、アプリ側のパスの解釈が違うせいで制限の外から届いてしまう」という問題について深ぼったのでそちらについて書いていこうと思います。 自分が知ったのは Laravel（PHP）でしたが、調べてみると同じ構造の話は Ruby や Python など他の言語にもあったので、PHP に閉じない注意喚起として残しておきます。 注意 AWS の構成や出てくるパスは実際のものではなく、分かりやすい例に置き換えています（パスは /horizon で、Laravel Horizon のダッシュボードという想定です）。 記事中の確認は、すべて検証用の環境で行っています。 結論 時間がない方の為に最初に結論からです。 /horizon 配下にだけ、WAF や nginx で IP 制限をかけていた！ → アプリ（Laravel / Symfony）は /index.php/horizon も /horizon として扱う"
+      },
+      {
+        "id": "qiita:e33046156a6ccb33ca89d931",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "CODEBLUE",
+          "学生"
+        ],
+        "url": "https://qiita.com/Inlet-back/items/80d6fb44c7f3bc70149a",
+        "title": "CODE BLUE 学スタ参加記",
+        "author": "Inlet-back",
+        "published_at": "2026-12-03T18:25:21+09:00",
+        "excerpt": "CODEBLUE とは 世界トップクラスの情報セキュリティ専門家による最先端の講演と、国や言語の垣根を越えた情報交換・交流の機会を提供する国際会議です 公式引用 要するに、日本開催の世界的なセキュリティのイベントということです。 セキュリティに関する様々な最先端の話を聞くことや、様々なブースでセキュリティに関する体験やCTFをやることができます。 ただ、国際的なカンファレンスはどれもとても高い。到底学生には高すぎる 引用元： CODE BLUE 2026 公式サイト「Registration（事前参加登録）」 （料金表のスクリーンショット） 学生スタッフをやる意味 まず第一に、カンファレンスの合間に講演を聞いたりブースを体験できる。つまりきちんと仕事をすればあのクソ高い料金が無料で参加できます。２日間のイベントバイト代にしては破格ですね。 またスタッフ側ならではの関わりがあります。スタッフでは担当場所によって様々ですが、ビジターの方々だけでなくブースの出展者、スポンサーからスピーカーまだ様々な方々と関わる機会があります。 そして学生スタッフ同士、"
       },
       {
         "id": "qiita:b9daabd5a6b6bc7daa25ec70",
@@ -136768,6 +136884,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:bd3c796791b79db89e00a2e0",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ctf-writeup",
+          "geolocation",
+          "osint-investigation",
+          "osint"
+        ],
+        "url": "https://0xmanikmaya.medium.com/geoint-osint-bellingcats-december-challenge-day-10-write-up-8894b3fe48b7",
+        "title": "[GEOINT — OSINT] Bellingcat’s December Challenge Day 10: Write-Up",
+        "author": "Manikmaya",
+        "published_at": "2026-12-16T03:22:36+00:00",
+        "excerpt": "How I geolocated Bellingcat’s Day 10 photo with a house number, a mosaic façade and a Street View older than the finished building. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:918208a79d30582c23566337",
+        "source": "medium",
+        "author_tags": [
+          "malware",
+          "artificial-intelligence",
+          "hacking",
+          "cybersecurity",
+          "data-security"
+        ],
+        "url": "https://sorabg.medium.com/ai-has-given-hackers-a-powerful-new-weapon-is-your-bank-account-safe-5766cb4c22fa",
+        "title": "AI has given hackers a powerful new weapon. Is your bank account safe?",
+        "author": "Sorab Ghaswalla",
+        "published_at": "2026-12-16T03:00:11+00:00",
+        "excerpt": "The next time your phone rings and someone claiming to be from your bank asks you to verify a transaction, it might be worth asking… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:102b4d8369ca675b5c8d24b7",
+        "source": "medium",
+        "author_tags": [
+          "ethical-hacking",
+          "cybersecurity",
+          "microsoft-iis",
+          "cve-2026-142748",
+          "python"
+        ],
+        "url": "https://medium.com/@moi_404/nemesiis-cve-2026-142748-when-a-simple-http-request-can-compromise-an-iis-server-cd342c58b659",
+        "title": "NemesIIS (CVE-2026–142748): When a Simple HTTP Request Can Compromise an IIS Server",
+        "author": "wilson tessoh",
+        "published_at": "2026-12-16T02:40:31+00:00",
+        "excerpt": "Analysis of a Critical Remote Code Execution Vulnerability in ASP.NET, Exploration of Its Exploitation Mechanism, and Development of… Continue reading on Medium »"
+      },
       {
         "id": "medium:f7d68f07dbdcbd0fabd57f06",
         "source": "medium",
