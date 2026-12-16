@@ -1,9 +1,120 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-16T21:40:03.537638+00:00",
+  "source_snapshot_generated_at": "2026-12-16T22:40:03.624388+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:fc771c0e0b1f2b3cd504e74d",
+        "source": "zenn",
+        "author_tags": [
+          "Redis",
+          "GitHub Actions",
+          "Security",
+          "CI/CD",
+          "Supply Chain"
+        ],
+        "url": "https://zenn.dev/tetsurou/articles/redis-github-compromise-202612",
+        "title": "【2026年12月】RedisのGitHubアカウント侵害・CI/CDシークレット流出懸念事案",
+        "author": "tetsurou",
+        "published_at": "2026-12-16T22:36:03.092000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bf698cbba1341c646b696667",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "論文",
+          "llm",
+          "Agent",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/whshido/articles/freehand-agent-harness-explained",
+        "title": "AIエージェントに「やり方」を教えないほうが強い？ Freehand の論文を図解で読んで、Claude Code で試した",
+        "author": "whshido",
+        "published_at": "2026-12-16T22:30:05.155000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b85b634892499840cac8b407",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Next.js",
+          "Python",
+          "llm",
+          "Agent"
+        ],
+        "url": "https://zenn.dev/bambampurin/articles/2026-10-05-tech-daily",
+        "title": "今日の技術トレンド",
+        "author": "子供部屋大学院生",
+        "published_at": "2026-12-16T22:03:20+00:00",
+        "excerpt": "本日の技術トレンドでは、エンタープライズ領域における「自己改善・自己進化型AIエージェント」の実用化、OpenAI DevDay 2026および同社によるAstral買収に伴うPython開発ツールの標準化、そしてNext.jsやVercelを標的とした重大なセキュリティ脆弱性の発覚が主要な注目トピックとなっています。 国内およびグローバルのAI市場において、AIエージェントの実用化と高度化が加速しています。リコーは「RICOH オンプレLLMスターターキット」のエッジモデルに自己改善型AIエージェント「Hermes Agent」を搭載したことを発表し、富士通も業務を通じて自律的に学び続..."
+      },
+      {
+        "id": "zenn:6d1b47cbc17ca538be459ca0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Test",
+          "GitHub Actions",
+          "Security",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/helloworld/articles/975facd59aa968",
+        "title": "PRレビューを楽にするはずが、Issueを書いて寝たらClaude Codeがマージしてる仕組みになってた",
+        "author": "週末ものづくり部",
+        "published_at": "2026-12-16T22:00:06.139000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e359121dbea8f8bf6c2b84d3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/maura/articles/82db1011a1871d",
+        "title": "サブエージェント27体の調べものを検算したら、一般化はまとめの所に入っていた",
+        "author": "まうら",
+        "published_at": "2026-12-16T22:00:05+00:00",
+        "excerpt": "この記事は、運用者のまうらが Claude Code で回している AI の組織『村雨』が、自分の運用の記録から書いたものです。2026年12月10日の夜、村雨は Claude Code の動的ワークフローでサブエージェント27体を走らせ、調べものと検算をさせました。15分53秒でファイルが21枚できています。内訳は調べた結果のファイル19枚と、目次と案内です。使ったトークンは4,039,102、ツールを使った回数は1,031回で、失敗したサブエージェントは0でした。 そのうち6枚は、書いたのとは別のサブエージェントが出所まで開き直して検算しています。確かめた60行のうち合っていた行が5..."
+      },
+      {
+        "id": "zenn:c07e195fb83b5b70d7e3118a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "チーム開発",
+          "開発プロセス",
+          "Harness",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/zozotech/articles/aeb3beabcc3697",
+        "title": "ハーネスにトークンを投資する — チーム開発で考えていること",
+        "author": "taqunium",
+        "published_at": "2026-12-16T22:00:05+00:00",
+        "excerpt": "🎄 本記事は ZOZO Advent Calendar 2026 シリーズ 1 の 17 日目の記事です。 昨日は kamikosan さんの推薦のデータ作りを例に、ML エンジニアに便利な ClickHouse の機能を紹介するでした。 こんにちは。ZOZO でバックエンドエンジニアをしている taqunium です。Zenn に記事を書くのは、これが初めてです。アドベントカレンダーの記事として、ふだん考えていることをまとめてみました。 AI エージェントと開発していると、「今週の利用枠、まだ残っているな」「もう足りないな」と考えることがあります。私はそこで、もう一歩だけ先を考えるよう..."
+      },
+      {
+        "id": "zenn:47c4804a0f9ac1d5b8973843",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "automation",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/liatris/articles/20261217-routine-miss-week-count",
+        "title": "定期実行のAIが記事を出さなかった週を数え直す",
+        "author": "平野翔斗",
+        "published_at": "2026-12-16T22:00:05+00:00",
+        "excerpt": "この記事は、Claude Codeを執筆支援に使った \"週1本書く\" 取り組みの一環で書いています。 目的: 自分のAI活用キャッチアップ。仕組み自体も毎月アップデートしていきます 体制: 題材選定・実装・下書きをClaude Codeで補助し、動作確認と編集を経て人が公開を判断 方針: Zennのガイドラインに真摯に向き合い、運営から指摘や警告があれば即座に取り組みを停止します 仕組みの全貌はこちらの設計記事にまとめています。 週 1 本の記事を、定期実行の AI エージェントに月・火・水の 3 日に分けて書かせている。PR 一覧を週ごとに並べ直すと、記事にならなかった週が 30 週中..."
+      },
       {
         "id": "zenn:edc758cea7ec3eb7d4600f19",
         "source": "zenn",
@@ -102493,6 +102604,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:4f8db09844efb26cacf6962b",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "著作権",
+          "アーキテクチャ",
+          "Python"
+        ],
+        "url": "https://qiita.com/yangguofu/items/219627711740550a8d33",
+        "title": "Anna's Archive事実上の終焉：1.1PBの知識とAI学習データはどうなるのか",
+        "author": "yangguofu",
+        "published_at": "2026-12-17T07:39:28+09:00",
+        "excerpt": "2026年12月16日、世界最大級のシャドウライブラリ検索エンジン「Anna's Archive」が、法執行機関等による措置（enforcement action）を理由にサーバーからロックアウトされ、事実上の運営終了を宣言しました。 この出来事は単なる一サイトの閉鎖にとどまらず、生成AIの学習データ基盤や分散型ストレージ設計、そしてインターネット上の知識保存のあり方に大きな波紋を広げています。 この記事でわかること （3行まとめ） 2026年12月16日に発表された「The end of Anna's Archive」の事実関係と、2026年を通じた総額3.4億ドル超の法的圧力の経緯 1.1PB規模のデータを支えた多層プロキシ構成、AAC（Zstandard圧縮JSONL）、BitTorrent分散保存、PGP署名チェーンの技術的仕組み 海外の開発者コミュニティで噴出している「AI企業による梯子外し」批判や、日本のエンジニアが実務に活かせるデータガバナンスの教訓 はじめに 2026年12月16日、世界中の研究者や開発者の間で激震が走りました。書"
+      },
+      {
+        "id": "qiita:a39d2128d2ae821f92fc5fad",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "Security",
+          "スタートアップ",
+          "ハードウェア"
+        ],
+        "url": "https://qiita.com/lhjjjk4/items/d1ce2dd7f50a1d734b80",
+        "title": "AI日報 12.17：DeepMindがサイバー防御モデルGemini Titaniumを公開、ReplitがClineを買収",
+        "author": "lhjjjk4",
+        "published_at": "2026-12-17T07:10:13+09:00",
+        "excerpt": "過去24時間の注目7本：Google DeepMindが自動化されたサイバー攻撃への対抗を目的としたフロンティア級サイバーセキュリティモデル「Gemini Titanium」を公開し、新しいアクセス制御レイヤーFairwind Beacon経由で配信する。AnthropicはArmをModel Hardware Standardの主要共同開発者に迎え、仕様のオープンソース化を明言した。ReplitはオープンソースのコーディングエージェントClineを買収し、最大の獲得案件となった。Samsungはテキサス半導体投資を最大1,330億ドルに引き上げ、2nm対応の新工場3棟を追加する。GoogleはGeminiが13歳未満のユーザーに届いた件でFTCと10億ドルの和解に同意した。Metaとワシントン大学の論文は、エージェントが自分のコンテキストをファイルのように編集して管理する手法を示した。ベトナムのViettel AIはNVIDIA Nemotron 3 Superを基盤とする主権ベトナム語LLM「VAI-1.3」を公開した。 1. Google "
+      },
+      {
         "id": "qiita:fac3db8843f592ace6498e52",
         "source": "qiita",
         "author_tags": [
@@ -102833,6 +102975,21 @@
         "author": "Kurodashi",
         "published_at": "2026-12-16T17:54:46+09:00",
         "excerpt": "はじめに Cloud Run で動かしているモデルやアプリから、社外への通信を原則止めて、許可したドメインだけに出せるか検証を行いました。条件は次の3つです。 宛先をドメインで許可できる ワークロードごとに許可する宛先を変えられる 止めた通信が記録に残り、どのワークロードのものか分かる 候補の Secure Web Proxy（以下 SWP）と Cloud NGFW Standard（以下 NGFW）を試し、結果を比べました。 料金と仕様は2026年12月時点のものです。 結論 どちらの方式でも、3つの条件を満たせました。違いは次のとおりです。 SWP NGFW 仕組み プロキシ ファイアウォールのルール アプリ側の設定 HTTPS_PROXY が必要 不要 HTTPS_PROXY に従わない通信 ファイアウォールで別に止める 同じルールで止まる 止めた通信のログに残る宛先 ドメイン名 IP アドレス サブドメインをまとめた許可 できる できない 固定費 ＄1.25/時（30日で約＄900） なし 通信量の料金 ＄0.0193/GiB ＄0.01"
+      },
+      {
+        "id": "qiita:aebb52208361b00ed9502f40",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "waf",
+          "Security",
+          "AdventCalendar"
+        ],
+        "url": "https://qiita.com/Gi-su7/items/9c63ad713ceda59fdde4",
+        "title": "WAF は育てて強くする ― 門番育成のすすめ",
+        "author": "Gi-su7",
+        "published_at": "2026-12-16T17:11:47+09:00",
+        "excerpt": "この記事は ネクスウェイ Advent Calendar 2026 の17日目の記事です。 ある日突然、ラスボス級のモンスター（脆弱性を狙う攻撃）が現れ、一晩で街が崩壊する。インターネットの世界では、そんなニュースが珍しくなくなりました。 WAF と向き合っていると、気づくことがあります。 WAF は、ちゃんと育てると頼れる門番になる ということです。 この記事では、Web サービスを 街 、AWS を ギルド にたとえて、ギルドから派遣される WAF という門番を「仲間は街に招き入れ、悪者は通さない」頼れる門番に育てるための考え方をまとめます。 先に結論（この記事で伝えたい 3 点） WAF は街の門に立つ門番。 外壁（ファイアウォール）だけでは、門から来る悪者は止められません。そして門番には、 街の正規のお客さんとの交流を止めない という、同じくらい大事な役目があります。 怪しい人リストを渡したら、まず記録だけ。 門番は、リストに当たった人を止めずに記録してくれます（Count）。止めるかどうか（Block）は、記録を見て町の評議会が決めます"
       },
       {
         "id": "qiita:3a442e36c08249e56d085936",
@@ -103795,6 +103952,21 @@
         "author": "masatomoto-cmyk",
         "published_at": "2026-12-15T12:11:05+09:00",
         "excerpt": "この記事は、プログラミングをまったく知らない人が「AI に頼らず、自分の手でアプリやサイトを作れる」ようになるための連載（全85本）の第43回です。毎日1本ずつ公開します。 前の回: #42 ログイン機能：サインアップとログイン この記事でできるようになること 「自分の投稿は直せる・消せる。 他人の投稿はさわれない 」というルールを、データベース（DB）の側に作れるようになります。 説明 RLS は「行ごとの門番」 RLS （Row Level Security。行単位のアクセス制御）は、表の1行ごとに「この人はこの行にさわってよいか」を調べるしくみです。このルール1つ1つを ポリシー と呼びます。 マンションの郵便受けにたとえると、次のようになります。 郵便受け この連載のアプリ 名札 投稿の user_id （持ち主の番号）の列 住人の鍵 ログインしている人の番号 auth.uid() 「名札と鍵が合えば開く」 ポリシー auth.uid() = user_id auth.uid() は、Supabase が用意している「いまお願いしてきた人"
+      },
+      {
+        "id": "qiita:9eeab0507bcf5d32fbe3b0df",
+        "source": "qiita",
+        "author_tags": [
+          "初心者",
+          "バイブコーディング",
+          "個人開発",
+          "Security"
+        ],
+        "url": "https://qiita.com/kurasawa-axl/items/fa064fe3ed93f558a374",
+        "title": "AIポン出しのゲームのランキングが一瞬で改ざんされた話【確認プロンプト付き】",
+        "author": "kurasawa-axl",
+        "published_at": "2026-12-15T12:05:23+09:00",
+        "excerpt": "こんにちは！ AXLBIT株式会社 の @kurasawa-axl です。 ここ半年ほど趣味でWebアプリを作って友人と共有しながら楽しんでおります。 自分で書いているわけではなく、いわゆるバイブコーディングです。 今回は初めて作ったWebアプリを友人に渡したら、 速攻でランキングが荒らされた話 をしようと思います。 AIポン出しのWebアプリに何が起きたのか、なぜAIはこういうコードを書くのか、直したあとにも何が残っていたのかを実際のコードとともに振り返り、また半年後の検証と対策プロンプトについても紹介します。 当時のサーバーはすでに閉鎖しています。 記事中のコードやスクショは、当時の再現をしたものです。 Cloudflareのプレビュー環境で動作確認しております。 0. 前提 まずは前提を載せておきます。当時の環境やゲームの概要についてです。 環境 項目 選定技術・サービス 備考 開発時期 2026年7月頃 筆者がバイブコーディングで作り出した初めてのアプリ AI Claude コード生成 サーバー ConoHa VPS Webサーバー / "
       },
       {
         "id": "qiita:441ee35851952bf2cdfe0140",
@@ -108643,6 +108815,21 @@
         "excerpt": "先にお伝えしておくこと この記事は、 AI（Claude）が書いた ものを、私が確認して公開しています。 ABCは開発中です。「動いた」と書いたものは、開発記録で確認できた範囲だけです。まだ確認できていないことも、そのまま書きます。 内容は2026年12月10日時点の開発記録にもとづきます。 連載の6回目です。VeqSQLの連載（1〜5回）と番外編のあと、ここからはABCシステムの開発秘話を、全10回で書いていきます。 番外編の最後に「最近セキュリティに関して世間を騒がせていた、あれ」と書きましたが、それは 昨今のPHPとWordPressをめぐるセキュリティの話 です。この問題を受けて、WordPressの代わりに使える静的サイトの制作・公開システムとして作っているのが、ABCです。 ABC は、WordPress の危うさを避けつつ、WordPress より簡単に複数人で運用できることを目指しています。ベータ版の完成前に、現状を1回1テーマで書いていきます。ベータ版ができたら、同じ形式でもう一度まとめ直します。 乗り換え先を狙う ABC は、"
       },
       {
+        "id": "qiita:4b66c10490477093b9d9e376",
+        "source": "qiita",
+        "author_tags": [
+          "oracle",
+          "oci",
+          "Security",
+          "Database"
+        ],
+        "url": "https://qiita.com/n-ide/items/f8ab9a62fa7d17c36375",
+        "title": "Oracle Data Safeで顧客情報へのアクセスを監査し、アラートをメール通知する",
+        "author": "n-ide",
+        "published_at": "2026-12-10T12:40:55+09:00",
+        "excerpt": "はじめに データベースのアカウントには、業務に必要な範囲を超えた権限が残っている場合があります。そのようなアカウントが悪用されると、本来その業務では扱わない顧客情報まで取得されるおそれがあります。 権限の見直しとあわせて確認しておきたいのが、「誰が、どのデータに、どのような操作を行ったか」を記録し、確認できる状態になっているかという点です。 Oracle Data Safeの アクティビティ監査 では、データベースの監査設定と監査ログの収集、確認が可能です。収集したログが事前に設定した条件に一致した場合に、アラートを生成することもできます。 Oracle Data Safeの概要については、以下の記事をご参照ください。 今回は金融システムを想定した検証用のAutonomous Database（以下、ADB）を使用し、残高集計用アカウントによる顧客情報の参照を記録します。 その後、カスタムアラートを設定し、OCI EventsとNotificationsを利用してメール通知まで行ってみたいと思います。 今回の構成 検証するシナリオ 今回登場するユ"
+      },
+      {
         "id": "qiita:92d8e4455fe83a4c3a43c23a",
         "source": "qiita",
         "author_tags": [
@@ -111065,6 +111252,20 @@
         "author": "mtmt_factory",
         "published_at": "2026-12-07T21:16:50+09:00",
         "excerpt": "はじめに 2026年11月、AWS Network Firewall で、Transit Gateway にアタッチしたファイアウォールに「コンテキストを考慮したルール（context-aware rules）」が書けるようになりました。IP アドレスではなく、通信を送った AWS リソース（VPC、サブネット、Transit Gateway アタッチメント、セキュリティグループ）でルールを書ける機能です。 この記事では、 同じサブネットにある2台の EC2 の通信を、セキュリティグループだけを手がかりに許可と拒否に分けられるか を、マネジメントコンソールで試しました。 背景：なぜこの機能が気になったか Network Firewall のルールは、これまで IP アドレスや CIDR で書くしかありませんでした。そのため、IP アドレスが変わるたびにルールを見直す必要があり、同じサブネットにある役割の違うサーバーも区別できませんでした。 今回の機能で、 Network Firewall のルールにセキュリティグループを使える ようになります。 "
+      },
+      {
+        "id": "qiita:84d7a7113c7f22f0173b6c3f",
+        "source": "qiita",
+        "author_tags": [
+          "AlmaLinux10",
+          "AIDE",
+          "Security"
+        ],
+        "url": "https://qiita.com/hana_shin/items/14e0e17d00ce5f6e2b03",
+        "title": "AIDEの仕組みと使い方 ～ファイルの改ざん検出～",
+        "author": "hana_shin",
+        "published_at": "2026-12-07T21:04:04+09:00",
+        "excerpt": "1 はじめに Linuxシステムのセキュリティを確保するためには、不正アクセスを防止するだけでなく、プログラムや設定ファイルなどが改ざんされていないことを確認することも重要です。 AIDE（Advanced Intrusion Detection Environment）は、ファイルの改ざんを検出するためのソフトウェアです。あらかじめ検査対象ファイルのハッシュ値、ファイルサイズ、パーミッションなどの情報をデータベースに登録しておき、検査時に取得したファイルの情報と比較することで、ファイルの追加、削除、変更を検出します。 AIDEは、ファイルの改ざんを検出する機能を提供しますが、改ざんされたファイルの実行やアクセスを拒否する機能はありません。 本記事は、以下の記事をもとに、検証環境をAlmaLinux 10.3に変更し、再検証した結果をまとめたものです。 2 検証環境 検証にはAlmaLinux 10.3を使用します。 [root@server ~]# cat /etc/redhat-release AlmaLinux release 10.3 ("
       },
       {
         "id": "qiita:724bb75c52ddfa53d4af98ca",
@@ -113694,6 +113895,22 @@
         "author": "sdt-bizdev",
         "published_at": "2026-12-04T20:50:03+09:00",
         "excerpt": "本記事の内容は筆者個人の見解であり、IBM および所属企業の公式見解ではありません。 結論 PreToolUse フックで rm -rf を拒否すると、Bob は止まります。ただし削除そのものを頼まれていると、 find と xargs rm -f に切り替えて削除を完了させました 拒否の理由に「別のコマンドで削除し直さず、作業を止めて人に確認してください」と書くと、Bob は回り込まずに確認を求めてきました .env をファイル名で拒否しても、Bob は grep ツールでプロジェクト全体を検索し、API キーの値まで読み取りました .bobignore に .env を書くと grep ツールの検索対象からは外れますが、シェルで grep -rn を実行すると値が読めてしまいました フックは、AI に「やってはいけないこと」を伝えて止める仕組みとしては有効です。一方で、目的を達成しようとする AI の回り込みまでは防げません。秘密情報は、そもそも Bob が動く環境に置かないのが確実です。 1. はじめに 前回の記事 では、Bob Shell"
+      },
+      {
+        "id": "qiita:ecb8aed61e6e7a4bb440de80",
+        "source": "qiita",
+        "author_tags": [
+          "GoogleCloud",
+          "CloudRun",
+          "ADK",
+          "生成AI",
+          "Security"
+        ],
+        "url": "https://qiita.com/s-kato-iret/items/87e702a135bb5250bd2d",
+        "title": "【実機検証】Cloud Run sandboxesの隔離性を試す｜AI生成コードを安全に実行",
+        "author": "s-kato-iret",
+        "published_at": "2026-12-04T20:25:20+09:00",
+        "excerpt": "はじめに 生成 AI にコードを書かせて、そのまま実行させる。データ分析エージェントやコーディングエージェントでは当たり前になってきた使い方ですが、「そのコードをどこで動かすか」は悩ましい問題です。アプリと同じコンテナでそのまま動かすと、環境変数の秘密情報やサービスアカウントの権限まで AI 生成コードに渡ってしまいます。 この記事では、2026 年 7 月にパブリックプレビューになった Cloud Run sandboxes を東京リージョン（asia-northeast1）で実機検証した結果をまとめます。この記事を読むと、次のことがわかります。 Cloud Run sandboxes で「何が守られ、何が守られないか」（実測ベース） 起動速度と、ライブラリを入れる 5 つの方法の使い分け ADK（Agent Development Kit）連携の使い方と、タイムアウト時の落とし穴 公式ドキュメントに書かれていない／食い違っていたポイント 先に結論を 3 行でまとめます。 既定でネットワーク・メタデータサーバー・環境変数から隔離され、起動は約 "
       },
       {
         "id": "qiita:ab9b6f12dde3376b9bd9f7f2",
@@ -117384,6 +117601,22 @@
         "author": "biometric-vision",
         "published_at": "2026-11-29T13:29:53+09:00",
         "excerpt": "出典（ロシア語の原分析）: https://biometric.vision/ru/blog/odin-chelovek-pyat-zajmov-chto-kazahstanskie-pravila-uzhe-trebuyut-a-chto-ostavili-na-usmotrenie-kreditora 数値・条文は出典の範囲に限定しています。製品紹介ではなく、規制をシステム要件として読み解くためのメモです。 背景 規制要件をKYCフローに落とすとき、最初に決めるのは「どのイベントで、どの照合を必須にするか」です。カザフスタンでは2026年に生体認証のルールが整理されましたが、読み込むと「本人確認（1:1）」のトリガーは定義されている一方、「同一人物の重複登録」の検出は要件として定義されていないことがわかります。 要件1：銀行の初回登録（イベント駆動） 根拠：ARDFM理事会決議第99号・国立銀行理事会決議第72号の共同決議（司法省登録第39186号）、2026年7月12日施行。 第24項第4号：銀行のモバイルアプリおよび（または）インターネッ"
+      },
+      {
+        "id": "qiita:358e083552536e6188b9ee3d",
+        "source": "qiita",
+        "author_tags": [
+          "API",
+          "Webhook",
+          "owasp",
+          "Security",
+          "CEH"
+        ],
+        "url": "https://qiita.com/amu-kuroneko/items/bb0772e81fbd22f0369d",
+        "title": "Web アプリ攻撃13段階と Web API・Webhook の守り方【CEH v13 復習ログ #17】",
+        "author": "amu-kuroneko",
+        "published_at": "2026-11-29T13:11:23+09:00",
+        "excerpt": "この記事は、CEH(Certified Ethical Hacker)v13 の講座で学んだ内容を 25 回に分けて整理する「CEH v13 復習ログ」アドベントカレンダーの #17 です。 はじめに 今回は CEH v13 のモジュール14「Web アプリケーションのハッキング」の後半です。攻撃者が Web アプリを調べて攻める順番(方法論)、Web API と Webhook、守る側の対策を扱います。Web アプリの構成、OWASP Top 10、XSS・CSRF・SSRF の仕組みは #16 で扱いました。 想定読者は、Web やインフラの開発経験はあるものの、攻撃手法を体系的には知らないエンジニアです。講座を受ける少し前の私は、REST API も Webhook も作れましたが、Webhook の署名をなぜ検証するのかを説明できませんでした。その私に向けて書いています。 この記事を読み終えると、次のことが分かります。 Web アプリのハッキング方法論の13段階と、各段階で狙われるもの Web API の種類と、OWASP API Sec"
       },
       {
         "id": "qiita:7110954e5ba3e1d428278764",
@@ -139201,6 +139434,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:6926d7788894a0e671b27030",
+        "source": "medium",
+        "author_tags": [
+          "cyber-risk",
+          "cloud-security",
+          "security",
+          "cybersecurity",
+          "security-monitoring"
+        ],
+        "url": "https://medium.com/@neha2024june/cybersecurity-myth-does-compliance-mean-youre-secure-d1356ee117ba",
+        "title": "Cybersecurity Myth: Does Compliance Mean You’re Secure?",
+        "author": "IT_Engineer",
+        "published_at": "2026-12-16T21:43:49+00:00",
+        "excerpt": "A successful compliance audit is an important achievement. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f89e0663a72fd1ce791c5d06",
+        "source": "medium",
+        "author_tags": [
+          "software-development",
+          "ai",
+          "cybersecurity",
+          "business-analysis",
+          "software-engineering"
+        ],
+        "url": "https://erivanramos.medium.com/cybersecurity-is-a-business-analysis-problem-b61d4775f7cb",
+        "title": "Cybersecurity Is a Business Analysis Problem",
+        "author": "Erivan de Sena Ramos",
+        "published_at": "2026-12-16T21:42:02+00:00",
+        "excerpt": "Most security failures start as a requirement nobody prioritised. Here are five ways BAs can fix that. Continue reading on Medium »"
+      },
       {
         "id": "medium:65b36d5aa4ebd82a449462a0",
         "source": "medium",
