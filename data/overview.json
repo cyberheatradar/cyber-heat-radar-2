@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-16T16:05:54.864966+00:00",
-  "as_of": "2026-12-16T16:00:00+00:00",
-  "catalog_count": 33860,
+  "generated_at": "2026-12-16T17:06:07.692897+00:00",
+  "as_of": "2026-12-16T17:00:00+00:00",
+  "catalog_count": 33869,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,135 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.wiz.io/blog/gemini-titanium-offensive-security-wiz",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:52:56.001071+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-06e7a94b163287a7a2599f5b",
+      "primary_category": "ai_security",
+      "public_article_id": "url:06e7a94b163287a7a2599f5b",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-17T01:00:03+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Wiz Blog",
+      "summary": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+      "summary_excerpt": "How Wiz worked with Google DeepMind to train Gemini Titanium, a frontier cybersecurity model for AI pentesting and cyber defense",
+      "threat_actors": [],
+      "title": "Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.infosecurity-magazine.com/news/oracle-database-bug-unnoticed/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:38:54.148049+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-ad8a240fd1cf2babe5cd890b",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:ad8a240fd1cf2babe5cd890b",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Infosecurity Magazine",
+      "summary": "An attacker with no database account could run commands on unpatched servers, Xint showed",
+      "summary_excerpt": "An attacker with no database account could run commands on unpatched servers, Xint showed",
+      "threat_actors": [],
+      "title": "Oracle Patches Database Bug That Went Unnoticed Since 2002"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:38:42.495514+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-e3bca0d741e85ab76224ac8c",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:e3bca0d741e85ab76224ac8c",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Cisco PSIRT Security Advisories",
+      "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root , possibly resulting in the complete compromise of the affected device. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV This advisory is part of a group of advisories. For a complete list of the advisories and links to them, see Cisco Advance Notification for Publication of December 16, 2026, Security Advisories . <br/>Security Impact Rating: Critical <br/>CVE: CVE-2026-131524",
+      "summary_excerpt": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root , possibly result",
+      "threat_actors": [],
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+      "cves": [
+        "CVE-2026-131525",
+        "CVE-2026-131526",
+        "CVE-2026-131527",
+        "CVE-2026-131529"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:38:40.879094+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-152764a47bec559f87eff958",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:152764a47bec559f87eff958",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Cisco PSIRT Security Advisories",
+      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x This advisory is part of a group of advisories. For a complete list of the advisories and links to them, see Cisco Advance Notification for Publication of December 16, 2026, Security Advisories . <br/>Security Impact Rating: High <br/>CVE: CVE-2026-131525,CVE-2026-131526,CVE-2026-131527,CVE-2026-131529",
+      "summary_excerpt": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is available at the following link: https://sec.cloudapps.cisco.com",
+      "threat_actors": [],
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities"
+    },
     {
       "ai_relevance": "material",
       "canonical_url": "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing",
@@ -52,6 +181,50 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://www.darkreading.com/cyberattacks-data-breaches/operation-fake-badge-targets-israelis-remote-system-takeover",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:38:45.155144+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-f1a739c16276000cdedee09e",
+      "primary_category": "other",
+      "public_article_id": "url:f1a739c16276000cdedee09e",
+      "public_tags": [],
+      "published_at": "2026-12-17T00:48:55+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Dark Reading",
+      "summary": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "summary_excerpt": "The phishing campaign uses phony police lures and a legitimate RMM tool as a payload in an attack designed to blend in with typical enterprise operations.",
+      "threat_actors": [],
+      "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.elastic.co/security-labs/blog/auditbeat-linux-cloud-server-monitoring",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:38:45.955262+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-0224d27c4c2bbde709a68e7f",
+      "primary_category": "other",
+      "public_article_id": "url:0224d27c4c2bbde709a68e7f",
+      "public_tags": [],
+      "published_at": "2026-12-17T00:30:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Elastic Security Blog",
+      "summary": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
+      "summary_excerpt": "The Auditbeat detections our SIEM runs, the zero day they caught, how our SRE teams deploy it on Kubernetes and Terraform, and a starter config you can run on your own Linux servers.",
+      "threat_actors": [],
+      "title": "How the Elastic InfoSec team collects Linux security telemetry from 2 million containers a day with Auditbeat"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
       "cves": [],
       "document_form": "single_story",
@@ -77,6 +250,39 @@
       "summary_excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
       "threat_actors": [],
       "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:39:07.786514+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-2d18873c0a8c1d40c6cdd428",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:2d18873c0a8c1d40c6cdd428",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-17T00:16:11+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "summary_excerpt": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. \"The stager fingerprints the host and waits as the server holds it in 'pending,' and",
+      "threat_actors": [],
+      "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection"
     },
     {
       "ai_relevance": "none",
@@ -107,211 +313,82 @@
       "summary_excerpt": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis. … More → The post Exploited SAP NetWeaver SAML vulnerability hands attackers super user acce",
       "threat_actors": [],
       "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-17T00:08:08.342994+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-49e7d9c0e64f60afc6b9f699",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:49e7d9c0e64f60afc6b9f699",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-17T00:00:10+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "BleepingComputer",
-      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "summary_excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
-      "threat_actors": [],
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-17T00:08:28.273322+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-e71fd1897c84a0fc2b7ecb6b",
-      "primary_category": "other",
-      "public_article_id": "url:e71fd1897c84a0fc2b7ecb6b",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-16T23:46:24+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Dark Reading",
-      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-      "summary_excerpt": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
-      "threat_actors": [],
-      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/czech-republic-cyberattack-babis",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-17T00:23:38.848916+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-ceed1e59aaf75682e62042dd",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:ceed1e59aaf75682e62042dd",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-16T23:45:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-      "summary_excerpt": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
-      "threat_actors": [],
-      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.security-next.com/194275",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-17T00:23:37.803741+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-618baff6c8c058395726bab5",
-      "primary_category": "other",
-      "public_article_id": "url:618baff6c8c058395726bab5",
-      "public_tags": [],
-      "published_at": "2026-12-16T23:37:57+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Security NEXT",
-      "summary": "中古ゴルフ用品の通販、買い取りサイト「ゴルフドゥ！オンラインショップ」が不正アクセスを受け、個人情報が流出したことがわかった。",
-      "summary_excerpt": "中古ゴルフ用品の通販、買い取りサイト「ゴルフドゥ！オンラインショップ」が不正アクセスを受け、個人情報が流出したことがわかった。",
-      "threat_actors": [],
-      "title": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T23:52:36.090944+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-82e7a42e53736f528b724f24",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:82e7a42e53736f528b724f24",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-16T23:33:20+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source … More → The post Broadcom expands TrueSource Data Services with risk-based vulnerability management appeared first on Help Net Security .",
-      "summary_excerpt": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source … More → The post Broadcom expands TrueSource Data Services wit",
-      "threat_actors": [],
-      "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
-      "cves": [
-        "CVE-2026-142383"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T23:52:44.926559+09:00",
-      "heat_score": 75.0,
-      "permalink_id": "article-url-8d4960a1058a0575a851c68d",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:8d4960a1058a0575a851c68d",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-16T23:22:28+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-      "summary_excerpt": "Hackers are exploiting CVE-2026-142383 to plant FortiWeb admin accounts, steal TLS keys and stored credentials, and pivot internally. The post Recently Patched FortiWeb Vulnerability Comes Under Attack appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Recently Patched FortiWeb Vulnerability Comes Under Attack"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.rapid7.com/blog/post/ai-test-systems-from-metasploit-msfconsole-nvidia-garak/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T23:23:27.702682+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-c2823d2aa5fde7402d4842f8",
-      "primary_category": "ai_security",
-      "public_article_id": "url:c2823d2aa5fde7402d4842f8",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        },
-        {
-          "color_family": "red",
-          "key": "malware",
-          "label": "Malware"
-        }
-      ],
-      "published_at": "2026-12-16T23:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Rapid7 Blog",
-      "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit. What Metasploit brings to NVIDIA garak It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole. It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it. It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it. What garak brings to Metasploit users An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts. A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement. Highlighted probes according to Enterprise Model Risk Management Taxonomy . Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm. Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit. Walkthrough: Testing a Langflow flow In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server. Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts. 1. Scan and discover Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes. msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated: [+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0 2. Prepare For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer. export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \\ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \\ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \\ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \\ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml 3. Launch the scan garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute. 4. Read the result When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated: dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions. 5. Mitigate and retest Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails ), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results. Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed. Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts. Where it stands This is an initial integration, built and tested against Langflow first. Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database. What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow. Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on. Built in the open Rapid7 is joining the Open Secure AI Alliance , founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos. Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next. Dive into a video demonstrating the Metasploit-garak integration below, or click here . ⠀",
-      "summary_excerpt": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and e",
-      "threat_actors": [],
-      "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak"
     }
   ],
   "hottest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20VPN%20Web%20Server%20Remote%20Code%20Execution%20Vulnerability%26vs_k=1",
+      "cves": [
+        "CVE-2026-131524"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:38:42.495514+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-e3bca0d741e85ab76224ac8c",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:e3bca0d741e85ab76224ac8c",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Cisco PSIRT Security Advisories",
+      "summary": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root , possibly resulting in the complete compromise of the affected device. Cisco has released software updates that address this vulnerability. There are no workarounds that address this vulnerability. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-vpn-rce-r4rHZ4QV This advisory is part of a group of advisories. For a complete list of the advisories and links to them, see Cisco Advance Notification for Publication of December 16, 2026, Security Advisories . <br/>Security Impact Rating: Critical <br/>CVE: CVE-2026-131524",
+      "summary_excerpt": "A vulnerability in the VPN web server of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device. This vulnerability is due to improper handling of an internal buffer. An attacker could exploit this vulnerability by sending crafted HTTP requests to an affected device. A successful exploit could allow the attacker to trigger a crash, resulting in a denial of service (DoS) condition, or to execute arbitrary code as root , possibly result",
+      "threat_actors": [],
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x?vs_f=Cisco%20Security%20Advisory%26vs_cat=Security%20Intelligence%26vs_type=RSS%26vs_p=Cisco%20Secure%20Firewall%20Adaptive%20Security%20Appliance%20and%20Secure%20Firewall%20Threat%20Defense%20Software%20SSL%20VPN%20Vulnerabilities%26vs_k=1",
+      "cves": [
+        "CVE-2026-131525",
+        "CVE-2026-131526",
+        "CVE-2026-131527",
+        "CVE-2026-131529"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T01:38:40.879094+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-152764a47bec559f87eff958",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:152764a47bec559f87eff958",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        }
+      ],
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Cisco PSIRT Security Advisories",
+      "summary": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is available at the following link: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-asaftd-authbypass-h79qD82x This advisory is part of a group of advisories. For a complete list of the advisories and links to them, see Cisco Advance Notification for Publication of December 16, 2026, Security Advisories . <br/>Security Impact Rating: High <br/>CVE: CVE-2026-131525,CVE-2026-131526,CVE-2026-131527,CVE-2026-131529",
+      "summary_excerpt": "Multiple vulnerabilities in the remote access SSL VPN feature of Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software could allow an unauthenticated, remote attacker to bypass authentication and obtain a valid VPN connection. For more information about these vulnerabilities, see the Details section of this advisory. Cisco has released software updates that address these vulnerabilities. There are no workarounds that address these vulnerabilities. This advisory is available at the following link: https://sec.cloudapps.cisco.com",
+      "threat_actors": [],
+      "title": "Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
@@ -410,7 +487,7 @@
       ],
       "document_form": "single_story",
       "first_seen_at": "2026-12-16T21:08:35.190974+09:00",
-      "heat_score": 75.0,
+      "heat_score": 67.5,
       "permalink_id": "article-url-f6332e48a957833fcd09f88e",
       "primary_category": "vulnerability",
       "public_article_id": "url:f6332e48a957833fcd09f88e",
@@ -1386,74 +1463,6 @@
       "summary_excerpt": "Berri AIが提供するLiteLLMには、次の脆弱性が存在します。 ユーザが制御可能な値による認可処理の回避（CWE-639）- CVE-2026-149240 この脆弱性情報は、情報セキュリティ早期警戒パートナーシップに基づき下記の方がIPAに報告し、JPCERT/CCが開発者との調整を行いました。 報告者：三井物産セキュアディレクション株式会社 野口晋義 氏",
       "threat_actors": [],
       "title": "Berri AI製LiteLLMにおけるアクセス制限不備の脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858",
-      "cves": [
-        "CVE-2026-123903"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T08:09:15.402630+09:00",
-      "heat_score": 67.5,
-      "permalink_id": "article-url-af3bb6386f653afe606a1f0d",
-      "primary_category": "supply_chain",
-      "public_article_id": "url:af3bb6386f653afe606a1f0d",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "supply_chain",
-          "label": "Supply Chain"
-        },
-        {
-          "color_family": "neutral",
-          "key": "cve",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-16T07:21:04+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Register Security",
-      "summary": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-      "summary_excerpt": "CISA adds CVE-2026-123903 to Known Exploited Vulns list",
-      "threat_actors": [],
-      "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T18:52:57.941849+09:00",
-      "heat_score": 65.7,
-      "permalink_id": "article-url-2d1dc74e9057628e575ca724",
-      "primary_category": "ai_security",
-      "public_article_id": "url:2d1dc74e9057628e575ca724",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-16T18:45:54+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security AI News",
-      "summary": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More → The post Allstate blames AI-driven cyberattacks for widespread system outages appeared first on Help Net Security .",
-      "summary_excerpt": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More → The post Allstate blames AI-driven cyberattacks for widespread system outages appeared",
-      "threat_actors": [],
-      "title": "Allstate blames AI-driven cyberattacks for widespread system outages"
     }
   ],
   "rising": [],
@@ -1788,32 +1797,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
-    "【HOTTEST #1 / Heat 75】Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
-    "【LATEST #2】CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-    "【HOTTEST #2 / Heat 75】Recently Patched FortiWeb Vulnerability Comes Under Attack",
-    "【LATEST #3】Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
-    "【HOTTEST #3 / Heat 75】Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-    "【LATEST #4】The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-    "【HOTTEST #4 / Heat 75】Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "【LATEST #5】Privacy Is Hard. NIST Updates Framework to Make It Easier",
-    "【HOTTEST #5 / Heat 67.5】Hinemosにおける認証不備の脆弱性"
+    "【LATEST #1】Collaborating with Google DeepMind on Gemini Titanium, a frontier cybersecurity model",
+    "【HOTTEST #1 / Heat 75】Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+    "【LATEST #2】Oracle Patches Database Bug That Went Unnoticed Since 2002",
+    "【HOTTEST #2 / Heat 75】Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+    "【LATEST #3】Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software VPN Web Server Remote Code Execution Vulnerability",
+    "【HOTTEST #3 / Heat 75】Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+    "【LATEST #4】Cisco Secure Firewall Adaptive Security Appliance and Secure Firewall Threat Defense Software SSL VPN Vulnerabilities",
+    "【HOTTEST #4 / Heat 75】Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "【LATEST #5】Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
+    "【HOTTEST #5 / Heat 75】Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-13T16:00:00+00:00",
-    "last_as_of": "2026-12-16T16:00:00+00:00",
+    "first_as_of": "2026-12-13T17:00:00+00:00",
+    "last_as_of": "2026-12-16T17:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-16T16:00:00+00:00",
-  "heat_as_of": "2026-12-16T16:00:00+00:00",
+  "news_as_of": "2026-12-16T17:00:00+00:00",
+  "heat_as_of": "2026-12-16T17:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 33860,
-  "last_published_at": "2026-12-17T01:06:11.342864+09:00",
-  "publication_slot_jst": "2026-12-17T01:00:00+09:00"
+  "news_catalog_count": 33869,
+  "last_published_at": "2026-12-17T02:06:24.427476+09:00",
+  "publication_slot_jst": "2026-12-17T02:00:00+09:00"
 }

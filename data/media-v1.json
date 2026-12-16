@@ -1,9 +1,68 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-16T15:40:03.744071+00:00",
+  "source_snapshot_generated_at": "2026-12-16T16:40:03.746793+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:6cbbbaea41b86a20bc7f8381",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "research",
+          "llm",
+          "Agent"
+        ],
+        "url": "https://zenn.dev/vitroid/articles/agent-native-paper-2026",
+        "title": "もう人間の雑誌に論文を投稿するのはやめよう――2026年12月、AIと研究して辿り着いた「Agent-Native 論文」という提案",
+        "author": "vitroid",
+        "published_at": "2026-12-16T16:17:27.900000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:91600a8597e69e73a9e0f371",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Windows",
+          "DevTools",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/yonggunyoung/articles/aa7df112ffb5e0",
+        "title": "月額リモート課金を卒業！複数Windows PCとClaude Code/Codexをスマホ1台で一括操作するセルフホストコンソールを作った",
+        "author": "FleetAI",
+        "published_at": "2026-12-16T15:54:33.880000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:42c71f08d73862a7fa28c893",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "AWS",
+          "Agent",
+          "SDD",
+          "Kiro"
+        ],
+        "url": "https://zenn.dev/rhirahira/articles/kiro-sdd-harness-04-hooks",
+        "title": "Hooks ― AIの気分に頼らないガード(Kiro SDD × ハーネス構築 第4回)",
+        "author": "ひらひらりんりん",
+        "published_at": "2026-12-16T15:45:48.082000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:35a5df3d41457f11fe7b4f57",
+        "source": "zenn",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://zenn.dev/nishino_hiroki/articles/c4f1635136cda5",
+        "title": "ご存知ですか？Dependabotのアラートが来るまでにAdvisoryが公開されてから１ヶ月以上かかることがあることを",
+        "author": "nishino",
+        "published_at": "2026-12-16T15:42:50.304000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:1f1f6d6d0276d047638a588b",
         "source": "zenn",
@@ -102260,6 +102319,37 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:02420f8dad2e67e78bf57bd1",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "暗号",
+          "TLS",
+          "NIST"
+        ],
+        "url": "https://qiita.com/loantaxonline/items/28123f4e2e291a2db275",
+        "title": "The post-quantum deadline that actually applies to you: 2030, 2035, or already",
+        "author": "loantaxonline",
+        "published_at": "2026-12-17T01:36:43+09:00",
+        "excerpt": "NIST's IR 8547 draft put dates on retiring RSA and elliptic-curve cryptography, and the dates get quoted wrong more often than right. The short version: After 2030 , 112-bit-security algorithms such as RSA-2048, ECDSA P-256 and ECDH P-256 are deprecated : legacy use only. After 2035 , they are disallowed . The replacements are already final: ML-KEM (FIPS 203) for key establishment, ML-DSA (FIPS 204) and SLH-DSA (FIPS 205) for signatures, all published in August 2024. Deprecat"
+      },
+      {
+        "id": "qiita:6f12aec142bc5a40b42c143f",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Python",
+          "hooks",
+          "Security",
+          "自動化"
+        ],
+        "url": "https://qiita.com/ai_jikogakari/items/c3ce6c7e043c2615958c",
+        "title": "AIが書いたファイルに鍵が混ざっていたら、書いた直後に知らせる：Claude Code の PostToolUse フックで API キーらしい文字列を見つける",
+        "author": "ai_jikogakari",
+        "published_at": "2026-12-17T01:16:06+09:00",
+        "excerpt": "AIにコードを書かせると、動作確認のために API キーやトークンをそのままファイルへ書いてしまうことがあります。気づかないまま共有したり公開したりすると、流出になります。 CLAUDE.md に「鍵は書かない」と書くだけでは足りないと考えて、ファイルを書いた直後に機械で確かめるフックを作りました。標準ライブラリだけの Python です。この記事のコードとサンプルの値は、すべて明らかなダミーで、本物の鍵は一つも使っていません。 結論 PostToolUse フック（ Write|Edit ）で、書いたファイルを読みます。 sk-… 、 ghp_… 、 AKIA… 、 xoxb-… 、PEM の秘密鍵の見出し、キー名つきの長い値（ api_key = \"…\" など）があれば、 {\"decision\": \"block\", \"reason\": \"...\"} を返して Claude に知らせます。 知らせる文には、検出した値そのものを入れません。先頭4文字と文字数だけです。ログにも値は残しません。 PostToolUse は、書き込みが済んだあとに動き"
+      },
       {
         "id": "qiita:f627974511d443a0149e7452",
         "source": "qiita",
