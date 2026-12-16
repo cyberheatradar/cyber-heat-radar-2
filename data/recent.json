@@ -1,11 +1,151 @@
 [
   {
+    "ai_relevance": "material",
+    "canonical_url": "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-16T19:38:54.924873+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-6d8af4a6815a44be33bb7bfb",
+    "primary_category": "ai_security",
+    "public_article_id": "url:6d8af4a6815a44be33bb7bfb",
+    "public_tags": [
+      {
+        "color_family": "cyan",
+        "key": "ai_security",
+        "label": "AI Security"
+      },
+      {
+        "color_family": "neutral",
+        "key": "cloud_security",
+        "label": "Cloud Security"
+      },
+      {
+        "color_family": "red",
+        "key": "malware",
+        "label": "Malware"
+      }
+    ],
+    "published_at": null,
+    "published_at_future_suppressed": true,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Proofpoint Threat Insight",
+    "summary": "Key FindingsSince November 2025, Proofpoint Threat Research has tracked a cluster of espionage-motivated activity called TA393, which primarily targets government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia along with consultancies, law firms, and advisory institutions that work with them.TA393 uses benign conversation-starter messages without links or attachments to establish contact before delivering a credential phishing link after the target responds.TA393 activity likely aligns with an actor operating out of the UTC+3 timezone. The group is suspected to be a hacker-for-hire group operating on behalf of one or more unidentified clients. TA393 overlaps with a hacker-for-hire group publicly reported by Bellingcat as Bahamut and activity reported by Lookout, with roots dating back to at least 2016.OverviewBetween November 2025 and September 2026, Proofpoint Threat Research observed a cluster of activity, now tracked as TA393, conducting low-volume, highly targeted phishing against the government, energy, and finance sectors in the United Arab Emirates (UAE) and Saudi Arabia. The activity overlaps with Bahamut, a hacker-for-hire group first disclosed by Bellingcat in 2017 and documented at length by BlackBerry in 2020 as targeting Gulf government ministries.Gulf government and sovereign investment institutions can be high-value targets for espionage-motivated phishing activity. These entities work on regional foreign policy, energy export strategy, and large investment decisions within a relatively small sector and among a limited set of individuals. Mailbox access and subsequent credential harvesting can satisfy most collection requirements against a diplomatic or investment target; it delivers communications, contacts, and attachments without the operational overhead of maintaining malware on a managed device.Infection chainDelivery and luresTA393’s phishing campaigns used a range of sender, infrastructure, and delivery characteristics. The group sent messages either from actor-registered domains impersonating regional services and media brands or freemail accounts under invented personas or newsletters. Sender domains often invented fake institutions on Gulf policy topics. Others impersonated a national tourism board, the defense conference organizer SAE Media Group, a UK news organizaion, and a national digital identity service. The freemail persona and newsletter mailboxes primarily used Outlook, Yahoo, Hotmail, Gmail, and Proton Mail.Lure themes used by TA393 can be grouped into four categories:Geopolitical topics: strategic policy updates, regional conflict newsletters, and waterway and energy developments timed to real-world events.Professional outreach: conference invitations impersonating SAE Media Group events, journalism interview requests from international outlets, and business proposal and marketing analysis pitches.Security, identity, and telecommunication services.Culture and lifestyle content: arts festival programs, dining offers, and similar social hooks.Figure 1. TA393 “View From DC” newsletter lure.TA393 targeted both corporate and personal communication channels, including personal email accounts and mobile devices via SMS and messenger applications. In several campaigns, the actor appeared to maintain a direct, ongoing dialogue with the target across multiple platforms.Figure 2. TA393 email referencing prior WhatsApp contact with the target.For example, in December 2025, the operators referenced a prior WhatsApp conversation in a phishing email to establish familiarity. When the target requested further information, the actor sent a link that displayed a legitimate foreign ministry URL but redirected to actor-controlled infrastructure (hxxps://drive[.]idstatus[.]co/Shared-document/Report.pdf).Benign conversation as an access techniqueTA393 often sends benign conversation-starter emails to establish contact, validate recipient engagement, and collect basic telemetry such as message-open activity and client metadata (for example, via tracking pixels). This serves to build a rapport with the target prior to sending a phishing link or attachment. A TA393 benign conversation example in August 2026 used legitimate content from public press releases issued by the same organizations that were targeted.The clearest observed activity with the full sequence was a campaign over five days in April 2026 and targeted a Saudi organization. The campaign opened with a message containing a tracking URL, followed by a phishing URL in the same thread five days later. Sometimes, the actor also manufactured the appearance of existing relationships using “Re:” in subject lines and body text implying prior correspondence.Desktop chainIn campaigns containing URLs, the infection chain terminated in a credential harvesting page built on EvilGinx – an adversary-in-the-middle framework that proxies the target’s request session to the legitimate Microsoft login flow in real time, including the MFA prompt. The landing pages were protected by server-side browser fingerprinting and geofencing, and the actor varied the delivery path to make the initial link appear more credible. In January 2026, TA393 routed the phishing link through an open redirect on a government digital identity, so the delivery URL began on that platform.Figure 3. TA393 email with phishing link abusing a national identity service open redirect.In February 2026, TA393 sent a PDF hosted on WeTransfer with the phishing link embedded as a second stage.Figure 4. WeTransfer lure delivering music festival PDF with embedded phishing link.Mobile and messaging application chainIn addition to desktop targeting of corporate mailboxes, several campaigns targeted personal devices. In March 2026, TA393 sent a device authentication lure by SMS to a geofenced page aiming to harvest Apple credentials.Figure 5. TA393 mobile phishing page harvesting Apple credentials.Another webpage hosted a Signal device-pairing QR code that, if scanned, would pair the target’s messaging app to an actor-controlled device, giving persistent read access without capturing credentials.Figure 6. TA393 Signal device linking page.These Apple- and Signal-themed harvesting pages are also documented in public reporting by Lookout and Access Now.TargetingTA393 primarily targets ministries, energy, and finance organizations in the United Arab Emirates and Saudi Arabia.Individuals were often targeted across multiple campaigns and sometimes at two different organizational addresses, sometimes even in the same message, indicating the actor had linked the two identities before sending.The selection of the lure topics and recipient seniority are consistent with intelligence collection on regional policy and investment decision-making.Operator tradecraftSeveral artifacts from message sources indicated a manual, research-driven operation rather than an automated or AI-driven one.Lure preparationThe actor appeared to use a commercial open-source intelligence (OSINT) service for target research and reconnaissance. A PDF attached to a July 2026 message – named as though it were a discussion document – was in fact a browser print of a report from a commercial account-enumeration platform. The attachment carried links to the platform’s export endpoint and social media profile identifiers, generated 26 days before it was sent. The document appeared to be a target reconnaissance and research document, which the attackers likely attached to the email by accident.Operator fingerprintsTA393 phishing emails contain several indications of attacker characteristics and a possible operator profile. Examining the text in phishing emails shows that the operators likely have no native Arabic capability. The message bodies contained leftovers of Google Translate’s own DOM attributes around every Arabic string, including Google internal tracking tokens. The operators likely translated their lures to Arabic in a browser, pasted the results into the mail composer, and shipped it with the markup attached.Figure 7. Bilingual eSIM replacement lure leading to EvilGinx and Google Translate artifacts in lure email HTML revealing machine-translated Arabic content.Long-form lures (for example, conference invitations, media pitches, and press-release-style briefs) were written in polished, professional English likely copied from real templates. The operators’ own follow-up messages are informal and prone to errors. Both tones appeared throughout the full research timeline, split by function rather than date. TA393 used high-quality templated content to initiate contact, then shifted to unpolished prose once a conversation is established.Despite their polish, the lures carry uncorrected errors that a generation tool is unlikely to introduce:There was a duplicated word left mid-paragraph: “…Fujairah crude pipeline bypass. Bypass. While we continue…”There was a missing space after a full stop: “…invite you for an exclusive interview.We are particularly…”The same erroneous grammatical construction was reused across two different personas five weeks apart:I am Emilia Muller: an Energy Security & Logistics Advisor, and I am writing to you […] (29 June 2026)I am Sarah: a correspondent and I am writing to you on behalf of [redacted]” (1 August 2026)Operational errors also appear in hand-typed fields:Subject line misspelling: “CIFUS probe…” (the actor misspelled the acronym CFIUS for the Committee on Foreign Investment in the United States)URL path: hxxps://drive.idstatus[.]co/UAE_Sudan.bloddywar (the actor misspelled “bloody”)Multiple recipient address errors:Real target email: [redacted]@[target org] versus attacker version of target email: [redacted]sdsad[redacted]@[target org]Intended typing: lower case “l” versus actual typing: capital “i” (I)The operators were likely copying and typing the target’s name by sight off a document and mistakenly included a left-handed keyboard walk in the target email address, or in another case, mistyped a word due to a misreading of a similar looking letter. It is possible that the operators receive printed PDFs of target reconnaissance from the commercial provider and manually type out the details in their campaigns.The operators’ own messages also carry a consistent and distinctive voice. “From,” appears as a closing across multiple campaigns, a construction with no standard English equivalent. The same linguistic style appears alongside it: “Pauline this side. I send you document on your mail.” and “Have you received document I send on your mail?”. Identifying yourself with “X this side” has been described as a feature of English spoken in South Asia, a spoken telephone formula appearing in the phishing email text. Elsewhere the phrasing is non-native, but not regionally diagnostic: “any official commentary or background details you can share from the same. Kindly check your document” fits Gulf business English equally well. Based on these language characteristics, the operators are likely non-native English speakers.Operational tempoProofpoint analyzed sending times across the observed messages for which full delivery timestamps were available. The resulting data showed that the operators likely work a Sunday-to-Thursday schedule at UTC+3. Proofpoint has not observed any TA393 messages sent on Fridays. Without assuming a working schedule, 98% of messages fall within a single eleven-hour window (4:00-15:00 UTC). Mapped to UTC+3 (Arabia Standard Time) and a Sunday-to-Thursday week, 88% land inside 9:00-18:00 local time. Several UTC+3 countries follow a Sunday-to-Thursday work week, including Saudi Arabia, Kuwait, Qatar, Bahrain, and Yemen. However, this schedule is not, on its own, a basis for attribution.Figure 8. Heatmap of TA393 message send times by hour and day of week.The actors’ mailbox is configured to UTC+3. Proofpoint can derive this second signal when looking at the message timestamps. When Outlook Web App (OWA) composes a reply, it renders the quoted “Sent:” line in the composing mailbox’s configured timezone, a stored account setting. The mailbox behind one frequently used actor persona is configured to UTC+3, observed multiple times across months. The absence of any seasonal shift indicates a fixed offset zone rather than a European one observing daylight saving. That mailbox is a paid Microsoft 365 tenant registered to the persona domain. Outlook Web App prompts for a timezone at first sign in, pre-filled from the browser. This means the setting records the local time of the individual who provisioned the subscription, and it has not been changed since.A third signal, weaker than the first two, appeared in the domain registration times. Of all known TA393 domains with a usable WHOIS creation timestamp, 66% were registered inside the same 09:00-18:00 UTC+3, Sunday-to-Thursday window. That window covers roughly a third of the week, so an even spread of registrations would place about a third of them in that window, and the observed rate is over double that.The signal is driven almost entirely by hour of day rather than day of week. 79% of registrations fall in a nine-hour daytime window, but Friday and Saturday registrations occur at roughly half their expected rate rather than being absent – as they are in the message data. Domain registration is frequently automated, and the timestamp is reemitted by whichever registrar’s WHOIS server answered, with no guarantee of consistent normalization to UTC across the registrars.Figure 9. Heatmap of actor domain registration by hour and day of week.Examining TA393’s tempo in 2026 against the timeline of the US-Israel-Iran war shows that activity fell to near-zero in March through May 2026 and resumed on 17 June 2026, the day the US-Iran Memorandum of Understanding (MOU) was signed. The pause and resumption are consistent with an operation attentive to the conflict, though Proofpoint cannot establish a causal link at the time of writing.Figure 10. Monthly message volume across observed campaigns.The attention to the conflict is also reflected in TA393’s lures. In late June 2026 and early July, TA393 sent a phishing email offering a briefing on accelerating the Fujairah crude export route that would bypass the Strait of Hormuz, shortly after Iran announced renewed restrictions on the Strait.Figure 11. TA393 lure email using the Fujairah crude pipeline bypass as a lure topic.AttributionWhile Proofpoint tracks this activity as TA393, atomic indicators and TTPs observed in campaigns appear in the report and indicator set Lookout published in April 2026 alongside coordinated reporting from Access Now. These documented a hacker-for-hire operation against civil society in the Middle East: Signal- and Apple-themed harvesting pages used against a Saudi transport organization in March 2026 and an Apple identity-themed page used in April 2026. Lookout attributed the activity to TA397 (Bitter) with moderate confidence. However, Proofpoint assesses that the activity described in that reporting is distinct from TA397 and aligned with TA393 based on differing TTPs and infrastructure.Based on the language used in phishing emails, the operators are very likely not native speakers of English or Arabic. Machine-translated Arabic lures and a consistent non-native English tone place the operators outside both target languages.Several factors indicate the operators’ working day likely falls at UTC+3 based on four signals of varying strength:Message send timestamps cluster in a nine-hour window with no activity on Friday and few on Saturday (Sunday-to-Thursday work week).The Outlook Web App timezone configured on the actor’s paid Microsoft 365 tenant renders as UTC+3 with no daylight-shift in the observation period (since November 2025).Domain registration times show the same daytime pattern.A PDF generated by the actor by printing a web page carries a UTC+3 creation offset.Proofpoint does not attribute this activity to a specific country. The working pattern is consistent with UTC+3 hours on a Sunday-to-Thursday schedule, and collection interest is concentrated on Gulf policy (for example, regional energy routing, sovereign investment, and diplomatic positioning), tracked consistently across ten months and through the conflict.The activity is consistent with a hacker-for-hire operation working on behalf of one or more unidentified clients. Two observations point to a division of labor: a PDF attached to a July 2026 message appears to be a browser print from a commercial account-enumeration platform, suggesting the operator is working from target research compiled elsewhere. The other was a mistyped recipient address in a separate campaign, which is consistent with a sender receiving target packages rather than building them. The operators’ English also includes phrasing that may reflect non-native English, although this is not on its own a basis for attributing the activity to a country or region.ConclusionTA393 carries out low-volume, high-selectivity credential phishing operations that spend considerable time cultivating targets. More than a third of observed campaigns were benign conversation starters functioning as relationship maintenance against a stable set of Gulf ministries, sovereign investment institutions, and energy organizations. TA393’s infection chains remain consistent and lack innovation; geofenced redirectors terminating in an adversary-in-the-middle kit are widely available. However, the preparation around them is unusually thorough: the abuse of a national identity platform’s open redirect, lure content copied from official press releases, and target research that appears to have been derived from a commercial provider rather than being compiled by the operator.While attribution for TA393 remains an open question, the activity is indicative of the complex dynamics of cyber operations in the Middle East. The heavy targeting of Middle East organizations reflects the political and economic interests of the region, further exacerbated by the current context of the Iran war. This further renews interest in Middle East targeting by a range of actors with varying origins who carry out cyber espionage. The threat actors often possess capabilities developed in-house. However, TA393 activity also demonstrates the commercial aspect of these outsourced operations, where the lower barrier to entry allows less equipped clients to hire groups for similar purposes.ET rules2066266 - ET PHISHING TA393 Phishing Redirect2865359 - ETPRO PHISHING TA393 Redirect Activity (set)2865360 - ETPRO PHISHING TA393 Redirect ActivityIndicatorsIndicatorTypeDescriptionFirst Seenemiliamuller2025@outlook.comEmail addressActor-controlled sender emailJune 2026authinc[.]helpDomainPhishing / credential harvesting infrastructureNovember 2025defaults[.]siteDomainPhishing / credential harvesting infrastructureNovember 2025idstatus[.]coDomainPhishing / credential harvesting infrastructureNovember 2025defaultsync[.]cloudDomainPhishing / credential harvesting infrastructureDecember 2025uaemissions[.]comDomainActor-controlled sender domainDecember 2025alertinfo[.]coDomainPhishing / credential harvesting infrastructureJanuary 2026defaultaccess[.]comDomainPhishing / credential harvesting infrastructureJanuary 2026digitaleid[.]aeDomainActor-controlled sender domainJanuary 2026emails[.]mediaDomainActor-controlled sender domainJanuary 2026msenonline[.]liveDomainActor-controlled sender domainJanuary 2026updates[.]onlDomainPhishing / credential harvesting infrastructureJanuary 2026visituae[.]eventsDomainActor-controlled sender domainJanuary 2026msidweb[.]comDomainPhishing / credential harvesting infrastructureFebruary 2026web-signal[.]orgDomainPhishing / credential harvesting infrastructureMarch 2026com-ar[.]reDomainPhishing / credential harvesting infrastructureApril 2026mfadata[.]ccDomainPhishing / credential harvesting infrastructureApril 2026webqr[.]orgDomainPhishing / credential harvesting infrastructureJuly 2026appuser[.]onlineDomainPhishing / credential harvesting infrastructureAugust 2026dashboards[.]onlDomainPhishing / credential harvesting infrastructureAugust 2026mediamail[.]newsDomainActor-controlled sender domainAugust 2026oauthsync[.]linkDomainPhishing / credential harvesting infrastructureAugust 2026joinwebmeeting[.]comDomainActor-controlled sender domainSeptember 2026msliteonline[.]comDomainPhishing / credential harvesting infrastructureSeptember 2026msupdate[.]coDomainPhishing / credential harvesting infrastructureSeptember 2026psecure[.]onlineDomainPhishing / credential harvesting infrastructureSeptember 2026publish[.]emailDomainActor-controlled sender domainSeptember 2026uaetoun[.]orgDomainActor-controlled sender domainSeptember 2026",
+    "summary_excerpt": "Key FindingsSince November 2025, Proofpoint Threat Research has tracked a cluster of espionage-motivated activity called TA393, which primarily targets government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia along with consultancies, law firms, and advisory institutions that work with them.TA393 uses benign conversation-starter messages without links or attachments to establish contact before delivering a credential phishing link after the target responds.TA393 activity likely aligns with an actor operating out of the UTC+3 timezone. The group is suspected",
+    "threat_actors": [
+      "Windshift"
+    ],
+    "title": "Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://xtech.nikkei.com/atcl/nxt/news/24/03510/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-16T19:38:53.208648+09:00",
+    "heat_score": 45.0,
+    "permalink_id": "article-url-b9f0ed84cf64ea797eded29f",
+    "primary_category": "other",
+    "public_article_id": "url:b9f0ed84cf64ea797eded29f",
+    "public_tags": [],
+    "published_at": "2026-12-16T19:30:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "material",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Nikkei XTECH IT",
+    "summary": "パーク24の西川光一社長が2026年12月16日、同社のカーシェアリングサービス「タイムズカー」Webシステムへの不正アクセス被害の状況を説明した。「個人情報漏洩を起こしてしまった事実、外部に流出してしまった点に責任を感じている」と陳謝した。",
+    "summary_excerpt": "パーク24の西川光一社長が2026年12月16日、同社のカーシェアリングサービス「タイムズカー」Webシステムへの不正アクセス被害の状況を説明した。「個人情報漏洩を起こしてしまった事実、外部に流出してしまった点に責任を感じている」と陳謝した。",
+    "threat_actors": [],
+    "title": "パーク24社長「攻撃者一枚上手だった」、今後は画像保存せずなりすまし防ぐ"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.theregister.com/security/2026/12/16/downing-streets-first-russian-cyberattack-claim-needs-some-explaining/5316656",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-16T19:23:43.380110+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-bf2d9f2e2add350cf695c1d7",
+    "primary_category": "threat_campaign",
+    "public_article_id": "url:bf2d9f2e2add350cf695c1d7",
+    "public_tags": [
+      {
+        "color_family": "red",
+        "key": "threat_campaign",
+        "label": "Campaign"
+      }
+    ],
+    "published_at": "2026-12-16T19:14:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "The Register Security",
+    "summary": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+    "summary_excerpt": "UK has previously attributed energy sector intrusions to the same FSB unit, leaving questions over what makes this case different",
+    "threat_actors": [],
+    "title": "Downing Street's 'first' Russian cyberattack claim needs some explaining"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.infosecurity-magazine.com/news/nine-10-companies-report-printer/",
+    "cves": [],
+    "document_form": "research",
+    "first_seen_at": "2026-12-16T19:38:47.670174+09:00",
+    "heat_score": 58.5,
+    "permalink_id": "article-url-f97284d03c45b846a716c349",
+    "primary_category": "incident",
+    "public_article_id": "url:f97284d03c45b846a716c349",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "incident",
+        "label": "Incident"
+      }
+    ],
+    "published_at": "2026-12-16T19:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Infosecurity Magazine",
+    "summary": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
+    "summary_excerpt": "HP warns that lack of printer monitoring has led to mass machine compromise over past two years",
+    "threat_actors": [],
+    "title": "Nine in 10 Companies Report a Printer Compromise"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://any.run/cybersecurity-blog/increase-roi-with-threat-intelligence/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-16T19:23:12.111956+09:00",
+    "heat_score": 45.0,
+    "permalink_id": "article-url-9145c7ebc263458c05516a8d",
+    "primary_category": "other",
+    "public_article_id": "url:9145c7ebc263458c05516a8d",
+    "public_tags": [],
+    "published_at": "2026-12-16T18:55:24+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "material",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "ANY.RUN Cybersecurity Blog",
+    "summary": "Security leaders face more and more pressure to expand detection coverage and improve SOC performance without a proportional increase in security spending. This makes getting more value from existing security investments a strategic priority. The effectiveness of security tools depends on both their technological capabilities and the quality, coverage, and relevance of the data they […] The post How to Get More from Your Security Investments with Actionable Threat Intelligence appeared first on ANY.RUN's Cybersecurity Blog .",
+    "summary_excerpt": "Security leaders face more and more pressure to expand detection coverage and improve SOC performance without a proportional increase in security spending. This makes getting more value from existing security investments a strategic priority. The effectiveness of security tools depends on both their technological capabilities and the quality, coverage, and relevance of the data they […] The post How to Get More from Your Security Investments with Actionable Threat Intelligence appeared first on ANY.RUN's Cybersecurity Blog .",
+    "threat_actors": [],
+    "title": "How to Get More from Your Security Investments with Actionable Threat Intelligence"
+  },
+  {
     "ai_relevance": "primary",
     "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T18:52:57.941849+09:00",
-    "heat_score": 65.0,
+    "heat_score": 73.0,
     "permalink_id": "article-url-2d1dc74e9057628e575ca724",
     "primary_category": "ai_security",
     "public_article_id": "url:2d1dc74e9057628e575ca724",
@@ -31,6 +171,34 @@
     "summary_excerpt": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More → The post Allstate blames AI-driven cyberattacks for widespread system outages appeared",
     "threat_actors": [],
     "title": "Allstate blames AI-driven cyberattacks for widespread system outages"
+  },
+  {
+    "ai_relevance": "primary",
+    "canonical_url": "https://www.bleepingcomputer.com/news/security/allstate-blames-service-disruptions-on-ai-driven-cyberattacks/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-16T19:08:00.850104+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-d151caade2fef17ad637f0e0",
+    "primary_category": "ai_security",
+    "public_article_id": "url:d151caade2fef17ad637f0e0",
+    "public_tags": [
+      {
+        "color_family": "cyan",
+        "key": "ai_security",
+        "label": "AI Security"
+      }
+    ],
+    "published_at": "2026-12-16T18:34:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "BleepingComputer",
+    "summary": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+    "summary_excerpt": "Allstate Corporation, one of the largest property and casualty insurers in the United States, blamed service disruptions that began in mid-November on \"artificial intelligence-driven cyberattacks.\" [...]",
+    "threat_actors": [],
+    "title": "Allstate blames service disruptions on AI-driven cyberattacks"
   },
   {
     "ai_relevance": "none",
@@ -401,6 +569,39 @@
     "summary_excerpt": "0security is open-source software that runs AI agents against your code, dependencies and AI applications to find security flaws, then opens pull requests to fix them. Before you read a scan report, learn two of its labels. “Confirmed” sounds final, but it only means the agent, which is a large language model, looked at the bug and decided it was real. “Verified” means 0security tested it. The tool ran a check, in a container cut … More → The post 0security: Open-source AI security agents appeared first on Help Net Security .",
     "threat_actors": [],
     "title": "0security: Open-source AI security agents"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://therecord.media/hackers-target-israeli-company-with-military-ties-iran",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-16T19:23:42.848321+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-be2c7fd9c62ae12dc5cbafe2",
+    "primary_category": "threat_campaign",
+    "public_article_id": "url:be2c7fd9c62ae12dc5cbafe2",
+    "public_tags": [
+      {
+        "color_family": "red",
+        "key": "threat_campaign",
+        "label": "Campaign"
+      },
+      {
+        "color_family": "red",
+        "key": "malware",
+        "label": "Malware"
+      }
+    ],
+    "published_at": "2026-12-16T16:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "The Record",
+    "summary": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
+    "summary_excerpt": "The attack involved a previously undocumented strain of data-wiping malware dubbed RandReaper that was deployed across multiple computers on the company’s network, according to new research by Slovak cybersecurity firm ESET.",
+    "threat_actors": [],
+    "title": "Hackers target Israeli company with military ties in destructive cyberattack"
   },
   {
     "ai_relevance": "none",
@@ -1469,7 +1670,7 @@
     ],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T18:09:25.346724+09:00",
-    "heat_score": 75.0,
+    "heat_score": 67.5,
     "permalink_id": "article-url-dd84fd16737e4f8ddb657f9e",
     "primary_category": "vulnerability",
     "public_article_id": "url:dd84fd16737e4f8ddb657f9e",
@@ -1502,7 +1703,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T14:07:53.910755+09:00",
-    "heat_score": 65.0,
+    "heat_score": 58.5,
     "permalink_id": "article-url-ada63633796da0c7104b75cc",
     "primary_category": "other",
     "public_article_id": "url:ada63633796da0c7104b75cc",
@@ -6978,6 +7179,34 @@
   },
   {
     "ai_relevance": "none",
+    "canonical_url": "https://therecord.media/trend-micro-nemesiis-breach",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-16T19:52:26.720165+09:00",
+    "heat_score": 58.5,
+    "permalink_id": "article-url-609105b068089f967c7b7b03",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:609105b068089f967c7b7b03",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "The Record",
+    "summary": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+    "summary_excerpt": "Hackers exploited the critical Microsoft vulnerability NemesIIS to steal passwords and other personal information from Trend Micro’s partner portal, the Japanese cybersecurity company said Tuesday.",
+    "threat_actors": [],
+    "title": "Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability"
+  },
+  {
+    "ai_relevance": "none",
     "canonical_url": "https://ascii.jp/elem/000/004/460/4460475/?rss",
     "cves": [],
     "document_form": "single_story",
@@ -9576,7 +9805,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-15T20:07:48.163113+09:00",
-    "heat_score": 58.5,
+    "heat_score": 46.8,
     "permalink_id": "article-url-b5e672733acf563a513ed5ed",
     "primary_category": "threat_campaign",
     "public_article_id": "url:b5e672733acf563a513ed5ed",
@@ -9609,7 +9838,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-15T19:38:57.571700+09:00",
-    "heat_score": 40.5,
+    "heat_score": 32.4,
     "permalink_id": "article-url-00ba5a7ce43d352ea5b0c4b4",
     "primary_category": "other",
     "public_article_id": "url:00ba5a7ce43d352ea5b0c4b4",
@@ -9631,7 +9860,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-15T19:22:24.002988+09:00",
-    "heat_score": 40.5,
+    "heat_score": 32.4,
     "permalink_id": "article-url-8585474941ec7ab75412425d",
     "primary_category": "ai_security",
     "public_article_id": "url:8585474941ec7ab75412425d",
@@ -48653,7 +48882,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-09T20:23:00.907155+09:00",
-    "heat_score": 22.5,
+    "heat_score": 6.75,
     "permalink_id": "article-url-297312d2eeba998cd8246c93",
     "primary_category": "threat_campaign",
     "public_article_id": "url:297312d2eeba998cd8246c93",
@@ -48681,7 +48910,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-09T20:08:04.663821+09:00",
-    "heat_score": 32.5,
+    "heat_score": 9.75,
     "permalink_id": "article-url-ce10220cd058e4ae3e87a31f",
     "primary_category": "vulnerability",
     "public_article_id": "url:ce10220cd058e4ae3e87a31f",
@@ -48709,7 +48938,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-09T19:53:50.940241+09:00",
-    "heat_score": 22.5,
+    "heat_score": 6.75,
     "permalink_id": "article-url-356045049fc00ea8dbe269b8",
     "primary_category": "other",
     "public_article_id": "url:356045049fc00ea8dbe269b8",
@@ -48733,7 +48962,7 @@
     ],
     "document_form": "single_story",
     "first_seen_at": "2026-12-09T21:10:04.667140+09:00",
-    "heat_score": 37.5,
+    "heat_score": 11.25,
     "permalink_id": "article-url-2b04be850cd075354cdcafcd",
     "primary_category": "vulnerability",
     "public_article_id": "url:2b04be850cd075354cdcafcd",
@@ -48773,7 +49002,7 @@
     ],
     "document_form": "single_story",
     "first_seen_at": "2026-12-10T08:24:56.806281+09:00",
-    "heat_score": 37.5,
+    "heat_score": 11.25,
     "permalink_id": "article-url-0cf5ce4848793d47df062a7e",
     "primary_category": "vulnerability",
     "public_article_id": "url:0cf5ce4848793d47df062a7e",
@@ -48801,7 +49030,7 @@
     "cves": [],
     "document_form": "advisory",
     "first_seen_at": "2026-12-09T22:23:47.365950+09:00",
-    "heat_score": 30.88,
+    "heat_score": 9.26,
     "permalink_id": "article-url-34aea4b54606342116b582d5",
     "primary_category": "vulnerability",
     "public_article_id": "url:34aea4b54606342116b582d5",
@@ -48829,7 +49058,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-09T19:37:45.928541+09:00",
-    "heat_score": 22.5,
+    "heat_score": 6.75,
     "permalink_id": "article-url-40a0f8b79d238f570522dc8e",
     "primary_category": "incident",
     "public_article_id": "url:40a0f8b79d238f570522dc8e",
@@ -195211,61 +195440,5 @@
     "summary_excerpt": "Anthropic recently rolled out Claude Mythos 5.2 to selected partners and Fable 5.2 to regular users, with improvements to coding and reasoning. But we also noticed some interesting cybersecurity changes. [...]",
     "threat_actors": [],
     "title": "Anthropic’s Claude Fable 5.2 blocks fewer security tasks, while Mythos gets better at finding bugs"
-  },
-  {
-    "ai_relevance": "none",
-    "canonical_url": "https://www.cybersecuritydive.com/spons/beyond-vulnerability-management-unified-exposure-management-turns-volume-i/873540/",
-    "cves": [],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-18T01:37:30.989047+09:00",
-    "heat_score": 9.75,
-    "permalink_id": "article-url-722758b4b350c995df544bda",
-    "primary_category": "vulnerability",
-    "public_article_id": "url:722758b4b350c995df544bda",
-    "public_tags": [
-      {
-        "color_family": "neutral",
-        "key": "vulnerability",
-        "label": "Vulnerability"
-      }
-    ],
-    "published_at": "2026-11-16T19:00:00+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "primary",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "Cybersecurity Dive",
-    "summary": "UEM connects visibility, attacker-based prioritization, and remediation to close exposures faster.",
-    "summary_excerpt": "UEM connects visibility, attacker-based prioritization, and remediation to close exposures faster.",
-    "threat_actors": [],
-    "title": "Beyond vulnerability management: Unified Exposure Management turns volume into prioritized action"
-  },
-  {
-    "ai_relevance": "primary",
-    "canonical_url": "https://www.cybersecuritydive.com/spons/creating-a-holistic-threat-management-strategy-for-frontier-ai/873832/",
-    "cves": [],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-16T19:37:39.575107+09:00",
-    "heat_score": 6.75,
-    "permalink_id": "article-url-af17f01566c11155ccb6c192",
-    "primary_category": "ai_security",
-    "public_article_id": "url:af17f01566c11155ccb6c192",
-    "public_tags": [
-      {
-        "color_family": "cyan",
-        "key": "ai_security",
-        "label": "AI Security"
-      }
-    ],
-    "published_at": "2026-11-16T19:00:00+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "material",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "Cybersecurity Dive",
-    "summary": "Radically rethink security to address Frontier AI vulnerabilities before they're exploited.",
-    "summary_excerpt": "Radically rethink security to address Frontier AI vulnerabilities before they're exploited.",
-    "threat_actors": [],
-    "title": "Creating a holistic threat management strategy for Frontier AI"
   }
 ]
