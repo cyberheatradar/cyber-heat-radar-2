@@ -1,9 +1,40 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-16T19:40:03.433769+00:00",
+  "source_snapshot_generated_at": "2026-12-16T20:40:03.643130+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:9b3f208639773f255883d80e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "GitHub Actions",
+          "個人開発",
+          "CI"
+        ],
+        "url": "https://zenn.dev/suna/articles/9bbc6f6e901748",
+        "title": "GitHub Actionsの無料枠を半月で使い切ったので、8か月分の実行履歴を分析した",
+        "author": "ゆきひろ",
+        "published_at": "2026-12-16T20:07:19.347000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f9d530dcd9780409db9e5cb9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "自動化",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/ai_secretary/articles/9a012a39429b49",
+        "title": "AI社員約200体にIDと権限を付け、緊急停止まで用意する ― 任せる前に決める管理の話",
+        "author": "AI秘書ラボ",
+        "published_at": "2026-12-16T19:50:27.856000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:2ffb55a1e7e2e5c49dd0fb18",
         "source": "zenn",
@@ -2405,6 +2436,22 @@
         "title": "場当たり的な入力チェックが生成AIに通用しない理由 ― OGNLインジェクションで検証した15回の記録",
         "author": "k-tamura",
         "published_at": "2026-12-15T23:32:51.421000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e85d677acc42cb8e9f62c674",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "CTF",
+          "IPA",
+          "Cyber Security",
+          "OWASP"
+        ],
+        "url": "https://zenn.dev/singularity/articles/security-reference-sites",
+        "title": "無料で役立つセキュリティ学習サイト【IPA・OWASPから動画・AI・ツールまで】",
+        "author": "Isamu",
+        "published_at": "2026-12-15T23:13:44.415000+00:00",
         "excerpt": ""
       },
       {
@@ -102398,6 +102445,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:fac3db8843f592ace6498e52",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "AIエージェント",
+          "apiキー",
+          "Anthropic"
+        ],
+        "url": "https://qiita.com/supportapp3/items/1bcbac0f9fb593161f2d",
+        "title": "Claude Code の apiKeyHelper のキーは手元に残らなかったが、ANTHROPIC_API_KEY と併用すると1回の要求に2種類のキーが載った（Claude Code 2.1.350で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-17T05:18:11+09:00",
+        "excerpt": "前回の記事（ Claude Code で承認した ANTHROPIC_API_KEY は ~/.claude.json に何が残る？ ）で「apiKeyHelper は未確認」と書いた続きです。 apiKeyHelper でキーを渡したとき、手元のどこにキーが残るか／残らないかを、ダミーのキーとローカルのダミー API で確かめました。 要点 apiKeyHelper が返したキーは、 ~/.claude.json ・ ~/.claude/ 配下（会話ログ・backups・history.jsonl など）のどこにも、全体も末尾20文字も残りませんでした。確認画面も出ません 再実行は「要求を送るときにキャッシュが切れていたら」でした。 CLAUDE_CODE_API_KEY_HELPER_TTL_MS=5000 でも、送信しない間は動かず、 -p は起動ごとに1回でした 実機で驚いた点： ANTHROPIC_API_KEY と apiKeyHelper の両方があり、確認画面で Yes を選ぶと、 1回の要求に X-Api-Key ＝環境変数のキ"
+      },
+      {
+        "id": "qiita:f1b80cd0f147fd4844b48962",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Python",
+          "正規表現",
+          "Security",
+          "AIエージェント"
+        ],
+        "url": "https://qiita.com/oaoage/items/f76c7ff1957d720c82ae",
+        "title": "Claude Codeに.envを読ませないPreToolUseフックと塞いだ抜け道3つ",
+        "author": "oaoage",
+        "published_at": "2026-12-17T05:00:05+09:00",
+        "excerpt": "Claude Code が道具を使う直前に動く PreToolUse フックで、 .env や鍵のファイルを読む呼び出しを止める guard.py を書いた。フックに渡る JSON を標準入力で流し込む単体の試験を回すたびに抜け道が見つかり、正規表現を3回直した。そのあと $(cat .env) の抜け道も見つかり、4回目を直した。コードと試験の結果、塞いだ経緯、それでも止まらない書き方を載せる。 試験の環境は Linux・Python 3.13。claude を起動しての確認は、この記事の版ではしていない（最後の節）。 最小のフックを claude から実際に動かし、Read・cat・grep・python の4経路のどれが止まったかを測った記録は、サイトに置いている: https://oaoage.com/articles/claude-code-hooks-measured/ 止める呼び出しと通す呼び出し 道具 見る入力 止める例 通す例 Read・Edit・Write・NotebookEdit file_path （ notebook_p"
+      },
+      {
+        "id": "qiita:e8d11e1eceedc63410d7092d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "フロンティアAI",
+          "soc",
+          "sdlc",
+          "生成AI"
+        ],
+        "url": "https://qiita.com/mhamadajp/items/489ba6a4f513b60a4f7a",
+        "title": "AIを使う側から、監督する側へ。SOCと開発工程にフロンティアAIを置く",
+        "author": "mhamadajp",
+        "published_at": "2026-12-17T04:44:22+09:00",
+        "excerpt": "金曜の午後です。プルリクエストには、補完ツールが書いた修正が並んでいます。隣の脆弱性の一覧は、担当者がその日のうちに読み切れない長さのままです。コードは前より速く書けます。検証した発見が、本番の修正になるまでには、まだ時間がかかります。 2026年にパロアルトネットワークスが出した説明は、この2つの速度を、自社の監視と開発の話にしています。同社の言う フロンティアAI は、文章の補助を超えて、脆弱性を見つけ、複数の手順を自分で進める水準のモデルです。Mythos Preview が一般公開されなかった理由は、 「公開できないほど高性能」が現実味を帯びたとき：Claude Mythos PreviewとProject Glasswingを技術者視点で整理する にあります。置く場所は、個人の補完の外、監視と開発の処理の途中です。 監督は、モデルの出力を本番の変更にするかどうかを、人が決めることです。発見や調査の下書きは、モデルが進めてよい。アカウントの停止と、修正を採用するかは、人が持ちます。あとに出てくる割合は、同社が自分で測って公表した数字です。"
+      },
+      {
         "id": "qiita:7c5d2cbf3e60c95d3fd9f9d8",
         "source": "qiita",
         "author_tags": [
@@ -139058,6 +139153,53 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:bd1df5861430ffad5248636e",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "cybersecurity",
+          "artificial-intelligence",
+          "ai-agent"
+        ],
+        "url": "https://medium.com/@aiworldJournal/verify-ai-agents-com-cybersecurity-and-the-identity-layer-for-autonomous-ai-fe4912b3ece4",
+        "title": "Verify AI Agents.com: Cybersecurity and the Identity Layer for Autonomous AI",
+        "author": "AI World Journal",
+        "published_at": "2026-12-16T20:24:30+00:00",
+        "excerpt": "AI agents now book travel, move money, file forms and negotiate with each other for people and companies. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3c56f59cf46d90cb2e9cc3ce",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "incident-response",
+          "threat-detection",
+          "securityoperationscenter",
+          "blue-team"
+        ],
+        "url": "https://medium.com/@elmassilaozkan/bir-siber-g%C3%BCvenlik-olay%C4%B1n%C4%B1n-anatomisi-siem-soar-ve-edr-f556fab02a5f",
+        "title": "Bir Siber Güvenlik Olayının Anatomisi: SIEM, SOAR ve EDR",
+        "author": "Elmas Sıla Özkan",
+        "published_at": "2026-12-16T20:19:23+00:00",
+        "excerpt": "Zararlı bir e-posta 12 çalışana gönderilmişse 12 bilgisayarın da ağdan izole edilmesi gerekir mi? Continue reading on Medium »"
+      },
+      {
+        "id": "medium:1111382479ee3f17dd0e198f",
+        "source": "medium",
+        "author_tags": [
+          "soar",
+          "cybersecurity",
+          "soc",
+          "incident-response",
+          "automation-security"
+        ],
+        "url": "https://medium.com/@elmassilaozkan/bir-g%C3%BCvenlik-alarm%C4%B1ndan-sonra-ne-olur-soar-ve-playbook-mant%C4%B1%C4%9F%C4%B1-cbcce74ab6c2",
+        "title": "Bir Güvenlik Alarmından Sonra Ne Olur? SOAR ve Playbook Mantığı",
+        "author": "Elmas Sıla Özkan",
+        "published_at": "2026-12-16T20:06:04+00:00",
+        "excerpt": "Şüpheli bir e-postayı güvenlik ekibine bildirdikten sonra arka planda neler yaşandığını hiç düşündünüz mü? Continue reading on Medium »"
+      },
       {
         "id": "medium:9bb0bcd05813bbfd96a17111",
         "source": "medium",
