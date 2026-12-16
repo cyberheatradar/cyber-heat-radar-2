@@ -1,6 +1,128 @@
 [
   {
     "ai_relevance": "none",
+    "canonical_url": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-17T03:37:28.644562+09:00",
+    "heat_score": 45.0,
+    "permalink_id": "article-url-4d78e6cfa35c4916ffe5c77f",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:4d78e6cfa35c4916ffe5c77f",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      }
+    ],
+    "published_at": "2026-12-17T03:15:05+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "material",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "BleepingComputer",
+    "summary": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+    "summary_excerpt": "A critical pre-authentication remote code execution (RCE) vulnerability hidden for 24 years in Oracle Database's default configuration could allow attackers to execute commands with system privileges. [...]",
+    "threat_actors": [],
+    "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands"
+  },
+  {
+    "ai_relevance": "primary",
+    "canonical_url": "https://www.cybersecuritydive.com/news/cyberattacks-government-agencies-nemesiis-cisa-congress/886031/",
+    "cves": [],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-17T03:08:57.672566+09:00",
+    "heat_score": 65.0,
+    "permalink_id": "article-url-726b31f0509dcdee5ec818a2",
+    "primary_category": "ai_security",
+    "public_article_id": "url:726b31f0509dcdee5ec818a2",
+    "public_tags": [
+      {
+        "color_family": "cyan",
+        "key": "ai_security",
+        "label": "AI Security"
+      }
+    ],
+    "published_at": "2026-12-17T02:44:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Cybersecurity Dive",
+    "summary": "Hackers breached more than a dozen federal agencies within hours. Congressional Democrats are promising action.",
+    "summary_excerpt": "Hackers breached more than a dozen federal agencies within hours. Congressional Democrats are promising action.",
+    "threat_actors": [],
+    "title": "‘The scale here is really unreal’: Microsoft flaw opens floodgate of AI-fueled cyberattacks on federal agencies"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.thezdi.com/blog/2026/12/15/the-apple-security-update-review-for-december-2026",
+    "cves": [
+      "CVE-2026-132436",
+      "CVE-2026-132473",
+      "CVE-2026-145393"
+    ],
+    "document_form": "bulletin",
+    "first_seen_at": "2026-12-17T03:37:30.089683+09:00",
+    "heat_score": 41.25,
+    "permalink_id": "article-url-10a7e281c123f7ab77869ad5",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:10a7e281c123f7ab77869ad5",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      }
+    ],
+    "published_at": "2026-12-17T02:43:38+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "material",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Zero Day Initiative Blog",
+    "summary": "Welcome back to our monthly look at Apple security patches. Apple shipped a big one this cycle, with fixes spanning nearly the whole product line at once. You may have noticed the design is a bit different this month. Let me know if you like it or if further tweaks are needed. For the December 2026 release, Apple patched 347 unique CVEs across iOS, iPadOS 27.3, iOS/iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Tahoe 26.7.4, macOS Sequoia 15.8.4, tvOS 27.3, watchOS 27.3, visionOS 27.3, Safari 27.3, and Xcode 27.3. As always, Apple doesn't publish CVSS scores or severity ratings of its own, so it takes a day or two after release for NVD and CISA-ADP to start scoring the backlog. As of this writing (two days after release), only 97 of the 347 CVEs have a published score. The other 250 are still sitting in the queue. That's not unusual for an Apple release this size, but it does mean the picture below will keep filling in over the next week or so. Of the ones that do have a score, a couple stand out. CVE-2026-132473 — OpenSSH (9.8 CRITICAL) . A remote, unauthenticated attacker can achieve arbitrary code execution, no user interaction required. It only hits macOS Golden Gate 27.3 so far, but that's the top score in this entire release, and OpenSSH bugs tend to get attention fast once the details leak. Test and deploy this one quickly. CVE-2026-145393 — CUPS (9.8 CRITICAL) . The second 9.8 of the month, and also Mac-only: Golden Gate 27.3, Tahoe 26.7.4, and Sequoia 15.8.4 all carry the fix. A remote user can crash the app or run arbitrary code. CUPS has had a rough couple of years security-wise, and this is a reminder that printing subsystems are still a soft target on any OS. CVE-2026-132436 — Model I/O (8.8 HIGH) . The top of the HIGH tier, and the most dangerous remote content bug in the release: processing a maliciously crafted file can lead to arbitrary code execution. It reaches six of the ten platforms in this release (both iOS/iPadOS tracks, Golden Gate, Tahoe, Sequoia, and visionOS), which makes it the broadest-reach code-exec bug this month. Model I/O handles 3D assets and is reachable from Messages and Quick Look previews, so treat it like the zero-click surface it is. Worth a mention even though none of them have scores yet: eighteen separate CVEs this release are flavors of “an app may be able to gain root privileges,” spread across components from AirPlay to Disk Utility to syslog. None are confirmed exploited, and NVD hasn't scored any of them, but that's a lot of privilege-escalation surface for one release — something to watch once scoring catches up. Apple Dec2026 CVE Dashboard Apple Security Dashboard — December 2026 Release date December 14, 2026 · 347 unique CVEs across 10 advisories · data from support.apple.com and NVD Severity distribution (scored CVEs) Top 10 affected components CVEs per platform, by severity All 347 CVEs All severities Critical High Medium Low Not yet scored All platforms Export to CSV Source: Apple security releases, support.apple.com/en-us/100100. CVSS scores and severity ratings from the National Vulnerability Database (NVD). CVE links point to NVD detail pages. “Not yet scored” CVEs have no published CVSS score as of this release. We’ll continue these macOS updates if people find them useful. Again, reach out to me on Bluesky if you have any feedback - positive or negative. Otherwise, stay tuned for the regularly scheduled Patch Tuesday blog covering Adobe and Microsoft.",
+    "summary_excerpt": "Welcome back to our monthly look at Apple security patches. Apple shipped a big one this cycle, with fixes spanning nearly the whole product line at once. You may have noticed the design is a bit different this month. Let me know if you like it or if further tweaks are needed. For the December 2026 release, Apple patched 347 unique CVEs across iOS, iPadOS 27.3, iOS/iPadOS 26.7.4, macOS Golden Gate 27.3, macOS Tahoe 26.7.4, macOS Sequoia 15.8.4, tvOS 27.3, watchOS 27.3, visionOS 27.3, Safari 27.3, and Xcode 27.3. As always, Apple doesn't publish CVSS scores or severity ratings of its own, so it",
+    "threat_actors": [],
+    "title": "The Apple Security Update Review for December 2026"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.rapid7.com/blog/post/etr-cve-2026-131524-critical-rce-vulnerability-in-cisco-asa-and-ftd/",
+    "cves": [
+      "CVE-2026-131524",
+      "CVE-2026-131525",
+      "CVE-2026-131526",
+      "CVE-2026-131527",
+      "CVE-2026-131529"
+    ],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-17T03:09:04.275405+09:00",
+    "heat_score": 75.0,
+    "permalink_id": "article-url-eb59fd1115252ad0166d871a",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:eb59fd1115252ad0166d871a",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      }
+    ],
+    "published_at": "2026-12-17T02:31:30+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Rapid7 Blog",
+    "summary": "Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524 , a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cisco’s Product Security Incident Response Team (PSIRT) learned of the exploitation in November 2026. CVE-2026-131524 is a heap-based buffer overflow (CWE-122) with a CVSS v3.1 base score of 10.0. By sending crafted HTTP requests to the VPN web server, an unauthenticated remote attacker could execute arbitrary code as root or crash the device, causing a denial of service (DoS). Cisco has released patches for CVE-2026-131524 and states that no workarounds are available. Rapid7 strongly recommends that organizations upgrade affected devices on an emergency basis and investigate them for signs of prior compromise. Mitigation guidance Affected configurations ASA and FTD devices are vulnerable if they run an affected software release and have at least one of the following VPN features enabled . Administrators can use show running-config to check for either configuration. VPN feature What to look for in the running configuration SSL VPN An enable <interface_name> line under webvpn IKEv2 Remote Access VPN with client services crypto ikev2 enable <interface name> client-services port <port_numbers> Cisco confirmed that Secure Firewall Management Center (FMC) Software is unaffected. Affected and fixed versions Administrators can enter their platform and installed release in the Cisco Software Checker to determine whether CVE-2026-131524 affects their devices. Cisco’s September 2026 hardening releases fixed CVE-2026-131524. Those releases do not address four additional SSL VPN vulnerabilities Cisco disclosed on December 16, tracked as CVE-2026-131525, CVE-2026-131526, CVE-2026-131527, and CVE-2026-131529. To address all five vulnerabilities, Cisco recommends following the fixed software guidance in its December SSL VPN advisory . Software branch September fix for CVE-2026-131524 Upgrade guidance for all five vulnerabilities ASA 9.16 9.16.4.103 Migrate to a fixed release ASA 9.18 9.18.4.94 Migrate to a fixed release ASA 9.20 9.20.4.49 9.20.4.54 ASA 9.22 9.22.3.26 9.22.3.50 ASA 9.23 9.23.1.47 Migrate to a fixed release ASA 9.24 9.24.1.26 9.24.10.3 FTD 7.0 7.0.10 Migrate to a fixed release FTD 7.2 7.2.12 Migrate to a fixed release FTD 7.4 7.4.8 Apply hot fix 7.4.12-HZ-3 FTD 7.6 7.6.6 Apply hot fix 7.6.10-ES-1 FTD 7.7 7.7.13 Migrate to a fixed release FTD 10.0 10.0.2 Migrate to a fixed release Cisco also identifies vulnerable builds of ASA 9.19 and FTD 7.3 but does not list a fixed release for either branch in the September or December tables. Organizations running those versions should consult Cisco Software Checker for upgrade guidance. Rapid7 customers Exposure Command, Vulnerability Management, and Nexpose customers Exposure Command, Vulnerability Management, and Nexpose customers can assess exposure to CVE-2026-131524 using an authenticated vulnerability check available in a future content release. Updates December 16, 2026: Initial publication.",
+    "summary_excerpt": "Overview On December 16, 2026, Cisco confirmed active exploitation of CVE-2026-131524 , a critical remote code execution (RCE) vulnerability in the VPN web server shared by Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Cisco Secure Firewall Threat Defense (FTD) Software. Cisco’s Product Security Incident Response Team (PSIRT) learned of the exploitation in November 2026. CVE-2026-131524 is a heap-based buffer overflow (CWE-122) with a CVSS v3.1 base score of 10.0. By sending crafted HTTP requests to the VPN web server, an unauthenticated remote attacker could execute arb",
+    "threat_actors": [],
+    "title": "CVE-2026-131524, Critical RCE Vulnerability in Cisco ASA and FTD"
+  },
+  {
+    "ai_relevance": "none",
     "canonical_url": "https://therecord.media/omaha-and-county-offices-closed-cyberattack",
     "cves": [],
     "document_form": "single_story",
@@ -774,7 +896,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T23:23:29.538035+09:00",
-    "heat_score": 45.0,
+    "heat_score": 40.5,
     "permalink_id": "article-url-25fccf9df3fabbff63b66e4a",
     "primary_category": "supply_chain",
     "public_article_id": "url:25fccf9df3fabbff63b66e4a",
@@ -802,7 +924,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T21:54:02.026453+09:00",
-    "heat_score": 65.0,
+    "heat_score": 58.5,
     "permalink_id": "article-url-7703f70ee99153da527df1c3",
     "primary_category": "vulnerability",
     "public_article_id": "url:7703f70ee99153da527df1c3",
@@ -830,7 +952,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T22:08:36.493826+09:00",
-    "heat_score": 65.0,
+    "heat_score": 58.5,
     "permalink_id": "article-url-0cc00b13ac769d4a483f5166",
     "primary_category": "other",
     "public_article_id": "url:0cc00b13ac769d4a483f5166",
@@ -852,7 +974,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T21:53:48.130264+09:00",
-    "heat_score": 65.0,
+    "heat_score": 58.5,
     "permalink_id": "article-url-61c9c870fed8193401e4c86a",
     "primary_category": "threat_campaign",
     "public_article_id": "url:61c9c870fed8193401e4c86a",
@@ -880,7 +1002,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T23:09:08.638951+09:00",
-    "heat_score": 65.0,
+    "heat_score": 58.5,
     "permalink_id": "article-url-89b936b119b2182308ba4bd3",
     "primary_category": "cryptography",
     "public_article_id": "url:89b936b119b2182308ba4bd3",
@@ -8461,6 +8583,746 @@
   },
   {
     "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-32793",
+    "cves": [
+      "CVE-2022-32793"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.741758+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-cdb7d6c53c9090beeb897280",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:cdb7d6c53c9090beeb897280",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+    "summary_excerpt": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
+    "threat_actors": [],
+    "title": "CVE-2022-32793: Apple Multiple Products"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-26771",
+    "cves": [
+      "CVE-2022-26771"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.730791+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-c4287ba503893c26c855e8fa",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:c4287ba503893c26c855e8fa",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+    "summary_excerpt": "Apple iOS, iPadOS, watchOS, and tvOS contain a memory corruption vulnerability that could allow a malicious application to execute arbitrary code with kernel privileges. Apple identifies the affected component as IOSurfaceAccelerator.",
+    "threat_actors": [],
+    "title": "CVE-2022-26771: Apple Multiple Products"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-3157",
+    "cves": [
+      "CVE-2024-3157"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.719923+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-14b6ea4e0aae4acf93b5555d",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:14b6ea4e0aae4acf93b5555d",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+    "summary_excerpt": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerability could affect multiple web browsers that utilize Chromium, including, but not limited to, Google Chrome, Microsoft Edge, and Opera.",
+    "threat_actors": [],
+    "title": "CVE-2024-3157: Google Chromium"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-120017",
+    "cves": [
+      "CVE-2026-120017"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.709496+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-3ed4e481c7c8d275239167dc",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:3ed4e481c7c8d275239167dc",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+    "summary_excerpt": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, including privileged accounts. Successful exploitation could result in full system compromise, potentially affecting connected systems.",
+    "threat_actors": [],
+    "title": "CVE-2026-120017: SAP NetWeaver AS ABAP and ABAP Platform"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-29927",
+    "cves": [
+      "CVE-2025-29927"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.698225+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-9694180391f3260cc8998d63",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:9694180391f3260cc8998d63",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+    "summary_excerpt": "\"Vercel Next.js contains an improper authorization vulnerability that could allow an attacker to bypass authorization checks when an application relies on Next.js middleware to enforce them. This could allow unauthorized access to protected application resources.",
+    "threat_actors": [],
+    "title": "CVE-2025-29927: Vercel Next.js"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-86934",
+    "cves": [
+      "CVE-2026-86934"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.687770+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-200dcf4cc97403c4a59b7eee",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:200dcf4cc97403c4a59b7eee",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+    "summary_excerpt": "Claris FileMaker Server contains an authorization bypass vulnerability that could allow a request containing an extended privilege header to bypass the disabled Custom Web Publishing with XML setting and access the XML Web Publishing interface.",
+    "threat_actors": [],
+    "title": "CVE-2026-86934: Claris FileMaker Server"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58072",
+    "cves": [
+      "CVE-2026-58072"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.678580+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-230be19e8744e33bfa1880e8",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:230be19e8744e33bfa1880e8",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "summary_excerpt": "Veeam Service Provider Console contains a path traversal vulnerability that could allow an attacker to write arbitrary files to the management server, potentially resulting in remote code execution.",
+    "threat_actors": [],
+    "title": "CVE-2026-58072: Veeam Service Provider Console"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-58073",
+    "cves": [
+      "CVE-2026-58073"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.667180+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-0a6dd0fd76c001d882c98a40",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:0a6dd0fd76c001d882c98a40",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "cyan",
+        "key": "agentic_security",
+        "label": "Agentic Security"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+    "summary_excerpt": "Veeam Service Provider Console contains an authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated attacker to impersonate a managed agent and obtain that agent’s credentials.",
+    "threat_actors": [],
+    "title": "CVE-2026-58073: Veeam Service Provider Console"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-41225",
+    "cves": [
+      "CVE-2026-41225"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.656778+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-b0b3dc372e5b9b8f47d9d233",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:b0b3dc372e5b9b8f47d9d233",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+    "summary_excerpt": "F5 BIG-IP contains an incorrect use of privileged APIs vulnerability in iControl REST that could allow a highly privileged, authenticated attacker with at least the Manager role to create configuration objects that run arbitrary commands.",
+    "threat_actors": [],
+    "title": "CVE-2026-41225: F5 BIG-IP"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-54249",
+    "cves": [
+      "CVE-2025-54249"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.644500+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-a792fad883c8d5abab32ff07",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:a792fad883c8d5abab32ff07",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+    "summary_excerpt": "Adobe Experience Manager contains a server-side request forgery vulnerability that could allow a low-privileged attacker to manipulate server-side requests, bypass security controls, and obtain unauthorized read access",
+    "threat_actors": [],
+    "title": "CVE-2025-54249: Adobe Experience Manager"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4576",
+    "cves": [
+      "CVE-2025-4576"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.633503+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-e06237f6d60f602ef0009d3f",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:e06237f6d60f602ef0009d3f",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+    "summary_excerpt": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the blogs component that could allow an unauthenticated remote attacker to inject JavaScript into a blog entry’s cover image caption. The script could execute in a user’s browser.",
+    "threat_actors": [],
+    "title": "CVE-2025-4576: Liferay Portal and DXP"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4123",
+    "cves": [
+      "CVE-2025-4123"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.622421+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-1d4687a3496e3472523b100f",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:1d4687a3496e3472523b100f",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+    "summary_excerpt": "Grafana contains a cross-site scripting involving client-side path traversal and an open redirect vulnerability where an attacker could redirect a user to a site hosting a malicious frontend plugin, resulting in arbitrary JavaScript execution in the user’s browser. If the Grafana Image Renderer plugin is installed, the open redirect could also enable server-side request forgery and unauthorized reading of resources.",
+    "threat_actors": [],
+    "title": "CVE-2025-4123: Grafana Grafana"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-4388",
+    "cves": [
+      "CVE-2025-4388"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.612674+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-ddcb3492aa02d0b89b92f394",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:ddcb3492aa02d0b89b92f394",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+    "summary_excerpt": "Liferay Portal and Liferay DXP contain a reflected cross-site scripting vulnerability in the Marketplace App Manager component that could allow an unauthenticated remote attacker to inject JavaScript that executes in a user’s browser.",
+    "threat_actors": [],
+    "title": "CVE-2025-4388: Liferay Portal and DXP"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2025-46337",
+    "cves": [
+      "CVE-2025-46337"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.601135+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-b8d26e6c1777787f0d1f58c7",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:b8d26e6c1777787f0d1f58c7",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+    "summary_excerpt": "ADOdb contains an SQL injection vulnerability that could allow an attacker to execute arbitrary SQL statements when an application connects to a PostgreSQL database and passes user-supplied data to the affected pg_insert_id() method.",
+    "threat_actors": [],
+    "title": "CVE-2025-46337: ADOdb ADOdb"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-38474",
+    "cves": [
+      "CVE-2024-38474"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.591065+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-9dc55fa5b43890973fa10ae8",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:9dc55fa5b43890973fa10ae8",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+    "summary_excerpt": "Apache HTTP Server contains an improper encoding or escaping of output vulnerability in mod_rewrite that could allow an attacker to execute scripts in directories permitted by the server configuration but not directly reachable by a URL, or disclose the source of scripts intended to execute as CGI. Exploitability depends on the server’s rewrite rules and configuration.",
+    "threat_actors": [],
+    "title": "CVE-2024-38474: Apache HTTP Server"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-25608",
+    "cves": [
+      "CVE-2024-25608"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.579353+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-b5a53e6792124010fe43dc0d",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:b5a53e6792124010fe43dc0d",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+    "summary_excerpt": "Liferay Portal and Liferay DXP contain an open redirect vulnerability that could allow a remote attacker to bypass redirect validation and send users to an arbitrary external URL.",
+    "threat_actors": [],
+    "title": "CVE-2024-25608: Liferay Portal and DXP"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2024-37152",
+    "cves": [
+      "CVE-2024-37152"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.568492+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-4a2f2f3f91eecc9df254103d",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:4a2f2f3f91eecc9df254103d",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+    "summary_excerpt": "Argo CD contains an improper authentication vulnerability that could allow an unauthenticated attacker to access settings through the /api/v1/settings endpoint. The affected response hides other sensitive settings but exposes the passwordPattern setting.",
+    "threat_actors": [],
+    "title": "CVE-2024-37152: Argo Project Argo CD"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2023-45648",
+    "cves": [
+      "CVE-2023-45648"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.557276+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-315bd52a152ce6b18c6dca1e",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:315bd52a152ce6b18c6dca1e",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+    "summary_excerpt": "Apache Tomcat contains an improper input validation vulnerability in the parsing of HTTP trailer headers. An unauthenticated remote attacker can submit a specially crafted invalid trailer header that may cause Tomcat to treat a single request as multiple requests, potentially enabling HTTP request smuggling when Tomcat is deployed behind a reverse proxy.",
+    "threat_actors": [],
+    "title": "CVE-2023-45648: Apache Tomcat"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2022-0342",
+    "cves": [
+      "CVE-2022-0342"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.543949+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-0beb7b5650857fcdd4f99741",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:0beb7b5650857fcdd4f99741",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "summary_excerpt": "Zyxel USG/ZyWALL, USG FLEX, ATP, VPN, and NSG series firewalls contain an improper authentication vulnerability in the CGI program due to a lack of a proper access control mechanism. An unauthenticated remote attacker could exploit this vulnerability to bypass web authentication and obtain administrative access to an affected device.",
+    "threat_actors": [],
+    "title": "CVE-2022-0342: Zyxel Multiple Firewalls"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-142383",
+    "cves": [
+      "CVE-2026-142383"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.511710+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-e04fe77590a2c4e324249a77",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:e04fe77590a2c4e324249a77",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "summary_excerpt": "Fortinet FortiWeb contains a path traversal vulnerability in the GUI that may allow an unauthenticated remote attacker to bypass authentication and execute requests as an administrator.",
+    "threat_actors": [],
+    "title": "CVE-2026-142383: Fortinet FortiWeb"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-131524",
+    "cves": [
+      "CVE-2026-131524"
+    ],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-17T03:52:34.496235+09:00",
+    "heat_score": 70.97,
+    "permalink_id": "article-url-a4c93843e582a6724debff64",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:a4c93843e582a6724debff64",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "orange",
+        "key": "kev",
+        "label": "KEV"
+      }
+    ],
+    "published_at": "2026-12-16T09:00:00+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": true,
+    "source_class": "enrichment_kev",
+    "source_name": "CISA Known Exploited Vulnerabilities",
+    "summary": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "summary_excerpt": "Cisco Secure Firewall ASA Software and Secure Firewall FTD Software contain a heap-based buffer overflow vulnerability that could allow an unauthenticated, remote attacker to execute arbitrary code on an affected device.",
+    "threat_actors": [],
+    "title": "CVE-2026-131524: Cisco Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software"
+  },
+  {
+    "ai_relevance": "none",
     "canonical_url": "https://therecord.media/nemesiis-autohunt",
     "cves": [],
     "document_form": "single_story",
@@ -9356,7 +10218,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-16T03:52:55.523537+09:00",
-    "heat_score": 58.5,
+    "heat_score": 46.8,
     "permalink_id": "article-url-56c6dab42d0ee630e093ad8e",
     "primary_category": "threat_campaign",
     "public_article_id": "url:56c6dab42d0ee630e093ad8e",
@@ -48755,7 +49617,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-10T03:24:03.463085+09:00",
-    "heat_score": 22.5,
+    "heat_score": 6.75,
     "permalink_id": "article-url-454813b88b18715a4858309d",
     "primary_category": "other",
     "public_article_id": "url:454813b88b18715a4858309d",
@@ -195376,196 +196238,5 @@
     "summary_excerpt": "Malware can lurk inside just 0.00001% of a neural network. How, then, can any user tell it's there?",
     "threat_actors": [],
     "title": "'Sleeper Agent' Tactic Hides Payloads in Open-Weight AI Models"
-  },
-  {
-    "ai_relevance": "primary",
-    "canonical_url": "https://cloudsecurityalliance.org/blog/2026/11/17/csa-star-for-ai-certifications-what-are-they",
-    "cves": [],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-18T06:23:36.881385+09:00",
-    "heat_score": 6.75,
-    "permalink_id": "article-url-2f26582eb7476a6714fc8ed6",
-    "primary_category": "ai_security",
-    "public_article_id": "url:2f26582eb7476a6714fc8ed6",
-    "public_tags": [
-      {
-        "color_family": "cyan",
-        "key": "ai_security",
-        "label": "AI Security"
-      },
-      {
-        "color_family": "neutral",
-        "key": "cloud_security",
-        "label": "Cloud Security"
-      }
-    ],
-    "published_at": "2026-11-17T03:39:05+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "material",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "Cloud Security Alliance Blog",
-    "summary": "The CSA STAR for AI program extends STAR, the largest cloud assurance program in the world, to artificial intelligence. Any organization that develops, orchestrates, or delivers AI services can benefit from completing a STAR for AI certification. These certifications are based on the AI Controls Matrix (AICM), which preserves all controls of the Cloud Controls Matrix (CCM) and adds AI-specific controls covering risks such as adversarial inputs, data poisoning, model integrity, explainabil...",
-    "summary_excerpt": "The CSA STAR for AI program extends STAR, the largest cloud assurance program in the world, to artificial intelligence. Any organization that develops, orchestrates, or delivers AI services can benefit from completing a STAR for AI certification. These certifications are based on the AI Controls Matrix (AICM), which preserves all controls of the Cloud Controls Matrix (CCM) and adds AI-specific controls covering risks such as adversarial inputs, data poisoning, model integrity, explainabil...",
-    "threat_actors": [],
-    "title": "CSA STAR for AI Certifications: What are They?"
-  },
-  {
-    "ai_relevance": "material",
-    "canonical_url": "https://www.rapid7.com/blog/post/etr-rapid7-detected-exploitation-of-cve-2026-90436-against-atlassian-confluence-data-center-n-able-n-central-also-exploited/",
-    "cves": [
-      "CVE-2026-90436"
-    ],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-17T04:53:56.425882+09:00",
-    "heat_score": 11.25,
-    "permalink_id": "article-url-6256f3f2ef1f816bee6e83c9",
-    "primary_category": "ai_security",
-    "public_article_id": "url:6256f3f2ef1f816bee6e83c9",
-    "public_tags": [
-      {
-        "color_family": "cyan",
-        "key": "ai_security",
-        "label": "AI Security"
-      },
-      {
-        "color_family": "cyan",
-        "key": "agentic_security",
-        "label": "Agentic Security"
-      },
-      {
-        "color_family": "neutral",
-        "key": "cloud_security",
-        "label": "Cloud Security"
-      },
-      {
-        "color_family": "red",
-        "key": "ttp",
-        "label": "TTP"
-      },
-      {
-        "color_family": "neutral",
-        "key": "cve",
-        "label": "Vulnerability"
-      }
-    ],
-    "published_at": "2026-11-17T03:14:14+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "primary",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "Rapid7 Blog",
-    "summary": "Overview On November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436 , a critical unsafe reflection vulnerability ( CWE-470 ) in Axis 1.x that allows for unauthenticated remote code execution (RCE). Apache Axis is a Simple Object Access Protocol (SOAP) implementation used for the creation of Java Web services. CISA has assigned CVE-2026-90436 a CVSS score of 9.8 Critical . Since the initial November 6 disclosure, it has transpired that some versions of Atlassian Confluence Data Center and N-able N-central use the affected Axis library and are vulnerable to CVE-2026-90436. Both products require a non-default configuration in order to be vulnerable. CVE-2026-90436 is now being actively exploited in the wild against both known affected products. On November 13, 2026, Rapid7 MDR detected exploitation of CVE-2026-90436 against Atlassian Confluence Data Center in a customer environment. Separately, on November 13, 2026, N-able reported exploitation in the wild against N-central for a vulnerability that strongly correlates to CVE-2026-90436. A proof-of-concept exploit that leverages CVE-2026-90436 and targets N-central was published on November 12, 2026, as part of a series of public zero-day disclosures against N-central. On November 17, 2026, a Metasploit exploit module was released. The module exploits CVE-2026-90436 to achieve unauthenticated remote code execution against vulnerable Atlassian Confluence Data Center instances when “Remote API (XML-RPC & SOAP)” is enabled. On November 18, 2026, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) added CVE-2026-90436 to its Known Exploited Vulnerabilities (KEV) catalog, based on evidence of active exploitation. Rapid7 recommends remediating exposed systems on an emergency basis outside of normal patching cycles. MDR observed exploitation On November 13, 2026, Rapid7's MDR team responded to a surge of alerts firing on the abnormal child processes launched by an Atlassian Confluence server. A review of the Confluence access logs revealed unauthenticated POST requests to /plugins/servlet/soap-axis1/confluenceservice-v2 , each returning an HTTP 500 (Internal Server Error). Despite the error responses, endpoint telemetry showed Confluence's Java process launching Bash and curl as the dedicated confluence service account, within seconds of these requests. The attacker proceeded to run hundreds of hex-encoded shell commands and scripts fetched from temporary Pinggy and Cloudflare Tunnel domains. Each command wrapped its output in labeled delimiters, and carried sequential task IDs, a structure that suggests the use of AI-assisted automated tooling. From this foothold, the attacker enumerated the host, network, Confluence configuration, encryption keys, and database settings. Just over three minutes after the first observed execution, the attackers were authenticating to MySQL with Confluence's own database credentials, querying page bodies, application links, and attachments with names associated with credentials, tokens, VPN configurations, and private keys. The attacker's scripts, likely AI-generated, then targeted files in Confluence's default location for uploaded page attachments ( /var/atlassian/application-data/confluence/attachments/v4/ ), parsed Office documents, searched for credentials, and hunted for payment card numbers, using Luhn checks to filter out false positives. The attacker continued extensive enumeration, mapping various internal services. They used a Confluence application credential to query the internal Atlassian Crowd API for users and group memberships, then ran Impacket's GetNPUsers.py against a domain controller, attempting an AS-REP roasting attack. Although these attempts failed, the access we did observe relied on credentials stored in Confluence, and roughly four hours after the first exploit request, the attacker had acquired a service account credential and began querying a production cloud data warehouse. Approximately twelve hours after the first exploit request, the attacker signed in to Microsoft 365 as an integration service account using legacy authentication from 192.238.253[.]176 . The same address appeared in the hostname of the Pinggy tunnel and in exploit requests observed earlier in the intrusion. Mitigation guidance Prioritize internet-accessible instances with the relevant APIs enabled, and check internal deployments as well. Apply the product-specific actions below, then investigate systems that were exposed for evidence of compromise. Axis 1.x through 1.4 is affected but has reached end of life (EOL) and Apache does not plan to publish a fixed Axis 1.x release. Apache recommends moving to another SOAP engine (for example, Apache Axis 2) or using an Axis 1.x build with this patch applied. Organizations using products that are affected by this issue should follow the product vendor's specific remediation instructions. Atlassian Confluence Data Center Atlassian lists versions 1.x through to 9.x as affected when “Remote API (XML-RPC & SOAP)” is enabled. Version 9.2.28 is the fixed release. The setting has been off by default for new installations since version 3.0. Confluence version 10.x and later removed the feature so are not vulnerable, and Atlassian Cloud is unaffected. Affected users should upgrade to version 9.2.28 or a current unaffected 10.x release. If patching must wait, an administrator can open “General Configuration” and “Further Configuration”, edit the settings, clear “Remote API (XML-RPC & SOAP)”, and save. The change takes effect without restarting Confluence, but integrations using the API may stop working. Follow the Confluence advisory for the latest fixes and mitigation instructions. N-able N-central On-premises administrators should confirm that “Legacy API” is disabled, even on 2026.4 HF2. N-able states that it is off by default, and provides instructions for disabling Legacy API . Its November 13 guidance says hosted environments received temporary protections directly; customers in both hosting models must still follow the vendor's Agent and Probe upgrade guidance. N-able also temporarily disabled the Intune integration as a precaution. Refer to the N-able security update for these responsibilities. Update: On November 16, 2026, N-able released N-central 2026.4 HF3 ( 2026.4.1.39 ) which addresses multiple issues including seventeen new CVEs. The “Legacy API” feature which exposed the vulnerable CVE-2026-90436 Axis attack surface has been disabled in this new release. N-central users should upgrade to N-central 2026.4 HF3 on an emergency basis outside of normal patching cycles. Follow the N-able advisory for the latest fixes and mitigation instructions. IOCs The presence of these IOCs in logs should prompt investigation, but the absence of these addresses does not confirm that an environment was unaffected. Atlassian Confluence Data Center The following IP addresses and domains are associated with observed exploitation of CVE-2026-90436 against Atlassian Confluence Data Center: 192.238.253[.]176 5.133.47[.]243 163.182.68[.]109 104.13.106[.]166 *.trycloudflare[.]com wpefh-192-238-253-176.free.pinggy[.]net webhook[.]site N-able N-central N-able's November 13 incident update lists these IP addresses as IOCs for N-central customers who had not disabled Legacy API. 157.20.241[.]16 139.99.69[.]109 79.76.51[.]56 The vendor's update also lists associated URLs for use in compromise assessment. Updates November 16, 2026: Initial publication. November 17, 2026: Updated Remediation section for N-central. November 17, 2026: Added the MDR observed exploitation section and updated IOCs. November 19, 2026: Added CISA KEV addition to the Overview section, and linked the Metasploit module .",
-    "summary_excerpt": "Overview On November 6, 2026, the Apache Software Foundation disclosed CVE-2026-90436 , a critical unsafe reflection vulnerability ( CWE-470 ) in Axis 1.x that allows for unauthenticated remote code execution (RCE). Apache Axis is a Simple Object Access Protocol (SOAP) implementation used for the creation of Java Web services. CISA has assigned CVE-2026-90436 a CVSS score of 9.8 Critical . Since the initial November 6 disclosure, it has transpired that some versions of Atlassian Confluence Data Center and N-able N-central use the affected Axis library and are vulnerable to CVE-2026-90436. Both",
-    "threat_actors": [],
-    "title": "Rapid7 Detected Exploitation of CVE-2026-90436 against Atlassian Confluence Data Center, N-able N-central also Exploited"
-  },
-  {
-    "ai_relevance": "primary",
-    "canonical_url": "https://cloudsecurityalliance.org/blog/2026/11/18/the-ai-threat-landscape-in-2026-what-you-need-to-know",
-    "cves": [],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-18T22:37:55.302499+09:00",
-    "heat_score": 6.75,
-    "permalink_id": "article-url-9425a739a0cd5fc53d994771",
-    "primary_category": "ai_security",
-    "public_article_id": "url:9425a739a0cd5fc53d994771",
-    "public_tags": [
-      {
-        "color_family": "cyan",
-        "key": "ai_security",
-        "label": "AI Security"
-      }
-    ],
-    "published_at": "2026-11-17T03:11:54+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "material",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "Cloud Security Alliance Blog",
-    "summary": "Artificial intelligence is changing cybercrime, but not necessarily by creating new types of attacks. Instead, AI is making familiar threats faster, cheaper, and easier to carry out. Phishing, identity fraud, credential theft, and attacks on software systems can now happen on a much larger scale. They used to require much bigger teams. That is the central finding of The AI Threat Landscape, a 2026 whitepaper by Ensar Seker, CISO of SOCRadar. It draws on dark-web monitoring, tests of unde...",
-    "summary_excerpt": "Artificial intelligence is changing cybercrime, but not necessarily by creating new types of attacks. Instead, AI is making familiar threats faster, cheaper, and easier to carry out. Phishing, identity fraud, credential theft, and attacks on software systems can now happen on a much larger scale. They used to require much bigger teams. That is the central finding of The AI Threat Landscape, a 2026 whitepaper by Ensar Seker, CISO of SOCRadar. It draws on dark-web monitoring, tests of unde...",
-    "threat_actors": [],
-    "title": "The AI Threat Landscape in 2026: What You Need to Know"
-  },
-  {
-    "ai_relevance": "none",
-    "canonical_url": "https://therecord.media/italian-regulator-fines-meta-886-million-privacy",
-    "cves": [],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-17T03:23:03.630921+09:00",
-    "heat_score": 6.75,
-    "permalink_id": "article-url-84f1aaee8f24b3680ab9cfa6",
-    "primary_category": "other",
-    "public_article_id": "url:84f1aaee8f24b3680ab9cfa6",
-    "public_tags": [],
-    "published_at": "2026-11-17T03:05:00+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "material",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "The Record",
-    "summary": "The crackdown on Meta’s Facebook platform involved the company’s alleged use of its “camera roll” suggestions option, launched in 2023, to browse Android users’ photo galleries to recommend posts they could enhance with personal photos and videos.",
-    "summary_excerpt": "The crackdown on Meta’s Facebook platform involved the company’s alleged use of its “camera roll” suggestions option, launched in 2023, to browse Android users’ photo galleries to recommend posts they could enhance with personal photos and videos.",
-    "threat_actors": [],
-    "title": "Italian regulator fines Meta $886 million for violating data privacy law"
-  },
-  {
-    "ai_relevance": "primary",
-    "canonical_url": "https://www.theregister.com/os-platforms/2026/11/16/ubuntu-gets-ai-generated-security-fixes-for-those-feeling-brave/5310139",
-    "cves": [],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-17T03:38:22.679476+09:00",
-    "heat_score": 6.75,
-    "permalink_id": "article-url-e582aa48fb7c45e17d716900",
-    "primary_category": "ai_security",
-    "public_article_id": "url:e582aa48fb7c45e17d716900",
-    "public_tags": [
-      {
-        "color_family": "cyan",
-        "key": "ai_security",
-        "label": "AI Security"
-      }
-    ],
-    "published_at": "2026-11-17T03:01:00+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "material",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "The Register Security",
-    "summary": "Opt-in Edge archive gives Pro subscribers early access before full testing, while normal updates remain human-validated",
-    "summary_excerpt": "Opt-in Edge archive gives Pro subscribers early access before full testing, while normal updates remain human-validated",
-    "threat_actors": [],
-    "title": "Ubuntu gets AI-generated security fixes for those feeling brave"
-  },
-  {
-    "ai_relevance": "none",
-    "canonical_url": "https://www.huntress.com/blog/cve-2026-84869-screenconnect-technician-exploitation",
-    "cves": [
-      "CVE-2026-84869"
-    ],
-    "document_form": "single_story",
-    "first_seen_at": "2026-11-17T09:37:14.298059+09:00",
-    "heat_score": 11.25,
-    "permalink_id": "article-url-fd8cd66eade2546fc82f5dc5",
-    "primary_category": "vulnerability",
-    "public_article_id": "url:fd8cd66eade2546fc82f5dc5",
-    "public_tags": [
-      {
-        "color_family": "neutral",
-        "key": "vulnerability",
-        "label": "Vulnerability"
-      }
-    ],
-    "published_at": "2026-11-17T03:00:00+09:00",
-    "published_at_future_suppressed": false,
-    "security_relevance": "primary",
-    "seen_in_kev": false,
-    "source_class": "topic_rss",
-    "source_name": "Huntress Blog",
-    "summary": "Huntress confirmed CVE-2026-84869 exploitation against MSP technicians via ScreenConnect. See the attack chain, IOCs, and how to protect your team.",
-    "summary_excerpt": "Huntress confirmed CVE-2026-84869 exploitation against MSP technicians via ScreenConnect. See the attack chain, IOCs, and how to protect your team.",
-    "threat_actors": [],
-    "title": "CVE-2026-84869 in ScreenConnect Exploited to Run Malicious Files on MSP Technician Accounts"
   }
 ]
