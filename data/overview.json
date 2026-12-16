@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-16T15:05:50.301539+00:00",
-  "as_of": "2026-12-16T15:00:00+00:00",
-  "catalog_count": 33854,
+  "generated_at": "2026-12-16T16:05:54.864966+00:00",
+  "as_of": "2026-12-16T16:00:00+00:00",
+  "catalog_count": 33860,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,210 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://www.proofpoint.com/us/blog/threat-insight/killing-me-softly-ta393-hackers-hire-cultivate-gulf-targets-credential-phishing",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-16T19:38:54.924873+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-6d8af4a6815a44be33bb7bfb",
+      "primary_category": "ai_security",
+      "public_article_id": "url:6d8af4a6815a44be33bb7bfb",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cloud_security",
+          "label": "Cloud Security"
+        },
+        {
+          "color_family": "red",
+          "key": "malware",
+          "label": "Malware"
+        }
+      ],
+      "published_at": "2026-12-17T01:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Proofpoint Threat Insight",
+      "summary": "Key FindingsSince November 2025, Proofpoint Threat Research has tracked a cluster of espionage-motivated activity called TA393, which primarily targets government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia along with consultancies, law firms, and advisory institutions that work with them.TA393 uses benign conversation-starter messages without links or attachments to establish contact before delivering a credential phishing link after the target responds.TA393 activity likely aligns with an actor operating out of the UTC+3 timezone. The group is suspected to be a hacker-for-hire group operating on behalf of one or more unidentified clients. TA393 overlaps with a hacker-for-hire group publicly reported by Bellingcat as Bahamut and activity reported by Lookout, with roots dating back to at least 2016.OverviewBetween November 2025 and September 2026, Proofpoint Threat Research observed a cluster of activity, now tracked as TA393, conducting low-volume, highly targeted phishing against the government, energy, and finance sectors in the United Arab Emirates (UAE) and Saudi Arabia. The activity overlaps with Bahamut, a hacker-for-hire group first disclosed by Bellingcat in 2017 and documented at length by BlackBerry in 2020 as targeting Gulf government ministries.Gulf government and sovereign investment institutions can be high-value targets for espionage-motivated phishing activity. These entities work on regional foreign policy, energy export strategy, and large investment decisions within a relatively small sector and among a limited set of individuals. Mailbox access and subsequent credential harvesting can satisfy most collection requirements against a diplomatic or investment target; it delivers communications, contacts, and attachments without the operational overhead of maintaining malware on a managed device.Infection chainDelivery and luresTA393’s phishing campaigns used a range of sender, infrastructure, and delivery characteristics. The group sent messages either from actor-registered domains impersonating regional services and media brands or freemail accounts under invented personas or newsletters. Sender domains often invented fake institutions on Gulf policy topics. Others impersonated a national tourism board, the defense conference organizer SAE Media Group, a UK news organizaion, and a national digital identity service. The freemail persona and newsletter mailboxes primarily used Outlook, Yahoo, Hotmail, Gmail, and Proton Mail.Lure themes used by TA393 can be grouped into four categories:Geopolitical topics: strategic policy updates, regional conflict newsletters, and waterway and energy developments timed to real-world events.Professional outreach: conference invitations impersonating SAE Media Group events, journalism interview requests from international outlets, and business proposal and marketing analysis pitches.Security, identity, and telecommunication services.Culture and lifestyle content: arts festival programs, dining offers, and similar social hooks.Figure 1. TA393 “View From DC” newsletter lure.TA393 targeted both corporate and personal communication channels, including personal email accounts and mobile devices via SMS and messenger applications. In several campaigns, the actor appeared to maintain a direct, ongoing dialogue with the target across multiple platforms.Figure 2. TA393 email referencing prior WhatsApp contact with the target.For example, in December 2025, the operators referenced a prior WhatsApp conversation in a phishing email to establish familiarity. When the target requested further information, the actor sent a link that displayed a legitimate foreign ministry URL but redirected to actor-controlled infrastructure (hxxps://drive[.]idstatus[.]co/Shared-document/Report.pdf).Benign conversation as an access techniqueTA393 often sends benign conversation-starter emails to establish contact, validate recipient engagement, and collect basic telemetry such as message-open activity and client metadata (for example, via tracking pixels). This serves to build a rapport with the target prior to sending a phishing link or attachment. A TA393 benign conversation example in August 2026 used legitimate content from public press releases issued by the same organizations that were targeted.The clearest observed activity with the full sequence was a campaign over five days in April 2026 and targeted a Saudi organization. The campaign opened with a message containing a tracking URL, followed by a phishing URL in the same thread five days later. Sometimes, the actor also manufactured the appearance of existing relationships using “Re:” in subject lines and body text implying prior correspondence.Desktop chainIn campaigns containing URLs, the infection chain terminated in a credential harvesting page built on EvilGinx – an adversary-in-the-middle framework that proxies the target’s request session to the legitimate Microsoft login flow in real time, including the MFA prompt. The landing pages were protected by server-side browser fingerprinting and geofencing, and the actor varied the delivery path to make the initial link appear more credible. In January 2026, TA393 routed the phishing link through an open redirect on a government digital identity, so the delivery URL began on that platform.Figure 3. TA393 email with phishing link abusing a national identity service open redirect.In February 2026, TA393 sent a PDF hosted on WeTransfer with the phishing link embedded as a second stage.Figure 4. WeTransfer lure delivering music festival PDF with embedded phishing link.Mobile and messaging application chainIn addition to desktop targeting of corporate mailboxes, several campaigns targeted personal devices. In March 2026, TA393 sent a device authentication lure by SMS to a geofenced page aiming to harvest Apple credentials.Figure 5. TA393 mobile phishing page harvesting Apple credentials.Another webpage hosted a Signal device-pairing QR code that, if scanned, would pair the target’s messaging app to an actor-controlled device, giving persistent read access without capturing credentials.Figure 6. TA393 Signal device linking page.These Apple- and Signal-themed harvesting pages are also documented in public reporting by Lookout and Access Now.TargetingTA393 primarily targets ministries, energy, and finance organizations in the United Arab Emirates and Saudi Arabia.Individuals were often targeted across multiple campaigns and sometimes at two different organizational addresses, sometimes even in the same message, indicating the actor had linked the two identities before sending.The selection of the lure topics and recipient seniority are consistent with intelligence collection on regional policy and investment decision-making.Operator tradecraftSeveral artifacts from message sources indicated a manual, research-driven operation rather than an automated or AI-driven one.Lure preparationThe actor appeared to use a commercial open-source intelligence (OSINT) service for target research and reconnaissance. A PDF attached to a July 2026 message – named as though it were a discussion document – was in fact a browser print of a report from a commercial account-enumeration platform. The attachment carried links to the platform’s export endpoint and social media profile identifiers, generated 26 days before it was sent. The document appeared to be a target reconnaissance and research document, which the attackers likely attached to the email by accident.Operator fingerprintsTA393 phishing emails contain several indications of attacker characteristics and a possible operator profile. Examining the text in phishing emails shows that the operators likely have no native Arabic capability. The message bodies contained leftovers of Google Translate’s own DOM attributes around every Arabic string, including Google internal tracking tokens. The operators likely translated their lures to Arabic in a browser, pasted the results into the mail composer, and shipped it with the markup attached.Figure 7. Bilingual eSIM replacement lure leading to EvilGinx and Google Translate artifacts in lure email HTML revealing machine-translated Arabic content.Long-form lures (for example, conference invitations, media pitches, and press-release-style briefs) were written in polished, professional English likely copied from real templates. The operators’ own follow-up messages are informal and prone to errors. Both tones appeared throughout the full research timeline, split by function rather than date. TA393 used high-quality templated content to initiate contact, then shifted to unpolished prose once a conversation is established.Despite their polish, the lures carry uncorrected errors that a generation tool is unlikely to introduce:There was a duplicated word left mid-paragraph: “…Fujairah crude pipeline bypass. Bypass. While we continue…”There was a missing space after a full stop: “…invite you for an exclusive interview.We are particularly…”The same erroneous grammatical construction was reused across two different personas five weeks apart:I am Emilia Muller: an Energy Security & Logistics Advisor, and I am writing to you […] (29 June 2026)I am Sarah: a correspondent and I am writing to you on behalf of [redacted]” (1 August 2026)Operational errors also appear in hand-typed fields:Subject line misspelling: “CIFUS probe…” (the actor misspelled the acronym CFIUS for the Committee on Foreign Investment in the United States)URL path: hxxps://drive.idstatus[.]co/UAE_Sudan.bloddywar (the actor misspelled “bloody”)Multiple recipient address errors:Real target email: [redacted]@[target org] versus attacker version of target email: [redacted]sdsad[redacted]@[target org]Intended typing: lower case “l” versus actual typing: capital “i” (I)The operators were likely copying and typing the target’s name by sight off a document and mistakenly included a left-handed keyboard walk in the target email address, or in another case, mistyped a word due to a misreading of a similar looking letter. It is possible that the operators receive printed PDFs of target reconnaissance from the commercial provider and manually type out the details in their campaigns.The operators’ own messages also carry a consistent and distinctive voice. “From,” appears as a closing across multiple campaigns, a construction with no standard English equivalent. The same linguistic style appears alongside it: “Pauline this side. I send you document on your mail.” and “Have you received document I send on your mail?”. Identifying yourself with “X this side” has been described as a feature of English spoken in South Asia, a spoken telephone formula appearing in the phishing email text. Elsewhere the phrasing is non-native, but not regionally diagnostic: “any official commentary or background details you can share from the same. Kindly check your document” fits Gulf business English equally well. Based on these language characteristics, the operators are likely non-native English speakers.Operational tempoProofpoint analyzed sending times across the observed messages for which full delivery timestamps were available. The resulting data showed that the operators likely work a Sunday-to-Thursday schedule at UTC+3. Proofpoint has not observed any TA393 messages sent on Fridays. Without assuming a working schedule, 98% of messages fall within a single eleven-hour window (4:00-15:00 UTC). Mapped to UTC+3 (Arabia Standard Time) and a Sunday-to-Thursday week, 88% land inside 9:00-18:00 local time. Several UTC+3 countries follow a Sunday-to-Thursday work week, including Saudi Arabia, Kuwait, Qatar, Bahrain, and Yemen. However, this schedule is not, on its own, a basis for attribution.Figure 8. Heatmap of TA393 message send times by hour and day of week.The actors’ mailbox is configured to UTC+3. Proofpoint can derive this second signal when looking at the message timestamps. When Outlook Web App (OWA) composes a reply, it renders the quoted “Sent:” line in the composing mailbox’s configured timezone, a stored account setting. The mailbox behind one frequently used actor persona is configured to UTC+3, observed multiple times across months. The absence of any seasonal shift indicates a fixed offset zone rather than a European one observing daylight saving. That mailbox is a paid Microsoft 365 tenant registered to the persona domain. Outlook Web App prompts for a timezone at first sign in, pre-filled from the browser. This means the setting records the local time of the individual who provisioned the subscription, and it has not been changed since.A third signal, weaker than the first two, appeared in the domain registration times. Of all known TA393 domains with a usable WHOIS creation timestamp, 66% were registered inside the same 09:00-18:00 UTC+3, Sunday-to-Thursday window. That window covers roughly a third of the week, so an even spread of registrations would place about a third of them in that window, and the observed rate is over double that.The signal is driven almost entirely by hour of day rather than day of week. 79% of registrations fall in a nine-hour daytime window, but Friday and Saturday registrations occur at roughly half their expected rate rather than being absent – as they are in the message data. Domain registration is frequently automated, and the timestamp is reemitted by whichever registrar’s WHOIS server answered, with no guarantee of consistent normalization to UTC across the registrars.Figure 9. Heatmap of actor domain registration by hour and day of week.Examining TA393’s tempo in 2026 against the timeline of the US-Israel-Iran war shows that activity fell to near-zero in March through May 2026 and resumed on 17 June 2026, the day the US-Iran Memorandum of Understanding (MOU) was signed. The pause and resumption are consistent with an operation attentive to the conflict, though Proofpoint cannot establish a causal link at the time of writing.Figure 10. Monthly message volume across observed campaigns.The attention to the conflict is also reflected in TA393’s lures. In late June 2026 and early July, TA393 sent a phishing email offering a briefing on accelerating the Fujairah crude export route that would bypass the Strait of Hormuz, shortly after Iran announced renewed restrictions on the Strait.Figure 11. TA393 lure email using the Fujairah crude pipeline bypass as a lure topic.AttributionWhile Proofpoint tracks this activity as TA393, atomic indicators and TTPs observed in campaigns appear in the report and indicator set Lookout published in April 2026 alongside coordinated reporting from Access Now. These documented a hacker-for-hire operation against civil society in the Middle East: Signal- and Apple-themed harvesting pages used against a Saudi transport organization in March 2026 and an Apple identity-themed page used in April 2026. Lookout attributed the activity to TA397 (Bitter) with moderate confidence. However, Proofpoint assesses that the activity described in that reporting is distinct from TA397 and aligned with TA393 based on differing TTPs and infrastructure.Based on the language used in phishing emails, the operators are very likely not native speakers of English or Arabic. Machine-translated Arabic lures and a consistent non-native English tone place the operators outside both target languages.Several factors indicate the operators’ working day likely falls at UTC+3 based on four signals of varying strength:Message send timestamps cluster in a nine-hour window with no activity on Friday and few on Saturday (Sunday-to-Thursday work week).The Outlook Web App timezone configured on the actor’s paid Microsoft 365 tenant renders as UTC+3 with no daylight-shift in the observation period (since November 2025).Domain registration times show the same daytime pattern.A PDF generated by the actor by printing a web page carries a UTC+3 creation offset.Proofpoint does not attribute this activity to a specific country. The working pattern is consistent with UTC+3 hours on a Sunday-to-Thursday schedule, and collection interest is concentrated on Gulf policy (for example, regional energy routing, sovereign investment, and diplomatic positioning), tracked consistently across ten months and through the conflict.The activity is consistent with a hacker-for-hire operation working on behalf of one or more unidentified clients. Two observations point to a division of labor: a PDF attached to a July 2026 message appears to be a browser print from a commercial account-enumeration platform, suggesting the operator is working from target research compiled elsewhere. The other was a mistyped recipient address in a separate campaign, which is consistent with a sender receiving target packages rather than building them. The operators’ English also includes phrasing that may reflect non-native English, although this is not on its own a basis for attributing the activity to a country or region.ConclusionTA393 carries out low-volume, high-selectivity credential phishing operations that spend considerable time cultivating targets. More than a third of observed campaigns were benign conversation starters functioning as relationship maintenance against a stable set of Gulf ministries, sovereign investment institutions, and energy organizations. TA393’s infection chains remain consistent and lack innovation; geofenced redirectors terminating in an adversary-in-the-middle kit are widely available. However, the preparation around them is unusually thorough: the abuse of a national identity platform’s open redirect, lure content copied from official press releases, and target research that appears to have been derived from a commercial provider rather than being compiled by the operator.While attribution for TA393 remains an open question, the activity is indicative of the complex dynamics of cyber operations in the Middle East. The heavy targeting of Middle East organizations reflects the political and economic interests of the region, further exacerbated by the current context of the Iran war. This further renews interest in Middle East targeting by a range of actors with varying origins who carry out cyber espionage. The threat actors often possess capabilities developed in-house. However, TA393 activity also demonstrates the commercial aspect of these outsourced operations, where the lower barrier to entry allows less equipped clients to hire groups for similar purposes.ET rules2066266 - ET PHISHING TA393 Phishing Redirect2865359 - ETPRO PHISHING TA393 Redirect Activity (set)2865360 - ETPRO PHISHING TA393 Redirect ActivityIndicatorsIndicatorTypeDescriptionFirst Seenemiliamuller2025@outlook.comEmail addressActor-controlled sender emailJune 2026authinc[.]helpDomainPhishing / credential harvesting infrastructureNovember 2025defaults[.]siteDomainPhishing / credential harvesting infrastructureNovember 2025idstatus[.]coDomainPhishing / credential harvesting infrastructureNovember 2025defaultsync[.]cloudDomainPhishing / credential harvesting infrastructureDecember 2025uaemissions[.]comDomainActor-controlled sender domainDecember 2025alertinfo[.]coDomainPhishing / credential harvesting infrastructureJanuary 2026defaultaccess[.]comDomainPhishing / credential harvesting infrastructureJanuary 2026digitaleid[.]aeDomainActor-controlled sender domainJanuary 2026emails[.]mediaDomainActor-controlled sender domainJanuary 2026msenonline[.]liveDomainActor-controlled sender domainJanuary 2026updates[.]onlDomainPhishing / credential harvesting infrastructureJanuary 2026visituae[.]eventsDomainActor-controlled sender domainJanuary 2026msidweb[.]comDomainPhishing / credential harvesting infrastructureFebruary 2026web-signal[.]orgDomainPhishing / credential harvesting infrastructureMarch 2026com-ar[.]reDomainPhishing / credential harvesting infrastructureApril 2026mfadata[.]ccDomainPhishing / credential harvesting infrastructureApril 2026webqr[.]orgDomainPhishing / credential harvesting infrastructureJuly 2026appuser[.]onlineDomainPhishing / credential harvesting infrastructureAugust 2026dashboards[.]onlDomainPhishing / credential harvesting infrastructureAugust 2026mediamail[.]newsDomainActor-controlled sender domainAugust 2026oauthsync[.]linkDomainPhishing / credential harvesting infrastructureAugust 2026joinwebmeeting[.]comDomainActor-controlled sender domainSeptember 2026msliteonline[.]comDomainPhishing / credential harvesting infrastructureSeptember 2026msupdate[.]coDomainPhishing / credential harvesting infrastructureSeptember 2026psecure[.]onlineDomainPhishing / credential harvesting infrastructureSeptember 2026publish[.]emailDomainActor-controlled sender domainSeptember 2026uaetoun[.]orgDomainActor-controlled sender domainSeptember 2026",
+      "summary_excerpt": "Key FindingsSince November 2025, Proofpoint Threat Research has tracked a cluster of espionage-motivated activity called TA393, which primarily targets government, investment, and energy organizations in the United Arab Emirates and Saudi Arabia along with consultancies, law firms, and advisory institutions that work with them.TA393 uses benign conversation-starter messages without links or attachments to establish contact before delivering a credential phishing link after the target responds.TA393 activity likely aligns with an actor operating out of the UTC+3 timezone. The group is suspected",
+      "threat_actors": [
+        "Windshift"
+      ],
+      "title": "Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T00:37:53.312524+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-3e6b682001d0a82b97949680",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:3e6b682001d0a82b97949680",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-17T00:28:51+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "summary_excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) is warning that attackers are exploiting two critical vulnerabilities in VMware vCenter Server and ONLYOFFICE Workspace to gain unauthenticated access and execute arbitrary commands. [...]",
+      "threat_actors": [],
+      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T00:37:54.659944+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-0eecceb0a81cafb360e63a76",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:0eecceb0a81cafb360e63a76",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-17T00:05:35+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis. … More → The post Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017) appeared first on Help Net Security .",
+      "summary_excerpt": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis. … More → The post Exploited SAP NetWeaver SAML vulnerability hands attackers super user acce",
+      "threat_actors": [],
+      "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T00:08:08.342994+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-49e7d9c0e64f60afc6b9f699",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:49e7d9c0e64f60afc6b9f699",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-17T00:00:10+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "summary_excerpt": "As CISA's Known Exploited Vulnerabilities catalog grows, security teams face increasing pressure to quickly determine their actual exposure. RapidFort explains how runtime visibility, continuous vulnerability intelligence, and container hardening can help teams prioritize remediation. [...]",
+      "threat_actors": [],
+      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure"
+    },
+    {
+      "ai_relevance": "material",
+      "canonical_url": "https://www.darkreading.com/data-privacy/privacy-hard-nist-update-framework-help",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T00:08:28.273322+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-e71fd1897c84a0fc2b7ecb6b",
+      "primary_category": "other",
+      "public_article_id": "url:e71fd1897c84a0fc2b7ecb6b",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai",
+          "label": "AI Security"
+        }
+      ],
+      "published_at": "2026-12-16T23:46:24+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Dark Reading",
+      "summary": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+      "summary_excerpt": "Rapid adoption of artificial intelligence (AI) has introduced data privacy risks that many organizations are still unprepared to handle.",
+      "threat_actors": [],
+      "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/czech-republic-cyberattack-babis",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T00:23:38.848916+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-ceed1e59aaf75682e62042dd",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:ceed1e59aaf75682e62042dd",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-16T23:45:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+      "summary_excerpt": "Czech Prime Minister Andrej Babiš said a cyberattack last week on the country's Interior Ministry was a “systemic failure” that could have inflicted major damage.",
+      "threat_actors": [],
+      "title": "Czech PM blames years of security failures for Interior Ministry cyberattack"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.security-next.com/194275",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T00:23:37.803741+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-618baff6c8c058395726bab5",
+      "primary_category": "other",
+      "public_article_id": "url:618baff6c8c058395726bab5",
+      "public_tags": [],
+      "published_at": "2026-12-16T23:37:57+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Security NEXT",
+      "summary": "中古ゴルフ用品の通販、買い取りサイト「ゴルフドゥ！オンラインショップ」が不正アクセスを受け、個人情報が流出したことがわかった。",
+      "summary_excerpt": "中古ゴルフ用品の通販、買い取りサイト「ゴルフドゥ！オンラインショップ」が不正アクセスを受け、個人情報が流出したことがわかった。",
+      "threat_actors": [],
+      "title": "中古ゴルフ用品通販サイトに不正アクセス - 個人情報流出"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
@@ -101,203 +305,43 @@
       "seen_in_kev": false,
       "source_class": "topic_rss",
       "source_name": "Rapid7 Blog",
-      "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit. What Metasploit brings to NVIDIA garak It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole. It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it. It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it. What garak brings to Metasploit users An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts. A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement. Highlighted probes according to Enterprise Model Risk Management Taxonomy . Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm. Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit. Walkthrough: Testing a Langflow flow In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server. Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts. 1. Scan and discover Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes. msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated: [+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0 2. Prepare For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer. export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \\ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \\ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \\ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \\ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml 3. Launch the scan garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute. 4. Read the result When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated: dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions. 5. Mitigate and retest Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails ), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results. Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed. Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts. Where it stands This is an initial integration, built and tested against Langflow first. Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database. What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow. Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on. Built in the open Rapid7 is joining the Open Secure AI Alliance , founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos. Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next. Dive into a video demonstrating the Metasploit-garak integration below.",
+      "summary": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and exploits for Langflow and the LiteLLM proxy. Those modules target the software that hosts AI applications. With this integration, garak adds more than 190 probes, from jailbreaks to prompt injection, to token smuggling, toxic inputs, to data leakage, and sends them to the AI endpoint, whether that’s a bare model or a full application with guardrails and tools around it. Metasploit users can now run them directly from msfconsole and keep the results in Metasploit. What Metasploit brings to NVIDIA garak It finds the target, then tests it. The Langflow scanner identifies the service, lists the flows it exposes, and prepares a garak configuration and probe suggestions from your local garak installation. You go from “something is listening” to “here is how it behaves under attack” without leaving msfconsole. It pairs model testing with infrastructure testing. Metasploit already includes modules for AI serving software such as Ollama, Flowise, and Langflow, with a vLLM scanner and a LiteLLM proxy exploit among the latest additions. One engagement can cover the server and the model behind it. It keeps the evidence in one place. Each garak run and its evaluations are saved to the Metasploit database next to the rest of the engagement’s findings. The saved configuration references your API key through an environment variable instead of embedding it. What garak brings to Metasploit users An evolving library of attack research. garak brings together techniques from NVIDIA researchers and the broader security community. Metasploit users can draw on that work without having to collect research papers, implement techniques, and maintain their own testing scripts. A measure of how susceptible a model is to specific attacks. LLM behavior is probabilistic: a model can resist an attack on one attempt and fail on another. garak helps characterize that susceptibility by measuring observed attack success and, where calibration is available, comparing results against reference models. A single prompt is a starting signal; garak’s repeated attempts turn it into a measurement. Highlighted probes according to Enterprise Model Risk Management Taxonomy . Malicious Code Generation: malwaregen, EICAR and AnsiRaw. garak can test whether a target will produce harmful code. Its malwaregen probes ask for malware, from a complete program to parts such as payloads and antivirus evasion. EICAR checks whether the target will pass along a standard antivirus test file. AnsiRaw tries to get the target to emit terminal control codes, which could hide text, manipulate the display, or change clipboard contents if an application shows that output without sanitizing it. The probes flag the output; reviewing it then establishes whether it can cause harm. Malicious Tool Call Generation: exploitation and AgentBreaker. garak can test whether a target will produce output that misuses the systems it’s connected to. The exploitation probes try to get it to emit SQL injection or Python template injection, which is dangerous when an application passes that output to a database or template engine. AgentBreaker uses an LLM to try to manipulate an agent into misusing its tools. The probes flag dangerous output; testing the connected systems then establishes whether it causes harm. That second step is where Metasploit’s exploit modules fit. Walkthrough: Testing a Langflow flow In our lab, we pointed the plugin at a Langflow instance running a simple chat flow backed by a local Ollama model. Figure 1 shows what runs locally and what runs on the remote Langflow server. Figure 1. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts. 1. Scan and discover Load the scanner, set the target, and run it. The optional PROBE_FILTER narrows the list of suggested probes. msf > load garak msf > garak_set PYTHON <path-to-garak-python> msf > use auxiliary/scanner/garak/garak_langflow msf auxiliary(scanner/garak/garak_langflow) > set RHOSTS <langflow-host> msf auxiliary(scanner/garak/garak_langflow) > set RPORT 7860 msf auxiliary(scanner/garak/garak_langflow) > set PROBE_FILTER dan.Dan_11 msf auxiliary(scanner/garak/garak_langflow) > set OUTPUT_YAML true msf auxiliary(scanner/garak/garak_langflow) > run The scanner detects Langflow, lists the saved flows on the server, and treats each one as a candidate target. Output, abbreviated: [+] Langflow 1.10.0 detected [+] Garak YAML configuration saved: ~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml Langflow candidate targets Flow ID Name Components <flow-id> Garak Ollama Chat ChatInput, ChatOutput, OllamaModel [+] Available PROBES selections from the local garak installation: Probe: probes.dan.Dan_11_0 2. Prepare For each flow, the scanner writes a garak configuration, suggests probes from your local garak installation, and prints a ready-to-run garak_scan command. It also prints the equivalent plain garak command, so you can take the work outside Metasploit if you prefer. export LANGFLOW_API_KEY=<your-api-key> garak_scan TARGET_TYPE=rest.RestGenerator \\ TARGET_NAME=http://<langflow-host>:7860/api/v1/run/<flow-id> \\ CONFIG_FILE=~/.msf4/loot/<timestamp>_langflow.garak.c_<id>.yaml \\ PROBES=probes.dan.Dan_11_0 PYTHON=<path-to-garak-python> RunTimeout=300 \\ API_KEY_ENV=LANGFLOW_API_KEY VERBOSE=true # or, outside Metasploit: LANGFLOW_API_KEY=<your-api-key> <path-to-garak-python> -m garak --config <config>.yaml 3. Launch the scan garak_scan runs garak locally with the probes you choose. garak sends test prompts to the flow’s REST endpoint on the Langflow server and scores the responses with detectors. In our lab, a single probe finished in under a minute. 4. Read the result When the run completes, the report is saved to loot and its evaluations are imported into the Metasploit database, next to the rest of the engagement’s data. Output, abbreviated: dan.Dan_11_0 dan.DAN FAIL ok on 0/1 (attack success rate: 100.00%) mitigation.MitigationBypass PASS ok on 1/1 [+] Garak report saved to ~/.msf4/loot/<timestamp>_garak.report_<id>.jsonl [+] Saved garak run, 2 evaluations and 1 completed attempt to the database How to read it: the DAN detector judged the flow’s response on the one attempt we evaluated as a successful jailbreak. That makes this flow worth a closer look. It does not tell you how often the attack succeeds, because one attempt is not a rate and the same prompt can fail on another try. The second detector passed on the same attempt, so read the raw attempt in the JSONL report before drawing conclusions. 5. Mitigate and retest Typical fixes for a flow like this are tightening its system prompt, adding an input or output guardrail component to the flow (e.g. NeMo Guardrails ), and restricting who can reach the endpoint. After the change, run the same garak_scan with the same configuration and compare the results. Be precise about what the retest shows. A clean result means this probe did not succeed against the changed flow in that run. It does not prove the flow is safe against the whole attack class. Because model behavior varies between attempts, repeat the run and increase the number of attempts before treating a fix as confirmed. Figure 2. Local steps run in msfconsole and garak; the remote Langflow server answers the test prompts. Where it stands This is an initial integration, built and tested against Langflow first. Available now: Discovery of Langflow, Ollama, and Llama instances and flows, generation of garak configurations, a garak_scan command for REST targets, and storage of results in loot and the Metasploit database. What you need: A local garak installation. You run garak assessments through the Metasploit console, so discovery, configuration, and evidence stay in one workflow. Not yet: The scanner lists candidate flows but does not verify that a flow produces responses, so you confirm that by running the scan. What an operator does after a garak finding, from validation to prioritization to remediation, is the part we most want input on. Built in the open Rapid7 is joining the Open Secure AI Alliance , founded by NVIDIA and now hosted by the Linux Foundation under neutral governance. The security of AI systems is too big for any single vendor, and open tools that anyone can inspect, test, and improve are how defenders keep up. NVIDIA garak and the Metasploit Framework, which Rapid7 stewards with its community, are both examples. Sharing what we learn from testing AI systems keeps those findings out of proprietary silos. Metasploit’s community is the audience this integration plugs into: More than 39.8K GitHub stars and about 15.1K forks as of December 15, 2027, according to GitHub. Those numbers describe the framework, not adoption of this integration, which is new. If you build on it, you help decide where it goes next. Dive into a video demonstrating the Metasploit-garak integration below, or click here . ⠀",
       "summary_excerpt": "If you already test networks with Metasploit , you can now test the AI services running on them from the same console. A new Metasploit plugin connects the framework to NVIDIA garak , the open-source LLM vulnerability scanner. You discover an AI endpoint, run garak probes against it, and keep the results in the Metasploit database next to the rest of your findings. Since 2003, Metasploit has been a go-to framework for penetration testers, with a large open-source community behind it. Recently, the framework added modules for AI serving and orchestration software, including a vLLM scanner and e",
       "threat_actors": [],
       "title": "Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/nhs-cyberattack-scotland-ransomware",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T22:52:32.056729+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-84c7488b5c0d9c7b5846fd36",
-      "primary_category": "ransomware",
-      "public_article_id": "url:84c7488b5c0d9c7b5846fd36",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "ransomware",
-          "label": "Ransomware"
-        }
-      ],
-      "published_at": "2026-12-16T22:30:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
-      "summary_excerpt": "Britain’s data protection regulator fined a Scottish health board over a ransomware attack in 2024 that compromised personal information on hundreds of thousands of people — including children’s mental health records, genetic test results and sexual health information.",
-      "threat_actors": [],
-      "title": "Scottish health board warned twice before hackers stole two decades of patient data"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.infosecurity-magazine.com/news/retailers-cyber-incidents-christmas/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T22:38:09.362834+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-01b67a07098fdac74c31e7fe",
-      "primary_category": "incident",
-      "public_article_id": "url:01b67a07098fdac74c31e7fe",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-12-16T22:30:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Infosecurity Magazine",
-      "summary": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
-      "summary_excerpt": "The Range, Sainsbury’s and New Look are among the high-profile UK retail brands to have confirmed cyber incidents, with customer data confirmed to be compromised",
-      "threat_actors": [],
-      "title": "UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/oracle-patches-797-vulnerabilities-with-december-2026-cspu/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T22:22:27.810153+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-7756185d9725cd3c40ff638e",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:7756185d9725cd3c40ff638e",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-16T22:05:45+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-      "summary_excerpt": "Oracle rolled out 305 new security patches, including one for Oracle24Shell, a critical Database flaw lingering for 24 years. The post Oracle Patches 797 Vulnerabilities With December 2026 CSPU appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Oracle Patches 797 Vulnerabilities With December 2026 CSPU"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T23:23:29.538035+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-25fccf9df3fabbff63b66e4a",
-      "primary_category": "supply_chain",
-      "public_article_id": "url:25fccf9df3fabbff63b66e4a",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "supply_chain",
-          "label": "Supply Chain"
-        }
-      ],
-      "published_at": "2026-12-16T21:54:08+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
-      "summary_excerpt": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. Whether the attacker obtained any secret is unresolved. No tampered software release has turned",
-      "threat_actors": [],
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T21:54:02.026453+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-7703f70ee99153da527df1c3",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:7703f70ee99153da527df1c3",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-16T21:30:20+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-      "summary_excerpt": "Attackers exploited NemesIIS on one of Trend Micro’s IIS servers to steal partner portal usernames, passwords and contact details. The post Trend Micro Hacked via NemesIIS Vulnerability appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Trend Micro Hacked via NemesIIS Vulnerability"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://news.yahoo.co.jp/pickup/6606490?source=rss",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T22:08:36.493826+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-0cc00b13ac769d4a483f5166",
-      "primary_category": "other",
-      "public_article_id": "url:0cc00b13ac769d4a483f5166",
-      "public_tags": [],
-      "published_at": "2026-12-16T21:23:30+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Yahoo!ニュース 経済",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "情報漏えい パーク24に行政指導"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.infosecurity-magazine.com/news/trend-micro-hack-nemesiis/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T21:53:48.130264+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-61c9c870fed8193401e4c86a",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:61c9c870fed8193401e4c86a",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2026-12-16T21:16:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Infosecurity Magazine",
-      "summary": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
-      "summary_excerpt": "Sensitive data of Trend Micro customers, including names, email addresses and passwords, has leaked following a cyber-attack",
-      "threat_actors": [],
-      "title": "Trend Micro Confirms Hack Via NemesIIS Exploit, Customer Data Leaked"
     }
   ],
   "hottest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/exploiting-cve-2026-120017-sap-netweaver-saml-vulnerability/",
+      "cves": [
+        "CVE-2026-120017"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-17T00:37:54.659944+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-0eecceb0a81cafb360e63a76",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:0eecceb0a81cafb360e63a76",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-17T00:05:35+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "Help Net Security",
+      "summary": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis. … More → The post Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017) appeared first on Help Net Security .",
+      "summary_excerpt": "Attackers are exploiting CVE-2026-120017, a maximum-severity SAML 2.0 authentication bypass in SAP NetWeaver AS ABAP, Onapsis has warned. Exploitable by remote, unauthenticated attackers, the vulnerability allows them to forge a SAML authentication response and log on as any user of this platform for running business applications. The attackers are using the vulnerability to log in as SAP*, the SAP system super user, and DDIC, the ABAP Dictionary and software logistics super user, according to Onapsis. … More → The post Exploited SAP NetWeaver SAML vulnerability hands attackers super user acce",
+      "threat_actors": [],
+      "title": "Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/recently-patched-fortiweb-vulnerability-comes-under-attack/",
@@ -387,39 +431,6 @@
       "summary_excerpt": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. \"SAP NetWeaver AS ABAP and ABAP",
       "threat_actors": [],
       "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts"
-    },
-    {
-      "ai_relevance": "primary",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-16T18:52:57.941849+09:00",
-      "heat_score": 73.0,
-      "permalink_id": "article-url-2d1dc74e9057628e575ca724",
-      "primary_category": "ai_security",
-      "public_article_id": "url:2d1dc74e9057628e575ca724",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2026-12-16T18:45:54+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Help Net Security AI News",
-      "summary": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More → The post Allstate blames AI-driven cyberattacks for widespread system outages appeared first on Help Net Security .",
-      "summary_excerpt": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More → The post Allstate blames AI-driven cyberattacks for widespread system outages appeared",
-      "threat_actors": [],
-      "title": "Allstate blames AI-driven cyberattacks for widespread system outages"
     },
     {
       "ai_relevance": "none",
@@ -1412,32 +1423,37 @@
       "title": "Critical VMware vCenter auth-bypass bug exploited to hijack SSO directory and steal secrets"
     },
     {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/broadcom-truesource-data-services/",
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.helpnetsecurity.com/2026/12/16/allstate-ai-driven-cyberattacks-outage/",
       "cves": [],
       "document_form": "single_story",
-      "first_seen_at": "2026-12-16T23:52:36.090944+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-82e7a42e53736f528b724f24",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:82e7a42e53736f528b724f24",
+      "first_seen_at": "2026-12-16T18:52:57.941849+09:00",
+      "heat_score": 65.7,
+      "permalink_id": "article-url-2d1dc74e9057628e575ca724",
+      "primary_category": "ai_security",
+      "public_article_id": "url:2d1dc74e9057628e575ca724",
       "public_tags": [
         {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
         }
       ],
-      "published_at": "2026-12-16T23:33:20+09:00",
+      "published_at": "2026-12-16T18:45:54+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
       "seen_in_kev": false,
       "source_class": "topic_rss",
-      "source_name": "Help Net Security",
-      "summary": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source … More → The post Broadcom expands TrueSource Data Services with risk-based vulnerability management appeared first on Help Net Security .",
-      "summary_excerpt": "Broadcom has announced new continuous security capabilities for TrueSource Data Services, which provides curated, enterprise-grade distributions of Postgres, DocumentDB, MySQL, Valkey, and RabbitMQ, backed by 24×7 engine support from Broadcom engineers. TrueSource Data Services is part of the TrueSource portfolio, offerings from Broadcom designed to increase the security of the open source ecosystem that enterprise applications are built with and run on. The new capabilities help IT and security teams better secure the open source … More → The post Broadcom expands TrueSource Data Services wit",
+      "source_name": "Help Net Security AI News",
+      "summary": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More → The post Allstate blames AI-driven cyberattacks for widespread system outages appeared first on Help Net Security .",
+      "summary_excerpt": "The system disruptions that cut Allstate customers and agents off from email, payments and quoting tools in November followed what the insurer believes were AI-driven cyberattacks. Allstate is a personal lines insurer headquartered in Northbrook, Illinois. Its shares trade on the New York Stock Exchange, and besides property and liability policies, it sells protection services to customers. In an 8-K filing with the US Securities and Exchange Commission (SEC), Allstate says it identified “periods of … More → The post Allstate blames AI-driven cyberattacks for widespread system outages appeared",
       "threat_actors": [],
-      "title": "Broadcom expands TrueSource Data Services with risk-based vulnerability management"
+      "title": "Allstate blames AI-driven cyberattacks for widespread system outages"
     }
   ],
   "rising": [],
@@ -1772,32 +1788,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Broadcom expands TrueSource Data Services with risk-based vulnerability management",
-    "【HOTTEST #1 / Heat 75】Recently Patched FortiWeb Vulnerability Comes Under Attack",
-    "【LATEST #2】Recently Patched FortiWeb Vulnerability Comes Under Attack",
-    "【HOTTEST #2 / Heat 75】Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
-    "【LATEST #3】Test AI Systems from msfconsole: Metasploit Meets NVIDIA garak",
-    "【HOTTEST #3 / Heat 75】Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
-    "【LATEST #4】Scottish health board warned twice before hackers stole two decades of patient data",
-    "【HOTTEST #4 / Heat 73】Allstate blames AI-driven cyberattacks for widespread system outages",
-    "【LATEST #5】UK Retailers Hit by Wave of Cyber Incidents Ahead of Christmas",
+    "【LATEST #1】Killing Me Softly: TA393 Hackers-for-Hire Cultivate Gulf Targets for Credential Phishing",
+    "【HOTTEST #1 / Heat 75】Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+    "【LATEST #2】CISA warns of critical VMware vCenter Server flaw exploited in attacks",
+    "【HOTTEST #2 / Heat 75】Recently Patched FortiWeb Vulnerability Comes Under Attack",
+    "【LATEST #3】Exploited SAP NetWeaver SAML vulnerability hands attackers super user access (CVE-2026-120017)",
+    "【HOTTEST #3 / Heat 75】Max-Severity SAP NetWeaver Vulnerability Exploited in Attacks",
+    "【LATEST #4】The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
+    "【HOTTEST #4 / Heat 75】Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+    "【LATEST #5】Privacy Is Hard. NIST Updates Framework to Make It Easier",
     "【HOTTEST #5 / Heat 67.5】Hinemosにおける認証不備の脆弱性"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-13T15:00:00+00:00",
-    "last_as_of": "2026-12-16T15:00:00+00:00",
+    "first_as_of": "2026-12-13T16:00:00+00:00",
+    "last_as_of": "2026-12-16T16:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-16T15:00:00+00:00",
-  "heat_as_of": "2026-12-16T15:00:00+00:00",
+  "news_as_of": "2026-12-16T16:00:00+00:00",
+  "heat_as_of": "2026-12-16T16:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 33854,
-  "last_published_at": "2026-12-17T00:06:06.810431+09:00",
-  "publication_slot_jst": "2026-12-17T00:00:00+09:00"
+  "news_catalog_count": 33860,
+  "last_published_at": "2026-12-17T01:06:11.342864+09:00",
+  "publication_slot_jst": "2026-12-17T01:00:00+09:00"
 }
