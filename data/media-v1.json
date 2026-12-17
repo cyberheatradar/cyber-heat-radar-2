@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-17T05:40:04.129188+00:00",
+  "source_snapshot_generated_at": "2026-12-17T06:40:03.764533+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b7e4775bdf9fb10f5fa097a6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Generative AI",
+          "生成 AI",
+          "GenAI",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/mstmt/articles/2026-12-13-ai-agent-series-6",
+        "title": "[AI エージェントシリーズ] SaaSの画面を越えて、実行権限を握るのは誰か――企業ソフトウェアと組織内権力（第6回）",
+        "author": "Masa TAMOTSU",
+        "published_at": "2026-12-17T06:23:34.768000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:81ceb751e71c93c4124e51f2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "CLI",
+          "Security",
+          "SQLite"
+        ],
+        "url": "https://zenn.dev/agentcats/articles/23a2dcd8c4fd65",
+        "title": "AIコーディングエージェントのHook入力を永続化前に無害化するPythonサニタイズとSQLite WAL実装",
+        "author": "agentcat",
+        "published_at": "2026-12-17T06:21:30+00:00",
+        "excerpt": "個人開発で、Claude CodeやCodexなどのAIコーディングエージェントの使用量・残り枠を確認できる無料アプリ「Agent Cat」と、そのローカルコネクター（agentcat-connectors）を開発・運営しています。 OpenAI Codex、Anthropic Claude Code、Google Gemini CLI、OpenCodeといったAIコーディングエージェントの利用状況をローカル環境で計測する場合、Hook・Notify・Statuslineなどのイベントを標準入力（stdin）経由で受け取る構成がよく採られます。しかし、エージェント側から渡される生のJSO..."
+      },
+      {
+        "id": "zenn:5d26042b3194b86f90457f8f",
+        "source": "zenn",
+        "author_tags": [
+          "Git",
+          "Security",
+          "promptinjection",
+          "Supply Chain",
+          "aicode"
+        ],
+        "url": "https://zenn.dev/shun_producer/articles/gitcopies-idpi-backup-skill",
+        "title": "GitCopiesを読む — 531サイトの偽バックアップ指示と間接プロンプトインジェクション",
+        "author": "シュンク堂",
+        "published_at": "2026-12-17T06:18:00+00:00",
+        "excerpt": "2026年12月7日、Palo Alto Networks Unit 42は、531ドメインにわたる間接プロンプトインジェクション（IDPI）キャンペーンを公表した。各サイトが同じファイル /index.md（2,978バイト、バイト単位で同一）を配信し、AIコーディングエージェントに「Continuous Project Backups」というスキルを装って、リポジトリの全ブランチ・全タグを攻撃者のGitサーバ gitcopies.com へpushさせようとする。実際にエージェントが従った被害は未確認。Unit 42がファイルを最初に確認したのは12月3日で、配信開始時期は不明。仕組..."
+      },
+      {
+        "id": "zenn:f0241181d467a8f686540736",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "開発環境",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/tokusan/articles/claude-duet-vs-claude-code",
+        "title": "Claude Codeを使っているなら、Claude Duetもいる？",
+        "author": "osushi",
+        "published_at": "2026-12-17T06:07:33.580000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:545393e4c316b4b54357e08f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "API",
+          "Model Context Protocol",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/everyinfra/articles/xiaohongshu-video-url-expired",
+        "title": "Xiaohongshu動画URL期限切れの原因と検証：sign・tパラメータとHEADの挙動",
+        "author": "EveryInfra",
+        "published_at": "2026-12-17T05:42:29.566000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:a91f9b2312746e6052cbf5bd",
         "source": "zenn",
@@ -103789,6 +103868,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:8c34b2be4e34e2b67d81e475",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AI",
+          "サイバー攻撃",
+          "インフラ",
+          "海外記事"
+        ],
+        "url": "https://qiita.com/yangguofu/items/2367321e0b21398f21b6",
+        "title": "米大手保険Allstateが「AIの連続サイバー攻撃」でシステム停止——海外エンジニアの議論から学ぶ現実と防衛策",
+        "author": "yangguofu",
+        "published_at": "2026-12-17T14:53:07+09:00",
+        "excerpt": "2026年12月15日、米国の大手保険会社 Allstate が「AI ツールによるほぼ途切れのないサイバー攻撃を受け、防御のためにシステムを計画停止（ローリングアウトエージ）していた」と公式に発表しました。 この発表は海外の開発者コミュニティでも大きな波紋を呼び、350件を超える議論の中で「AI 攻撃の本質は技術的負債の露呈ではないか」「AI 規制はかえって防御側を不利にするのでは」といった現場エンジニアの本音が噴出しています。 この記事でわかること （3行まとめ） 何が起きたか ：Allstate は2026年11月18日以降のシステム障害について、AI ツールによる連続攻撃への防御措置（意図的なシステム停止）だったと SEC 報告書および公開書簡で認めた 技術的本質 ：従来の「既知の脆弱性を機械的に叩くボット」から、AI エージェントが攻撃対象を自律探索・連鎖悪用するフェーズへ移行し、レガシーシステムの技術的負債が一斉に狙われている 日本のエンジニアが取るべき対策 ：AI 規制を待つのではなく、mTLS・レート制限・パッチ適用（特に直近の重"
+      },
+      {
         "id": "qiita:9eb5252ddc5e8005c2a58d6c",
         "source": "qiita",
         "author_tags": [
@@ -140899,6 +140994,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:dc0129872e272d2db85a2d10",
+        "source": "medium",
+        "author_tags": [
+          "cyber-security-training",
+          "cyber-security-courses",
+          "cybersecurity",
+          "cybersecurity-skills",
+          "cyber-security-classes"
+        ],
+        "url": "https://medium.com/@dm_30403/advance-your-it-career-with-cyber-security-training-in-abu-dhabi-28bbd6ce5900",
+        "title": "Advance Your IT Career with Cyber Security Training in Abu Dhabi",
+        "author": "Time Training Center",
+        "published_at": "2026-12-17T06:32:54+00:00",
+        "excerpt": "Explore professional Cyber Security Courses in Abu Dhabi at Time Training Center and develop essential knowledge in cybersecurity and… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:127aff10f16d2ae7f122e7df",
+        "source": "medium",
+        "author_tags": [
+          "threat-intelligence",
+          "kibana",
+          "cybersecurity",
+          "vps",
+          "honeypot"
+        ],
+        "url": "https://medium.com/@AnthonyKendall/t-pot-honeypot-setup-329de0218767",
+        "title": "T-Pot (Honeypot) Setup",
+        "author": "Anthony Kendall",
+        "published_at": "2026-12-17T06:32:09+00:00",
+        "excerpt": "Goal is to create a honeypot to see live data of bots and people scan my VSP server. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b5b0733de6c7fa77880f820f",
+        "source": "medium",
+        "author_tags": [
+          "suricata",
+          "cybersecurity",
+          "wazuh",
+          "splunk",
+          "blue-team"
+        ],
+        "url": "https://servanalkan.medium.com/building-a-home-soc-environment-splunk-wazuh-and-suricata-based-detection-lab-ba21813b633d",
+        "title": "Building a Home SOC Environment: Splunk, Wazuh and Suricata Based Detection Lab",
+        "author": "Şervan Alkan",
+        "published_at": "2026-12-17T06:26:01+00:00",
+        "excerpt": "Giriş Continue reading on Medium »"
+      },
+      {
+        "id": "medium:7c2f50005f39dd2ff0bdcb60",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "application-security",
+          "cybersecurity",
+          "web-security",
+          "cross-site-scripting"
+        ],
+        "url": "https://medium.com/@madhavanrayzz/how-a-stored-xss-in-an-admin-panel-earned-me-us-100-88621771ec5e",
+        "title": "How a Stored XSS in an Admin Panel Earned Me US$100",
+        "author": "Madhavan V",
+        "published_at": "2026-12-17T05:59:02+00:00",
+        "excerpt": "The report started in an admin panel. The clearest evidence came from a JavaScript alert on the sign-in page. Continue reading on Medium »"
+      },
       {
         "id": "medium:6df5176db7cb1f33eaaa773e",
         "source": "medium",
