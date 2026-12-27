@@ -1,9 +1,54 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-27T21:40:02.554150+00:00",
+  "source_snapshot_generated_at": "2026-12-27T22:40:02.666480+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:815aae7918b58efc73b35295",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "hooks",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/nabeyasu/articles/claude-code-hook-infinite-loop",
+        "title": "Claude Code のフックで、数分で5時間の利用枠を使い切った話",
+        "author": "Yasuhiro WATANABE",
+        "published_at": "2026-12-27T22:20:50+00:00",
+        "excerpt": "数分で5時間分の利用枠がなくなった。Claude Code の定額プランだったので、まだよかったのだが。しかし、何が起きたのか分からなかった。 原因は、自分で入れたフックだった。2026年3月の話だ。 私は、作業セッションを記録して、後で開発記録として活用するようにしている。 AIに記録の指示をするスキル/archivistを作成し、それを毎セッションの終わりに実行していた。だんだん面倒になってきたので、セッションが終わったら自動で記録するようにしたいと思った。 そこで、次のコードを .claude/settings.json に書き込んだ。これは絶対にこのまま使ってはいけない。 利用枠..."
+      },
+      {
+        "id": "zenn:69ce3825aa996e9a84dc5cf0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "voice",
+          "WebRTC"
+        ],
+        "url": "https://zenn.dev/hshimada/articles/593410ec6ef9fb",
+        "title": "通話に参加するAIボイスエージェントを、Pythonで作る",
+        "author": "Hirofumi Shimada",
+        "published_at": "2026-12-27T22:17:37+00:00",
+        "excerpt": "この記事は、purpleUMe.comのブログに掲載した記事を、Zenn向けに一部修正して転載したものです（初出：2026年12月23日）。 AIと声で話す仕組みを作ろうとすると、最初に迷うのは「AIをどこに置くか」です。ブラウザーの中で音声認識と合成を回すのか、サーバーに音声を送って返してもらうのか、通話サービスの外にもう一本の接続を張るのか。 この記事では、いちばん素直な形を紹介します。AIを、通話に入る単純な参加者にする形です。Pythonのプログラムがほかの人と同じようにルームに入り、相手の声を聞いて、自分の声で答えます。元にするのは、公開しているサンプルのpython-voic..."
+      },
+      {
+        "id": "zenn:8c1f0da5075773a40f146196",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Model Context Protocol",
+          "codereview",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/shoyomayabot/articles/ai-code-review-bench-leak",
+        "title": "AIレビューのモデル比較で、答えが課題に漏れていた：Sonnet・Opus・振り分けの実験記録",
+        "author": "mayabot",
+        "published_at": "2026-12-27T22:08:41+00:00",
+        "excerpt": "AI にプルリクエスト（PR）をレビューさせるとき、「どのモデルを使うか」「安いモデルと高いモデルをどう組み合わせるか」は、費用と手間に直結します。 私は実験用のリポジトリ（agent-lab）で、Claude の Haiku・Sonnet・Opus と、「ふだんは Sonnet、危ないときだけ Opus」という振り分け（auto）を比べました。ところが、まとめた結果を別の AI に点検させたところ、課題そのものに答えが漏れていたことが分かりました。「どのモデルも 8/8 で見つけた」は、レビューの力を測れていなかったのです。 この記事では、 何を比べ、どう答えが漏れていたか 漏れの影響..."
+      },
       {
         "id": "zenn:530d9b731b1070f0a90fc2ce",
         "source": "zenn",
@@ -51,6 +96,16 @@
         "author": "Curious Dev",
         "published_at": "2026-12-27T17:41:54.322000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:fbb95016ef5b7421c964ee7c",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/realbios/books/a6ef7806edb707",
+        "title": "Museスキルブームの見分け方 ― 一次情報とファネルを切り分ける",
+        "author": "Rё∀Lβios(アルビオン)",
+        "published_at": "2026-12-27T17:03:12+00:00",
+        "excerpt": "YouTubeには「Museを最強にする神スキル○選」という動画が大量に並んでいます。タイトルは似ていても、実物を確認すると質も構造もまったく違いました。本書では、確認した動画3本と一次情報に近い動画5本を並べ、時間を使うべき情報の見分け方を整理します。"
       },
       {
         "id": "zenn:17239bfad83be4a2a208b48d",
@@ -3181,6 +3236,22 @@
         "title": "TiDB のリポジトリは AI エージェントに何を教えているか（AGENTS.md と skills を読む）",
         "author": "Maeda Atsushi",
         "published_at": "2026-12-24T01:19:50.808000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a5d1cbdd36c7b0ac7b92c93a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Snowflake",
+          "cortexagent",
+          "cortexsense",
+          "businessontology"
+        ],
+        "url": "https://zenn.dev/snowflakejp/articles/988897432ce3c3",
+        "title": "Cortex Agent の色々なアーキテクチャを試してみた (Cortex Sense / Business Ontology 含む)",
+        "author": "keishima",
+        "published_at": "2026-12-24T00:16:52.509000+00:00",
         "excerpt": ""
       },
       {
@@ -108958,6 +109029,69 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e5240c1ba2eb677856a62841",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "nginx",
+          "Apache",
+          "WordPress",
+          "Linux"
+        ],
+        "url": "https://qiita.com/jiis-sasaki/items/5b356149b7bfce1e2ff9",
+        "title": "長期休暇前にWebサーバーで点検する7項目──年末年始の備えと緊急停止の準備(nginx/Apache)",
+        "author": "jiis-sasaki",
+        "published_at": "2026-12-28T07:30:00+09:00",
+        "excerpt": "この記事について 対象 : 自社サイトや顧客サイトのサーバーを管理している Web 担当者・制作会社の方 解決すること : 担当者が不在になる長期休暇の前に、何をどの順番で確認すればよいかが分かります 使い方 : 前半の 6 項目は状態を見るコマンド、最後の 1 項目は「休暇中にサイトを止める」ための設定です コマンドは Ubuntu / Debian を想定しています。 example.jp やパスは自分の環境に読み替えてください。年末年始のほか、ゴールデンウィークや夏季休業の前にもそのまま使えます。 なぜ休暇前に点検するのか 国家サイバー統括室と IPA は 2026 年 12 月 17 日に、年末年始に向けた注意喚起を連名で公開しました( https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html )。脆弱性の公表から悪用までの期間が短くなる傾向にあるとして、休暇前に次のような準備を求めています。 外部に公開しているシステムや機器の扱いを確認する 委託先を含めた緊急連絡"
+      },
+      {
+        "id": "qiita:6f82314ad54178dda678393d",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "LLM",
+          "Python",
+          "Security",
+          "アーキテクチャ"
+        ],
+        "url": "https://qiita.com/xeje/items/2f86b41e982360d82825",
+        "title": "AIの「事前学習ブロック」と特権アクセス化が衝撃！2026年末の制限と脱ロックイン設計",
+        "author": "xeje",
+        "published_at": "2026-12-28T07:17:42+09:00",
+        "excerpt": "2026年11月から12月にかけて、OpenAIとAnthropicが相次いでモデルの利用制限やパートナー限定アクセスを強化し、海外の開発者コミュニティで激しい議論が巻き起こっています。 「AIは個人開発者に大企業並みの力を与える技術だったはずなのに、先頭を走る企業が『梯子（はしご）』を外し始めたのではないか」――その懸念は、今まさに私たちが毎日使っているAPIやAIエージェントの設計にも直結する問題です。 この記事でわかること （3行まとめ） 何が起きたか ：Anthropicの事前学習研究ブロックやOpenAIの限定モデル「GPT-Ada」など、2026年末の制限・二層化ラッシュを一次情報から整理しました。 海外の本音 ：規制による「堀づくり」を危惧する声と、安全性やコモディティ化を根拠に冷静に見る反論の両面を構造化しました。 実務の備え ：特定ベンダーの規約変更で開発が止まらないよう、 プロバイダ非依存の切り替えアーキテクチャ とPythonの実装例を紹介します。 はじめに：「平等化装置」だったはずのAIに何が起きているのか 2026年12"
+      },
+      {
+        "id": "qiita:4951d0f71c550c180203e089",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "研究",
+          "Security",
+          "エージェント"
+        ],
+        "url": "https://qiita.com/lhjjjk4/items/4a6656661d8757d43e2d",
+        "title": "AI日報 12月28日：OpenAIがBSD予想の完全証明を主張、DeepMindはGeminiを暗号解析から遮断",
+        "author": "lhjjjk4",
+        "published_at": "2026-12-28T07:12:54+09:00",
+        "excerpt": "ここ数日のAI業界ニュースを7本にまとめた。各記事は最低1つの一次情報源（公式ブログ・公式発表等）で裏付けた。今日のテーマは、数学最大級の未解決問題に対する2478ページの証明主張、最新Geminiモデルを暗号解析から遠ざけるガードレール、黄金時代は誰のものかを問うCEOエッセイ、Claudeが初めてウェブサイトのパスワードを預かる機能、AIエージェントが大部分を書いたWindowsアプリ、最強モデルでも成功率45%に満たないロボット実機ベンチマーク、そして既存のAIサブスクリプションを1つのターミナルに接続するオープンソース工場である。 DeepMind、最新Geminiに暗号解析向けセーフガードを導入 Google DeepMindは12月27日、ブログ記事「Dedicated cryptanalysis safeguards for Gemini」を公開し、最新のGeminiモデルであるCarbonとNeonに対して、広く使われている暗号方式の解読支援、暗号が依存する数学的困難性仮定の弱体化支援、暗号に影響を与える計算複雑性クラスの間隔縮小"
+      },
+      {
+        "id": "qiita:4ee692484fd693bb7a2e23da",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AIエージェント",
+          "ClaudeCode",
+          "サプライチェーン",
+          "マルウェア"
+        ],
+        "url": "https://qiita.com/mii2026/items/f23285fa787f0bd76bf3",
+        "title": "監査のPASSは「その版」のものでしかない——skills.shで再び悪性スキルが検索上位とランキングを占有した話",
+        "author": "mii2026",
+        "published_at": "2026-12-28T06:47:55+09:00",
+        "excerpt": "はじめに 12月26日、AIR Research Lab が「The Naughty List」という調査を公開しました（一次ソース： AIR Research Lab「The Naughty List」 ）。 内容をひと言でいうと、スキル配布サイト skills.sh に、つながりの見つからない3つのグループが、それぞれ別々の手口で悪性スキルを投入していた、という話です。しかもそれが、JFrog の「LeaderboardCoup」（12月21日開示）と、AIR 自身の「SkillRoulette」（12月25日開示）の直後、同じ週の出来事でした。ちなみに skills.sh では、外部の3つのスキャナによる監査結果が、スキルの掲載ページに表示される仕組みになっています。 今回いちばん考えさせられたのは、攻撃の巧妙さそのものよりも、**「監査のPASSは、その監査が読んだ版のものでしかない」**という、とても地味で、でも効いてくる論点です。この記事では、何が起きたかを一次ソースに沿って整理してから、版のずれの仕組みと監査を通らない経路の問題、利"
+      },
+      {
         "id": "qiita:df958bccc6bd584ec3290b9a",
         "source": "qiita",
         "author_tags": [
@@ -112066,6 +112200,22 @@
         "author": "ayanon_cook",
         "published_at": "2026-12-14T18:33:04+09:00",
         "excerpt": "1. はじめに 今回は、社内でSASE製品の導入を検討する機会があり、改めてSASEの仕組みや従来のネットワークとの違いを整理してみました🎅 2. SASEとは？～SASEの基本概念～ SASE（サシー、サッシー）とは？ 簡単にいうと、社内・社外問わず、どこからでも安全にネットワークやクラウドサービスにアクセスするための仕組みです。 近年、VPN装置の脆弱性を悪用したサイバー攻撃が問題になっています。 SASEは、こうした従来型のネットワーク構成が抱える課題に対応するための考え方の一つです。 SASEを構成する主な技術には、以下があります。 技術 役割 SD-WAN 拠点間やクラウドへの通信経路を最適化 SWG 危険なWebサイトへのアクセスを防止 CASB クラウドサービスの利用を監視・制御 ZTNA ユーザーや端末を検証して社内システムへのアクセスを制御 FWaaS クラウド上でFirewall機能を提供 これらの技術を組み合わせることで、ネットワークとセキュリティを一体的に管理できるようになります。 3. 従来のVPNとの違い 3-1. 従"
+      },
+      {
+        "id": "qiita:d2d7bd7834a811fb89158692",
+        "source": "qiita",
+        "author_tags": [
+          "GoogleCloud",
+          "GitHubActions",
+          "IAM",
+          "CloudRun",
+          "Security"
+        ],
+        "url": "https://qiita.com/maarai/items/3e7d098036cd6d5bdcfb",
+        "title": "GitHub Actionsから鍵なしでGoogle Cloudに繋ぐWorkload Identity連携",
+        "author": "maarai",
+        "published_at": "2026-12-14T18:22:07+09:00",
+        "excerpt": "はじめに GitHub Actions から Cloud Run へデプロイするとき、サービスアカウント（SA）の JSON 鍵を Secrets へ置く構成は手軽です。ただ、無期限の鍵は漏えい時の影響が大きく、定期ローテーションの負担も残ります。本番向けのデプロイ構成を設計するときにも、まず見直されるポイントです。 Google Cloud の Workload Identity Federation（WIF） なら、秘密鍵を持たず短寿命の認証情報でデプロイできます。2026年12月時点の google-github-actions/auth@v3 を前提に、構築手順と仕様上の注意点をまとめました。 認証の仕組みと方式の選び方 WIF では、GitHub Actions がジョブ単位で発行する一時的な本人証明用の OIDC（OpenID Connect）トークンを使います。これを Google Cloud のトークン交換窓口である STS（Security Token Service）へ渡し、外部 OIDC トークンと同じ有効期限を持つ短寿命な"
       },
       {
         "id": "qiita:79be8c8fad74e3bd770a2f43",
@@ -146845,6 +146995,53 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:0add02db1ff426d5a926af84",
+        "source": "medium",
+        "author_tags": [
+          "fintech-security",
+          "business-logic",
+          "web-security",
+          "incident-response",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@sifatuzzahan/no-key-was-stolen-the-deposit-logic-paid-out-889cdd41c21e",
+        "title": "No Key Was Stolen. The Deposit Logic Paid Out.",
+        "author": "Sifatuzzahan",
+        "published_at": "2026-12-27T21:54:50+00:00",
+        "excerpt": "On Christmas Day, Coinbase said a deposit processing bug took corporate cash and was patched. On-chain trackers counted about $86 million… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ed0597f906e675aec19ac746",
+        "source": "medium",
+        "author_tags": [
+          "software-engineering",
+          "cybersecurity",
+          "cloud-computing",
+          "devops"
+        ],
+        "url": "https://medium.com/@shinjaehyun2018/how-can-your-backups-survive-even-when-ransomware-steals-admin-credentials-67950732a983",
+        "title": "How Can Your Backups Survive Even When Ransomware Steals Admin Credentials?",
+        "author": "신재현",
+        "published_at": "2026-12-27T21:48:13+00:00",
+        "excerpt": "Disclosure: This article was drafted with the assistance of Gemini and refined against official standards and public technical… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d0f955085dff4b7513130785",
+        "source": "medium",
+        "author_tags": [
+          "nist-framework",
+          "cyber-defend",
+          "artificial-intelligence",
+          "information-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@tribal.secberet/phases-steps-functions-how-nist-incident-response-changed-from-rev-2-to-rev-3-f39a86656527",
+        "title": "Phases, steps, functions: how NIST incident response changed from Rev. 2 to Rev. 3",
+        "author": "Pietro Romano / SecBeret",
+        "published_at": "2026-12-27T21:47:52+00:00",
+        "excerpt": "NIST SP 800–61 Rev. 2 describes an incident as phases and steps. Continue reading on Medium »"
+      },
       {
         "id": "medium:29916068576d129da5f8079a",
         "source": "medium",
