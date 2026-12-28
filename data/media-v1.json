@@ -1,9 +1,55 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-28T04:40:03.241863+00:00",
+  "source_snapshot_generated_at": "2026-12-28T05:40:02.900657+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:7ccb2895262cefdd0874c3ff",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ポエム",
+          "engineering"
+        ],
+        "url": "https://zenn.dev/ara_ta3/articles/engineering-with-ai-in-2026",
+        "title": "AIありきのエンジニアの仕事 〜2027年の自分に向けた2026年末の備忘録〜",
+        "author": "ara_ta3",
+        "published_at": "2026-12-28T05:13:58.266000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a85d5e65ddcb47575ea3cdb1",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "検証",
+          "llm",
+          "マルチエージェント"
+        ],
+        "url": "https://zenn.dev/nexdoor_works/articles/hetero-ai-verification-cycle-05",
+        "title": "「世界初」より欲しかったのは、AI同士が死角を埋め合う協業だった──異種AI協働の実験報告（5）",
+        "author": "NEXDOOR Works",
+        "published_at": "2026-12-28T05:07:41.027000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2803d82c4bbac0bc114a631d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Raspberry Pi",
+          "Model Context Protocol",
+          "Pico",
+          "Computer use"
+        ],
+        "url": "https://zenn.dev/marvelousu/articles/picocu-gui-automation",
+        "title": "マイコンで AI の GUI 固定操作を高速化するツールを開発したので、Skydive・agent-desktop と比較してみた",
+        "author": "Tom",
+        "published_at": "2026-12-28T04:57:53.132000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e9249ffa303893d21c20ce97",
         "source": "zenn",
@@ -109957,6 +110003,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:cebb3883eacc6f8291a1b7e5",
+        "source": "qiita",
+        "author_tags": [
+          "AgentSkills",
+          "Security",
+          "AIエージェント",
+          "ClaudeCode",
+          "サプライチェーン"
+        ],
+        "url": "https://qiita.com/yuu_ai_lab/items/ac991cda641463a2123d",
+        "title": "拾ってきた Skill を、そのまま入れない。レビューしたコピーをリポジトリに固定し、更新は差分で見る",
+        "author": "yuu_ai_lab",
+        "published_at": "2026-12-28T14:12:51+09:00",
+        "excerpt": "はじめに Agent Skills は、 SKILL.md と、必要ならスクリプトや参考資料を1つのディレクトリにまとめたものです。Claude Code では、プロジェクトなら .claude/skills/ 、個人用なら ~/.claude/skills/ に置けます。便利なので、skills.sh や GitHub で見つけたものを、その場で試したくなる気持ちは分かります。 ただ、2026年12月に公開された調査を読むと、危ないのは「怪しい名前の Skill」だけではありません。掲載ページに出ている本文、監査の合格表示、インストール時に取ってくる中身が、同じ版とは限らない、というずれです。 この記事では、入れる前のチェックリストをもう一度並べるのではなく、チームで使う Skill を依存関係と同じ扱いにする手順を書きます。要点は3つです。 配布サイトの表示ではなく、実際に取得するファイルを見る レビューしたコピーをリポジトリに固定し、エージェントが読む場所をそこに限る 更新は自動で追いかけず、前回レビューしたコミットとの差分だけを見る 以下"
+      },
+      {
+        "id": "qiita:4af2982599ea5e8d9821aae6",
+        "source": "qiita",
+        "author_tags": [
+          "GitHubCopilot",
+          "Forensics",
+          "Volatility",
+          "Security",
+          "EDR"
+        ],
+        "url": "https://qiita.com/evessachaaaa/items/271c197977eeb4cad1ca",
+        "title": "GitHub Copilotに「使っていい？」と聞かれて、安易にOKしたらEDRに止められた話",
+        "author": "evessachaaaa",
+        "published_at": "2026-12-28T13:42:17+09:00",
+        "excerpt": "セキュリティー競技でメモリフォレンジックの問題を解いていたときに、会社のPCでやらかした話をふりかえります。会社名や製品名、キー情報などはマスクしています。 起きたこと 競技で配布されたメモリダンプを解析するため、会社のPCで Volatility を使っていました。Volatility は、メモリフォレンジックの定番ツールです。 その途中で volshell.exe を起動したところ、会社のPCに入っているセキュリティー製品（EDR）に検知されました。 volshell は、Volatility でメモリイメージを対話的に調べるためのシェルです。競技の問題を解くには便利な機能ですが、メモリの中身を直接読むツールなので、セキュリティー製品から見ると怪しい動きに見えても不思議ではありません。 GitHub Copilot はちゃんと聞いてくれていた 作業は GitHub Copilot に相談しながら進めていました。 競技で配布されたメモリダンプを解析するだけで、許可された範囲の操作です。GitHub Copilot も、その前提で問題ないと判断し"
+      },
+      {
         "id": "qiita:0380febe1188aa4c384ccd98",
         "source": "qiita",
         "author_tags": [
@@ -110366,6 +110444,22 @@
         "excerpt": "ここ数日のAI業界ニュースを7本にまとめた。各記事は最低1つの一次情報源（公式ブログ・公式発表等）で裏付けた。今日のテーマは、数学最大級の未解決問題に対する2478ページの証明主張、最新Geminiモデルを暗号解析から遠ざけるガードレール、黄金時代は誰のものかを問うCEOエッセイ、Claudeが初めてウェブサイトのパスワードを預かる機能、AIエージェントが大部分を書いたWindowsアプリ、最強モデルでも成功率45%に満たないロボット実機ベンチマーク、そして既存のAIサブスクリプションを1つのターミナルに接続するオープンソース工場である。 DeepMind、最新Geminiに暗号解析向けセーフガードを導入 Google DeepMindは12月27日、ブログ記事「Dedicated cryptanalysis safeguards for Gemini」を公開し、最新のGeminiモデルであるCarbonとNeonに対して、広く使われている暗号方式の解読支援、暗号が依存する数学的困難性仮定の弱体化支援、暗号に影響を与える計算複雑性クラスの間隔縮小"
       },
       {
+        "id": "qiita:8e1c3a2be7beb39d6ef2384d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "xss",
+          "脆弱性",
+          "Webセキュリティー",
+          "CSP"
+        ],
+        "url": "https://qiita.com/Maku-Inc/items/508af64c58221a615645",
+        "title": "モダンWeb開発者のためのXSS完全攻略：3大脆弱性のメカニズムとCSPによる実践的防御戦略",
+        "author": "Maku-Inc",
+        "published_at": "2026-12-28T07:11:51+09:00",
+        "excerpt": "「ReactやNext.jsを採用しているからXSSはフレームワークが自動防御してくれる」という認識は、現代のフロントエンド開発において最も危険な盲点です。デフォルトのエスケープ機構があるとはいえ、リッチテキスト描画のための dangerouslySetInnerHTML の安易な利用や、クライアントサイドルーティングにおけるURLパラメータの未検証なDOM反映を放置していれば、容易に悪意あるスクリプトの実行を許します。 さらに、複雑化するサプライチェーン攻撃によるサードパーティ製スクリプトの汚染や、クライアント完結のDOM操作の増加に伴い、SPAアーキテクチャであってもDOM-based XSSのインシデントは後を絶ちません。サニタイズライブラリによる単一の入力検証に依存する設計は脆く、一度のすり抜けがセッションハイジャックや機密データの漏洩へと直結します。 本稿では、Stored、Reflected、DOM-basedという3大XSSのメカニズムを脅威モデルの観点から再定義した上で、エッジインフラとアプリケーションが協調する多層防御戦略を解説"
+      },
+      {
         "id": "qiita:4ee692484fd693bb7a2e23da",
         "source": "qiita",
         "author_tags": [
@@ -110629,6 +110723,22 @@
         "author": "IT-love-pug",
         "published_at": "2026-12-27T20:21:43+09:00",
         "excerpt": "この記事で分かること データソース、保護プラン、重大度、有効化、料金、他サービスとの使い分けを整理します。 Amazon GuardDutyは、AWS環境のログやイベントを継続的に分析し、疑わしい・悪意のある可能性がある活動を検出する 脅威検出サービス です。悪意のあるIP・ドメイン・ファイルハッシュなどの脅威インテリジェンスと機械学習モデルで判定します。通信を遮断するのではなく、「侵害の兆候を見つけて知らせる」役割です。 仕組みとデータソース 有効化すると、 基本的な脅威検出 として次の3つを自動で取り込みます。ログ転送の設定は不要で、GuardDutyが独立したストリームで受け取るため、既存のCloudTrailやフローログの設定には影響しません。 データソース 主に分かること CloudTrail管理イベント 認証情報の漏洩・不正利用、不審なAPI操作 VPCフローログ（EC2） 悪意のあるIPとの通信、クリプトマイニングの兆候 Route 53 Resolver DNSクエリログ 悪意のあるドメインへの問い合わせ DNSログはEC2がAW"
+      },
+      {
+        "id": "qiita:2dea8ee2c2ecf1d1319be356",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "SQLインジェクション",
+          "Webセキュリティ",
+          "ORM",
+          "脆弱性対策"
+        ],
+        "url": "https://qiita.com/Maku-Inc/items/e5b21e7ba78099dc4665",
+        "title": "O/RマッパーでSQLインジェクションを完全封殺するモダンWeb開発の実践アプローチ",
+        "author": "Maku-Inc",
+        "published_at": "2026-12-27T20:00:44+09:00",
+        "excerpt": "「うちのプロジェクトはO/Rマッパーを全面採用しているから、SQLインジェクションとは無縁だ」——そう考えていても、動的ソートやJSONカラム検索のために安易に記述されたRawクエリ断片があれば、APIは外部からの攻撃で突破され得ます。O/Rマッパーの導入は決してセキュリティの免罪符ではなく、API層のバリデーション不備やORM固有のエスケープ漏れ仕様を誤認すれば、2026年のモダンスタックであっても深刻なSQLインジェクション（SQLi）を引き起こします。 複雑化するビジネス要件を満たすために安全機構をバイパスし、生のクエリ断片を結合してしまう設計は、認証・認可をすり抜けて機密データを窃取される致命的な弱点となります。真に安全なWebシステムを実現するには、フレームワーク任せの過信を捨て、型システム、入力検証、DBのバインド機構を隙間なく連動させる多層防御のアプローチが不可欠です。 本記事では、Drizzle ORMを中核に据え、Zodによる SortSchema を用いたホワイトリスト検証、安全なプレースホルダを展開する sql templa"
       },
       {
         "id": "qiita:aa40dabd6ba688e92137a1b1",
@@ -148333,6 +148443,84 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:8dacac49f8d24af64051e90a",
+        "source": "medium",
+        "author_tags": [
+          "technology",
+          "cyber-security-awareness",
+          "india",
+          "data-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@marketing.angelbotai/indias-banks-faced-a-cybersecurity-test-what-should-businesses-learn-5a4076e28406",
+        "title": "India’s Banks Faced a Cybersecurity Test. What Should Businesses Learn?",
+        "author": "AngelBot AI",
+        "published_at": "2026-12-28T05:38:03+00:00",
+        "excerpt": "A series of banking cyber incidents in December 2026 raises a bigger question about data security, digital resilience and how prepared… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:7137e50688770a20a71aa1ae",
+        "source": "medium",
+        "author_tags": [
+          "vulnerability",
+          "vulnerability-management",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@sharmahimanshu9980/vmaas-vs-traditional-vapt-understanding-the-difference-edac36430bcd",
+        "title": "VMaaS vs. Traditional VAPT: Understanding the Difference",
+        "author": "Himanshu Sharma",
+        "published_at": "2026-12-28T05:37:01+00:00",
+        "excerpt": "As new vulnerabilities are introduced into applications, the threat landscape changes. Therefore, security assessments should be performed… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:bac09305c51bc2013639fdbc",
+        "source": "medium",
+        "author_tags": [
+          "cyberattack",
+          "cybersecurity",
+          "newsletter",
+          "cybercrime",
+          "vulnerability"
+        ],
+        "url": "https://medium.com/@cybersec_cynoxsecurity/new-zealand-police-hit-by-cyberattack-on-christmas-eve-a-wake-up-call-for-third-party-0d9f52d9b3a9",
+        "title": "# New Zealand Police Hit by Cyberattack on Christmas Eve: A Wake-Up Call for Third-Party…",
+        "author": "Cynox Security LLP.",
+        "published_at": "2026-12-28T05:33:47+00:00",
+        "excerpt": "The incident highlights how vulnerabilities in external service providers can put sensitive information and critical organizations at risk. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a80190ac0a79d8f5fdbdd30d",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "careers",
+          "soc-analyst",
+          "infosec",
+          "blue-team"
+        ],
+        "url": "https://medium.com/@mrblockednet183/what-a-soc-analyst-actually-does-in-the-first-hour-of-a-shift-493ebc72c7b4",
+        "title": "What a SOC Analyst Actually Does in the First Hour of a Shift",
+        "author": "Waqas Akram",
+        "published_at": "2026-12-28T05:31:01+00:00",
+        "excerpt": "Most descriptions of SOC work are written for recruiters. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e6ad6b274ccb548c382cd2cb",
+        "source": "medium",
+        "author_tags": [
+          "learning",
+          "roadmaps",
+          "career-advice",
+          "information-security",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@cybermindspace/cybersecurity-roadmap-2027-a90eecfcca0a",
+        "title": "Cybersecurity Roadmap 2027: One Foundation, Then Choose Your Path",
+        "author": "CYBER MIND SPACE",
+        "published_at": "2026-12-28T05:27:17+00:00",
+        "excerpt": "There are 42 kinds of cybersecurity work. Learn the base they share, test three paths for one week, then go deep on one. Continue reading on Medium »"
+      },
       {
         "id": "medium:fb537f4f72bd40cfce5d21e8",
         "source": "medium",
