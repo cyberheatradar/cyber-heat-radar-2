@@ -1,9 +1,97 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-28T07:40:03.468794+00:00",
+  "source_snapshot_generated_at": "2026-12-28T08:40:03.414527+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:24692978559b4eac413335d5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Docker",
+          "Python",
+          "llm",
+          "llama.cpp"
+        ],
+        "url": "https://zenn.dev/yellowback/articles/llm-jp-4-2-8b-llamacpp",
+        "title": "国産LLM「LLM-jp-4.2 8B」を llama.cpp で動かす。思考の上限でエラーになる落とし穴と、向く仕事",
+        "author": "ono",
+        "published_at": "2026-12-28T08:24:14.411000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a5b1ffafee7bf5de40ffd2d9",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "scs"
+        ],
+        "url": "https://zenn.dev/sotatek_jp/articles/c9210ba86c6730",
+        "title": "SCS評価制度★3・★4の証跡を仕組みで残す：資産台帳・パッチ期限・ログ保管・ハッシュ保管の実装例",
+        "author": "SotaTek Japan",
+        "published_at": "2026-12-28T08:20:03.363000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2b4de4fe4da144e9265728fc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "機械学習",
+          "research",
+          "reproducibility"
+        ],
+        "url": "https://zenn.dev/irisworlds/articles/cb24eb11911943",
+        "title": "Provenance and Versioning of Research Artifacts / 研究成果物の来歴とバージョン管理",
+        "author": "Iris Worlds",
+        "published_at": "2026-12-28T08:15:15.715000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:52aa68c0eb5c25e7da9bc712",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Windows",
+          "自動化"
+        ],
+        "url": "https://zenn.dev/michikusa_log/articles/orca-muse-back-and-forth",
+        "title": "Orca と Muse を Python でつなぐ。返信先を固定し、画面のフォーカスを奪わずに送る",
+        "author": "michikusa",
+        "published_at": "2026-12-28T08:08:02.268000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:414c735547d48ccfb893fb30",
+        "source": "zenn",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://zenn.dev/hinoshiba/articles/securitymemo_20261220",
+        "title": "2026/12/20 週 セキュリティニュースメモ",
+        "author": "hinoshiba",
+        "published_at": "2026-12-28T08:01:31.771000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d2ace04eafdfee9c2e439698",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "React",
+          "TypeScript",
+          "PDF",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/juntaklabs/articles/c8c22e37fa388b",
+        "title": "PDF.jsなしで日本語帳票の「セル座標ハイライト確認UI」を15行で作る (MIT UIキット + 抽出と検算API)",
+        "author": "Juntak Labs",
+        "published_at": "2026-12-28T07:59:44.230000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:8bc327aa32d02a8ff4bc5729",
         "source": "zenn",
@@ -110154,6 +110242,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:f85cb56c8152f8b555d0f253",
+        "source": "qiita",
+        "author_tags": [
+          "Windows",
+          "Windows11",
+          "BitLocker",
+          "PowerShell",
+          "Security"
+        ],
+        "url": "https://qiita.com/Vasilii/items/a812372b66a48758b761",
+        "title": "BitLocker 回復キーが複数あるとき、どれを入力する？ キー ID の先頭 8 文字で見分ける方法",
+        "author": "Vasilii",
+        "published_at": "2026-12-28T17:39:54+09:00",
+        "excerpt": "PC を起動すると、青い画面で BitLocker 回復キーの入力を求められた。スマホで Microsoft アカウントにサインインすると、同じデバイス名の行が 2 つある。こんなとき、どちらのキーを使えばよいでしょうか。 手がかりは、 起動画面に表示されている「回復キー ID」の先頭 8 文字 です。一覧の「キー ID」と照合し、一致した行にある 48 桁の数字 を PC に入力します。 同じデバイス名が 2 行ある場合の照合例 たとえば、起動画面の回復キー ID が A1B2C3D4 で始まっているとします。次の表は説明用の架空の一覧です。 デバイス名 キー ID 保存日 LAPTOP-01 E5F60718 2026-06-12 LAPTOP-01 A1B2C3D4 2025-11-03 この場合は 2 行目 の回復キーを使います。1 行目のほうが新しくても、画面の ID と一致するのは 2 行目です。 ここで混同しやすいのが、照合する文字列と入力する数字です。 回復キー ID は、一覧から該当する行を探すための識別子です。 回復キー は、"
+      },
+      {
         "id": "qiita:ca5638cd9b5c117e1bd23906",
         "source": "qiita",
         "author_tags": [
@@ -148719,6 +148823,34 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:98226281cb9515b6affb8fee",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "technology",
+          "cybersecurity",
+          "digital-safety",
+          "information-security"
+        ],
+        "url": "https://medium.com/@digitallyatulya/cybersecurity-in-the-age-of-ai-c0fa7fa98642",
+        "title": "Cybersecurity in the Age of AI",
+        "author": "Atulya Pathak",
+        "published_at": "2026-12-28T08:25:17+00:00",
+        "excerpt": "Are We Ready for the New Threats? Continue reading on Medium »"
+      },
+      {
+        "id": "medium:42a65ad2baf0a1c911125b42",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@alex_31832/cybersecurity-it-and-cloud-video-production-in-taiwan-15-client-collaborations-728c75d569cf",
+        "title": "Cybersecurity, IT and Cloud Video Production in Taiwan: 15 Client Collaborations",
+        "author": "Engel Co., Ltd. | 艾爾恩影片製作公司",
+        "published_at": "2026-12-28T08:14:46+00:00",
+        "excerpt": "Continue reading on Medium »"
+      },
       {
         "id": "medium:d6535b2ff163322a0d52ccaa",
         "source": "medium",
