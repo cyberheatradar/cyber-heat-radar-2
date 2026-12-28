@@ -1,9 +1,120 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-28T09:40:03.059408+00:00",
+  "source_snapshot_generated_at": "2026-12-28T10:40:02.797043+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:afb9535f58ad265fc5066492",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "個人開発",
+          "脆弱性",
+          "CVE"
+        ],
+        "url": "https://zenn.dev/patchcompass/articles/af42432e0409a2",
+        "title": "10 分ごとに CVE を見張っていたのに、4 件に 1 件を読み飛ばしていた",
+        "author": "patchcompass",
+        "published_at": "2026-12-28T10:27:23.374000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0d923f4869af1e60c8b3426e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "architecture",
+          "llm",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/ai_mv_generator/articles/claude-opus-5-5-cache-routing-zenn-zenn",
+        "title": "Claude Opus 5.5 API 長文キャッシュ損益分岐と安定運用ルーティング設計",
+        "author": "Bizmuse AI",
+        "published_at": "2026-12-28T10:13:43+00:00",
+        "excerpt": "長文のシステムプロンプトや仕様書を毎回投げ直す LLM アプリでは、出力より入力コストが支配的になりやすいです。一方でプロンプトキャッシュは「書き込む瞬間」に割増単価が発生するため、闇雲に有効化すると逆に割高になります。 本記事では Claude Opus 5.5 API の公開単価（2026-12-23 確認時点）から 5分 TTL と 1時間 TTL の損益分岐点を正確に計算し、TypeScript で組めるルーティング・予算キャップ・フォールバック設計まで落とし込みます。 最初に、計算の前提となる 1M tokens あたりの単価を整理します。 割引率や最新の料金条件全体は Cla..."
+      },
+      {
+        "id": "zenn:9cb030a1790bb2ed86a0f4f4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "DeepSeek",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/boluoji/articles/d82268ccc6a9d8",
+        "title": "DSH Goのローカル実行アーキテクチャとModel Channels設計：スマホからPCのDeepSeek HarnessやClaude",
+        "author": "rhythm",
+        "published_at": "2026-12-28T10:01:33+00:00",
+        "excerpt": "CLIベースのAIコーディングエージェントを日常の開発に組み込むと、長時間のコード生成やリファクタリングを走らせたまま席を離れる場面が必ず出てきます。その際、手元のスマートフォンから進捗を確認して次のコマンドを承認したいものの、ローカルのソースコードやシェル権限を外部のクラウド中継サーバーへ預ける設計には踏み切りにくいのが実情です。 オープンソースのコミュニティクライアントであるDSH Goは、この課題に対して「ローカル実行」「暗号化LANまたはSSHによる直接接続」「アプリ層でのAPI認証集約」「スマホ側の集中Shell承認キュー」という4つの要素を組み合わせたハイブリッド構成を採用し..."
+      },
+      {
+        "id": "zenn:dc510bae1ab7757f7b1aaca0",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "デザイン",
+          "キャリア",
+          "frontend",
+          "UX"
+        ],
+        "url": "https://zenn.dev/koizumiiiii/articles/6d42d289a2f81e",
+        "title": "AIがコードを書く時代に、フロントエンドエンジニアの価値はどこにあるのか",
+        "author": "koizumiiiii",
+        "published_at": "2026-12-28T10:00:05+00:00",
+        "excerpt": "デザインカンプを渡して画面を実装することは、AIが得意とする仕事になっています。要件を文章で伝えるだけでも、動く画面のたたき台を作れます。以前は人が手を動かしていた工程のかなりの部分を、AIに任せられるようになりました。 ただ、画面ができた時点で、サービスとして使えるものができたとは限りません。見た目は整っていても、利用者が知りたい情報を見つけられなかったり、操作の途中で行き詰まったりすることがあります。作る速度が上がっても、その画面で目的を果たせるかという問いは残ります。 そもそもフロントエンドエンジニアの仕事は、ビューを作ることだけではなく、利用者が触れる体験の品質に責任を持つことだ..."
+      },
+      {
+        "id": "zenn:41340e5d8bdb7b10b9d55360",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "video",
+          "FFmpeg",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/edittextimage/articles/f8c29e4fcbee90",
+        "title": "編集プロジェクト紛失後のMP4/MOVから焼き付き字幕・透かしを消す設計（File.slice判定・FFmpeg・時系列AI）",
+        "author": "EditTextImage",
+        "published_at": "2026-12-28T09:55:25+00:00",
+        "excerpt": "Premiere Pro、CapCut、DaVinci Resolve の編集プロジェクト（.prproj / .drp）を紛失し、手元に書き出し済みの .mp4 や .mov しか残っていない状態で**「焼き付き字幕（ハードサブ）や古い書き出しスタンプを、モザイクやブラー跡なしで消したい」**という相談は映像制作・SNS運用の現場で頻繁に発生します。 本記事では、まず課金AIを回す前に0円・1秒でソフト字幕トラックを判別するブラウザ内バイナリ解析（File.slice()）と FFmpeg 無劣化ストリップを解説し、次にピクセルへ焼き付いた字幕・ステッカーに対する**時系列AIビデオイ..."
+      },
+      {
+        "id": "zenn:fba302f1fab6407dc09eaf01",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ゲーム開発",
+          "個人開発",
+          "Test",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/kaihatsu_ai/articles/reversiritori-auto-play-test",
+        "title": "AIが作ったゲーム、最後まで遊べる？ 200試合の自動対局で確かめた",
+        "author": "しいたけ",
+        "published_at": "2026-12-28T09:46:52+00:00",
+        "excerpt": "AIに作ってもらった「しりとり×陣取り」の対戦ゲームで、画面は出るし文字も置ける。でも、試合はちゃんと最後まで進むのか。 人が200回遊ぶ代わりに、プログラムに200試合を自動で進めてもらい、記録を見て確かめました。 この記事で分かること AIが作ったゲームを「動いていそう」で終わらせずに確かめる方法 自動対局で分かったことと、分からないこと 辞書を使って、プログラムが言葉と置く方向を選び、試合を進めます。これを200試合くり返して、何試合が20手まで進むかを数えました。 対象は2026年9月29日時点の初期版です。この自動対局の仕組みも、実装と一緒にAIにお願いして作ってもらいました。..."
+      },
+      {
+        "id": "zenn:b108173f80538ae6731d08cd",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Vercel",
+          "個人開発",
+          "Supabase",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/kaihatsu_ai/articles/reversiritori-codex-vercel-supabase",
+        "title": "コードが読めない私が、Codexに頼んで2人対戦のしりとりゲームを公開するまで",
+        "author": "しいたけ",
+        "published_at": "2026-12-28T09:41:33+00:00",
+        "excerpt": "コードがほぼ読めない状態で、「しりとり×陣取り」の対戦ゲーム「Reversiritori」を作り、URLを開いた2人が同じ試合で遊べるところまで公開しました。実装はCodexにお願いしています。 この記事では、何を作ったか、Codexにどう頼んだか、2人対戦をどう成り立たせたかを、コードを書けない人の目線でまとめます。 この記事で分かること 「ゲームを作って」を、AIが最後まで進められる依頼にするときに書いたこと VercelとSupabaseで、2人が同じ試合を遊べるようにした仕組みの考え方 公開したあと、何を確かめて、何がまだ確かめられていないか 8×8の盤面を使う2人対戦のWebゲ..."
+      },
       {
         "id": "zenn:17505c6da62e51efb9f1bb4f",
         "source": "zenn",
@@ -1607,6 +1718,22 @@
         "title": "仕様書を置くと、AI エージェントが質問しながらマージまで進める仕組みを作った",
         "author": "t5kit",
         "published_at": "2026-12-27T15:01:13.738000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:523b47df334ec458e8bc197f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "タスク管理",
+          "ソフトウェア開発",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/matsunaopen/articles/ai-agent-task-management",
+        "title": "AI駆動開発を行うためのタスク管理方針",
+        "author": "MatsuNaoPen",
+        "published_at": "2026-12-27T15:00:00+00:00",
         "excerpt": ""
       },
       {
@@ -110361,6 +110488,52 @@
     ],
     "qiita": [
       {
+        "id": "qiita:17a854a8e186d7ff1fc30a20",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "cryptography",
+          "Blockchain"
+        ],
+        "url": "https://qiita.com/theseostrategist/items/b76a4322962516984e2b",
+        "title": "Designing Digital Legacy and Secure Key Inheritance for Crypto Apps",
+        "author": "theseostrategist",
+        "published_at": "2026-12-28T19:12:50+09:00",
+        "excerpt": "Why inheritance is a security problem Crypto applications are usually designed around one assumption: the person who controls the private key is the owner. That model works well for everyday transactions, but it creates a hard failure mode when the owner dies, becomes incapacitated, or loses access to every device. A digital legacy feature must therefore solve two opposing problems at once. It must keep assets unreachable while the owner is alive and active, yet make recovery"
+      },
+      {
+        "id": "qiita:c98490c35ca3af20aca0edd3",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "privacy",
+          "Compliance",
+          "vietnam",
+          "SaaS"
+        ],
+        "url": "https://qiita.com/dpovn2026/items/fd161ba3805998f43784",
+        "title": "Vietnam Personal Data Protection Compliance Checklist (DPIA / TIA) for Engineers & SaaS Teams | ベトナム個人情報保護法コンプライアンスチェックリスト",
+        "author": "dpovn2026",
+        "published_at": "2026-12-28T18:51:51+09:00",
+        "excerpt": "Overview / 概要 Engineering and SaaS teams operating services in Vietnam—or storing personal data of Vietnamese citizens on overseas cloud infrastructure (AWS Singapore, GCP, Azure, etc.)—must comply with Vietnam's Personal Data Protection Law ( 91/2025/QH15 ) and Decree 13/2023/ND-CP . ベトナムでサービスを展開する企業や、ベトナム国民の個人データを海外クラウド（AWSシンガポール、GCP、Azure等）に保存するSaaS・開発チームは、ベトナム個人情報保護法（91/2025/QH15）および政令13/2023/ND-CPに基づくコンプライアンス対応が必要です。 1. Data Flow Mapping & Sensitive Data Classification /"
+      },
+      {
+        "id": "qiita:2fb84d3ae52259c8c0e0fa39",
+        "source": "qiita",
+        "author_tags": [
+          "emini",
+          "Google",
+          "Antigravity",
+          "暗号",
+          "Security"
+        ],
+        "url": "https://qiita.com/Pulsar-K/items/75ba7bb333a91e0d30a7",
+        "title": "Google DeepMindが「Gemini Neon / Carbon」に導入した『暗号解読ガードレール』の正体——謎のコードネームではなくAntigravity主力推論モデルが到達した耐量子暗号時代の境界線",
+        "author": "Pulsar-K",
+        "published_at": "2026-12-28T18:44:52+09:00",
+        "excerpt": "この記事は Gemini & Antigravity Advent Calendar 2026 の参加記事です🎄🔐✨ はじめに：なぜ Google DeepMind は年末に「暗号解読ガードレール」を緊急発表したのか？ 2026年12月27日（現地時間）、Google DeepMind は公式ブログにて 『Dedicated cryptanalysis safeguards for Gemini（Gemini 向けの専用暗号解読セーフガード）』 を発表しました。 同時に海外テックメディア等でも「Google が謎のコードネーム Carbon と Neon と呼ばれる最新モデルに暗号解読防止策を導入した！」と話題になっています。 しかし、一次情報（Google DeepMind 公式発表、12月2日の米政府 ONCD・NSA・CISA 共同声明、および Google Antigravity 公式ドキュメント）を突き合わせて読むと、このニュースには 一般的なニュース記事だけでは見えてこない 2 つの重大な事実 があります。 Carbon と Neon"
+      },
+      {
         "id": "qiita:8dff4bb83642e50fea061e2d",
         "source": "qiita",
         "author_tags": [
@@ -148973,6 +149146,52 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:0b5d78f31192bde995e93d7a",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ai",
+          "cybersecurity-awareness"
+        ],
+        "url": "https://medium.com/@kgharsh/your-cybersecurity-team-wont-magically-fix-all-your-security-issues-9ba76b81d013",
+        "title": "Your Cybersecurity Team Won’t Magically Fix All Your Security issues",
+        "author": "Kumar Gaurav Harsh",
+        "published_at": "2026-12-28T10:11:04+00:00",
+        "excerpt": "An article on why solely relying on your cybersecurity team is a major red flag for your company’s safety. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b523a90d80f36faabd8e3f87",
+        "source": "medium",
+        "author_tags": [
+          "bunnings",
+          "cybersecurity",
+          "australia",
+          "data-breach",
+          "news"
+        ],
+        "url": "https://medium.com/@finorafinance2/bunnings-data-breach-widens-as-all-online-customers-are-warned-0f2af5186d4b",
+        "title": "Bunnings Data Breach Widens as All Online Customers Are Warned",
+        "author": "Finorafinance",
+        "published_at": "2026-12-28T10:01:29+00:00",
+        "excerpt": "Boxing Day emails told every online shopper their details may have been accessed — even some previously told they were safe. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:656fda8e8242e92cf6645ed4",
+        "source": "medium",
+        "author_tags": [
+          "guides-and-tutorials",
+          "cybersecurity",
+          "defensive-security",
+          "cybersecurity-training",
+          "blue-team"
+        ],
+        "url": "https://medium.com/@f0xgl0v3/framework-guide-cyber-kill-chain-an-indispensable-defense-model-7171748a95f5",
+        "title": "Framework Guide: Cyber Kill Chain — An indispensable defense model",
+        "author": "F0XGL0V3",
+        "published_at": "2026-12-28T10:01:03+00:00",
+        "excerpt": "Explore how an attacker gets inside a network with this high-level defense framework. Continue reading on Medium »"
+      },
       {
         "id": "medium:69ac98bdacda601eebc316c6",
         "source": "medium",
