@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-28T05:40:02.900657+00:00",
+  "source_snapshot_generated_at": "2026-12-28T06:40:04.150117+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:e30a77954e80291df837bc03",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "React",
+          "Playwright",
+          "Claude Code",
+          "astryx"
+        ],
+        "url": "https://zenn.dev/kitadesign/articles/astryx-overflow-check",
+        "title": "「落ちるチェック」を渡したら、Claude Code は文字崩れを自分で直せるのか試してみた",
+        "author": "kitadesign",
+        "published_at": "2026-12-28T05:59:40.468000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:7ccb2895262cefdd0874c3ff",
         "source": "zenn",
@@ -110003,6 +110019,52 @@
     ],
     "qiita": [
       {
+        "id": "qiita:2876a7b2358a47bc39fc9237",
+        "source": "qiita",
+        "author_tags": [
+          "Claude",
+          "Security",
+          "プライバシー",
+          "個人情報保護法",
+          "ISMS"
+        ],
+        "url": "https://qiita.com/chihayakko/items/9abe13bcab8253921779",
+        "title": "Claude Desktopの隠し端末検査「Umber Finch」の仕組みと、企業で確認すること",
+        "author": "chihayakko",
+        "published_at": "2026-12-28T15:19:09+09:00",
+        "excerpt": "Claude DesktopのWindows版に、利用者のPC環境を調べる検査機能「Umber Finch」が暗号化されて組み込まれていることが、2026年12月25日に外部の開発者の 解析 で明らかになりました。 この記事では、仕組みと企業で確認することを要約します。日本の個人情報保護法、電気通信事業法、ISMSに照らした詳しい検討は、noteに書きました。 仕組み 解析結果によると、流れは次のとおりです。 Anthropicのアカウントでログインすると、クライアントがサーバーに検査用のトークンを要求する サーバーが、検査項目のリストと復号鍵を含むデータを返す クライアントが resources/umber-finch.bin をAES-256-GCMで復号し、中のWebAssemblyを実行する WebAssemblyがOSのネイティブAPIで端末を調べ、結果を暗号化してサーバーに送る 読み取れる項目 には、MachineGuid、TPMの公開鍵、セキュリティ製品、待ち受けポート、プロキシ設定、5秒間のキーやマウスの操作回数などがあります。入"
+      },
+      {
+        "id": "qiita:6bfb6f569198791c2e451c6d",
+        "source": "qiita",
+        "author_tags": [
+          "API",
+          "Security",
+          "Python"
+        ],
+        "url": "https://qiita.com/Anneing/items/fa65f3b646df4413fc70",
+        "title": "APIの「429エラー（レート制限）」を回避して10回すべて成功させる方法を試してみた！",
+        "author": "Anneing",
+        "published_at": "2026-12-28T15:17:03+09:00",
+        "excerpt": "はじめに 前回の記事では、自分のPC内に「1分間に5回まで」の制限をかけたAPIを作り、連続で10回アクセスして6回目から 429 Too Many Requests エラーになる様子を確認しました。 前回の記事： https://qiita.com/Anneing/items/6b482bbe3fac3a609541 今回はその続編として、 APIのルール（レート制限）を守りつつ、10回すべてのアクセスをエラーなしで成功させる方法 を実装してみます！ ※今回も実際のWebサービスに迷惑をかけないよう、自分のPC内（ローカル環境）で実験しています。 解決策の考え方 APIから 429 エラーが返ってきたときは、「リクエストが多すぎるので少し待ってください」という合図です。 これを回避して安全にすべての通信を成功させるには、大きく分けて2つのアプローチがあります。 最初からゆっくり送る time.sleep() を使い、「1分間に5回まで」なら12秒以上間隔を空けてリクエストを送る方法です。 エラーが返ってきたら待って再挑戦する もし 429 が返"
+      },
+      {
+        "id": "qiita:66eb93cba8d487da6c8a09d7",
+        "source": "qiita",
+        "author_tags": [
+          "Windows11",
+          "PowerShell",
+          "Security",
+          "コマンドプロンプト",
+          "Windows"
+        ],
+        "url": "https://qiita.com/daimaohs/items/1b94fa8ae130206314a8",
+        "title": "Windows 11 Homeでパスワードの有効期限を無期限にする方法！初期設定の確認からPowerShellでの変更まで",
+        "author": "daimaohs",
+        "published_at": "2026-12-28T14:58:04+09:00",
+        "excerpt": "はじめに：パスワードを変更してください？ そんな設定をした覚えはないのに…… Windows 11を使っていて、突然「パスワードの有効期限が切れます」「パスワードを変更してください」と表示されたことはないでしょうか。 自分専用のパソコンなのに、定期的にパスワードを変更するよう求められるのは、少々面倒なものです。 特に、Windowsの設定方法を紹介するブログ記事を執筆したり、ソフトウェアの動作検証をしたりする場合、普段使っているMicrosoftアカウントとは別に、ローカルアカウントを利用することがあります。 筆者も、Windows 11の操作画面を撮影する際には、個人情報がスクリーンショットに写り込まないよう、ローカルアカウントを多用しています。 ところが、ここで一つ問題があります。 Windows 11 Proでは簡単に変更できるパスワードの有効期限設定が、Windows 11 Homeでは同じ方法で変更できないのです。 「同じWindows 11なのに、どうして？」 実は、Windows 11 HomeとProでは、利用できる管理ツールに違"
+      },
+      {
         "id": "qiita:cebb3883eacc6f8291a1b7e5",
         "source": "qiita",
         "author_tags": [
@@ -148443,6 +148505,37 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:073d48bf1b71a4175c0663fe",
+        "source": "medium",
+        "author_tags": [
+          "software-development",
+          "cybersecurity",
+          "devsecops",
+          "devops",
+          "kubernetes"
+        ],
+        "url": "https://medium.com/@itsranjanyadav007/for-day-2-of-your-medium-cybersecurity-series-i-recommend-focusing-on-identity-security-password-109116242180",
+        "title": "For Day 2 of your Medium cybersecurity series, I recommend focusing on Identity Security, Password…",
+        "author": "Ranjan Yadav",
+        "published_at": "2026-12-28T06:17:11+00:00",
+        "excerpt": "Introduction We are entering an era where almost everything is connected to the internet. From personal emails and banking applications… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c6bd537df22c4452da4a864c",
+        "source": "medium",
+        "author_tags": [
+          "stock-market",
+          "finance",
+          "cybersecurity",
+          "finance-and-banking"
+        ],
+        "url": "https://medium.com/@stockedge.com/the-bank-of-maharashtra-hack-what-it-means-for-cybersecurity-stocks-adcf35de1a91",
+        "title": "The Bank of Maharashtra Hack: What It Means for Cybersecurity Stocks",
+        "author": "StockEdge",
+        "published_at": "2026-12-28T06:08:07+00:00",
+        "excerpt": "The thief gets paid first. Between 14 and 17 December 2026, attackers moved ₹92.54 crore out of corporate accounts at Bank of Maharashtra… Continue reading on Medium »"
+      },
       {
         "id": "medium:8dacac49f8d24af64051e90a",
         "source": "medium",
