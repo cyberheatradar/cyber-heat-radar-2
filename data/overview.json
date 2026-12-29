@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-29T19:03:56.758890+00:00",
-  "as_of": "2026-12-29T19:00:00+00:00",
-  "catalog_count": 35315,
+  "generated_at": "2026-12-29T20:03:56.100238+00:00",
+  "as_of": "2026-12-29T20:00:00+00:00",
+  "catalog_count": 35317,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,46 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-30T04:37:05.430184+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-eaf74871c5d0baa0cae30746",
+      "primary_category": "ai_security",
+      "public_article_id": "url:eaf74871c5d0baa0cae30746",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cve",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-30T04:17:32+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "summary_excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "threat_actors": [],
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+    },
     {
       "ai_relevance": "primary",
       "canonical_url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
@@ -265,7 +305,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2026-12-29T23:53:46.714427+09:00",
-      "heat_score": 65.0,
+      "heat_score": 58.5,
       "permalink_id": "article-url-92689fd46c7dc694daad3d60",
       "primary_category": "other",
       "public_article_id": "url:92689fd46c7dc694daad3d60",
@@ -280,37 +320,49 @@
       "summary_excerpt": null,
       "threat_actors": [],
       "title": "小学館 約228万人分情報漏えいか"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-29T22:38:29.169930+09:00",
-      "heat_score": 45.0,
-      "permalink_id": "article-url-6728a53f02e685c1473d95b9",
-      "primary_category": "incident",
-      "public_article_id": "url:6728a53f02e685c1473d95b9",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "incident",
-          "label": "Incident"
-        }
-      ],
-      "published_at": "2026-12-29T22:27:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Record",
-      "summary": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.",
-      "summary_excerpt": "The attorneys general of New York, Connecticut and Massachusetts alleged that a hacker gained access to the academic health system — and data for about 5.83 million patients — after a firewall engineer temporarily turned off multifactor identification protocols that protected its virtual private network in October 2024.",
-      "threat_actors": [],
-      "title": "Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach"
     }
   ],
   "hottest": [
+    {
+      "ai_relevance": "primary",
+      "canonical_url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
+      "cves": [
+        "CVE-2026-81735"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-30T04:37:05.430184+09:00",
+      "heat_score": 75.0,
+      "permalink_id": "article-url-eaf74871c5d0baa0cae30746",
+      "primary_category": "ai_security",
+      "public_article_id": "url:eaf74871c5d0baa0cae30746",
+      "public_tags": [
+        {
+          "color_family": "cyan",
+          "key": "ai_security",
+          "label": "AI Security"
+        },
+        {
+          "color_family": "cyan",
+          "key": "agentic_security",
+          "label": "Agentic Security"
+        },
+        {
+          "color_family": "neutral",
+          "key": "cve",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-30T04:17:32+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "BleepingComputer",
+      "summary": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "summary_excerpt": "A critical vulnerability (CVE-2026-81735) in UI-TARS, ByteDance's open-source AI agent project, is being exploited in attacks to execute commands without authentication. [...]",
+      "threat_actors": [],
+      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-161211",
@@ -452,6 +504,39 @@
       "title": "CVE-2026-149358: CAREL boss Supervisors"
     },
     {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "cves": [
+        "CVE-2020-15175",
+        "CVE-2026-149358",
+        "CVE-2026-161211",
+        "CVE-2026-52728"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-30T04:22:08.297402+09:00",
+      "heat_score": 67.5,
+      "permalink_id": "article-url-9a277e787e171c8d565190c3",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:9a277e787e171c8d565190c3",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-29T21:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "CISA Cybersecurity Advisories",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and requires federal agencies to prioritize rapid remediation of high-risk vulnerabilities, specifically those identified by Common Vulnerabilities and Exposures (CVEs) listed in CISA’s KEV Catalog on publicly exposed assets that grant total control of the asset post-exploitation, while deferring action for lower-risk vulnerabilities. BOD 26-04 further establishes basic expectations for when agencies must check whether threat actors compromised the system before the patch was applied. While BOD 26-04 applies only to FCEB agencies, CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV Catalog vulnerabilities . CISA will continue to add vulnerabilities to the catalog that meet the specified criteria . Aware of an exploited vulnerability not currently listed in the KEV Catalog? Submit it for potential addition through CISA’s KEV Nomination Form . Potential KEV additions must have a CVE ID, evidence of exploitation, and clear mitigation guidance.",
+      "summary_excerpt": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-52728 pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability CVE-2026-149358 CAREL boss Supervisors Use of Weak Credentials Vulnerability CVE-2026-161211 Validator Nu.Validator Improper Control of Generation of Code Vulnerability These types of vulnerabilities are a frequent attack vector for malicious cyber actors and pose significant",
+      "threat_actors": [],
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog"
+    },
+    {
       "ai_relevance": "material",
       "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
       "cves": [
@@ -586,61 +671,6 @@
       "summary_excerpt": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
       "threat_actors": [],
       "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-29T23:53:46.714427+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-92689fd46c7dc694daad3d60",
-      "primary_category": "other",
-      "public_article_id": "url:92689fd46c7dc694daad3d60",
-      "public_tags": [],
-      "published_at": "2026-12-29T22:45:38+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Yahoo!ニュース IT",
-      "summary": null,
-      "summary_excerpt": null,
-      "threat_actors": [],
-      "title": "小学館 約228万人分情報漏えいか"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-29T20:08:47.108957+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-bfa6ba27c7b7e201e5ed4082",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:bfa6ba27c7b7e201e5ed4082",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "neutral",
-          "key": "cloud_security",
-          "label": "Cloud Security"
-        }
-      ],
-      "published_at": "2026-12-29T19:50:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "SecurityWeek",
-      "summary": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "summary_excerpt": "An attacker exploited an Apache Axis flaw in Citrix’s Endpoint Management cloud service, stealing customer data. The post Citrix Cloud Service Hacked via Known Apache Vulnerability appeared first on SecurityWeek .",
-      "threat_actors": [],
-      "title": "Citrix Cloud Service Hacked via Known Apache Vulnerability"
     }
   ],
   "rising": [],
@@ -972,32 +1002,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】Google Working to Identify Hacker Who Stole Gemini AI Code",
-    "【HOTTEST #1 / Heat 70.97】CVE-2026-161211: Validator Nu.Validator",
-    "【LATEST #2】Hackers made off with Google’s AI code, company says in SEC disclosure",
-    "【HOTTEST #2 / Heat 70.97】CVE-2026-52728: pluginsGLPI GenericObject",
-    "【LATEST #3】Wyoming declares state of emergency after flood of cyberattacks",
-    "【HOTTEST #3 / Heat 70.97】CVE-2020-15175: GLPI Project / Teclib GLPI",
-    "【LATEST #4】Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-    "【HOTTEST #4 / Heat 70.97】CVE-2026-149358: CAREL boss Supervisors",
-    "【LATEST #5】Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-    "【HOTTEST #5 / Heat 67.5】Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
+    "【LATEST #1】Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "【HOTTEST #1 / Heat 75】Hackers exploit critical RCE flaw in ByteDance AI agent",
+    "【LATEST #2】Google Working to Identify Hacker Who Stole Gemini AI Code",
+    "【HOTTEST #2 / Heat 70.97】CVE-2026-161211: Validator Nu.Validator",
+    "【LATEST #3】Hackers made off with Google’s AI code, company says in SEC disclosure",
+    "【HOTTEST #3 / Heat 70.97】CVE-2026-52728: pluginsGLPI GenericObject",
+    "【LATEST #4】Wyoming declares state of emergency after flood of cyberattacks",
+    "【HOTTEST #4 / Heat 70.97】CVE-2020-15175: GLPI Project / Teclib GLPI",
+    "【LATEST #5】Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+    "【HOTTEST #5 / Heat 70.97】CVE-2026-149358: CAREL boss Supervisors"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
     "first_as_of": "2026-12-27T15:00:00+00:00",
-    "last_as_of": "2026-12-29T19:00:00+00:00",
-    "unique_snapshots_used": 42,
-    "span_hours": 52.0,
+    "last_as_of": "2026-12-29T20:00:00+00:00",
+    "unique_snapshots_used": 43,
+    "span_hours": 53.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-29T19:00:00+00:00",
-  "heat_as_of": "2026-12-29T19:00:00+00:00",
+  "news_as_of": "2026-12-29T20:00:00+00:00",
+  "heat_as_of": "2026-12-29T20:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 35315,
-  "last_published_at": "2026-12-30T04:04:08.829211+09:00",
-  "publication_slot_jst": "2026-12-30T04:00:00+09:00"
+  "news_catalog_count": 35317,
+  "last_published_at": "2026-12-30T05:04:08.082510+09:00",
+  "publication_slot_jst": "2026-12-30T05:00:00+09:00"
 }

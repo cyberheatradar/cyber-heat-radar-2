@@ -1,6 +1,6 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T18:40:03.400406+00:00",
+  "source_snapshot_generated_at": "2026-12-29T19:40:04.032902+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
@@ -572,6 +572,16 @@
         "author": "よしあき",
         "published_at": "2026-12-29T12:08:22.192000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:33caff31cb78ddb06082fdb8",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/masquerade/books/40e4904146f490",
+        "title": "AIエージェントにお金を触らせる前の安全設計",
+        "author": "Masquerade",
+        "published_at": "2026-12-29T12:06:22+00:00",
+        "excerpt": "プロンプトインジェクションを前提に、権限・上限・許可リスト・人間承認・記録・即時停止をAIの外側で設計するための実務書。コード例とチェックリスト付き。"
       },
       {
         "id": "zenn:af527eb9d2d48482515654a1",
@@ -113960,6 +113970,35 @@
     ],
     "qiita": [
       {
+        "id": "qiita:01d4fdd5ee3598a13ae47819",
+        "source": "qiita",
+        "author_tags": [
+          "Claude",
+          "Anthropic",
+          "Security",
+          "プライバシー",
+          "macOS"
+        ],
+        "url": "https://qiita.com/emi_ndk/items/cd615d9057f4bdbdbc2c",
+        "title": "【衝撃】Claude Desktopに「スパイウェア」疑惑。PCを調べて136項目のレポートを作る機能が見つかった",
+        "author": "emi_ndk",
+        "published_at": "2026-12-30T04:24:18+09:00",
+        "excerpt": "「このPC、会社や学校が管理してますか？」 「VPN、使ってますか？」 「ウイルス対策ソフト、有効になってますか？」 これ、情シスのアンケートみたいですよね。 実は全部、 Claude Desktopが一部のユーザーのPCから集めていた情報 です。 ※ 収集項目を質問形式にしています。 で、この件をXで暴露したのが、開発者の** Wild Variable氏（@WildVariable01） **。 Windows版を解析して出てきたのが、 136項目のレポート でした。 え、ちょっと待って。 僕、AIに質問する側だと思ってたんですが？？？ 結論から言うと Anthropicは、アカウントの不正転売対策として、Claude Desktopで端末情報を収集していたことを認めました。期間は2026年12月15日〜27日。対象は期間中に同アプリを使った個人向けアカウントの 10%未満 。テストはすでに停止しています。 @WildVariable01 氏は何を見つけたのか？ きっかけは、Windows版Claude Desktopに入っていたこのファイル"
+      },
+      {
+        "id": "qiita:a4f3899476e302acdb56f59d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "ニュース"
+        ],
+        "url": "https://qiita.com/pitopito/items/190d25d4cdca734f6eab",
+        "title": "2026/12/30主にITとかセキュリティの記事",
+        "author": "pitopito",
+        "published_at": "2026-12-30T04:04:35+09:00",
+        "excerpt": "AIが壊す学歴社会 「スキルファースト」への脱皮、世界に続けSIGNALS 2027⑤(12/29) https://www.nikkei.com/article/DGXZQOUD171UN0X11C26A2000000/ 進むAI業務代替「成果に700倍の差」「創作活動でも」日本の備えは？労働臨界編集後記⑥(12/29) https://www.nikkei.com/article/DGXZQOUC213XB0R21C26A2000000/ AIエージェントの使いこなし方、企業が競う コスト管理や暴走防止 客員編集委員 吉川和輝(12/29) https://www.nikkei.com/article/DGXZQOSG227AU0S6A221C2000000/ LINEミュージックで1万5200人情報漏洩 入手メアドで不正ログイン(12/28) https://www.nikkei.com/article/DGXZQOUC282TZ0Y6A221C2000000/?type=my#AAAUAgAAMA マイナンバー総合問い合わせ、年末年始も受"
+      },
+      {
         "id": "qiita:7a329aee841e80fbb3b03a2c",
         "source": "qiita",
         "author_tags": [
@@ -153638,6 +153677,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:4b366105e15a8f34d5642868",
+        "source": "medium",
+        "author_tags": [
+          "ai-security",
+          "ctf",
+          "artificial-intelligence",
+          "prompt-injection",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@dawinson435/breaking-the-archivist-a-prompt-injection-authorization-bypass-ctf-writeup-fa3aec9d562f",
+        "title": "Breaking “The Archivist”: A Prompt Injection & Authorization-Bypass CTF Writeup",
+        "author": "Blacq",
+        "published_at": "2026-12-29T19:36:37+00:00",
+        "excerpt": "How I bypassed an AI agent’s document-redaction policy through prompt injection analysis, authorization logic, and semantic context… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5138ab66f926a8b7afca064a",
+        "source": "medium",
+        "author_tags": [
+          "software-development",
+          "data-breach",
+          "artificial-intelligence",
+          "cybersecurity",
+          "google-gemini"
+        ],
+        "url": "https://medium.com/@joshwilsonwill/someone-stole-gemini-4-code-from-google-over-christmas-97601c9e05eb",
+        "title": "Someone Stole Gemini 4 Code From Google Over Christmas.",
+        "author": "Joshua Wilson Ayogu",
+        "published_at": "2026-12-29T19:30:37+00:00",
+        "excerpt": "Google confirmed on December 29 that an attacker used an employee credential flaw to copy code from Gemini 4 Hydrogen and Carbon in a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a2abafa6118b35cf8d0924a3",
+        "source": "medium",
+        "author_tags": [
+          "siem",
+          "cybersecurity",
+          "wazuh",
+          "linux",
+          "information-security"
+        ],
+        "url": "https://medium.com/@rubabashraf113/building-a-wazuh-siem-lab-on-ubuntu-and-kali-linux-e407518f974d",
+        "title": "Building a Wazuh SIEM Lab on Ubuntu and Kali Linux",
+        "author": "Rubab Ashraf",
+        "published_at": "2026-12-29T19:26:37+00:00",
+        "excerpt": "From a difficult installation to real-time file integrity alerts Continue reading on Medium »"
+      },
       {
         "id": "medium:6bdb8ee6d526848b907593a0",
         "source": "medium",
