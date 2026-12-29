@@ -1,9 +1,83 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T12:40:03.537874+00:00",
+  "source_snapshot_generated_at": "2026-12-29T13:40:03.231001+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:98272f441d3420faa3a59d32",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "機械学習",
+          "llm",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/dt6m6t9/articles/llm-layer-norm",
+        "title": "LLM はトークンのベクトルの値をどうやってそろえるのか（LayerNorm）",
+        "author": "たまらん",
+        "published_at": "2026-12-29T13:15:47.717000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:98b89fedfbc328e4a3a03c94",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "OSS",
+          "Dependabot",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/nobuhiko/articles/dependabot-cleanup-prompt",
+        "title": "たまった Dependabot の PR を、AI に全部動かして片付けさせるプロンプト",
+        "author": "Nobuhiko Kimoto",
+        "published_at": "2026-12-29T13:11:59.107000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5d65b3d540a23b493db5367e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "生成 AI",
+          "動画生成 AI"
+        ],
+        "url": "https://zenn.dev/funnycoding/articles/d5eb06ae6aff82",
+        "title": "1つのアイデアから24秒の縦型ショートドラマを作る「AI Fruit Drama Generator」の概要と制作フロー",
+        "author": "funnycoding",
+        "published_at": "2026-12-29T13:06:11.317000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6307385e343dbae1445fe08f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "デジタル庁",
+          "受託開発",
+          "開発プロセス",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/rhirahira/articles/digital-agency-ai-dev-guide-03",
+        "title": "デジタル庁の「AI駆動開発実践ガイドブック」をじっくり読む 第3回 ― 発注する国と作る会社の約束。AIの使い方も納品する",
+        "author": "ひらひらりんりん",
+        "published_at": "2026-12-29T12:52:24.457000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:298877e0389cb5ac0e80a243",
+        "source": "zenn",
+        "author_tags": [
+          "AI"
+        ],
+        "url": "https://zenn.dev/78k/articles/b319ba2d16b08a",
+        "title": "AIへの頼み方を型にする：見本1つ＋範囲1行",
+        "author": "78k",
+        "published_at": "2026-12-29T12:44:49.359000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:ee17d57e813df7bf85a5ae8a",
         "source": "zenn",
@@ -113481,6 +113555,38 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:511ae03233cb926e1f533e0a",
+        "source": "qiita",
+        "author_tags": [
+          "ゼロトラスト",
+          "Security",
+          "NIST",
+          "Network",
+          "AWS"
+        ],
+        "url": "https://qiita.com/legitwhiz/items/bcaf059ff7228618077d",
+        "title": "「ゼロトラストを実現する論理構造【備忘録】」",
+        "author": "legitwhiz",
+        "published_at": "2026-12-29T22:35:26+09:00",
+        "excerpt": "「ゼロトラストを実現する論理構造【備忘録】」 ゼロトラストの論理構造についての備忘録です。NIST SP 800-207 の考え方を、自分の理解のために要約・再構成しています。 なので、勉強が進むと間違いに気づいて修正する可能性があるので、勉強のためにも指摘いただけると幸いです。 1. 出発点：信頼の置き方を変える ゼロトラストは製品や機能の名前ではなく、 「信頼をどこに置くか」という設計思想 である。 従来型（境界防御）の論理は次の通りだった。 社内ネットワークに入れた ＝ 信頼できる ↓ 社内からは自由にアクセスできる ただし、近年この論理は、クラウド利用、リモートワーク、内部侵入（マルウェア感染端末、盗まれた認証情報）によって破綻した。一度境界を越えられると、内部では横移動（ラテラルムーブメント）が自由にできてしまう。 ゼロトラストはこの前提を反転させる。 ネットワークの場所では信頼しない ↓ アクセスのたびに「誰が・どの端末から・何に」を検証する ↓ 検証を通ったアクセスだけを、そのリソースに、そのセッションだけ許可する これが「Neve"
+      },
+      {
+        "id": "qiita:7051b03b0324fd60546697e6",
+        "source": "qiita",
+        "author_tags": [
+          "ConfidentialComputing",
+          "tee",
+          "Security",
+          "Python",
+          "仮想化"
+        ],
+        "url": "https://qiita.com/haystacker/items/fdfe57645da9e924c80b",
+        "title": "「root にも中を見せない」TEE のしくみ ― Python 模型で隔離・メモリ暗号化・アテステーションを理解する",
+        "author": "haystacker",
+        "published_at": "2026-12-29T22:11:36+09:00",
+        "excerpt": "この記事で分かること TEE は、ホスト側の OS やハイパーバイザーを信頼しなくても、コードとデータを守るための実行環境です。本記事では、その土台である「隔離」「メモリ暗号化」「アテステーション」を、AMD SEV-SNP を中心に分解します。さらに、約 210 行の Python 模型で、秘密の引き渡し、ホストからの攻撃、メモリバスを握る物理攻撃までを実際に動かし、どこまで守れて、どこから守れないのかを確かめます。 はじめに クラウド上の VM で復号鍵や個人情報をメモリに置いたとき、ホスト側の管理者権限を持つ相手から、どう守ればよいのでしょうか。ディスク暗号化と TLS は、保存中と通信中のデータを守ります。しかし、計算のために平文をメモリに置いた瞬間、そのデータはホストから見える場所にあります。 この「使用中のデータ」を守るのが TEE（Trusted Execution Environment）です。本記事では、TEE を「隔離」「メモリ暗号化」「アテステーション」の三つに分解し、約 210 行の Python 模型で実際に動かして、守"
+      },
       {
         "id": "qiita:90b0e5f96036b31b13496507",
         "source": "qiita",
