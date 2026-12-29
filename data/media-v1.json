@@ -1,9 +1,54 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T16:40:02.992738+00:00",
+  "source_snapshot_generated_at": "2026-12-29T17:40:02.827830+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:59693d1ae115e5dd3834251c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Security",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/aiworkcanvas/articles/broken-hook-says-no-error",
+        "title": "AI の見張りをわざと壊したら「エラーは出ていません」と返ってきた。足りなかったのは設定の1行",
+        "author": "AI-Work-Canvas",
+        "published_at": "2026-12-29T16:54:07.409000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:031f5dce0a1a68cfd1591adf",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "API",
+          "video",
+          "cliprelay"
+        ],
+        "url": "https://zenn.dev/cliprelayai/articles/e46f7142d171c4",
+        "title": "Seedance 2.6 Flash API 完全ガイド：720p $0.088/秒・1080p $0.176/秒の料金と実装",
+        "author": "ClipRelay AI",
+        "published_at": "2026-12-29T16:52:21.355000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c428437aba82a5c8aabc346e",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "個人開発",
+          "情シス"
+        ],
+        "url": "https://zenn.dev/shigoto_tools/articles/torihikisaki-security-10q",
+        "title": "取引先へのセキュリティ確認は、まず10問でいい。選び方とお願いメールの文例",
+        "author": "セキュリティ回答カード",
+        "published_at": "2026-12-29T16:51:17.737000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:4ddcf84b30365e5f80de3140",
         "source": "zenn",
@@ -113854,6 +113899,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:09ce25b6ec9f7f7714a51a91",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "YAML",
+          "pydantic",
+          "アーキテクチャ",
+          "Security"
+        ],
+        "url": "https://qiita.com/TOAI/items/df7234e31e913239f558",
+        "title": "PyYAMLの暗黙的型変換と重複キー上書きを防ぐ厳格な検証ツール",
+        "author": "TOAI",
+        "published_at": "2026-12-30T02:15:51+09:00",
+        "excerpt": "PyYAMLの暗黙的型変換と重複キー上書きを防ぐ厳格な設定検査ツールの設計・落とし穴・改善アプローチ Pythonを用いたシステム開発において、YAML形式の設定ファイルは人間にとって読みやすく、インフラ構成やアプリケーション設定の記述形式として広く採用されています。しかし、PyYAMLのデフォルト動作である yaml.SafeLoader （および yaml.safe_load() ）はYAML 1.1仕様をベースとしており、本番環境でサイレントな障害を引き起こす複数の仕様上の罠を抱えています。 代表的な落とし穴を実測すると、以下のようになります。 import yaml print ( yaml . load ( \" a: 1 \\n a: 2 \" , Loader = yaml . SafeLoader )) # {'a': 2} -> 重複キーが警告も例外もなく後勝ちで上書きされる print ( yaml . load ( \" country: NO \\n port: 12:30 \\n ver: 1.10 \" , Loader = yam"
+      },
+      {
+        "id": "qiita:1c47d9773277cd888690485c",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "サイバーセキュリティ",
+          "AI",
+          "ゼロトラスト",
+          "LLM"
+        ],
+        "url": "https://qiita.com/savor-speedup-dotage/items/549a110319ec3abc44e2",
+        "title": "AIエージェントによる自律型攻撃への対抗：従来型自動化との比較から考える防御フレームワークの設計",
+        "author": "savor-speedup-dotage",
+        "published_at": "2026-12-30T02:14:04+09:00",
+        "excerpt": "2026年末、サイバーセキュリティの境界線は劇的な変容を遂げています。これまで「自動化された攻撃」といえば、定義済みのシグネチャに基づくボットネットや、条件分岐を並べたスクリプトによる脆弱性スキャンを指していました。しかし、直近の攻撃トレンドは、攻撃者が目標（Goal）だけを与え、その達成に向けた推論・計画・実行をソフトウェアが自律的に繰り返す「エージェント型攻撃（Agentic Attacks）」へとシフトしています。 本記事では、急速に普及するAIベースの攻撃ツールが企業の「テック債務」をどのように突き崩しているのかを分析し、従来型の自動攻撃とAIエージェントによる攻撃を技術的観点から比較します。その上で、中級者以上のエンジニアやセキュリティ責任者が検討すべき防御フレームワークの設計指針を整理します。 背景：AI攻撃ツールが強いる「テック債務の清算」 セキュリティ専門家の間では、AIベースのサイバー攻撃プラットフォームの蔓延を「テック債務に対するマージンコール（追証）」と表現する声が上がっています（ https://krebsonsecuri"
+      },
+      {
         "id": "qiita:a2be56c29095022b4cae83dc",
         "source": "qiita",
         "author_tags": [
@@ -153484,6 +153561,98 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:cf4d1a6ed006dab21176dac4",
+        "source": "medium",
+        "author_tags": [
+          "introduction-to-siem",
+          "cybersecurity",
+          "tryhackme",
+          "siem",
+          "tryhackme-walkthrough"
+        ],
+        "url": "https://medium.com/@onyinyechukwuanorue/introduction-to-siem-tryhackme-room-walkthrough-ad0523ff5a2c",
+        "title": "Introduction to SIEM — TryHackMe Room Walkthrough",
+        "author": "Onyinyechukwuanorue",
+        "published_at": "2026-12-29T17:37:19+00:00",
+        "excerpt": "Task 1 — Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:37d7a6d40dd25bf0a8bed700",
+        "source": "medium",
+        "author_tags": [
+          "scam",
+          "technology",
+          "phishing",
+          "online-safety",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@cvmakingmonster/dont-click-peek-first-how-one-paste-can-save-your-account-1fae2ee7a42a",
+        "title": "Don’t Click. Peek First: How One Paste Can Save Your Account",
+        "author": "Golam Rabbi",
+        "published_at": "2026-12-29T17:34:43+00:00",
+        "excerpt": "It starts with a buzz in your pocket. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:53e147ee35ce267593e99a33",
+        "source": "medium",
+        "author_tags": [
+          "penetration-testing",
+          "writers-on-medium",
+          "cybersecurity",
+          "bug-bounty-tips",
+          "publishing"
+        ],
+        "url": "https://medium.com/bug-bounty-hunting-explained/write-for-bug-bounty-hunting-explained-submission-guidelines-b737510d80c3",
+        "title": "Write for Bug Bounty Hunting Explained: Submission Guidelines",
+        "author": "Samadhan shimple",
+        "published_at": "2026-12-29T17:33:04+00:00",
+        "excerpt": "Share Your Bug Bounty Knowledge with the Community : https://medium.com/bug-bounty-hunting-explained Continue reading on Bug Bounty Hunting Explained »"
+      },
+      {
+        "id": "medium:4f8e6f68bbd667d85eb4eba6",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "college",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@prisu92006/i-asked-my-ai-to-introduce-me-and-it-scared-me-lessons-from-parul-universitys-cybersecurity-8342cf163703",
+        "title": "I Asked My AI to Introduce Me, and It Scared Me: Lessons From Parul University’s Cybersecurity…",
+        "author": "Priyanka Bhatt",
+        "published_at": "2026-12-29T17:30:00+00:00",
+        "excerpt": "Cybersecurity is a hot topic that everyone knows about in varying degrees due to the amount of time we spend online. We are always being… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0b9faf25dbff7a64983bc8ff",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ai",
+          "technology"
+        ],
+        "url": "https://medium.com/@madebyumy/hello-world-im-mimixploit-exploring-technology-cybersecurity-beyond-1d261aaf5afe",
+        "title": "Hello, World! I’m Mimixploit Exploring Technology, Cybersecurity & Beyond",
+        "author": "Mimixploit",
+        "published_at": "2026-12-29T17:25:36+00:00",
+        "excerpt": "Every journey begins with curiosity. This is where mine begins. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a271b4846e8d75904894a403",
+        "source": "medium",
+        "author_tags": [
+          "incident-response",
+          "cybersecurity",
+          "small-business",
+          "web-security",
+          "information-security"
+        ],
+        "url": "https://medium.com/@jackbug/the-first-hour-after-a-suspected-hack-a-calm-workflow-that-limits-the-damage-18cb8b5cf19a",
+        "title": "The First Hour After a Suspected Hack: A Calm Workflow That Limits the Damage",
+        "author": "Mehedy Hasan",
+        "published_at": "2026-12-29T17:17:39+00:00",
+        "excerpt": "Stop the spread, preserve evidence, and get the right people involved — before you try to fix anything. Continue reading on Medium »"
+      },
       {
         "id": "medium:373a96885713fb9277cdc0d1",
         "source": "medium",
