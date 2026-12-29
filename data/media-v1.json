@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T14:40:03.133727+00:00",
+  "source_snapshot_generated_at": "2026-12-29T15:40:03.172268+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:4c4b78cdb696de01a2e03044",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "Security",
+          "OSS",
+          "Grok"
+        ],
+        "url": "https://zenn.dev/redamoon/articles/article60-oss-monitoring-bot-security",
+        "title": "ITニュースくんの次は「OSS監視くん」。個人のOSSメンテナンスはBotに任せて、自分はスマホで決める",
+        "author": "redamoon",
+        "published_at": "2026-12-29T15:38:19.627000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9d246b4f4096f2f881877705",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "登壇",
+          "code",
+          "rais",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/geeknees/articles/177936f9953cfe",
+        "title": "話している横で、4つのAIが勝手に資料を作る",
+        "author": "geeknees",
+        "published_at": "2026-12-29T15:14:09.477000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:4a70f3cdc1176d0960485ae9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Zoom",
+          "個人開発",
+          "Google Meet",
+          "vbcable"
+        ],
+        "url": "https://zenn.dev/mandato_dev/articles/f8b5426a2a2f7d",
+        "title": "Zoom・Google Meetでボット参加なし・録音保存ゼロのリアルタイム音声翻訳環境を作る方法（VB-CABLE活用）",
+        "author": "Anita / 個人開発",
+        "published_at": "2026-12-29T15:02:54.613000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:06fa72443b60f8badba277d5",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "脆弱性",
+          "CVE"
+        ],
+        "url": "https://zenn.dev/k175/articles/cve-who-wrote-record",
+        "title": "CVE レコードは誰が書いているのか",
+        "author": "k175",
+        "published_at": "2026-12-29T14:56:39.023000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:94820edbe46c05716e2b1945",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "個人開発",
+          "Google Drive",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/thirota_dev/articles/honmaru-pattern",
+        "title": "本丸パターン ― AIの外に、共同作業の拠点を構える",
+        "author": "Taka",
+        "published_at": "2026-12-29T14:41:38.814000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e871ac33b6e21456ac704e79",
         "source": "zenn",
@@ -113839,6 +113918,22 @@
         "excerpt": "2026年12月26日、韓国の中小企業・小規模事業者の公開サイト50社にHTTP/HTTPSリクエストを実際に送り、TLS証明書を検証し、各トップページのサーバーHTMLを解析しました。ログインもJavaScriptの実行もせず、サーバーがまず返す内容だけを見ています。 結果は、50社中10社（20%）にSSL/HTTPSの問題、30社（60%）にSEO・モバイルの基本設定の不足があり、問題がなかったのは10社（20%）でした。到達できなかったサイトは0社です。 集計結果 項目 サイト数 SSL/HTTPSの問題（いずれか） 10（20%） HTTPからHTTPSへリダイレクトされない 15（30%） titleが15文字未満 / 60文字超 20 / 3 meta descriptionなし 9 viewport未設定・固定幅 5 OGP画像なし 18 sitemap.xmlなし / robots.txtなし 11（+1は500エラー）/ 5 トップHTMLが500KB超 / TTFBが2秒超 8（最大約1.00MB）/ 1 プライバシーポリシ"
       },
       {
+        "id": "qiita:1a1aad14bad77a370ef9db4e",
+        "source": "qiita",
+        "author_tags": [
+          "JWT",
+          "Security",
+          "認証",
+          "Web脆弱性",
+          "OAuth"
+        ],
+        "url": "https://qiita.com/Maku-Inc/items/dbb632a0a5f3b888a7a8",
+        "title": "JWT認証のセキュア実装：検証・リフレッシュ回転・再利用検知・DPoPで防ぐ事故とアンチパターン",
+        "author": "Maku-Inc",
+        "published_at": "2026-12-29T20:01:09+09:00",
+        "excerpt": "「JWTを使えば完全ステートレスになり、認証DBへのクエリ負荷がゼロになる」――マイクロサービスやSPAの普及とともに信じられてきたこの前提は、現場における重大インシデントの火種になります。 ログアウトや即時権限剥奪の要件を「有効期限（ exp ）が切れるまで待つ」と軽視した結果、トークン流出時にインフラ側で通信を遮断できず、不正アクセスを許してしまうリスクがあります。アルゴリズム混乱攻撃への無理解、LocalStorageへの安易なトークン保存、ライブラリのデフォルト挙動に依存した署名検証など、曖昧な実装は格好の標的となります。JWTは認証の複雑性を消し去る魔法の銀の弾丸ではなく、明確な失効設計と厳格な検証ポリシーが伴って初めて成立する道具です。 本稿では、JWT認証に潜む攻撃シナリオと構造的欠陥を解剖し、高負荷耐性と即時失効を両立するセキュアアーキテクチャを提示します。EdDSA（Ed25519）署名検証やRFC 9449（DPoP）によるトークン窃取対策、 ValkeyTokenStore と TokenRevocationService "
+      },
+      {
         "id": "qiita:5562cddcf3e02cba163b3c74",
         "source": "qiita",
         "author_tags": [
@@ -153310,6 +153405,51 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:39135a1f3653898c24da6e02",
+        "source": "medium",
+        "author_tags": [
+          "portswigger-lab",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@Divarizkyalfitrah/lab-17-cors-vulnerability-with-trusted-null-origin-19fdc9c337d2",
+        "title": "Lab 17 CORS vulnerability with trusted null origin",
+        "author": "Diva Rizky Alfitrah",
+        "published_at": "2026-12-29T15:25:51+00:00",
+        "excerpt": "Kita lanjut ke variasi CORS yang lebih unik. Kalau di lab sebelumnya server percaya pada origin apa pun, kali ini server dikonfigurasi… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ac81aedacfcd8095f7518bfe",
+        "source": "medium",
+        "author_tags": [
+          "software-engineering",
+          "threat-intelligence",
+          "digital-forensics",
+          "incident-response",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@yalangisexter/network-telemetry-and-pcap-triage-in-incident-response-f0422d27abbc",
+        "title": "Network Telemetry and PCAP Triage in Incident Response",
+        "author": "iamexter",
+        "published_at": "2026-12-29T15:14:30+00:00",
+        "excerpt": "Packet capture analysis and network telemetry triage allow incident responders to reconstruct attacker movement when host logs are… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b04b5ccf52e1964ae5f208d6",
+        "source": "medium",
+        "author_tags": [
+          "cloud-computing",
+          "cloud-security",
+          "cybersecurity",
+          "azure",
+          "career-growth"
+        ],
+        "url": "https://medium.com/@ejikeetolue/my-2026-out-of-the-lab-into-the-arena-b7ec35320736",
+        "title": "My 2026: Out of the Lab, Into the Arena",
+        "author": "Ejike Etolue",
+        "published_at": "2026-12-29T15:10:10+00:00",
+        "excerpt": "Student in 2025, instructor in 2026: my first year in enterprise cloud & infrastructure security. Continue reading on Medium »"
+      },
       {
         "id": "medium:df18ac093a5377bd7414cad7",
         "source": "medium",
