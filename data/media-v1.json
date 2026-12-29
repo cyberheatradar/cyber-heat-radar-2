@@ -1,9 +1,102 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T07:40:02.989242+00:00",
+  "source_snapshot_generated_at": "2026-12-29T08:40:03.799022+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:6c19a7e8e17b4af6d74cd4be",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "seccamp",
+          "プロトコルスタック",
+          "urlフィルタリングログ"
+        ],
+        "url": "https://zenn.dev/usasan/articles/f1e95026d478ab",
+        "title": "「セキュリティ・キャンプ2026ミニ（広島開催）専門講座」参加記録",
+        "author": "しも",
+        "published_at": "2026-12-29T08:31:29.224000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:19e903b892ef418dc0b7b5d3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GPU",
+          "Databricks",
+          "llm",
+          "LLM-jp"
+        ],
+        "url": "https://zenn.dev/hiouchiy/articles/5f70c2f32b4614",
+        "title": "国産の学術特化モデルsci-llm-jp-4-8b-thinkingをDatabricksで動かし、科学の問題を解かせた",
+        "author": "Hiroshi Ouchiyama (Databricks Japan)",
+        "published_at": "2026-12-29T08:25:59.094000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b01da150414be18003895197",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "React",
+          "video",
+          "Remotion",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/suekichi_system/articles/claude-code-remotion-video-voicevox",
+        "title": "Claude Code × Remotion で動画を作る：公式スキル導入から書き出しまで実測",
+        "author": "スエキチ",
+        "published_at": "2026-12-29T08:22:30.636000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:04911a0352cdbbca4c97cf36",
+        "source": "zenn",
+        "author_tags": [
+          "Flutter",
+          "iOS",
+          "Rust",
+          "Security",
+          "個人開発"
+        ],
+        "url": "https://zenn.dev/usemacpad/articles/1d03211f14f53b",
+        "title": "Flutter + Rust で完全オフラインのパスワード＆ファイル暗号化アプリを作った話（Argon2id/GCM）",
+        "author": "Yuruo Studio",
+        "published_at": "2026-12-29T08:13:37.362000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ac09bdb71c3243c13ddf3e0a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "refactoring",
+          "Grok",
+          "personaldev"
+        ],
+        "url": "https://zenn.dev/shizen/articles/samwise-code-gardener-yoin",
+        "title": "samwiseをyoinで使ってみた。ルール化と週1リファクタで整える",
+        "author": "しろ",
+        "published_at": "2026-12-29T08:09:14.695000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:99dc6fee333c3c8198d43cbf",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "API",
+          "Google"
+        ],
+        "url": "https://zenn.dev/beatapi/articles/8006d6d72da741",
+        "title": "Google Flow API 代替アーキテクチャ：Veo 3.1 Lite / Fast の非同期タスク設計と Webhook 運用",
+        "author": "BeatAPI",
+        "published_at": "2026-12-29T08:06:15.874000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:9a9ef5ef534b60b131154003",
         "source": "zenn",
@@ -112868,6 +112961,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:fd38f80403541d68a6a7bf56",
+        "source": "qiita",
+        "author_tags": [
+          "PowerShell",
+          "Windows",
+          "イベントログ",
+          "Security",
+          "情シス"
+        ],
+        "url": "https://qiita.com/ksato_itlab/items/03fb58d876db0c256c73",
+        "title": "Get-WinEvent の「0件」は本当に0件か：権限不足・無効なログ・上書きを PowerShell で見分ける",
+        "author": "ksato_itlab",
+        "published_at": "2026-12-29T17:35:41+09:00",
+        "excerpt": "ログオンの失敗（イベントID 4625）を Get-WinEvent で数えたら、0件でした。安心してよいでしょうか。 手元の Windows 11 で、管理者ではない PowerShell から実行すると、こう返ってきます。 指定した選択条件に一致するイベントが見つかりませんでした。 実際には、セキュリティログを 1件も読めていません 。権限がないのに、「権限がない」ではなく「一致するイベントがない」と出ます。点検のスクリプトに入れていると、毎月「失敗0件、異常なし」と報告し続けることになります。私も点検用のスクリプトを作っていて、これに当たりました。 この記事では、0件と出る理由を実際の結果で並べ、「本当に0件」と「読めていない」を分けて表示するスクリプトを紹介します。 1. 同じ「0件」でも、理由は5つある 理由 見分け方 本当に0件 下のどれにも当たらない 権限がなくて読めていない -LogName で1件読んでみると、権限のエラーになる ログそのものが無効 -ListLog の IsEnabled が False 古い記録が上書きされて"
+      },
+      {
         "id": "qiita:cfaf18bbca76fce575f9c13d",
         "source": "qiita",
         "author_tags": [
@@ -152265,6 +152374,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:3ccef12b7f2bb14adf5fc5ff",
+        "source": "medium",
+        "author_tags": [
+          "web-security",
+          "cybersecurity",
+          "bug-bounty",
+          "cybersecurity-students",
+          "ethical-hacking"
+        ],
+        "url": "https://medium.com/@fabinaqnayds/bug-bounty-hunting-how-security-researchers-discover-hidden-security-flaws-d0ecb954afa9",
+        "title": "Bug Bounty Hunting: How Security Researchers Discover Hidden Security Flaws",
+        "author": "QNAYDS CYBER SECURITY ACADEMY",
+        "published_at": "2026-12-29T08:17:32+00:00",
+        "excerpt": "The internet connects millions of people, businesses and organisations every day. But behind every website and application, there may be… Continue reading on Medium »"
+      },
       {
         "id": "medium:ed4a387c49375c9ad70cb13f",
         "source": "medium",
