@@ -1,9 +1,70 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T17:40:02.827830+00:00",
+  "source_snapshot_generated_at": "2026-12-29T18:40:03.400406+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:98afccca372dde01cba48dda",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "automation",
+          "Productivity",
+          "SaaS",
+          "Whisper"
+        ],
+        "url": "https://zenn.dev/hikaku_navi_jp/articles/hikakunavi-plaud-note-vs-notta",
+        "title": "PLAUD NOTEとNottaはどっちがいい？2年総額の逆転ラインと「イヤホンWeb会議」の死角",
+        "author": "くらしと仕事の比較ナビ",
+        "published_at": "2026-12-29T18:25:55.431000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:3d0482089599d31ba99f5076",
+        "source": "zenn",
+        "author_tags": [
+          "JavaScript",
+          "個人開発",
+          "Security",
+          "PDF"
+        ],
+        "url": "https://zenn.dev/basitmurad/articles/7b86a105d2b23c",
+        "title": "PDFパスワード設定・解除をブラウザ内処理で検証し直した話 — 通ったテストと、通らなかったケース",
+        "author": "Basit",
+        "published_at": "2026-12-29T18:19:35.843000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:76aa5146a1f0f187617f8cab",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Cursor",
+          "Claude Code",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/yamk/articles/ai-coding-2026-retrospective",
+        "title": "2026年の個人的なAIコーディング環境の振り返り",
+        "author": "yamk",
+        "published_at": "2026-12-29T18:08:25.876000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:34b13d3cff2cdefe24c5987c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "video",
+          "OpenAPI",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/koivoai/articles/576231b30551cd",
+        "title": "Koivo 料金・無制限AI動画生成と9枚キャスト固定・MCP/OpenAPI連携ガイド",
+        "author": "Koivo",
+        "published_at": "2026-12-29T17:42:02.444000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:59693d1ae115e5dd3834251c",
         "source": "zenn",
@@ -113899,6 +113960,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:7a329aee841e80fbb3b03a2c",
+        "source": "qiita",
+        "author_tags": [
+          "JavaScript",
+          "PDF",
+          "Security",
+          "暗号化",
+          "個人開発"
+        ],
+        "url": "https://qiita.com/basitmurad7/items/d0819fc970676a22810e",
+        "title": "PDFのパスワードは2種類ある — ブラウザ内だけで暗号化・解除を実装して分かったこと",
+        "author": "basitmurad7",
+        "published_at": "2026-12-30T03:19:20+09:00",
+        "excerpt": "PDFにパスワードを設定する機能を作ろうとすると、最初にぶつかるのが「パスワードが1種類ではない」という事実です。 私は日本のユーザー向けに、ファイルをサーバーにアップロードせずブラウザ内だけで処理するPDFツールサイトを個人開発しています。最近、PDFへのパスワード設定と解除の2つのツールを検証し直しました。この記事では、特定のライブラリの紹介ではなく、実装と検証で押さえるべき概念を整理します。 1. 「開くためのパスワード」と「制限のためのパスワード」 PDFの暗号化には、役割の違う2つのパスワードがあります。 ユーザーパスワード（開くためのパスワード） : 知らないとファイルを開けない。内容そのものを読めなくするもの。 オーナーパスワード（権限・制限のためのパスワード） : 印刷・コピー・編集などの操作制限を管理するもの。 この区別をUIで曖昧にすると、ユーザーの期待と結果がずれます。たとえば解除ツール側では、 権限パスワードで解除できれば、印刷・コピー・編集の制限も外れる 開くためのパスワードだけでは、制限は外れない という挙動になります"
+      },
+      {
         "id": "qiita:09ce25b6ec9f7f7714a51a91",
         "source": "qiita",
         "author_tags": [
@@ -153561,6 +153638,86 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:6bdb8ee6d526848b907593a0",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "siem",
+          "incident-response",
+          "soc",
+          "career-advice"
+        ],
+        "url": "https://pv-srinivas.medium.com/what-soc-analysts-actually-do-all-day-siem-alerts-and-triage-4088c00db22e",
+        "title": "What SOC Analysts Actually Do All Day: SIEM, Alerts and Triage",
+        "author": "PV Srinivas",
+        "published_at": "2026-12-29T18:38:48+00:00",
+        "excerpt": "Validate the alert, gather the context, escalate cleanly — a fresher’s map of Tier 1 SOC work. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3d3b10f8f2382b365fb53d60",
+        "source": "medium",
+        "author_tags": [
+          "business-email-compromise",
+          "cybersecurity",
+          "phishing",
+          "fraud",
+          "small-business"
+        ],
+        "url": "https://cuvvur.medium.com/one-email-3-billion-b3dffe976595",
+        "title": "One Email. $3 Billion.",
+        "author": "Cuvvur",
+        "published_at": "2026-12-29T18:31:01+00:00",
+        "excerpt": "Fake payment emails cost businesses over $3 billion in reports to the FBI last year. Most of them looked completely normal. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:7fe7522ccc9628cdaf52c645",
+        "source": "medium",
+        "author_tags": [
+          "cyber-security-awareness",
+          "cybersecurity-training",
+          "cybersecurity-awareness",
+          "cybersecurity",
+          "cyber-security-solutions"
+        ],
+        "url": "https://michaelvpn.medium.com/your-digital-hangover-could-last-longer-than-new-years-eve-dd055a2c3111",
+        "title": "Your Digital Hangover Could Last Longer Than New Year’s Eve",
+        "author": "Michael Gargiulo",
+        "published_at": "2026-12-29T18:27:45+00:00",
+        "excerpt": "New Year’s Eve is a time for celebrating accomplishments, spending time with friends and family, and looking forward to what comes next… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:efb4fb7f5f8223e0028b62aa",
+        "source": "medium",
+        "author_tags": [
+          "web-security",
+          "infosec",
+          "cybersecurity",
+          "rate-limit-bypass",
+          "bug-bounty"
+        ],
+        "url": "https://medium.com/@kenjisubagja/my-5th-proton-finding-half-the-password-was-already-in-the-link-defe3e5ae5ec",
+        "title": "My 5th Proton Finding: 200$ Half the Password Was Already in the Link",
+        "author": "Kenjisubagja",
+        "published_at": "2026-12-29T18:26:18+00:00",
+        "excerpt": "Picture this: you protect a Proton Drive link with a password, and the link leaks. You feel safe, because the password travelled… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c29e8829d302dc12457fe6e4",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "software-engineering",
+          "ai-agent",
+          "devops",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@mxj007/the-month-attackers-stopped-phishing-developers-and-started-instructing-their-agents-e79b908d1bf2",
+        "title": "The Month Attackers Stopped Phishing Developers and Started Instructing Their Agents",
+        "author": "Mayank Jain",
+        "published_at": "2026-12-29T18:16:59+00:00",
+        "excerpt": "For twenty years, supply chain security has had one working assumption: the danger is in what you install. A bad package. A typosquatted… Continue reading on Medium »"
+      },
       {
         "id": "medium:cf4d1a6ed006dab21176dac4",
         "source": "medium",
