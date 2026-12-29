@@ -56,6 +56,41 @@
     "title": "米当局、悪用確認の脆弱性3件に注意喚起 - 対応期限は大晦日"
   },
   {
+    "ai_relevance": "material",
+    "canonical_url": "https://embracethered.com/blog/posts/2026/hacking-azure-arc-sql-server-extension-with-claude/",
+    "cves": [
+      "CVE-2026-62895"
+    ],
+    "document_form": "single_story",
+    "first_seen_at": "2026-12-29T16:52:04.044913+09:00",
+    "heat_score": 75.0,
+    "permalink_id": "article-url-f6a304da3c6bd41e9d7f07ab",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:f6a304da3c6bd41e9d7f07ab",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      },
+      {
+        "color_family": "cyan",
+        "key": "ai",
+        "label": "AI Security"
+      }
+    ],
+    "published_at": "2026-12-29T15:17:26+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Embrace The Red",
+    "summary": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pwn keynote in November as an example of how I use AI to find issues. But I realized I had never written it up on the blog. So, here we go. I have been on the road for the last five weeks, and a post about Prompt2Pwn will follow in a day or two.",
+    "summary_excerpt": "Earlier this year I used Claude Code to investigate the Azure Arc SQL Server Extension. A missing signature check on the auth token led to a local elevation of privilege. A permissive CORS policy made the flaw reachable from the browser. Combined with a stored SQL injection, a website the user visits could run arbitrary T-SQL as the service account. I talked about this in my NahamCon and Prompt2Pwn keynote in November as an example of how I use AI to find issues. But I realized I had never written it up on the blog. So, here we go. I have been on the road for the last five weeks, and a post ab",
+    "threat_actors": [],
+    "title": "Elevation of Privilege Vulnerability in Azure Arc SQL Server (CVE-2026-62895)"
+  },
+  {
     "ai_relevance": "none",
     "canonical_url": "https://www.helpnetsecurity.com/2026/12/29/product-showcase-straja/",
     "cves": [],
@@ -166,6 +201,34 @@
     "summary_excerpt": "Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. \"Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances,\" the company said in an update. \"Hosted instances are all patched and show no evidence of",
     "threat_actors": [],
     "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers"
+  },
+  {
+    "ai_relevance": "none",
+    "canonical_url": "https://www.cisecurity.org/advisory/multiple-vulnerabilities-in-papercut-ngmf-could-allow-for-remote-code-execution_2026-166",
+    "cves": [],
+    "document_form": "advisory",
+    "first_seen_at": "2026-12-29T16:23:23.178618+09:00",
+    "heat_score": 61.75,
+    "permalink_id": "article-url-7613e8e81ee50181662ead7c",
+    "primary_category": "vulnerability",
+    "public_article_id": "url:7613e8e81ee50181662ead7c",
+    "public_tags": [
+      {
+        "color_family": "neutral",
+        "key": "vulnerability",
+        "label": "Vulnerability"
+      }
+    ],
+    "published_at": "2026-12-29T13:11:55+09:00",
+    "published_at_future_suppressed": false,
+    "security_relevance": "primary",
+    "seen_in_kev": false,
+    "source_class": "topic_rss",
+    "source_name": "Center for Internet Security Advisories",
+    "summary": "Multiple vulnerabilities have been discovered in PaperCut NG/MF, the most severe of which could allow for remote code execution. PaperCut NG/MF are self-hosted print management platforms widely used by government agencies, educational institutions, and enterprises to manage and control printing across large networks. Successful exploitation of the most severe of these vulnerabilities could allow for remote code execution in the context of the affected service. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or create new accounts with full user rights. Accounts configured to have fewer user rights on the system could be less impacted than those that operate with administrative user rights.",
+    "summary_excerpt": "Multiple vulnerabilities have been discovered in PaperCut NG/MF, the most severe of which could allow for remote code execution. PaperCut NG/MF are self-hosted print management platforms widely used by government agencies, educational institutions, and enterprises to manage and control printing across large networks. Successful exploitation of the most severe of these vulnerabilities could allow for remote code execution in the context of the affected service. Depending on the privileges associated with the account, an attacker could then install programs; view, change, or delete data; or crea",
+    "threat_actors": [],
+    "title": "Multiple Vulnerabilities in PaperCut NG/MF Could Allow for Remote Code Execution"
   },
   {
     "ai_relevance": "none",
@@ -1584,7 +1647,7 @@
     "cves": [],
     "document_form": "research",
     "first_seen_at": "2026-12-28T17:08:21.337046+09:00",
-    "heat_score": 52.65,
+    "heat_score": 42.12,
     "permalink_id": "article-url-856da380ea6a1f756fb0782a",
     "primary_category": "other",
     "public_article_id": "url:856da380ea6a1f756fb0782a",
@@ -1606,7 +1669,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-28T17:22:53.329906+09:00",
-    "heat_score": 40.5,
+    "heat_score": 32.4,
     "permalink_id": "article-url-0d1ca240e1823c28675622af",
     "primary_category": "other",
     "public_article_id": "url:0d1ca240e1823c28675622af",
@@ -1628,7 +1691,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-28T16:53:57.676333+09:00",
-    "heat_score": 58.5,
+    "heat_score": 46.8,
     "permalink_id": "article-url-86cb7f16f70a45805aec7ac4",
     "primary_category": "ai_security",
     "public_article_id": "url:86cb7f16f70a45805aec7ac4",
@@ -1656,7 +1719,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-28T17:08:18.251826+09:00",
-    "heat_score": 58.5,
+    "heat_score": 46.8,
     "permalink_id": "article-url-d5af48511720697add5c40f7",
     "primary_category": "other",
     "public_article_id": "url:d5af48511720697add5c40f7",
@@ -1678,7 +1741,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-28T16:37:36.347857+09:00",
-    "heat_score": 58.5,
+    "heat_score": 46.8,
     "permalink_id": "article-url-d96d640266b99628c46ff5e6",
     "primary_category": "other",
     "public_article_id": "url:d96d640266b99628c46ff5e6",
@@ -21440,7 +21503,7 @@
     "cves": [],
     "document_form": "single_story",
     "first_seen_at": "2026-12-27T23:29:33.323927+09:00",
-    "heat_score": 22.5,
+    "heat_score": 6.75,
     "permalink_id": "article-url-62531d643e37cbd6235241fa",
     "primary_category": "ai_security",
     "public_article_id": "url:62531d643e37cbd6235241fa",
