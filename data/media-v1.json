@@ -1,9 +1,101 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T05:40:03.577228+00:00",
+  "source_snapshot_generated_at": "2026-12-29T06:40:03.387743+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:fa8ece58e721fa8f05cdbcc3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Minecraft",
+          "llm"
+        ],
+        "url": "https://zenn.dev/lkjsxc/articles/dfd10ee6e77d7c",
+        "title": "レンタルGPU1枚で100並列LLMでMinecraft",
+        "author": "lkjsxc",
+        "published_at": "2026-12-29T06:21:01.718000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7063a2081a76b069b92840e5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "testing",
+          "llm",
+          "Agent",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/ai_practitioner/articles/fe38cd597a010f",
+        "title": "Coding AgentのSkillsは本当に効くのか：300セッションから考えるHarnessの評価",
+        "author": "AI_Chaser_An",
+        "published_at": "2026-12-29T06:09:53.612000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c60fe4da3ba349f043409d64",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Salesforce",
+          "SSO",
+          "winter27",
+          "salesforceadmin"
+        ],
+        "url": "https://zenn.dev/pacific_creator/articles/f6d64b38bbed4c",
+        "title": "SSO必須の設定が新しい権限へ自動移行される前に(本番2027年2月4日)|旧権限の付与先の洗い出しと緊急ログイン用権限の試し方",
+        "author": "sr_mc_ai_06",
+        "published_at": "2026-12-29T06:06:59.528000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0b70263b7ed3e3f5620cf93a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "API"
+        ],
+        "url": "https://zenn.dev/detong_hopbase/articles/23b4f379027f3c",
+        "title": "Kling 4.5 Preview vs Seedance 2.5：広告3フック量産と安全ポーリング実装",
+        "author": "Detong HopBase",
+        "published_at": "2026-12-29T05:57:10.929000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:bafe4f5d2242254c7e798a35",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Azure",
+          "OpenAI",
+          "llm",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/decisionary/articles/a2b5dc1975c6e9",
+        "title": "AIモデルの終了日は、モデルではなくプラットフォームが決める",
+        "author": "Jerome Ko",
+        "published_at": "2026-12-29T05:56:00.835000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:ac8e06069479c9ebaccc84e4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "CLI",
+          "Claude Code",
+          "Codex",
+          "tarobird"
+        ],
+        "url": "https://zenn.dev/deveric_ai/articles/ec2f60517aadb5",
+        "title": "TaroBird 1.15.4：Claude Code、Codex、Antigravity にスマホから追加指示を出す方法",
+        "author": "Eric",
+        "published_at": "2026-12-29T05:44:50.736000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e169478b4145a07e7b65a1dd",
         "source": "zenn",
@@ -112576,6 +112668,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:1dbbfa18a834036989032a0b",
+        "source": "qiita",
+        "author_tags": [
+          "OpenSSH",
+          "SSH",
+          "Security",
+          "Linux",
+          "暗号"
+        ],
+        "url": "https://qiita.com/xeje/items/45f61502e0bc8fecd7ad",
+        "title": "OpenSSH 10.7徹底解説：274件のAI報告修正とデフォルト鍵がEd25519からP-384へ変わった衝撃",
+        "author": "xeje",
+        "published_at": "2026-12-29T14:46:40+09:00",
+        "excerpt": "2026年12月28日に公開されたOpenSSH 10.7は、わずか2.5か月で2025年1年間を超えるコミット数を記録し、デフォルトの鍵生成アルゴリズムをEd25519からECDSA P-384へ切り替えた歴史的なリリースです。本記事では、公式リリースノートの要点を噛み砕き、非互換変更の回避策から海外の開発者コミュニティの議論、実務で試せる確認コマンドまでを整理します。 この記事でわかること （3行まとめ） AI報告による異例の大量修正 ：固有ID（ ANT-2026-* ）274件を含む全293項目が2.5か月で投入され、OpenSSHは高頻度リリース方針へ転換した。 耐量子暗号への本格移行 ： ssh-keygen のデフォルトがEd25519からECDSA P-384へ変わり、 ssh-mldsa87-p384 などの耐量子複合署名も追加された。 実務の落とし穴と対策 ： ControlPath 計算変更、 KnownHostsCommand の失敗即終了、 ssh-keygen 前提スクリプトなど、更新前に確認すべき点がわかる。 はじめ"
+      },
+      {
         "id": "qiita:d51e1b10f934b842ffc65700",
         "source": "qiita",
         "author_tags": [
@@ -151909,6 +152017,36 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:224023cabd9093f8322289a9",
+        "source": "medium",
+        "author_tags": [
+          "red-team",
+          "detection-engineering",
+          "cybersecurity",
+          "web-security",
+          "splunk"
+        ],
+        "url": "https://medium.com/@motaweak226/the-dvwa-target-on-sift-address-login-and-the-access-log-113d07ba531c",
+        "title": "The DVWA target on SIFT: address, login, and the access log",
+        "author": "Motaw3",
+        "published_at": "2026-12-29T06:30:05+00:00",
+        "excerpt": "Lab: Kali 192.168.1.5 · SIFT 192.168.1.11 (Ubuntu 24.04.5, Apache 2.4.58, DVWA) · Splunk 192.168.1.3 · all on the nat_1 network in… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:968a450fb91de8a36f6716d6",
+        "source": "medium",
+        "author_tags": [
+          "tech",
+          "education",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@gauricollege24/metasploit-jahan-vulnerability-ka-matlab-pehli-baar-real-laga-8549b39f5ac6",
+        "title": "# Metasploit: Jahan \"Vulnerability\" Ka Matlab Pehli Baar Real Laga",
+        "author": "Moonlight",
+        "published_at": "2026-12-29T06:20:44+00:00",
+        "excerpt": "Nmap ne batata hai kya expose hai. Burp Suite ne web layer pe vulnerabilities trigger karna sikhaya. Metasploit ne agla, aur thoda scary… Continue reading on Medium »"
+      },
       {
         "id": "medium:a8f8f42e7925a4efae36013e",
         "source": "medium",
