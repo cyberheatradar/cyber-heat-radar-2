@@ -1,9 +1,133 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-29T10:40:04.165047+00:00",
+  "source_snapshot_generated_at": "2026-12-29T11:40:02.721894+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:39f8f39b5305405c3753bbcc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "context",
+          "Anthropic",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/ai_lab_0358/articles/context-window-intro",
+        "title": "コンテキストウィンドウと圧縮入門｜Claude Codeの /context・/compact・/clear を公式ドキュメントで整理",
+        "author": "AIコーディング速報メモ",
+        "published_at": "2026-12-29T11:37:49.321000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9e7fc0c5f2d38d2fe7ffe4c2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "llama.cpp",
+          "ローカル LLM",
+          "OpenCode"
+        ],
+        "url": "https://zenn.dev/ryoushi_s/articles/33542531b42148",
+        "title": "手元で動く AI 5 つに、OpenCode でコードの修正を 8 件ずつ任せた：最多は Muse Glimmer 1.5 の 4 件",
+        "author": "漁師S",
+        "published_at": "2026-12-29T11:26:52.906000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d3c8397ce32a5ec2d26a5c6d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Docker",
+          "インフラ"
+        ],
+        "url": "https://zenn.dev/aiinfralab/articles/513b370a758405",
+        "title": "ソフトウェアは死んだのか：10日で60〜70％、ユートピアではない現実",
+        "author": "AI系统守门人 | Systems Gatekeeper",
+        "published_at": "2026-12-29T11:15:46.215000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:038b24cdbbfc744a773c5b4d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C#",
+          "Azure DevOps",
+          "codereview",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/autoenglab/articles/ai-review-diff-only-vs-code",
+        "title": "AIレビューに差分だけ渡すと、欠陥8件のうち2〜3件しか当たらなかった",
+        "author": "autoenglab",
+        "published_at": "2026-12-29T11:05:22.103000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:542013fa61b667aea7297a09",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "automation",
+          "llm",
+          "Ollama"
+        ],
+        "url": "https://zenn.dev/mokudesignworks/articles/ai-failure-review-daily-report",
+        "title": "AIの失敗を振り返って運用ルールに戻すとき、日報のどこを読むか",
+        "author": "moku.designworks",
+        "published_at": "2026-12-29T11:04:34.113000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0bdef183bacc4c8e5ae5cd92",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "機械学習",
+          "llm",
+          "生成 AI"
+        ],
+        "url": "https://zenn.dev/dt6m6t9/articles/llm-transformer-overview",
+        "title": "LLM は文字列から次のトークンを予測するまでに、どんな処理を通るのか（Transformer）",
+        "author": "たまらん",
+        "published_at": "2026-12-29T10:55:41+00:00",
+        "excerpt": "この記事では、LLM が文字列を受け取って、その続きを予測するまでの流れを、GPT-2 を例に説明します。 LLM は、文字列を区切った 1 つ 1 つ（トークン）を番号（token ID）にし、ベクトルにしてから計算します。ここまでの処理は、それぞれ別の記事で説明しています。この記事では、その後の処理も含めた全体を、部品の名前と順番で見ます。 例には GPT-2（OpenAI が 2019 年に公開した LLM）のいちばん小さいモデルを使います。出力は torch 2.15.0 と transformers 5.27.1 で実行した結果です。 Hello, my name is を入れ..."
+      },
+      {
+        "id": "zenn:8f845741009a9bbd18e506e5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "自動化",
+          "AIエージェント",
+          "マルチエージェント"
+        ],
+        "url": "https://zenn.dev/ai_hatarake/articles/ai-workflow-002",
+        "title": "AI連携ツール28候補を調べてわかった、「つながる」と「仕事を任せられる」の違い",
+        "author": "AIに働いてもらいたい人",
+        "published_at": "2026-12-29T10:53:40+00:00",
+        "excerpt": "AI同士をつなげられれば、もう僕が伝言係をやる必要はない。 そう思って、AIを連携させるツールを探し始めました。 前回の記事では、AIを働かせるためのシステムを自作しようとして、肝心の事業の開発を止めてしまった話を書きました。今度は作るんじゃなくて、あるものを使おうというわけです。 調べてみると、思った以上にいろいろありました。複数のAIをひとつの画面で操作できるもの、仕事を振り分けられるもの、途中で止まった作業を再開できるもの。 使えそうなものを重点28候補に整理しました。すべてを実機で試したわけではありません。仕様を読んだ段階のものも、実際に動かしてみたものもあります。 ただ、ここで..."
+      },
+      {
+        "id": "zenn:3f7d5df383e2f36240d9ddc9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "自動化",
+          "AIエージェント",
+          "マルチエージェント"
+        ],
+        "url": "https://zenn.dev/ai_hatarake/articles/ai-workflow-001",
+        "title": "AIに仕事を任せるはずが、AIの管理が仕事になった。自動化基盤を自作してわかったこと",
+        "author": "AIに働いてもらいたい人",
+        "published_at": "2026-12-29T10:47:56+00:00",
+        "excerpt": "AIに働いてもらいたくて、AIを働かせるためのシステムを作り始めました。 そのシステムが完成するまで、別の事業の開発を止めました。 ……何をやっているんでしょうね。 僕がやりたかったのは、AIにWebサイトや記事を作ってもらって、それでお金を稼ぐことです。まずは稼いだお金でAIの利用料金をまかなう。できれば自分は今より働かなくて済むようにしたい。 それだけだったんです。 複数のAIを使い始めると、それぞれ得意な仕事が違うことに気づきます。 ChatGPTに相談して、別のAIに実装を依頼して、さらに別のAIにチェックしてもらう。なかなか便利です。 ただ、最初のAIが考えたことを、次のAIに..."
+      },
       {
         "id": "zenn:2f19dd0c973e71a5a17ea1e7",
         "source": "zenn",
@@ -269,6 +393,16 @@
         "author": "スエキチ",
         "published_at": "2026-12-29T08:22:30.636000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:9cf211c21f2c44f11ba3b194",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/katasumidx/books/51a556ce5a4385",
+        "title": "AIエージェント運用の事故と防止策 全記録",
+        "author": "はねラボ",
+        "published_at": "2026-12-29T08:13:47+00:00",
+        "excerpt": "AIエージェントにYouTube Shortsチャンネルの運用を丸投げした30日間で、実際に起きた事故と、その防止策を全記録。採点95点の動画が視聴継続率27%で終わった理由、タイトルの文字欠落、Googleの本人確認で投稿が止まった対処、題材の見込み違い、TikTok全動画0 viewsからの復旧まで。事故ごとに「何が起きたか→原因→防止策チェックリスト」の形でまとめ、運用ルール表・仮説記録シート・採点と実績の突き合わせ表を付録として収録。月次追補で更新する。"
       },
       {
         "id": "zenn:04911a0352cdbbca4c97cf36",
@@ -113179,6 +113313,22 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:6159e3bd8e189ee8433be587",
+        "source": "qiita",
+        "author_tags": [
+          "SEO",
+          "HTTPS",
+          "HTML",
+          "Security",
+          "初心者"
+        ],
+        "url": "https://qiita.com/gmsolution/items/f47fc8a143b0ab68b27c",
+        "title": "50サイトの実測から見えた中小企業サイトの9つの失敗パターンと修正方法【HTTPSリダイレクト・title・OGP】",
+        "author": "gmsolution",
+        "published_at": "2026-12-29T20:03:09+09:00",
+        "excerpt": "2026年12月26日、韓国の中小企業・小規模事業者の公開サイト50社にHTTP/HTTPSリクエストを実際に送り、TLS証明書を検証し、各トップページのサーバーHTMLを解析しました。ログインもJavaScriptの実行もせず、サーバーがまず返す内容だけを見ています。 結果は、50社中10社（20%）にSSL/HTTPSの問題、30社（60%）にSEO・モバイルの基本設定の不足があり、問題がなかったのは10社（20%）でした。到達できなかったサイトは0社です。 集計結果 項目 サイト数 SSL/HTTPSの問題（いずれか） 10（20%） HTTPからHTTPSへリダイレクトされない 15（30%） titleが15文字未満 / 60文字超 20 / 3 meta descriptionなし 9 viewport未設定・固定幅 5 OGP画像なし 18 sitemap.xmlなし / robots.txtなし 11（+1は500エラー）/ 5 トップHTMLが500KB超 / TTFBが2秒超 8（最大約1.00MB）/ 1 プライバシーポリシ"
+      },
       {
         "id": "qiita:5562cddcf3e02cba163b3c74",
         "source": "qiita",
