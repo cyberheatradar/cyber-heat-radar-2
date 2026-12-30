@@ -1,9 +1,104 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-30T11:40:03.002183+00:00",
+  "source_snapshot_generated_at": "2026-12-30T12:40:03.832937+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:daa9357222c68770a16b20b0",
+        "source": "zenn",
+        "author_tags": [
+          ".NET",
+          "C#",
+          "Security",
+          "Windows",
+          "NativeAOT"
+        ],
+        "url": "https://zenn.dev/chililikobo/articles/12db4f25edcc00",
+        "title": ".NET 10 NativeAOT製ツールの誤検知を潰す：サンドボックスの罠とPE構造のクリーン化（7/70 → 0/69）",
+        "author": "chilili kobo",
+        "published_at": "2026-12-30T12:32:59.195000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:06d127367eb8796b2fb2ea68",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "Model Context Protocol",
+          "llm",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/cruizlab/articles/c9c99b22e92d41",
+        "title": "メールに仕込んだ罠に、自分のAIエージェントが引っかかるかを数えるコード",
+        "author": "Cruiz Lab",
+        "published_at": "2026-12-30T12:30:05.143000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d3c68dcf165aebb3ed08c97f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Google Colaboratory",
+          "Hugging Face",
+          "llm",
+          "decision"
+        ],
+        "url": "https://zenn.dev/shibatamago_dev/articles/mobius-1-flash-hands-on",
+        "title": "MOBIUS-1 Flashを無料Colab T4で試した：ループ型決定モデルが54問中52問正解",
+        "author": "shiba-tamago",
+        "published_at": "2026-12-30T12:23:05.578000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:77b98a2b6041e6ae2d85738a",
+        "source": "zenn",
+        "author_tags": [
+          "ブロックチェーン",
+          "CLI",
+          "Security",
+          "Solana"
+        ],
+        "url": "https://zenn.dev/acntechjp/articles/0442ace51e45c3",
+        "title": "Solanaのトランザクション、何に署名しているのか？ 175バイトを1バイトだけ変える",
+        "author": "マッサン (Masanori Yoshida)",
+        "published_at": "2026-12-30T12:20:03.728000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:78fb3b3cc4022009ec8ae118",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "C++",
+          "Python",
+          "NLP",
+          "Whisper"
+        ],
+        "url": "https://zenn.dev/shirokuma_tech/articles/0b4e2b3bd26231",
+        "title": "「完全0秒同時翻訳」は日本語でなぜ破綻するのか？Wait-k・C++20 20ms VAD・NLLB-200実測で組む0.6秒オフライン設計",
+        "author": "シロクマTech",
+        "published_at": "2026-12-30T12:07:02.250000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:62ac8cd4ffd20738e0323db3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "GitHub",
+          "codereview",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/autoenglab/articles/ai-duplicate-fix-2min",
+        "title": "2つのAIが、同じ直しを2分差でPRにした",
+        "author": "autoenglab",
+        "published_at": "2026-12-30T12:00:05.096000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:c9e16a0cddd6701e0b428307",
         "source": "zenn",
@@ -115591,6 +115686,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:eb848295ab947574ef96be31",
+        "source": "qiita",
+        "author_tags": [
+          "C#",
+          "dotnet",
+          "Windows",
+          "Security",
+          "IT資産管理"
+        ],
+        "url": "https://qiita.com/chililikobo/items/1f19dae1af4144e0ea9b",
+        "title": ".NET 10 NativeAOT製WindowsアプリのVirusTotal誤検知を「7/70 → 0/69」にした実践メモ（＋Microsoft誤検知申請）",
+        "author": "chililikobo",
+        "published_at": "2026-12-30T21:13:27+09:00",
+        "excerpt": "はじめに .NET 10 NativeAOT でビルドした未署名のWindows向けIT資産スキャナー（ OhnukiSan.exe ）を VirusTotal でスキャンしたところ、 7/70 のセキュリティベンダーで誤検知が発生しました。 そこで、 機能や取得データは100%維持したまま 、動的解析（サンドボックス）および静的解析で誤検知を招く要因を潰し込み、最終的に残ったMicrosoftの1件（ Trojan:Win32/Wacatac.B!ml ）を公式フォームから申請して 0/69 にした手順をまとめます。 同じように .NET NativeAOT や未署名EXEの誤検知で悩んでいる方の参考になれば幸いです。 結果の推移 タイミング ファイルサイズ VirusTotal結果 備考 対策前 11.91 MB 7/70 Kaspersky、McAfee、AhnLab-V3 等が検知 コード・ビルド改善後 9.32 MB（約22%減） 1/69 Microsoft（ Trojan:Win32/Wacatac.B!ml ）のみ Microso"
+      },
+      {
+        "id": "qiita:6821bed75d015be226312bcf",
+        "source": "qiita",
+        "author_tags": [
+          "Mac",
+          "macOS",
+          "Terminal",
+          "暗号化",
+          "Security"
+        ],
+        "url": "https://qiita.com/noisecollapsecorp/items/3ed31781f928e2486e41",
+        "title": "macOS 27でhdiutilが「非推奨」と言うので、diskutil imageで暗号化イメージを作り直した",
+        "author": "noisecollapsecorp",
+        "published_at": "2026-12-30T21:02:54+09:00",
+        "excerpt": "筆者は、最後に少しだけ触れるフォルダ暗号化アプリ「Locked」の開発者です。本記事はAIの支援を受けて作成しました。コマンドはすべてmacOS 27.0.1(Appleシリコン)で実際に実行しています。 暗号化ディスクイメージを作ろうとして、いつもの hdiutil create を実行したら、こう言われました。 hdiutil: WARNING: 'hdiutil create -format -volname -encryption ...' is deprecated. Please use 'diskutil image create from/blank --format --volumeName --encrypt ...' instead. イメージ自体は作成されます。ただ、 attach でも detach でも chpass でも同じような警告が出ます。そこで、一連の作業を diskutil image に置き換えてみました。 対応表 やりたいこと これまで これから フォルダから作る hdiutil create -srcf"
+      },
+      {
+        "id": "qiita:cc8c9d00aff0baa21152ce8f",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Apple",
+          "iPhone",
+          "password",
+          "iCloud"
+        ],
+        "url": "https://qiita.com/satoshi_061/items/8236969e30f89c89f21e",
+        "title": "Googleの鍵をAppleに預けたら、Appleアカウントが単一障害点になった：最後の鍵の置き場所と、締め出されないための4つの設定",
+        "author": "satoshi_061",
+        "published_at": "2026-12-30T20:52:14+09:00",
+        "excerpt": "はじめに 前回の記事 で、Googleアカウントのパスワードの控えをiCloudキーチェーンに置きました。Googleから締め出されても、Apple側から取り出せるようにするためです。 ただ、これで終わりではありません。前回の最後に触れたとおり、Appleアカウントにも同じ問題があります。そのAppleアカウントに入れなくなったら、どうするのか。 Appleアカウントの管理画面を開いてみたら、こうなっていました。 パスワードの最終更新は2015年 信頼できる電話番号は1つだけ 復旧用連絡先も、故人アカウント管理連絡先も未設定 GoogleもAppleも、10年以上触っていない鍵1本にぶら下がっていたわけです。 この記事では、次のことをまとめます。 Face IDがあるのに、Appleアカウントのパスワードはいつ使うのか 最後の鍵をどこに置くか 締め出されないためにやっておく4つの設定 復旧用連絡先・復旧キー・故人アカウント管理連絡先の違い 「メッセージを送っただけ」で終わったつもりになるハマりどころ iPhoneとMacを使っていて、普段はFac"
+      },
+      {
         "id": "qiita:c04da0af8c676dc9569db266",
         "source": "qiita",
         "author_tags": [
@@ -156049,6 +156192,36 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:7a5441d1e2ba0288085a6f37",
+        "source": "medium",
+        "author_tags": [
+          "threat-intelligence",
+          "cybersecurity",
+          "soc",
+          "uae",
+          "soc-service"
+        ],
+        "url": "https://medium.com/@abudhabibluechip87/soc-services-explained-what-should-a-business-expect-from-security-operations-f1d11ce72b1e",
+        "title": "SOC Services Explained: What Should a Business Expect From Security Operations?",
+        "author": "Bluechip Abu Dhabi",
+        "published_at": "2026-12-30T12:27:08+00:00",
+        "excerpt": "Many growing businesses invest in firewalls, antivirus software, and cloud tools, only to realize they have no one actually watching the… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5a8b248c9579ddfff92644ba",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "owasp",
+          "software-development"
+        ],
+        "url": "https://medium.com/@muhammadaamir.sohail94/developers-are-the-first-line-of-defence-train-them-like-it-0c8f25c24a0f",
+        "title": "Developers are the first line of defence. Train them like it.",
+        "author": "Muhammadaamir Sohail",
+        "published_at": "2026-12-30T12:22:36+00:00",
+        "excerpt": "This article was written with AI assistance. Continue reading on Medium »"
+      },
       {
         "id": "medium:f29077e9b969e6ce3ff5e276",
         "source": "medium",
