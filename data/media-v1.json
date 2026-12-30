@@ -1,9 +1,39 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-30T10:40:03.673624+00:00",
+  "source_snapshot_generated_at": "2026-12-30T11:40:03.002183+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:c9e16a0cddd6701e0b428307",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "math",
+          "Lean",
+          "OpenAI"
+        ],
+        "url": "https://zenn.dev/sponge841841/articles/2026-12-13-openai-abc-conjecture-lean",
+        "title": "OpenAIのABC予想論文とLean検証の現在地",
+        "author": "ちっち",
+        "published_at": "2026-12-30T11:09:46.533000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e9ec2c226186c408e3b361bb",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Rust",
+          "architecture",
+          "Model Context Protocol"
+        ],
+        "url": "https://zenn.dev/ruska/articles/2691bb6288f034",
+        "title": "「1つの万能AI」をやめて、60個の直交サブエージェントに割った設計思想（PobBot）",
+        "author": "ruska",
+        "published_at": "2026-12-30T11:09:30.433000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:80221f6f5780cc19ae0cefcd",
         "source": "zenn",
@@ -343,6 +373,16 @@
         "author": "いとけん",
         "published_at": "2026-12-30T08:05:39.421000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:28a8139501df80283211f643",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/yoshi_katakura/books/ai-dev-gijutsu-basic-design",
+        "title": "AIを使用したシステム開発の技法：基本設計編",
+        "author": "片倉慶孝",
+        "published_at": "2026-12-30T08:02:49+00:00",
+        "excerpt": "要件と概念設計を、外から見た、具体的な形にする巻。API 設計（OpenAPI を「正」にする）、 エラーと例外の設計、認証・認可と権限表、画面設計、論理データモデル、連携・バッチ・内部処理、 設計の整合とレビュー、設計書の運用。契約が曖昧だと、AI は、もっともらしく、違うものを作ります。 実習システム（社内ヘルプデスク）の基本設計書一式（API・画面・論理 ER・権限表・エラー設計）が、手元にできます。 第 1 章は、いつでも無料で読めます。 本書は、著者（開発歴40年）が、AI（Claude）の補助を受けて執筆しています。 内容の判断と責任は、著者にあります。"
       },
       {
         "id": "zenn:c30cec8c74a23aeeb514e64b",
@@ -115551,6 +115591,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:c04da0af8c676dc9569db266",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "AIAgent",
+          "devops",
+          "GitHubActions",
+          "TypeScript"
+        ],
+        "url": "https://qiita.com/r3dtuxedo/items/c36c90c2058e910f726d",
+        "title": "テスト環境は本物の標的になる: Google のテスト環境侵害から学ぶ AI エージェントと CI トークンの守り方",
+        "author": "r3dtuxedo",
+        "published_at": "2026-12-30T19:56:35+09:00",
+        "excerpt": "翻訳について : この記事は、筆者自身の英語オリジナル記事（Medium公開）を日本語に翻訳・ローカライズしたものです。 英語原文: Your Test Environment Is a Real Target: Lessons From Google's Testing-Environment Breach Google は、スタンドアロンのテスト環境から Gemini モデルのコードが攻撃者にコピーされたと公表しました。Google が明らかにした内容と、テスト環境・エージェントのトークン・データ持ち出し検知のためのチェックリストを整理します。 TL;DR 2026年12月29日、Google は12月24日と25日に発生したサイバー侵入を 公表 しました。対象は \"a standalone cloud testing environment hosting Gemini models\"（Gemini モデルをホストするスタンドアロンのクラウドテスト環境）です。 Google によると、攻撃者は \"exploited a vulnerabil"
+      },
+      {
+        "id": "qiita:417784bf1a5dde185275d7ea",
+        "source": "qiita",
+        "author_tags": [
+          "SSL",
+          "TLS",
+          "OpenSSL",
+          "Security",
+          "証明書"
+        ],
+        "url": "https://qiita.com/mysin008/items/b9aa7bab815ecb4d73ac",
+        "title": "SSL 証明書の期限と古い TLS（1.0 / 1.1）を openssl で確かめる方法",
+        "author": "mysin008",
+        "published_at": "2026-12-30T19:48:35+09:00",
+        "excerpt": "結論： SSL 証明書の期限は openssl x509 -enddate 、「30 日以内に切れるか」は -checkend の終了コードで 1 行で判定できます。古い TLS（1.0 / 1.1）が使えるかは openssl s_client -tls1 で確かめますが、 OpenSSL 3 では手元のクライアントが先に断ることがある ので、 -cipher 'DEFAULT@SECLEVEL=0' を付けて、サーバーが断っているのかを見分けます。 以下は自社サイト 2 つ（biz-ai.myaiportal.net・www.itccloudsoft.com）に対して、OpenSSL 3.2.4 で 2026-12-17 に実際に打った結果です（公開前の 2026-12-30 に同じコマンドを打ち直し、同じ結果でした）。 1. 証明書の期限と発行者 echo | openssl s_client -connect example.com:443 -servername example.com 2>/dev/null \\ | openssl x"
+      },
+      {
         "id": "qiita:eaec51f84a64656c00b98365",
         "source": "qiita",
         "author_tags": [
@@ -155977,6 +156049,21 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:f29077e9b969e6ce3ff5e276",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "claude",
+          "cve",
+          "xss-attack"
+        ],
+        "url": "https://medium.com/@delosangelesranilojohn/my-first-cve-was-found-with-ai-stored-xss-in-librenms-cve-2026-161964-44d86d37b097",
+        "title": "My First CVE Was Found With AI: Stored XSS in LibreNMS (CVE-2026–161964)",
+        "author": "Ranilo John Delos Angeles",
+        "published_at": "2026-12-30T11:25:41+00:00",
+        "excerpt": "Dec 30, 2026 · @Ranilo Continue reading on Medium »"
+      },
       {
         "id": "medium:563cb51e53524ad2ff26f773",
         "source": "medium",
