@@ -1,9 +1,56 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-30T12:40:03.832937+00:00",
+  "source_snapshot_generated_at": "2026-12-30T13:40:03.358899+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:7388360a37fc48d0f4a1ebd6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Google",
+          "Security",
+          "生成 AI",
+          "saif"
+        ],
+        "url": "https://zenn.dev/ke_ji/articles/google-security-saif",
+        "title": "Googleの「SAIF（Secure AI Framework）」をざっくり整理してみた",
+        "author": "けーじ",
+        "published_at": "2026-12-30T13:30:05.248000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f0f34cd70de52e3152b00220",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "プロンプト",
+          "生成 AI",
+          "動画生成",
+          "Veo 3"
+        ],
+        "url": "https://zenn.dev/voidreign/articles/9291f7c8b8ee99",
+        "title": "日本語UI実機検証：Veo 3.1 Lite 首尾フレーム連結と0クレジット2K拡大｜白紙キャンバスから12秒環境音つきアニメ動画を180ク",
+        "author": "ソラ",
+        "published_at": "2026-12-30T13:10:44.152000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:21bd45627f5fef902efc0745",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "Model Context Protocol",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/agenttenken/articles/04f624ea899ed6",
+        "title": "MCPサーバーにキーを渡す前に見てほしい、認証情報の怖い扱い4パターン",
+        "author": "エージェント点検所",
+        "published_at": "2026-12-30T12:51:35.034000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:daa9357222c68770a16b20b0",
         "source": "zenn",
@@ -115686,6 +115733,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:ca4283cde0b8141fda8c4996",
+        "source": "qiita",
+        "author_tags": [
+          "AWS",
+          "SecurityAgent",
+          "Security",
+          "AI"
+        ],
+        "url": "https://qiita.com/ntw/items/b58686b89dd62c52867f",
+        "title": "AWS Security Agent で閉域の Web アプリをペネトレーションテストする ── 仕込んだ 8 つの脆弱性をいくつ見つけたか",
+        "author": "ntw",
+        "published_at": "2026-12-30T22:33:20+09:00",
+        "excerpt": "はじめに AWS Security Agent(現在は AWS Continuum の一部)は、AI エージェントが Web アプリに対して自動でペネトレーションテストを行うサービスです。 導入を考えると、どこまで脆弱性を見つけられるのか、指摘をどこまで信用してよいのかが気になります。 この記事では、脆弱性の場所がわかっているアプリを自分で用意し、Security Agent の結果と照らし合わせました。 わざと 8 つの脆弱性を入れた Web アプリを、インターネットに出さない閉域の VPC に置く Security Agent にはソースを渡さず、ブラックボックスでテストさせる 見つけた数、見逃した数、誤った指摘の数を、正解表と照らし合わせて数える あわせて、閉域のアプリを試すための構成と、CLI でのセットアップで気づいた点も紹介します。 想定読者 : Security Agent の導入を検討している方。ペネトレーションテストと、OWASP Top 10 程度の脆弱性の名前は知っている前提です。 この記事の結論(ブラックボックス) 仕込ん"
+      },
+      {
+        "id": "qiita:07a9f39d62607f3864427214",
+        "source": "qiita",
+        "author_tags": [
+          "BFF",
+          "API",
+          "Security",
+          "OAuth",
+          "アーキテクチャ"
+        ],
+        "url": "https://qiita.com/ynarimatsu/items/cad5639acf170152b6fd",
+        "title": "BFFがあればバックエンドAPIに直接アクセスできない？curlで16パターン検証してみた",
+        "author": "ynarimatsu",
+        "published_at": "2026-12-30T22:09:01+09:00",
+        "excerpt": "BFF（Backend for Frontend）を利用する構成では、フロントエンドからのリクエストをBFFに集約できます。 では、BFFを構築すれば、クライアントからバックエンドAPIへ直接リクエストすることはできなくなるのでしょうか。 結論から言うと、 BFFを導入するだけでは、バックエンドAPIへの直接アクセスは防げません。 本記事では、ネットワーク上の到達可能性、認証、認可を切り分け、BFF側だけで制御した場合とバックエンド側でも制御した場合を、ローカルのサンプルで比較します。 本記事の構成、URL、認証情報、データはすべて検証用に作成した架空のものです。特定の組織や実在するシステムを対象にしていません。検証は自身が管理する環境で行ってください。 1. BFFはアクセス制御そのものではない BFFは、フロントエンドごとに必要なAPIやデータ処理を提供する設計パターンです。 想定される通信経路は次のとおりです。 しかし、バックエンドAPIにもクライアントから到達できる経路が残っている場合、次の経路が成立し得ます。 BFFを配置することと、B"
+      },
+      {
+        "id": "qiita:105ac8eb840bfae549f0298e",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "医療",
+          "情シス",
+          "Web",
+          "個人情報"
+        ],
+        "url": "https://qiita.com/secu_funto/items/204cf338f308b4b121ea",
+        "title": "クリニックから「チェックリストをサイトに載せて」と頼まれたら。公開前に確かめる5つのこと",
+        "author": "secu_funto",
+        "published_at": "2026-12-30T22:02:02+09:00",
+        "excerpt": "クリニックや薬局のウェブサイト、院内のITを任されている人に、これから届きそうな頼みごとがあります。「サイバーセキュリティ対策チェックリストを、うちのサイトに載せておいて」です。 2026年12月23日の中央社会保険医療協議会（中医協）で、診療報酬の加算の条件に、このチェックリストのウェブ掲示を加える案が示されました。PDFを1つ置くだけの作業に見えますが、書き方によっては、院内の弱いところを外に知らせることになります。 この記事では、載せる前に確かめておくことを5つにまとめます。 掲示の条件はまだ 案 です。2026年12月30日時点の公開資料をもとにしています 私に医療機関で働いた経験はありません。取引先から届くセキュリティチェックシートに答える側として、公開資料を整理したものです 診療報酬や法律の助言ではありません。算定の判断は、地方厚生局などに確かめてください 決まっていること、案、まだ分からないこと 区分 中身 出典 決まっている 令和8年度中（2027年3月末まで）に、全19項目が「はい」になるよう取り組む。少なくとも年1回は点検する"
+      },
+      {
         "id": "qiita:eb848295ab947574ef96be31",
         "source": "qiita",
         "author_tags": [
@@ -156192,6 +156286,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:843a4cd73e47ad682afa2019",
+        "source": "medium",
+        "author_tags": [
+          "spring-boot",
+          "cybersecurity",
+          "web-security",
+          "angular",
+          "react"
+        ],
+        "url": "https://medium.com/@binurajek/owasp-top-10-2025-for-angular-react-and-spring-boot-developers-8280852db185",
+        "title": "OWASP Top 10:2025 for Angular, React and Spring Boot Developers",
+        "author": "Binuraj E K",
+        "published_at": "2026-12-30T13:28:28+00:00",
+        "excerpt": "Ten risks in plain English, with practical fixes for each one. Continue reading on Medium »"
+      },
       {
         "id": "medium:7a5441d1e2ba0288085a6f37",
         "source": "medium",
