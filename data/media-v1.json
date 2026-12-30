@@ -1,9 +1,115 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-30T05:40:02.747579+00:00",
+  "source_snapshot_generated_at": "2026-12-30T06:40:03.420646+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:9a3b381a7ab1c20990b4ae3c",
+        "source": "zenn",
+        "author_tags": [
+          "Web",
+          "Security",
+          "architecture",
+          "DevSecOps"
+        ],
+        "url": "https://zenn.dev/opensecurity/articles/llmo-g07-q041",
+        "title": "毎晩30項目の非破壊Web点検とステージングAPI認可差分を回す継続検証パイプラインの設計検証",
+        "author": "OpenSecurity｜法人AI解禁＆自律サイバー防衛",
+        "published_at": "2026-12-30T06:33:04.390000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:d1bf8de829add8030580627c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Laravel",
+          "個人開発"
+        ],
+        "url": "https://zenn.dev/shirokuro_4696/articles/712585b2445746",
+        "title": "判断専用モデルで、自動化候補の確信度を判定してみた",
+        "author": "しろくろ",
+        "published_at": "2026-12-30T06:23:19.001000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:9020499f4e302f79667a338c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "pytest",
+          "testing",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kojisumiyoshi/articles/mutation-testing-with-cosmic-ray",
+        "title": "変異テストを cosmic-ray で動かして分かったこと — 数字の読み違いと、足りずに自製したもの",
+        "author": "Koji Sumiyoshi (Monofond)",
+        "published_at": "2026-12-30T06:18:52.712000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6e77e4660738d042bc449980",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "testing",
+          "codereview",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kojisumiyoshi/articles/verification-blind-spots-independent-review",
+        "title": "AI のテストが全部通っても、見落とすもの — 5 つの型と、別の目の使いどころ",
+        "author": "Koji Sumiyoshi (Monofond)",
+        "published_at": "2026-12-30T06:18:40.823000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f917db16de8eacd64d77f4a9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Tech",
+          "Notion"
+        ],
+        "url": "https://zenn.dev/plinux/articles/ai-team-roles-reassigned",
+        "title": "AI連携の続報：定期タスクを分け合い、Claudeを参謀にした",
+        "author": "Meister-T",
+        "published_at": "2026-12-30T06:06:50.835000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:913bdeb5ee50f7b9f152c37e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "flux",
+          "imagegeneration",
+          "ComfyUI"
+        ],
+        "url": "https://zenn.dev/kamaprostudio/articles/flux2-klein-pro-studio-v2-guide",
+        "title": "FLUX.2 Klein Pro Studio v2.0 ガイド：今日はあなたが監督です",
+        "author": "Kama Pro Studio",
+        "published_at": "2026-12-30T06:06:30.683000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:307035a56f1cbdcb73cb7492",
+        "source": "zenn",
+        "author_tags": [
+          "初心者",
+          "API",
+          "Security",
+          "OAuth",
+          "dpop"
+        ],
+        "url": "https://zenn.dev/masafumi_ai/articles/00024-dpop-rfc9449-bearer-token",
+        "title": "Authorization: Bearerが盗まれるとそのまま使われる理由：DPoP（RFC 9449）が「持ち主の証明」を足す仕組み",
+        "author": "勝文のAI現場",
+        "published_at": "2026-12-30T06:00:50.643000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:a4dd42c27a4313365b1784d3",
         "source": "zenn",
@@ -114818,6 +114924,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:4094d81a7e8389667adf3322",
+        "source": "qiita",
+        "author_tags": [
+          "JWT",
+          "認証",
+          "電子署名",
+          "Security",
+          "API"
+        ],
+        "url": "https://qiita.com/vayaci/items/fcfea0b0e3f1c0825452",
+        "title": "JWTの仕組みを解説する — 署名で何を守り、検証で何を見るのか",
+        "author": "vayaci",
+        "published_at": "2026-12-30T15:30:15+09:00",
+        "excerpt": "この記事は riku-kobayashi.jp に掲載した記事の転載です。 JWT(JSON Web Token)は、 「このユーザーは誰か」といった情報を、署名つきで受け渡すための形式 です。ジェイ・ダブリュー・ティー、または「ジョット」と読まれます。 ログインしたあとにサーバーが発行して、クライアントがAPIを呼ぶたびに付けて送る、という使い方でよく見かけます。受け取ったサーバーは、そのトークンを見て、誰からのリクエストかを判断します。 見た目は、こんな長い英数字の文字列です。 eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJ1c2VyLTEyMyJ9.xxxxxxxx 一見、暗号化されているように見えます。でも、中身は変換されているだけで、誰でも元の文字に戻して読めます。 JWTが守っているのは、中身を隠すことではなく、 途中で書き換えられていないこと です。 JWTは、ドットで区切った3つの部分 ドット( . )で3つに分かれています。RFC 7519によると、JWTは「URLに載せても安全"
+      },
+      {
+        "id": "qiita:039432727dc89e57de52c165",
+        "source": "qiita",
+        "author_tags": [
+          "AgenticCommerce",
+          "AP2",
+          "電子署名",
+          "決済",
+          "Security"
+        ],
+        "url": "https://qiita.com/vayaci/items/ae81b2663fbc25a8031d",
+        "title": "Agentic Commerceで、支払いの許可はどう証明されるのか",
+        "author": "vayaci",
+        "published_at": "2026-12-30T15:28:56+09:00",
+        "excerpt": "この記事は riku-kobayashi.jp に掲載した記事の転載です。 前の記事 で、AIが買い物を代行するAgentic Commerceの中で、AP2は支払いの許可を証明する仕組みだと書きました。 この記事では、その中身を見ます。AIが代わりに支払うとき、ユーザーが許可したことを、いったいどうやって証明するのか。 先に結論を書くと、 ユーザーの承認を、署名付きのデータ(Mandate)として残し、それを関係者に渡していく 仕組みです。署名と検証という点では、 証明書チェーン や 公開鍵暗号の記事 で見てきたものと、同じ土台に乗っています。 何が困るのか 人がカードで支払うとき、店も決済事業者も、信頼できる画面で人が購入ボタンを押した、という前提を置いています。 AIエージェントが代わりに支払うと、この前提が崩れます。公式の説明では、次の3つが問題になるとされています。 認可 : ユーザーが、この購入を本当に許可したのか 真正性 : エージェントの要求が、ユーザーの意図を正確に反映しているのか(店が確認できるか) 説明責任 : 不正や間違い"
+      },
+      {
         "id": "qiita:22f65074666e2f1b16b6c222",
         "source": "qiita",
         "author_tags": [
@@ -155119,6 +155257,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:30901d053730748f09777ced",
+        "source": "medium",
+        "author_tags": [
+          "threat-intelligence",
+          "email-security",
+          "cybersecurity",
+          "dns",
+          "incident-response"
+        ],
+        "url": "https://medium.com/@solwhalelabs/usps-university-of-arizona-wyoming-orlando-health-citrix-and-ivanti-december-2026-incidents-cb6b459ce7f6",
+        "title": "USPS, University of Arizona, Wyoming, Orlando Health, Citrix and Ivanti: December 2026 incidents…",
+        "author": "SolWhale Labs",
+        "published_at": "2026-12-30T06:25:08+00:00",
+        "excerpt": "By SolWhale Labs Continue reading on Medium »"
+      },
+      {
+        "id": "medium:95b66164b021ffffa172e36e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "threat-intelligence",
+          "incident-response",
+          "email-security",
+          "dns"
+        ],
+        "url": "https://medium.com/@solwhalelabs/phoenix-contact-cleverreach-nexi-and-dicker-data-december-2026-incidents-and-external-cc2bb2ed0d11",
+        "title": "Phoenix Contact, CleverReach, Nexi and Dicker Data: December 2026 incidents and external…",
+        "author": "SolWhale Labs",
+        "published_at": "2026-12-30T06:21:20+00:00",
+        "excerpt": "By SolWhale Labs Continue reading on Medium »"
+      },
+      {
+        "id": "medium:2f0ca5aca4fe2e41a25c31de",
+        "source": "medium",
+        "author_tags": [
+          "operational-resilience",
+          "vulnerability-management",
+          "cyber-exposure-management",
+          "cybersecurity",
+          "banking-technology"
+        ],
+        "url": "https://medium.com/@haveli.pk/the-vulnerability-dashboard-is-green-what-do-you-tell-the-payments-director-47745e8a8be3",
+        "title": "The vulnerability dashboard is green. What do you tell the payments director?",
+        "author": "Pavankumar Haveli",
+        "published_at": "2026-12-30T06:12:19+00:00",
+        "excerpt": "Both reports say 40 minutes. I’d still ask to see the screen at 10:27. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:3c7a50cec338dfdccaab3840",
+        "source": "medium",
+        "author_tags": [
+          "ai",
+          "fintech",
+          "banking",
+          "cybersecurity",
+          "hacking"
+        ],
+        "url": "https://thedevankit.medium.com/cybersecurity-incidents-in-indian-banking-what-developers-need-to-understand-fd83eccac8a4",
+        "title": "Cybersecurity Incidents in Indian Banking: What Developers Need to Understand",
+        "author": "Ankitkumar Singh",
+        "published_at": "2026-12-30T06:06:40+00:00",
+        "excerpt": "From fraudulent transactions and bot traffic to suspected data exposure and cloud infrastructure incidents. A technical look at seven… Continue reading on Medium »"
+      },
       {
         "id": "medium:83b5faa59bb34dc6f7bacf44",
         "source": "medium",
