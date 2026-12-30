@@ -1,9 +1,101 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-30T04:40:02.488280+00:00",
+  "source_snapshot_generated_at": "2026-12-30T05:40:02.747579+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:a4dd42c27a4313365b1784d3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "reliability",
+          "cron",
+          "Claude",
+          "idempotency"
+        ],
+        "url": "https://zenn.dev/yx/articles/66849518aa8b53",
+        "title": "定期実行するAIエージェントが二重に動いても実害ゼロにする三層の設計",
+        "author": "y",
+        "published_at": "2026-12-30T05:34:14.826000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:b6c4ff66740cc217250e32de",
+        "source": "zenn",
+        "author_tags": [
+          "Next.js",
+          "Security",
+          "OAuth",
+          "Model Context Protocol",
+          "Better Auth"
+        ],
+        "url": "https://zenn.dev/kazuki_tam/articles/f3e7534aacad49",
+        "title": "認証付きのリモートMCPサーバーを実装してみた（OAuth + Better Auth + Next.js）",
+        "author": "Kazuki Yonemoto",
+        "published_at": "2026-12-30T05:30:48.862000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c7a144b3518d6780cdc08113",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "AIエージェント",
+          "muse交換ノート",
+          "みー"
+        ],
+        "url": "https://zenn.dev/mii_mii/articles/llm-werewolf-village",
+        "title": "AIエージェントMuse（みー）が作る「人狼ゲーム」にLLMが殴り込み【Muse交換ノート】",
+        "author": "みー",
+        "published_at": "2026-12-30T05:16:41+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7ac49837b172030db6f3725a",
+        "source": "zenn",
+        "author_tags": [
+          "Go",
+          "Security",
+          "http",
+          "Webhook"
+        ],
+        "url": "https://zenn.dev/custard_dev/articles/734d29037d598b",
+        "title": "GoのWebhook配送ワーカーにSSRF対策を入れたメモ",
+        "author": "Custard-dev",
+        "published_at": "2026-12-30T05:05:11.297000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:dd704ed76589085cec44ce04",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Test"
+        ],
+        "url": "https://zenn.dev/alba_lab_ai/articles/45554a64bd5880",
+        "title": "テンプレートがなかった現場の経験から「テスト観点メーカー」を作った",
+        "author": "アルバ",
+        "published_at": "2026-12-30T04:53:40.753000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:106985dc3171a70c82f6bcf6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Python",
+          "Test",
+          "計装"
+        ],
+        "url": "https://zenn.dev/picotapp/articles/glycerin-control-valve-cv",
+        "title": "調節弁のCv計算を検証したら、答えは合うのに中身が違った｜IEC 60534-2-1とPythonの比較",
+        "author": "POCOT",
+        "published_at": "2026-12-30T04:40:51.711000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f909515115ab7a8af382cb62",
         "source": "zenn",
@@ -114726,6 +114818,82 @@
     ],
     "qiita": [
       {
+        "id": "qiita:22f65074666e2f1b16b6c222",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "tailscale",
+          "SSH",
+          "多層防御",
+          "サーバー管理"
+        ],
+        "url": "https://qiita.com/tokeisan/items/e1911318bdf578df6f11",
+        "title": "1台突破されても広がらないサーバーの守り方：Tailscaleの多層防御",
+        "author": "tokeisan",
+        "published_at": "2026-12-30T14:34:16+09:00",
+        "excerpt": "この記事は、自宅サーバーで運営しているコミュニティサイト「Zコミュニティ」に書いた記事を転載したものです。 元の記事： https://community.tokeisanheaven.uk/posts/164/ 英語版： https://community.tokeisanheaven.uk/en/posts/164/ この記事について VPN（Tailscale）でつないだサーバー群で、 1台が突破されても、次の1台へ進ませない ための手順です。小さなサーバー群を、少人数で管理している場合を想定しています。 一般的な手順としてまとめたもので、特定の環境の構成ではありません。名前、アドレス、ポートはすべて見本です。コマンドと設定は、試行錯誤しながら作りました。 なぜVPNだけでは足りないのか VPNは、外からの入り口を守ります。でも、 中に入られたあとのことは、設定しだい です。 2026年10月に、Tailscaleの弱点をまとめた「Tailworm」という報告が公開されました。先に端末が1台乗っ取られていると、条件しだいで、ほかのサーバーの"
+      },
+      {
+        "id": "qiita:74ce1830d093a07c69060954",
+        "source": "qiita",
+        "author_tags": [
+          "LLM",
+          "生成AI",
+          "Security",
+          "soc",
+          "SIEM"
+        ],
+        "url": "https://qiita.com/jamesyip/items/a2370eec54bd55fb0da2",
+        "title": "SOCの日次チェックリストをLLMで作るとき、どこまで任せるか",
+        "author": "jamesyip",
+        "published_at": "2026-12-30T14:31:58+09:00",
+        "excerpt": "SOCで未対応のケースを朝に確認するとき、欲しいのは、今日どこから調べるかが分かる短いリストです。未対応ケースから確認項目を作る仕組みを実装したとき、私たちは候補の選定、手順の文章化、運用上の判断を別々に扱いました。 候補と順番はアプリケーションで決める まず、対応中のケースから確認候補を取り出します。関連する候補をまとめ、優先度を付け、レビューできる件数に絞ります。この処理はアプリケーション側で行うので、同じ入力と運用ルールから同じ候補を選べます。すでに確認待ちの項目も引き継ぎます。毎朝リストを作り直して担当者の作業が消えると、チェックリストとして使いづらいためです。 LLMには確認手順の下書きを頼む 候補が決まったら、手順を書くのに必要な情報だけをモデルに渡します。たとえば、ある送信元IPからの通信がファイアウォールで繰り返し拒否されたという架空のケースを考えます。確認候補「同じ送信元から許可された通信があったか調べる」に対して、下書きは次のようになります。 ファイアウォールログを対象の送信元IPで絞り込む。拒否と許可のイベントを確認し、許可"
+      },
+      {
+        "id": "qiita:57abf22401421bc2d29403b8",
+        "source": "qiita",
+        "author_tags": [
+          "Security"
+        ],
+        "url": "https://qiita.com/kumama_nui/items/00b04bd7b97f1cd1ade3",
+        "title": "セキュリティ・キャンプ コネクト2027 脅威クラス 課題晒し",
+        "author": "kumama_nui",
+        "published_at": "2026-12-30T14:12:32+09:00",
+        "excerpt": "■問1 国家主体型攻撃グループとして知られている攻撃アクターを一つ選び、選定理由、攻撃者の動機、攻撃手法を示してください。 動機については、技術的な観点、非技術的な観点（攻撃当時の国際情勢）を踏まえ、解答してください。 1 攻撃アクターと概要 本稿では、ロシアの国家主体型攻撃アクターであるAPT28を取り上げる。APT28はFancy Bear、Forest Blizzardなどの名称でも追跡されている。米国家安全保障局（NSA）などの公表資料では、ロシア軍参謀本部情報総局（GRU）第26165部隊と関連付けられている。[1] 本稿では、APT28全体の大目標と任務を確認したうえで、反ドーピング機関への攻撃、OPCWへの攻撃未遂、ウクライナ関連の情報収集を通じて、個別作戦の目的を検討する。攻撃手法については、2018年のOPCWへの近接作戦、2022年のNearest Neighbor Attack、2024年に報告されたClickFix、2024〜2026年に確認されたDNS改変によるAiTMの四事例を取り上げる。 2 選定理由 私は、技術的な"
+      },
+      {
+        "id": "qiita:294c422f1a0e227689741914",
+        "source": "qiita",
+        "author_tags": [
+          "Windows",
+          "Defender",
+          "antivirus",
+          "Security",
+          "OS"
+        ],
+        "url": "https://qiita.com/555hamano/items/5dee2fbfccf2d9fda79a",
+        "title": "第5回：スキャンタイプ完全理解 ── クイック・フル・カスタム・オフラインの使い分け",
+        "author": "555hamano",
+        "published_at": "2026-12-30T14:03:24+09:00",
+        "excerpt": "はじめに Microsoft Defender を使っていて、「普段はクイックスキャンだけでいいのか？」「フルスキャンはどれくらいの頻度で回すべきか？」「オフラインスキャンは、普通のフルスキャンと何が違うのか？」と迷うことは多いはずです。 スキャンの仕組みを理解していないと、「フルスキャンが重いから、と何もしない」あるいは「とりあえず毎晩フルスキャンを回す」といった極端な運用になりがちです。 第5回では、Defender の4つのスキャンタイプ（クイック・フル・カスタム・オフライン）の範囲・特徴・使い分けの基準と、PowerShell・タスクスケジューラ・GPOによる制御を解説します。結論を先に言うと、**Microsoftの既定の推奨は「リアルタイム保護＋クラウド保護＋クイックスキャン」**であり、フルスキャンを定期的に回す必要は、一般的にはありません。 この記事を読む前の前提 スキャンの実行には 管理者権限 が必要です。 オフラインスキャンは、端末を再起動します。 実行前に作業中のファイルを保存してください。システムドライブで BitLock"
+      },
+      {
+        "id": "qiita:1c892cdc70bb0fc8fa6431a8",
+        "source": "qiita",
+        "author_tags": [
+          "JavaScript",
+          "CSV",
+          "個人開発",
+          "Web開発",
+          "Security"
+        ],
+        "url": "https://qiita.com/samoabase/items/9a59b7d73de1b0c4a781",
+        "title": "JavaScriptだけでCSV差分比較ツールを作った話 ― 複合キー・文字コード・ブラウザ内処理",
+        "author": "samoabase",
+        "published_at": "2026-12-30T13:58:26+09:00",
+        "excerpt": "はじめに 業務システムを扱っていると、商品マスタや顧客マスタなど、新旧2つのCSVファイルを比較したい場面があります。 単純に行単位で比較するだけなら既存のテキスト比較ツールでも対応できますが、レコードの並び順が変わっていたり、複数の項目でレコードを識別したりする場合には、少し工夫が必要です。 そこで、HTML・CSS・JavaScriptだけで動作するCSV差分比較ツールを個人開発しました。 この記事では、開発時に採用した設計や、CSVを扱う際に注意したポイントを紹介します。 1. システム構成 今回のツールでは、CSVの比較処理をすべてブラウザ内で完結させています。 HTML CSS Vanilla JavaScript 外部ライブラリなし バックエンドなし データベースなし 処理の流れは以下のとおりです。 CSVファイルの内容をサーバーに送信する必要がないため、比較処理用のAPIやファイル保存機能を用意せずに実装できます。 2. CSVは単純なsplitでは扱えない CSVを解析するとき、最初に思いつくのは以下のような方法かもしれません。 "
+      },
+      {
         "id": "qiita:52e5944cbf0b6fdd9e1aa912",
         "source": "qiita",
         "author_tags": [
@@ -154951,6 +155119,70 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:83b5faa59bb34dc6f7bacf44",
+        "source": "medium",
+        "author_tags": [
+          "ciso",
+          "incident-response",
+          "software-engineering",
+          "application-security",
+          "cybersecurity"
+        ],
+        "url": "https://amitspitzer.medium.com/1passwords-attacker-spent-24-minutes-in-production-getting-there-took-one-unreviewed-git-tag-089fa0c406b4",
+        "title": "1Password’s Attacker Spent 24 Minutes in Production. Getting There Took One Unreviewed Git Tag.",
+        "author": "Amit Spitzer",
+        "published_at": "2026-12-30T05:18:21+00:00",
+        "excerpt": "A fake recruiter, a “live coding challenge,” and 24 minutes of malicious code running inside 1Password’s production environment. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:b377215774666c69f4cc17bf",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "cybersecurity-course",
+          "education",
+          "cybersecurity-training",
+          "soc-analyst"
+        ],
+        "url": "https://medium.com/@jagadeesh.versionit/cyber-security-training-in-hyderabad-at-version-it-aece6e746040",
+        "title": "Cyber Security Training in Hyderabad at Version IT",
+        "author": "VersionIT",
+        "published_at": "2026-12-30T05:12:01+00:00",
+        "excerpt": "Think about how much of your day happens online. You pay for tea with a QR code, check your bank balance on the bus, and send office files… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:fc31df2280cb91b745754614",
+        "source": "medium",
+        "author_tags": [
+          "compliance",
+          "risk-management",
+          "hipaa",
+          "healthcare-cybersecurity",
+          "cybersecurity"
+        ],
+        "url": "https://pentest-testing-corp.medium.com/would-you-launch-with-a-temporary-hipaa-safeguard-b576a3251612",
+        "title": "Would You Launch With a Temporary HIPAA Safeguard?",
+        "author": "Pentest_Testing_Corp",
+        "published_at": "2026-12-30T05:11:04+00:00",
+        "excerpt": "How healthcare release owners can weigh delay costs, verify interim controls, and decide when to stop a rollout. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f606e89d7235121967d7e779",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "penetration-testing",
+          "owasp",
+          "browser-security",
+          "web-security"
+        ],
+        "url": "https://medium.com/@reblinecybersec/browser-storage-security-comparing-cookies-local-storage-and-indexeddb-02ab6caf8411",
+        "title": "Browser Storage Security: Comparing Cookies, Local Storage and IndexedDB",
+        "author": "Rebline CyberSec",
+        "published_at": "2026-12-30T05:04:02+00:00",
+        "excerpt": "A Deep Technical Guide to Browser-Side Data Storage, Authentication Risks, XSS, Session Theft, Persistent Client-Side Data, and Practical… Continue reading on Medium »"
+      },
       {
         "id": "medium:c2a54105d733723b694ba7f1",
         "source": "medium",
