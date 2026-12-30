@@ -2212,7 +2212,7 @@ window.CyberHeatRadarUI = Object.freeze({
 (() => {
   "use strict";
 
-  const originalSlot = Date.parse("2026-12-30T17:00:00+09:00");
+  const originalSlot = Date.parse("2026-12-30T18:00:00+09:00");
   const noticeId = "chr2-update-notice";
   let polling = false;
   let notified = false;
