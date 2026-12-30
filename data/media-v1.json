@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-30T19:40:02.741516+00:00",
+  "source_snapshot_generated_at": "2026-12-30T20:40:02.960525+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:922f32f8f130ddbadaa375c3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "Claude",
+          "AIエージェント",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/timnish/articles/maxims-2026-12",
+        "title": "服飾の本は、国の大臣に助言できるか：専門分野の語彙を取り除いた試行",
+        "author": "timnish",
+        "published_at": "2026-12-30T20:22:09.710000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:96132fc9a8e5b5f3e4124645",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "CTF",
+          "writeup",
+          "deadface",
+          "privesc"
+        ],
+        "url": "https://zenn.dev/mkyut321/articles/ctf-deadface2026-hostbusters",
+        "title": "DEADFACE CTF 2026 Hostbusters writeup",
+        "author": "mkyUt321",
+        "published_at": "2026-12-30T19:50:05.357000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:c8548f10c6d99cec18f986c6",
         "source": "zenn",
@@ -116091,6 +116123,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:827eabae55570f1617edbbab",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "AIエージェント",
+          "Security",
+          "開発環境",
+          "CLI"
+        ],
+        "url": "https://qiita.com/supportapp3/items/30d101c0fcfa8a421322",
+        "title": "Claude Code の --add-dir は CLAUDE.md を既定では読み込まない：Skills とサブエージェントの説明は入り、CLAUDE_CODE_ADDITIONAL_DIRECTORIES_CLAUDE_MD=1 で指示ファイルも入った（2.1.353で確認）",
+        "author": "supportapp3",
+        "published_at": "2026-12-31T05:11:41+09:00",
+        "excerpt": "Claude Code で別のリポジトリを --add-dir に追加しても、そのリポジトリの CLAUDE.md は既定では起動時に読み込まれませんでした。一方で、同じフォルダにある Skills とサブエージェントの説明は、追加の設定なしで入っていました。 追加したフォルダの指示ファイルを読み込ませる環境変数と、 permissions.additionalDirectories に書いた場合との違い、再開時の動きを確認しました。 検証環境 Claude Code 2.1.353（Linux）で、すべて claude -p を使いました。 作業用の repo と、追加する shared/app 、 second を別々の Git リポジトリとして用意しました。 各ファイルに異なる目印を書き、ダミーキーとローカルのモック API を使って、起動時に送信されるリクエストにどの目印が含まれるかを調べました。HOME は検証専用のものに分け、自動メモリは無効にしました。 確認したのは起動・再開直後のリクエストです。実際のモデルが指示に従うかどうかや、"
+      },
+      {
         "id": "qiita:e1f3d53c928c75f12e9af120",
         "source": "qiita",
         "author_tags": [
@@ -156796,6 +156844,68 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:a4c59ce0f135d4b2fa99f1b5",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "honeypot",
+          "ofa",
+          "ai",
+          "detection-engineering"
+        ],
+        "url": "https://medium.com/@jgome69/how-agentic-offensive-frameworks-aofs-spot-your-honeypots-5386127f4db8",
+        "title": "How Agentic Offensive Frameworks (AOFs) Spot Your Honeypots",
+        "author": "GoSec",
+        "published_at": "2026-12-30T20:05:53+00:00",
+        "excerpt": "What the code of five AOFs reveals, including SECPTX, a new ARTEX variant, and how to build better decoys Continue reading on Medium »"
+      },
+      {
+        "id": "medium:e2e4fea452e72479cda7c87b",
+        "source": "medium",
+        "author_tags": [
+          "security",
+          "malware",
+          "cybersecurity",
+          "bug-bounty"
+        ],
+        "url": "https://aditya-narayan.medium.com/a-small-return-to-learning-building-and-exploring-79288b4cb278",
+        "title": "A Small Return to Learning, Building and Exploring",
+        "author": "Aditya Narayan",
+        "published_at": "2026-12-30T19:46:24+00:00",
+        "excerpt": "It’s been a while. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f3401628632b56ae89d3bdf5",
+        "source": "medium",
+        "author_tags": [
+          "software-development",
+          "open-source",
+          "cybersecurity",
+          "technology",
+          "linux"
+        ],
+        "url": "https://medium.com/@marketing_65221/why-a-log4j-vulnerability-fix-doesnt-always-stay-fixed-ee73b78c8ede",
+        "title": "Why a Log4j Vulnerability Fix Doesn’t Always Stay Fixed",
+        "author": "TuxCare",
+        "published_at": "2026-12-30T19:41:01+00:00",
+        "excerpt": "The Log4j vulnerability fix is easy to describe but harder to finish. What keeps the vulnerability showing up in scans in 2027 is… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:4b2a4532074fbceb2cb1f747",
+        "source": "medium",
+        "author_tags": [
+          "career-change",
+          "education",
+          "cybersecurity",
+          "calgary"
+        ],
+        "url": "https://medium.com/@pacecollege/certificate-or-diploma-a-beginners-guide-to-choosing-cybersecurity-training-d173d5919169",
+        "title": "Certificate or diploma? A beginner’s guide to choosing cybersecurity training",
+        "author": "PACE College",
+        "published_at": "2026-12-30T19:35:57+00:00",
+        "excerpt": "Sponsored content from PACE College Continue reading on Medium »"
+      },
       {
         "id": "medium:dcf56ed08b1b9b685ed1bea8",
         "source": "medium",
