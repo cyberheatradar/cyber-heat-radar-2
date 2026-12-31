@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2026-12-31T17:03:57.100254+00:00",
-  "as_of": "2026-12-31T17:00:00+00:00",
-  "catalog_count": 35603,
+  "generated_at": "2026-12-31T18:03:54.436186+00:00",
+  "as_of": "2026-12-31T18:00:00+00:00",
+  "catalog_count": 35604,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -292,6 +292,41 @@
   "hottest": [
     {
       "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777",
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2027-01-01T02:07:18.664641+09:00",
+      "heat_score": 70.97,
+      "permalink_id": "article-url-91bd4b3719e2a8dc3627bb76",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:91bd4b3719e2a8dc3627bb76",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "orange",
+          "key": "kev",
+          "label": "KEV"
+        }
+      ],
+      "published_at": "2026-12-31T09:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": true,
+      "source_class": "enrichment_kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "summary_excerpt": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "threat_actors": [],
+      "title": "CVE-2026-160777: Halo Service Solutions HaloPSA"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
       "cves": [
         "CVE-2026-149566"
@@ -550,34 +585,6 @@
       "summary_excerpt": "Spain’s national soccer federation disclosed a cyberattack that affected the digital platform used to register players and issue licenses.",
       "threat_actors": [],
       "title": "Spanish soccer federation hit by cyberattack ahead of winter transfer window"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-31T21:37:42.001005+09:00",
-      "heat_score": 65.0,
-      "permalink_id": "article-url-03d57a6186f15125a605129e",
-      "primary_category": "supply_chain",
-      "public_article_id": "url:03d57a6186f15125a605129e",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "supply_chain",
-          "label": "Supply Chain"
-        }
-      ],
-      "published_at": "2026-12-31T20:54:01+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
-      "summary_excerpt": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
-      "threat_actors": [],
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions"
     }
   ],
   "rising": [],
@@ -819,34 +826,6 @@
       "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution"
     },
     {
-      "ai_relevance": "primary",
-      "canonical_url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-29T11:18:27.430327+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-38d99e058ae2809964c2550b",
-      "primary_category": "ai_security",
-      "public_article_id": "url:38d99e058ae2809964c2550b",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-29T02:00:39+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-      "summary_excerpt": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
-      "threat_actors": [],
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More"
-    },
-    {
       "ai_relevance": "none",
       "canonical_url": "https://scan.netsecurity.ne.jp/article/2026/12/29/57188.html",
       "cves": [],
@@ -867,6 +846,34 @@
       "summary_excerpt": null,
       "threat_actors": [],
       "title": "Androidアプリ「JPKI利用者ソフト」に入力リストによる制限が不十分な脆弱性"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-29T11:18:29.125879+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-42e497a13746593b1b3aaafc",
+      "primary_category": "threat_campaign",
+      "public_article_id": "url:42e497a13746593b1b3aaafc",
+      "public_tags": [
+        {
+          "color_family": "red",
+          "key": "threat_campaign",
+          "label": "Campaign"
+        }
+      ],
+      "published_at": "2026-12-29T03:59:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Record",
+      "summary": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "summary_excerpt": "Springer Nature, which reportedly hosts more than 13 percent of the world’s scientific papers, said in a Sunday press release that there is no evidence that research records have been affected by the breach.",
+      "threat_actors": [],
+      "title": "Cyberattack disrupts access to hundreds of scientific journals"
     }
   ],
   "timeseries_status": {
@@ -888,31 +895,31 @@
   },
   "ticker_items": [
     "【LATEST #1】Anthropic confirms failed cyberattacks amid Google AI breach",
-    "【HOTTEST #1 / Heat 67.5】Third VMware vCenter Flaw Flagged as Exploited in Two Months",
+    "【HOTTEST #1 / Heat 70.97】CVE-2026-160777: Halo Service Solutions HaloPSA",
     "【LATEST #2】Vail Resorts data breach exposed personal info of 8.9 million guests",
-    "【HOTTEST #2 / Heat 67.5】CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+    "【HOTTEST #2 / Heat 67.5】Third VMware vCenter Flaw Flagged as Exploited in Two Months",
     "【LATEST #3】ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
-    "【HOTTEST #3 / Heat 65】Anthropic confirms failed cyberattacks amid Google AI breach",
+    "【HOTTEST #3 / Heat 67.5】CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
     "【LATEST #4】2027年、AI支配の「滑らかすぎる社会」に抗う　凹凸に宿る熟練工の思想",
-    "【HOTTEST #4 / Heat 65】Vail Resorts data breach exposed personal info of 8.9 million guests",
+    "【HOTTEST #4 / Heat 65】Anthropic confirms failed cyberattacks amid Google AI breach",
     "【LATEST #5】Smart Contracts, Smarter Malware: Unmasking On-Chain Command-and-Control Campaigns",
-    "【HOTTEST #5 / Heat 65】ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks"
+    "【HOTTEST #5 / Heat 65】Vail Resorts data breach exposed personal info of 8.9 million guests"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
     "first_as_of": "2026-12-29T04:00:00+00:00",
-    "last_as_of": "2026-12-31T17:00:00+00:00",
-    "unique_snapshots_used": 62,
-    "span_hours": 61.0,
+    "last_as_of": "2026-12-31T18:00:00+00:00",
+    "unique_snapshots_used": 63,
+    "span_hours": 62.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2026-12-31T17:00:00+00:00",
-  "heat_as_of": "2026-12-31T17:00:00+00:00",
+  "news_as_of": "2026-12-31T18:00:00+00:00",
+  "heat_as_of": "2026-12-31T18:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 35603,
-  "last_published_at": "2027-01-01T02:04:10.485205+09:00",
-  "publication_slot_jst": "2027-01-01T02:00:00+09:00"
+  "news_catalog_count": 35604,
+  "last_published_at": "2027-01-01T03:04:07.782805+09:00",
+  "publication_slot_jst": "2027-01-01T03:00:00+09:00"
 }
