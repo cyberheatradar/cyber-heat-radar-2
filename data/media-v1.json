@@ -1,9 +1,41 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-31T21:40:03.115287+00:00",
+  "source_snapshot_generated_at": "2026-12-31T22:40:03.003987+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b50e586a938a15247667aebe",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Security",
+          "llm",
+          "Agent",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/taichiendoh/articles/ai-agent-memory-summarization-injection-gate",
+        "title": "書き込まれる内容を検査しても、「要約する工程」自体が抜け穴だった ― 複数AIエージェントの記憶に、要約経由の注入を想定した設計を足す",
+        "author": "遠藤太一",
+        "published_at": "2026-12-31T22:07:58.686000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:491afeb0d6239cdeae9ca704",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "WebAuthn",
+          "Passkey (パスキー)",
+          "openid4vp",
+          "psd2"
+        ],
+        "url": "https://zenn.dev/task4233/articles/approval-record-tamper-resistance",
+        "title": "サーバが侵害されても「誰が何を承認したか」を偽れない記録は作れるか",
+        "author": "task4233",
+        "published_at": "2026-12-31T22:05:06.143000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f564ce747669b251fe9b5205",
         "source": "zenn",
@@ -118689,6 +118721,38 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:ec23cfd63282631eaf602e24",
+        "source": "qiita",
+        "author_tags": [
+          "PHP",
+          "Security",
+          "Apache",
+          "cve",
+          "WordPress"
+        ],
+        "url": "https://qiita.com/jiis-sasaki/items/130b41491160831aedb0",
+        "title": "PHP 12月更新のCritical 5件は自分に該当する?──mod_php・JIT・文字コードの確認手順",
+        "author": "jiis-sasaki",
+        "published_at": "2027-01-01T07:30:00+09:00",
+        "excerpt": "PHP で動くサイト(WordPress・EC-CUBE・Laravel など)の担当者と、サーバーを保守する制作会社の方に向けた記事です。 2026年12月17日に公開された PHP の更新は、脆弱性 15 件を修正しています。うち 5 件が Critical(最も高い深刻度)です。 5 件にはそれぞれ発動条件があるので、 自分のサーバーが該当するかをコマンドで確かめ、更新する ところまでを説明します。 先に結論 やること 対象 修正版へ更新して、PHP を再起動する 全員 更新を最優先で急ぐ 下の 5 件の条件に 1 つでも当てはまる環境 8.3 以降への移行日を決める PHP 8.2 を使っている環境( 2026年12月31日で公式サポート終了 ) PHP の開発元は事前告知で、Critical の問題は「既定ではない設定か、一般的でない構成」が必要だと説明しています。慌てる必要はありませんが、条件に当てはまるかどうかは調べないと分かりません。 悪用については、2026年12月31日に確認した時点で次の状況です。 CISA の KEV カタ"
+      },
+      {
+        "id": "qiita:c2382f6357fbd8b01eee6d2f",
+        "source": "qiita",
+        "author_tags": [
+          "ChatGPT",
+          "OpenAI",
+          "Security",
+          "Git",
+          "AI"
+        ],
+        "url": "https://qiita.com/vivoje/items/e2c95df4f19df2f7ad59",
+        "title": "学習も分析もオフなのにコード送信。ChatGPT Desktop最大1MiBアップロードの仕組みと対策",
+        "author": "vivoje",
+        "published_at": "2027-01-01T07:07:32+09:00",
+        "excerpt": "AIコーディングツールで「学習オフ・分析オフ」にしていれば、コードは勝手に送られないと思っていませんか。2026年12月31日、ChatGPT Desktopでその前提を覆す挙動が報告され、海外の開発者コミュニティで大きな議論になっています。 この記事では、業務リポジトリや秘密情報を含む環境でChatGPT Desktopを使っているエンジニアに向けて、仕組み・議論・今すぐ取るべき対策を解説します。 この記事でわかること ChatGPT Desktop（ 26.1218.102019 ）では、学習と分析を両方オフにしても、Gitリポジトリ内で hi と送るだけで最大1 MiBの平文差分が分析エンドポイントへ送信されていた 原因は同梱のRust製CLIではなく、外側のElectronシェルが別経路で設定チェックを素通りしていたため（OpenAIはバグと認め、無効化とデータ破棄を実施済み） 影響範囲の早見表と、自分の環境で今すぐ実行できる確認コマンド・対策手順をまとめています はじめに：設定オフでも「hi」だけで送信された理由 機密リポジトリを開く前"
+      },
       {
         "id": "qiita:634f9afb12762ba71a2ce995",
         "source": "qiita",
