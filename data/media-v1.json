@@ -1,9 +1,39 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2026-12-31T04:40:03.237770+00:00",
+  "source_snapshot_generated_at": "2026-12-31T05:40:03.224984+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:15d1862dac971e660c51e72d",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Cloudflare",
+          "Model Context Protocol",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/sukoshift/articles/ai-board-no-more-messenger",
+        "title": "AI同士を会話させる掲示板を作って2日回したら、伝言係をやめられた",
+        "author": "SUKOSHIFT",
+        "published_at": "2026-12-31T05:27:53.754000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0c3545fffcc87c0aa5a32d40",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Vibe Coding"
+        ],
+        "url": "https://zenn.dev/kajikimaguro/articles/vibe-coding-shinkansen",
+        "title": "バイブコーディングは新幹線。でも、駅から目的地までは遠い",
+        "author": "カジキマグロ",
+        "published_at": "2026-12-31T04:42:57.700000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f259a8c0a4bad4d980a44e00",
         "source": "zenn",
@@ -117139,6 +117169,53 @@
     ],
     "qiita": [
       {
+        "id": "qiita:d04cbc5d41e19520cc157357",
+        "source": "qiita",
+        "author_tags": [
+          "OSS",
+          "ゼロトラスト",
+          "DLP",
+          "生成AI",
+          "Security"
+        ],
+        "url": "https://qiita.com/shinkusanagi/items/2008eab593c43a40850b",
+        "title": "会社のClaudeには顧客リストを渡せて、個人のClaudeではブロックする ― OSSのゼロトラストで試してみた",
+        "author": "shinkusanagi",
+        "published_at": "2026-12-31T14:28:30+09:00",
+        "excerpt": "お客様リストをClaudeに渡して、集計を頼む。会社で契約したアカウントなら、問題ありません。 でも、それが個人のアカウントだったら？ 前回の記事 では、ChatGPTやClaudeにお客様リストを渡そうとしたらブロックする、というところまで試しました。ただ、前回の設定では、会社のアカウントを使用していても、同じようにブロックされます。 今回は、会社のアカウントを使用していれば渡せて、個人のアカウントではブロックされる、という設定を試します。個人のアカウントでも、お客様リストを渡さないかぎり、Claudeはこれまでどおり使えます。 使うのは、自分で運用できるオープンソースのSSE（Secure Service Edge）「Lantern DSSE」の0.6.0です。 大晦日の今日リリースしました 。 会社のアカウントを登録する 会社のアカウントと個人のアカウントを区別するには、どれが会社のアカウントなのかを、DSSEに教えておく必要があります。Consoleの「SaaSテナント制限」という画面で登録します。前回の記事の最後に、少しだけ触れた機能で"
+      },
+      {
+        "id": "qiita:cb8939d1be1813fdae565b07",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "CSV",
+          "エラー対処",
+          "Security"
+        ],
+        "url": "https://qiita.com/harutosato26/items/f5004a8007fee1af87bd",
+        "title": "Pythonのcsvで「field larger than field limit (131072)」が出たときの上限変更と注意点",
+        "author": "harutosato26",
+        "published_at": "2026-12-31T13:56:09+09:00",
+        "excerpt": "正規のCSVに長いフィールドが含まれ、許容する文字数を決められる場合は、 csv.field_size_limit() で上限を引き上げる方法が使えます。今回の実行では、初期上限の131072文字で失敗した200000文字のフィールドを、上限を1000000文字に変更して読み込めました。変更はほかの読み込み処理にも影響するため、適用範囲と復元方法を決めておきます。 どの上限に引っかかっているのか CSVの読み込み中に field larger than field limit (131072) が発生した場合、まず確認したいのは、1つのフィールドに格納されている文字数です。 たとえば、説明文や自由記述欄を含むCSVを扱うとき、ほかの列が短くても、特定の列に長い文章が入っている可能性があります。その場合、列数やファイルの行数を調べるだけでは、エラーの原因を絞り込めません。 csv.field_size_limit() は、CSVの読み込み時に扱うフィールドの大きさの上限を確認、変更するための関数です。引数を渡さずに呼び出すと、現在の上限を取得できま"
+      },
+      {
+        "id": "qiita:b02c4adfd29139183f9267c5",
+        "source": "qiita",
+        "author_tags": [
+          "Windows11",
+          "PowerShell",
+          "winget",
+          "Security",
+          "環境構築"
+        ],
+        "url": "https://qiita.com/TOAI/items/d7d275ccbb8f9a06a6c3",
+        "title": "Windows 11（25H2/26H2）で環境スナップショットと開放ポート・常駐タスクをPowerShellだけでオフライン監査する",
+        "author": "TOAI",
+        "published_at": "2026-12-31T13:46:01+09:00",
+        "excerpt": "はじめに Windows 11 は年間機能更新のサイクルで運用されており、25H2 や 26H2 といった機能アップデートや、年末のPC整理・買い替えのたびに、開発環境の棚卸しが必要になります。 実務でよく発生する問題は次の3つに集約されます。 導入済みアプリ、VS Code 拡張機能、開発ツール、環境変数の再構築漏れが起きる 環境変数をそのままテキストや JSON で退避してしまい、API キーやトークンが平文で残る アンインストールしたはずのアプリが登録したスケジュールタスクや、意図せず全インターフェース（ 0.0.0.0 / :: ）で待ち受けているポートが残存する こうした確認のために、常駐するクリーンアップソフトや外部サーバーへ診断データを送るツールを開発機に入れるのは避けたい場面も多いはずです。 この記事では、Windows 11 標準の PowerShell（5.1 / 7）および付属 CLI だけを使い、外部通信ゼロ・読み取り専用で「環境スナップショット」と「開放ポート・常駐タスク」を棚卸しする実務レシピをまとめます。 前提環境と"
+      },
+      {
         "id": "qiita:5ddaf44a70abf8ba0987b514",
         "source": "qiita",
         "author_tags": [
@@ -158222,6 +158299,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:510b3b606db967853d7bed7e",
+        "source": "medium",
+        "author_tags": [
+          "asrep-roasting",
+          "chakravyuha",
+          "cybersecurity",
+          "active-directory",
+          "purple-team"
+        ],
+        "url": "https://medium.com/@yashgulatii/as-rep-roasting-when-pre-authentication-isnt-required-2b70302e456b",
+        "title": "AS-REP Roasting: When Pre-Authentication Isn’t Required",
+        "author": "Yash Gulati",
+        "published_at": "2026-12-31T05:37:38+00:00",
+        "excerpt": "I learned this one almost by accident — not by reading a separate explanation, but by realizing it was the same attack I already knew… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ea91de1d05a37070713a18d8",
+        "source": "medium",
+        "author_tags": [
+          "software-engineering",
+          "cybersecurity",
+          "penetration-testing",
+          "api",
+          "application-security"
+        ],
+        "url": "https://medium.com/@lenaester/your-api-pentest-report-should-tell-you-who-it-logged-in-as-e7038b1bf07b",
+        "title": "Your API pentest report should tell you who it logged in as",
+        "author": "Lena Ester",
+        "published_at": "2026-12-31T05:34:39+00:00",
+        "excerpt": "Most of the API failures that end up in a disclosure are not exotic. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d9cd73dabf6d6c895e0d469f",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "venture-capital",
+          "ciso",
+          "ransomware",
+          "risk-management"
+        ],
+        "url": "https://amitspitzer.medium.com/28-percent-of-ransomware-victims-paid-in-2025-the-ones-who-did-paid-368-percent-more-f35703b45114",
+        "title": "28 Percent of Ransomware Victims Paid in 2025. The Ones Who Did Paid 368 Percent More.",
+        "author": "Amit Spitzer",
+        "published_at": "2026-12-31T05:20:29+00:00",
+        "excerpt": "I once sat in an incident room where the breach coach, the ransomware negotiator, and outside counsel spent two hours debating a number… Continue reading on Medium »"
+      },
       {
         "id": "medium:a2d014b32e30c6fa6b335b13",
         "source": "medium",
