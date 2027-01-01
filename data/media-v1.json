@@ -1,9 +1,104 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T19:40:02.805404+00:00",
+  "source_snapshot_generated_at": "2027-01-01T20:40:03.214168+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:fd11a58a371764e5dbd0b431",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "Node.js",
+          "automation",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/bytekiln/articles/e1ee74c1923306",
+        "title": "Claude Code の作業を途中から再開する：tasks.md と2つの hook",
+        "author": "bytekiln",
+        "published_at": "2027-01-01T20:23:48.017000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a56796bbde52902b3a5a75c9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "自動化",
+          "設計",
+          "コードレビュー",
+          "品質管理"
+        ],
+        "url": "https://zenn.dev/wireharbor/articles/two-stage-independent-ai-code-review",
+        "title": "実装 AI に自分のコードをレビューさせない — 異モデル二段フィルタと週次クォータ制御の実践",
+        "author": "WireHarbor",
+        "published_at": "2027-01-01T20:23:14.480000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:0bed600424c579c8e4bcce8c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Git",
+          "設計",
+          "開発プロセス",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/wireharbor/articles/retiring-implicit-agent-memory",
+        "title": "AI コーディングエージェントの暗黙「memory」を捨てて、正本台帳と Playbook に分離した理由",
+        "author": "WireHarbor",
+        "published_at": "2027-01-01T20:23:13.916000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:015072cbd50f26ca540688a5",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "CI",
+          "設計",
+          "開発プロセス",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/wireharbor/articles/ai-agent-rule-budget-architecture",
+        "title": "CLAUDE.md が 500 行を超えて AI が守らなくなった話 — ルール分割とコンテキスト予算の設計",
+        "author": "WireHarbor",
+        "published_at": "2027-01-01T20:23:13.330000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:402a1cca74a8ef6a562774c4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "OpenAI",
+          "Claude",
+          "Codex"
+        ],
+        "url": "https://zenn.dev/t_tokunaga/articles/2027-01-01-ai-model-stack-cost-breakdown-2026-12",
+        "title": "個人開発のAI利用構成と2026年12月の利用額をAPI換算する",
+        "author": "TakumiTOKUNAGA",
+        "published_at": "2027-01-01T20:14:01.058000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:aa1520869998c015c40b24f8",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "JavaScript",
+          "Node.js",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/ai_shihan/articles/6a7aaeb1883c5a",
+        "title": "AIが手順書に数行足したら、後ろの41行が途中にも複製された —— replace の置換文字列は $' を展開する",
+        "author": "ai_shihan",
+        "published_at": "2027-01-01T19:44:38.320000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:b97abdb9a6f7948e8cd53bfa",
         "source": "zenn",
@@ -120525,6 +120620,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:50b14ae1fca7a1d5365dfe9b",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "AIエージェント",
+          "Security",
+          "開発環境",
+          "CLI"
+        ],
+        "url": "https://qiita.com/supportapp3/items/1e7f0c06c1d940e1b38e",
+        "title": "Claude Code の Skills の説明は claude -p でも毎回リクエストに載る：外部リポのスキルを外す設定の比較と、読み込み時に動く !`コマンド` を止める disableSkillShellExecution（2.1.353で確認）",
+        "author": "supportapp3",
+        "published_at": "2027-01-02T05:20:45+09:00",
+        "excerpt": "Claude Code でリポジトリを開くと、そのリポジトリの .claude/skills/ にあるスキルの名前と説明が、 claude -p でも起動直後のリクエストに入っていました。スキル本文の !`コマンド` は、スキルが呼ばれたときにコマンドが実行され、その出力が本文に差し込まれます。 他人のリポジトリや、久しぶりに取得したリポジトリで Claude Code を動かす前に、どのスキルがどこまで読み込まれるか、どの設定で外せるかを確認しました。 検証環境 Claude Code 2.1.353（Linux）で、すべて claude -p を使いました（18回の実行はすべて終了コード0）。 検証用のリポジトリに、設定の違うスキルを6つと、旧形式のカスタムコマンド（ .claude/commands/ ）を1つ置きました。各ファイルには異なる目印を書きました。 ダミーキーとローカルのモック API を使い、送信されたリクエストにどの目印が含まれるかを調べました。HOME は検証専用のものに分け、自動メモリは無効にしました。 「Claude "
+      },
+      {
         "id": "qiita:e16dab7d1c2388b55e9cf341",
         "source": "qiita",
         "author_tags": [
@@ -162837,6 +162948,67 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:d86cb70bcafc7c95761a321d",
+        "source": "medium",
+        "author_tags": [
+          "cyber-security-awareness",
+          "cybersecurity",
+          "2027",
+          "osint"
+        ],
+        "url": "https://medium.com/@JeksJr/thread-of-doom-social-media-an-osint-goldmine-a5da814cbf96",
+        "title": "Thread of Doom: Social Media, an OSINT Goldmine.",
+        "author": "Mary Jeks Jnr",
+        "published_at": "2027-01-01T20:24:15+00:00",
+        "excerpt": "As 2026 slowly drew to a close, the air began to fill with the smell of fireworks. I was scrolling through Twitter when I stumbled upon a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:68ab2b83b7f25bde9f84fb9c",
+        "source": "medium",
+        "author_tags": [
+          "artificial-intelligence",
+          "llm",
+          "bug-bounty",
+          "cybersecurity",
+          "ai-security"
+        ],
+        "url": "https://medium.com/@kreggscode/how-ai-agents-probed-halopsa-weeks-before-the-halo2shell-zero-day-3ba8697a17ef",
+        "title": "How AI Agents Probed HaloPSA Weeks Before the Halo2Shell Zero-Day",
+        "author": "kreggscode",
+        "published_at": "2027-01-01T20:14:24+00:00",
+        "excerpt": "What the Numa operator-analyst harness teaches bug bounty hunters and defenders about agentic recon. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:ec146a52f70c3ffd08b7de0e",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "incident-response",
+          "soc-analyst"
+        ],
+        "url": "https://medium.com/@betulakmercan/incident-response-through-the-eyes-of-a-soc-l1-analyst-73ac355d2abd",
+        "title": "Incident Response Through the Eyes of a SOC L1 Analyst",
+        "author": "Betül A.",
+        "published_at": "2027-01-01T20:13:34+00:00",
+        "excerpt": "From the outside, cybersecurity might look like it’s all about writing flawless rules, tightening firewalls, and locking down every system… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:f602b4b5c5d59910be6b9fbe",
+        "source": "medium",
+        "author_tags": [
+          "bugs",
+          "cybersecurity",
+          "bug-bounty-writeup",
+          "bug-bounty-tips",
+          "bug-bounty"
+        ],
+        "url": "https://redhound.medium.com/how-a-simple-privacy-access-request-led-to-my-account-becoming-unavailable-867e5cf5cb09",
+        "title": "How a Simple Privacy Access Request Led to My Account Becoming Unavailable",
+        "author": "Redhound",
+        "published_at": "2027-01-01T20:05:20+00:00",
+        "excerpt": "Sometimes, security findings come from places you least expect. Continue reading on Medium »"
+      },
       {
         "id": "medium:ae4be2456c08e5941c508599",
         "source": "medium",
