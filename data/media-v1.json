@@ -1,9 +1,104 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T00:40:03.868101+00:00",
+  "source_snapshot_generated_at": "2027-01-01T01:40:02.876406+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:e2275cb12829c516ea153335",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "設計",
+          "Agent",
+          "llm"
+        ],
+        "url": "https://zenn.dev/hxbot_mercywang/articles/99b00482e5f89c",
+        "title": "ローカルAIエージェントの暴走と文脈劣化を防ぐ4層設計：予算枠・退避ポインタ・ループ検知・遮断器",
+        "author": "HXBot_MercyWang",
+        "published_at": "2027-01-01T01:39:29.210000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:dbb267ef014a197f3bebc5cc",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OpenAI",
+          "llm",
+          "Claude",
+          "Loop engineering"
+        ],
+        "url": "https://zenn.dev/tesla/articles/574a35a0f75b0e",
+        "title": "今年の生成AIのテーマは「局所と大域」である",
+        "author": "tesla",
+        "published_at": "2027-01-01T01:38:39.701000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:cc474d83ca51f3296a7375f8",
+        "source": "zenn",
+        "author_tags": [
+          "JavaScript",
+          "Security",
+          "frontend",
+          "architecture",
+          "Windows 11"
+        ],
+        "url": "https://zenn.dev/pocke123/articles/browser-rtf-editor-zero-upload-architecture",
+        "title": "社内PCのexe導入禁止を突破する「外部送信ゼロ・RTF対応ブラウザ文書エディタ」の設計パターン",
+        "author": "うしろぽっけ",
+        "published_at": "2027-01-01T01:26:10.319000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1d0e81accc910a68ffe99a7d",
+        "source": "zenn",
+        "author_tags": [
+          "Docker",
+          "Security",
+          "Trivy",
+          "SBOM",
+          "脆弱性管理"
+        ],
+        "url": "https://zenn.dev/mojabes_sec/articles/vulnerability-management-02-discovery",
+        "title": "スキャン結果は件数だけでは読めない ― TrivyとSBOMで手元のDockerイメージを棚卸しする",
+        "author": "mojabes｜しくみを検証するセキュリティコンサル",
+        "published_at": "2027-01-01T01:00:05.401000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c566c14e7a6629ce59da749e",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "OpenAI",
+          "llm",
+          "Claude",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/slothstudioai/articles/multi-agent-swarm-cost-15x-two-role-separation",
+        "title": "AIを群れ（Swarm）で動かすとコスト15倍？個人開発で本当に効く「作るAI × 検証するAI」の2役分離",
+        "author": "sloth_studio",
+        "published_at": "2027-01-01T00:46:06.627000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:87f3d38317e16adf67bb8aef",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "画像処理",
+          "web開発",
+          "音楽制作"
+        ],
+        "url": "https://zenn.dev/toolswithalex/articles/af8f2746a1c56a",
+        "title": "登録なし無料ツール大全【画像・PDF・音声】",
+        "author": "Tools With Alex",
+        "published_at": "2027-01-01T00:44:42.872000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e01e11c2a726d21bca7505c9",
         "source": "zenn",
@@ -118937,6 +119032,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:d65ce13109d1cb59462252dc",
+        "source": "qiita",
+        "author_tags": [
+          "dns",
+          "mail",
+          "Security",
+          "DMARC",
+          "spf"
+        ],
+        "url": "https://qiita.com/mysin008/items/35dfbda0e519263acf7a",
+        "title": "SPF と DMARC を dig で確かめる方法：メールを送らないドメインと送るドメインの設定例",
+        "author": "mysin008",
+        "published_at": "2027-01-01T10:35:49+09:00",
+        "excerpt": "結論： なりすましメール対策の入口は、SPF と DMARC の DNS レコードです。 dig +short TXT ドメイン と dig +short TXT _dmarc.ドメイン の 2 行で確かめられます。 メールを送らないドメイン は v=spf1 -all と p=reject で「このドメインを名乗るメールはすべて偽物」と宣言でき、 送るドメイン は p=none で様子を見てから強めていきます。 以下は、自社の 2 つのドメインを実際に確かめた結果です（2026-12-17 に確かめ、公開前の 2026-12-31 に打ち直しました。送信用ドメインの名前、ホスト名、レポートの宛先は伏せています）。 1. 確かめ方 dig +short TXT example.com | grep spf dig +short TXT _dmarc.example.com ブラウザだけで確かめたいときは、 SPF・DMARC かんたんチェック （ドメインを入れるだけ・DNS を引くだけ・入力は保存しません）でも同じ 2 つを確かめられます。 2."
+      },
+      {
+        "id": "qiita:55b70e7ce410b79c2fcac214",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "サイバーセキュリティ",
+          "セキュリティニュース",
+          "マルウェア",
+          "ClickFix"
+        ],
+        "url": "https://qiita.com/Kerdy/items/d9422ac266997a8c7e14",
+        "title": "1/1、今日のセキュリティニュース｜「Windows+R」は押さないで！ 2026年によく読まれた10本に見るセキュリティの新常識【年間ランキング】",
+        "author": "Kerdy",
+        "published_at": "2027-01-01T09:48:14+09:00",
+        "excerpt": "この記事は、 note掲載記事 の転載です。 日々、あふれるセキュリティニュース。どの記事を読めばいいのか、迷ってしまいませんか？ 1記事読むのに約3分。10記事読めば30分…時間はどんどん過ぎていきます。 しかも、読んだ記事の内容をどこまで理解できているのか、ちょっと不安になることも……。 難しい専門用語 聞いたことのない攻撃手法 よくわからない法律や制度 これらをまとめて、わかりやすく解説するのが「今日のセキュリティニュース」です。 気になるニュースをピックアップして、かみ砕いて解説。 ニュースを自分事として考えられるようになります。 「読む時間が無い」人向けには、30秒動画も準備。 これだけ見ておけば、話題にはついていけます！ 30秒のショート動画解説 準備中 良かったら、高評価とチャンネル登録をお願いします🙇 「Windows+R」は押さないで！ 2026年によく読まれた10本に見るセキュリティの新常識【年間ランキング】 今回お届けするのは、セキュリティ分野の記事のランキングです。ニュース記事やコラム、取材記事を対象とし、広告企画の記事は"
+      },
+      {
         "id": "qiita:ebd1ca6da3255358c778c60e",
         "source": "qiita",
         "author_tags": [
@@ -123053,6 +123180,22 @@
         "author": "nobyexamprep",
         "published_at": "2026-12-27T10:49:07+09:00",
         "excerpt": "SQLインジェクションを防ぐ最善策はプレースホルダ使用。なぜ他の選択肢が不十分なのか、根拠を整理して解説します。 SQLインジェクションとは何か Webアプリケーションでは、ユーザーが入力したデータをSQLクエリに組み込む場面が頻繁にあります。その際、入力をそのまま文字列連結してクエリを作ると、悪意のある入力がSQL構文として解釈され、データベースに意図しない操作を実行させてしまう「SQLインジェクション」が発生し得ます。 正解：プレースホルダ（パラメータ化）による入力 この問題の正解は「ユーザー入力をプレースホルダ（パラメータ化）を使用してクエリに渡す」です。プレースホルダを使うと、ユーザー入力がデータとして扱われ、SQL構文の一部として解釈されるのを防げます。クエリの骨格は事前に確定しており、そこにデータが「値」として挿入されるため、特殊文字を含む入力でも構文破壊が起きません。 なぜ他の選択肢は不正解なのか A. 文字列連結で動的クエリを構築する — 入力がそのままSQL構文に組み込まれるため、インジェクションの入口そのものです。 B. 前後"
+      },
+      {
+        "id": "qiita:57e1178d1fa107467eed8f5c",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Windows",
+          "PowerShell",
+          "AIエージェント",
+          "マルウェア"
+        ],
+        "url": "https://qiita.com/localai_lab/items/8e53ca6a01d8e1c243da",
+        "title": "skills.shの悪性スキルをWindowsで点検する：誤検出を減らす絞り方とPowerShellコマンド",
+        "author": "localai_lab",
+        "published_at": "2026-12-26T22:53:32+09:00",
+        "excerpt": "先に結論 AIエージェント用スキルの一覧サイト「skills.sh」で、人気ランキングの上位が悪性スキルに占められました。スキルのスクリプトが動くと、Windowsでは情報を盗むマルウェアまで起動する。公表したのはJFrog Security Research（2026年12月21日付の調査記事）。 公開された目印をもとに筆者のWindows PCも点検し、検索文字列に一致したのは642行。 すべて誤検出でした。 狙いはWindows。macOSと普通のLinuxでは何もしないが、WSLなど、WindowsのCドライブが見えるLinuxは対象 文字列を1つずつ探すだけでは、正規のソフトが大量に引っかかる 見るのは「場所」と「組み合わせ」。スキルのフォルダの中か、複数の目印がそろうか 一致しても、すぐに実行・削除・移動をしない 何も出なくても、感染していない証明にはならない 情報は2026年12月22日時点。 この記事は、誤検出の正体と絞り方、痕跡を探すコマンドまで。末尾のリンク先の本編では、次のものを確認できます。 スキルの置き場所4か所の正確な"
       },
       {
         "id": "qiita:815dbbe9e429d17fcd07c42f",
@@ -160589,6 +160732,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:4356521d82c957196b455f53",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "web-security",
+          "penetration-testing",
+          "cybersecurity",
+          "dotnet"
+        ],
+        "url": "https://medium.com/@joaopedrorpaiva/a-hidden-field-a-legacy-formatter-and-a-remote-shell-anatomy-of-a-magicajax-net-rce-9b8364d0ae87",
+        "title": "A Hidden Field, a Legacy Formatter, and a Remote Shell: Anatomy of a MagicAjax.NET RCE",
+        "author": "Joaopedrorpaiva",
+        "published_at": "2027-01-01T01:10:13+00:00",
+        "excerpt": "This is the writeup for an unauthenticated remote code execution bug I found in MagicAjax.NET, an abandoned ASP.NET AJAX library — a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:399da5d8f126bc5bb0afd044",
+        "source": "medium",
+        "author_tags": [
+          "technology",
+          "penetration-testing",
+          "bug-bounty",
+          "cybersecurity",
+          "hacking"
+        ],
+        "url": "https://medium.com/@msbj/practise-hacking-legally-open-source-vulnerable-labs-ddc288c4fc22",
+        "title": "9 Open-Source Tools to Practise Web, API and Cloud Hacking Legally in 2027",
+        "author": "Muhammad Shaheer Bin Junaid",
+        "published_at": "2027-01-01T01:01:02+00:00",
+        "excerpt": "These deliberately vulnerable apps run on your own machine, so you can learn real attack techniques without touching anyone else’s systems. Continue reading on Medium »"
+      },
       {
         "id": "medium:092b398960b92f5180251c39",
         "source": "medium",
