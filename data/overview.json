@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2027-01-01T21:04:02.507719+00:00",
-  "as_of": "2027-01-01T21:00:00+00:00",
+  "generated_at": "2027-01-01T22:03:57.549426+00:00",
+  "as_of": "2027-01-01T22:00:00+00:00",
   "catalog_count": 35624,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -562,32 +562,39 @@
       "title": "PHPの脆弱性、影響が広がったのはなぜ？"
     },
     {
-      "ai_relevance": "primary",
-      "canonical_url": "https://internet.watch.impress.co.jp/docs/news/2168816.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2027-01-01T06:53:11.964288+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-c17c637684ca7eb579d6394c",
-      "primary_category": "ai_security",
-      "public_article_id": "url:c17c637684ca7eb579d6394c",
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777",
+      "cves": [
+        "CVE-2026-160777"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2027-01-01T02:07:18.664641+09:00",
+      "heat_score": 56.77,
+      "permalink_id": "article-url-91bd4b3719e2a8dc3627bb76",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:91bd4b3719e2a8dc3627bb76",
       "public_tags": [
         {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "orange",
+          "key": "kev",
+          "label": "KEV"
         }
       ],
-      "published_at": "2027-01-01T06:30:00+09:00",
+      "published_at": "2026-12-31T09:00:00+09:00",
       "published_at_future_suppressed": false,
       "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "INTERNET Watch",
-      "summary": "Googleは12月29日、Geminiモデルのテスト環境に不正アクセスを受け、同社のAIモデル（基盤モデル）「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のコードのコピーが持ち出されたと発表した。",
-      "summary_excerpt": "Googleは12月29日、Geminiモデルのテスト環境に不正アクセスを受け、同社のAIモデル（基盤モデル）「Gemini 4 Hydrogen」および「Gemini 4 Carbon」のコードのコピーが持ち出されたと発表した。",
+      "seen_in_kev": true,
+      "source_class": "enrichment_kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "summary": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
+      "summary_excerpt": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
       "threat_actors": [],
-      "title": "Google、テスト環境への不正アクセスにより「Gemini 4 Hydrogen/Carbon」のソースが窃取される"
+      "title": "CVE-2026-160777: Halo Service Solutions HaloPSA"
     }
   ],
   "rising": [],
@@ -970,19 +977,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-29T21:00:00+00:00",
-    "last_as_of": "2027-01-01T21:00:00+00:00",
+    "first_as_of": "2026-12-29T22:00:00+00:00",
+    "last_as_of": "2027-01-01T22:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2027-01-01T21:00:00+00:00",
-  "heat_as_of": "2027-01-01T21:00:00+00:00",
+  "news_as_of": "2027-01-01T22:00:00+00:00",
+  "heat_as_of": "2027-01-01T22:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 35624,
-  "last_published_at": "2027-01-02T06:04:17.159000+09:00",
-  "publication_slot_jst": "2027-01-02T06:00:00+09:00"
+  "last_published_at": "2027-01-02T07:04:12.607296+09:00",
+  "publication_slot_jst": "2027-01-02T07:00:00+09:00"
 }
