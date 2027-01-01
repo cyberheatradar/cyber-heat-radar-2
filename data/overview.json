@@ -1,8 +1,8 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2027-01-01T07:03:54.242011+00:00",
-  "as_of": "2027-01-01T07:00:00+00:00",
-  "catalog_count": 35616,
+  "generated_at": "2027-01-01T08:03:57.726721+00:00",
+  "as_of": "2027-01-01T08:00:00+00:00",
+  "catalog_count": 35618,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
     "hottest": "直近30日Publishedの記事を現在Heatの高い順。",
@@ -10,6 +10,62 @@
     "persistent_hot": "Heat履歴3点以上・48時間以上のspanが揃った記事を対象に、各時点で上位10%を80%以上維持した記事。"
   },
   "latest": [
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2027-01-01T16:22:32.457217+09:00",
+      "heat_score": 45.0,
+      "permalink_id": "article-url-98d3e29258be9eeca9306fe4",
+      "primary_category": "incident",
+      "public_article_id": "url:98d3e29258be9eeca9306fe4",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "incident",
+          "label": "Incident"
+        }
+      ],
+      "published_at": "2027-01-01T16:02:29+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "material",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "summary_excerpt": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory.",
+      "threat_actors": [],
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2027-01-01T16:22:32.655823+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-64e59c38ea92d225e626bc76",
+      "primary_category": "incident",
+      "public_article_id": "url:64e59c38ea92d225e626bc76",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "incident",
+          "label": "Incident"
+        }
+      ],
+      "published_at": "2027-01-01T15:54:38+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "summary_excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "threat_actors": [],
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
+    },
     {
       "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
@@ -239,67 +295,6 @@
       "summary_excerpt": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "threat_actors": [],
       "title": "Virginia declares state of emergency over escalating AI cyberattacks"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2027-01-01T05:52:34.904616+09:00",
-      "heat_score": 40.5,
-      "permalink_id": "article-url-b3539e622f7b96aaaed51db5",
-      "primary_category": "ai_security",
-      "public_article_id": "url:b3539e622f7b96aaaed51db5",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        }
-      ],
-      "published_at": "2027-01-01T05:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "material",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Microsoft Security Blog",
-      "summary": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
-      "summary_excerpt": "AI is lowering attack costs. Learn how MAI Cyber 2 Flash in MDASH helps defenders identify vulnerabilities, expand pen testing, and optimize model costs. The post Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash appeared first on Microsoft Security Blog .",
-      "threat_actors": [],
-      "title": "Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2027-01-01T04:07:08.168775+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-3a443baff97b091de52657c4",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:3a443baff97b091de52657c4",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2027-01-01T03:34:16+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CyberScoop",
-      "summary": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
-      "summary_excerpt": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
-      "threat_actors": [],
-      "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features"
     }
   ],
   "hottest": [
@@ -422,6 +417,34 @@
       "summary_excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
       "threat_actors": [],
       "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2027-01-01T16:22:32.655823+09:00",
+      "heat_score": 65.0,
+      "permalink_id": "article-url-64e59c38ea92d225e626bc76",
+      "primary_category": "incident",
+      "public_article_id": "url:64e59c38ea92d225e626bc76",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "incident",
+          "label": "Incident"
+        }
+      ],
+      "published_at": "2027-01-01T15:54:38+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "summary_excerpt": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not",
+      "threat_actors": [],
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
     },
     {
       "ai_relevance": "primary",
@@ -561,34 +584,6 @@
       "summary_excerpt": "Virginia Governor Abigail Spanberger declared a state of emergency on Thursday in response to escalating cyber threats and ongoing cyberattacks targeting state agencies, fueled by artificial intelligence. [...]",
       "threat_actors": [],
       "title": "Virginia declares state of emergency over escalating AI cyberattacks"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://cyberscoop.com/d0wnp0ur-ios-27-safari-exploit-kit-active-attacks-iverify/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2027-01-01T04:07:08.168775+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-3a443baff97b091de52657c4",
-      "primary_category": "threat_campaign",
-      "public_article_id": "url:3a443baff97b091de52657c4",
-      "public_tags": [
-        {
-          "color_family": "red",
-          "key": "threat_campaign",
-          "label": "Campaign"
-        }
-      ],
-      "published_at": "2027-01-01T03:34:16+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "CyberScoop",
-      "summary": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
-      "summary_excerpt": "The hackers began building and testing it on website visitors without a finished product, iVerify found. The post First-known exploit chain against Apple’s iOS 27 has some unusual features appeared first on CyberScoop .",
-      "threat_actors": [],
-      "title": "First-known exploit chain against Apple’s iOS 27 has some unusual features"
     }
   ],
   "rising": [],
@@ -622,46 +617,6 @@
       "summary_excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
       "threat_actors": [],
       "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach"
-    },
-    {
-      "ai_relevance": "material",
-      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
-      "cves": [
-        "CVE-2026-81735"
-      ],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-29T17:52:58.908101+09:00",
-      "heat_score": 54.0,
-      "permalink_id": "article-url-342f77946780c1c80571b029",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:342f77946780c1c80571b029",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        },
-        {
-          "color_family": "cyan",
-          "key": "agentic_security",
-          "label": "Agentic Security"
-        },
-        {
-          "color_family": "cyan",
-          "key": "ai",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2026-12-29T16:50:25+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "The Hacker News",
-      "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
-      "summary_excerpt": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security,",
-      "threat_actors": [],
-      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages"
     },
     {
       "ai_relevance": "none",
@@ -902,6 +857,34 @@
       "summary_excerpt": "PaperCut has released emergency security updates for its NG and MF print management software, addressing seven flaws, some of them exploited in attacks against internet-exposed servers. [...]",
       "threat_actors": [],
       "title": "PaperCut patches seven flaws exploited in zero-day attacks"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-29T17:52:58.076652+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-5157e059c190eb51822462d4",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:5157e059c190eb51822462d4",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-29T17:42:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "SecurityWeek",
+      "summary": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "summary_excerpt": "PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution. The post PaperCut Rolls Out Patches for Exploited Zero-Days appeared first on SecurityWeek .",
+      "threat_actors": [],
+      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days"
     }
   ],
   "timeseries_status": {
@@ -922,32 +905,32 @@
     }
   },
   "ticker_items": [
-    "【LATEST #1】CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+    "【LATEST #1】Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
     "【HOTTEST #1 / Heat 75】CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
-    "【LATEST #2】Becoming an AI Hacker and Breaking the Frontier",
+    "【LATEST #2】Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
     "【HOTTEST #2 / Heat 67.5】CISA Adds One Known Exploited Vulnerability to Catalog",
-    "【LATEST #3】ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "【LATEST #3】CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
     "【HOTTEST #3 / Heat 67.5】Third VMware vCenter Flaw Flagged as Exploited in Two Months",
-    "【LATEST #4】AIによる侵入テストに落とし穴　新たな脆弱性を招くおそれ",
+    "【LATEST #4】Becoming an AI Hacker and Breaking the Frontier",
     "【HOTTEST #4 / Heat 67.5】CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
-    "【LATEST #5】LLM改変で「裏口」仕込む新手法　合言葉で攻撃コマンド生成",
-    "【HOTTEST #5 / Heat 65】ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
+    "【LATEST #5】ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+    "【HOTTEST #5 / Heat 65】Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens"
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-29T07:00:00+00:00",
-    "last_as_of": "2027-01-01T07:00:00+00:00",
+    "first_as_of": "2026-12-29T08:00:00+00:00",
+    "last_as_of": "2027-01-01T08:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2027-01-01T07:00:00+00:00",
-  "heat_as_of": "2027-01-01T07:00:00+00:00",
+  "news_as_of": "2027-01-01T08:00:00+00:00",
+  "heat_as_of": "2027-01-01T08:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
-  "news_catalog_count": 35616,
-  "last_published_at": "2027-01-01T16:04:08.219896+09:00",
-  "publication_slot_jst": "2027-01-01T16:00:00+09:00"
+  "news_catalog_count": 35618,
+  "last_published_at": "2027-01-01T17:04:12.092082+09:00",
+  "publication_slot_jst": "2027-01-01T17:00:00+09:00"
 }
