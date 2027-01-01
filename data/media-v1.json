@@ -1,9 +1,73 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T14:40:02.868058+00:00",
+  "source_snapshot_generated_at": "2027-01-01T15:40:02.843504+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:99db765cb8a9889b0b48c7ac",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "アーキテクチャ",
+          "Security",
+          "llm",
+          "AIエージェント"
+        ],
+        "url": "https://zenn.dev/veritas_fuji/articles/74155b89f84d7b",
+        "title": "AIエージェントの「実行してよい」を誰が決めるのか？ ― VERITAS OSの設計思想",
+        "author": "VERITAS OS | AI実行ガバナンス",
+        "published_at": "2027-01-01T15:35:38.353000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f6021a26fdd9aae1d23f76c7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Model Context Protocol",
+          "Cloudflare Workers",
+          "llm"
+        ],
+        "url": "https://zenn.dev/yuikij/articles/d7bfaf6bf466ca",
+        "title": "なぜRAGは推理ゲームで破綻したのか？AIウミガメのスープで2層アーキテクチャ＋Context Cachingでコスト90%削減した話",
+        "author": "Yuikij",
+        "published_at": "2027-01-01T15:07:18.885000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a07c315478aa6bb4bd30d76a",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "個人開発",
+          "Playwright",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/fudacraft/articles/4d80da27e1e226",
+        "title": "AIのバイブコーディングだけで約10日・1,200テストの本番対戦ゲームを作り切ってわかった、AI開発が破綻しない4つの仕組み",
+        "author": "FudaCraft開発",
+        "published_at": "2027-01-01T14:57:49.891000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:86c9abbab58e072960ea8aa9",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "llm",
+          "Claude",
+          "お正月"
+        ],
+        "url": "https://zenn.dev/konbu_love/articles/4c29ef4122adff",
+        "title": "2027年今年もよろしくお願いします",
+        "author": "こんぶ",
+        "published_at": "2027-01-01T14:47:52.693000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:a9899129e9af5a0986ba6394",
         "source": "zenn",
@@ -120276,6 +120340,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:29fc48d30fd5850379ac730f",
+        "source": "qiita",
+        "author_tags": [
+          "Microsoft365",
+          "copilot",
+          "SharePoint",
+          "Security",
+          "AB-900"
+        ],
+        "url": "https://qiita.com/Hiro_lcnc/items/6c07196769f120d033ee",
+        "title": "Copilotで社内の情報は漏れる？権限の仕組みと過剰共有の点検手順｜AB-900対策",
+        "author": "Hiro_lcnc",
+        "published_at": "2027-01-01T23:50:42+09:00",
+        "excerpt": "結論 Copilot は、 質問した人がもともと開ける資料だけ を使って答えます。権限を飛び越えることはありません。 それでも「見えてはいけない資料が答えに出た」は起こります。原因は多くの場合、Copilot ではなく 共有の広げすぎ （過剰共有）です。 対策は「①広く開いているサイトを見つける → ②持ち主に見直してもらう → ③急ぐ所だけ先に絞る」の順に進めます。 この記事では、仕組みに加えて、 実際に困ったときの原因の探し方 と 導入前の点検手順 をまとめます。 2026年12月30日時点の Microsoft Learn（公式ドキュメント）をもとにしています。AB-900 の「データ保護とガバナンス」の範囲ですが、試験を受けない管理者の方にも使えるように書いています。 Copilot と社内の情報：よくある不安への答え 不安 公式の説明 他の人の資料を勝手に見せない？ 各個人がアクセスできるデータだけを表示する 入力した内容が AI の学習に使われる？ プロンプト、応答、Microsoft Graph 経由のデータは、基盤のモデルの学習に"
+      },
+      {
+        "id": "qiita:83d82c42d0b0c7144e0f99f3",
+        "source": "qiita",
+        "author_tags": [
+          "AI",
+          "MCP",
+          "ClaudeCode",
+          "Python",
+          "Security"
+        ],
+        "url": "https://qiita.com/shiroi1229/items/f04b6bcd11dbcf23a0fa",
+        "title": "【2027年版】Claude Code / Cursor / MCP 設定を0.05秒で静的監査する11ルールとGit pre-commit実装（外部送信ゼロ）",
+        "author": "shiroi1229",
+        "published_at": "2027-01-01T23:45:31+09:00",
+        "excerpt": "Claude Code・Cursor・Claude Desktop で MCP（Model Context Protocol）や AGENTS.md を運用していると、**「普段は問題なく動くのに、実は事故寸前の設定」**がリポジトリやローカルに混入しがちです。 この記事では、外部APIやサードパーティ製パッケージを一切使わず Python 標準ライブラリだけ・実測 33.8〜40.1ms（0.05秒未満） で 11 ルールを静的検査し、Git pre-commit で自動ブロックする mcp_preflight.py の全コードを公開します。 まずブラウザだけで今すぐ試したい方向けに、同じ11ルールを 外部送信ゼロ（ブラウザ内JS完結） で実行できる無料ツールも公開しています。 👉 無料：AIエージェント・AGENTS.md 30秒ライブ監査ツール 1. 「動くけど危険」なまま放置されやすい5つの罠 自律AI運用や MCP 設定で、実際に被害（秘密鍵露出・課金暴走・権限逸脱・DB肥大）につながりやすい典型パターンです。 ルールID 重大度 よく"
+      },
+      {
+        "id": "qiita:2f28e58cccac331b50e084a1",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "生体認証",
+          "Python",
+          "本人確認",
+          "ディープフェイク"
+        ],
+        "url": "https://qiita.com/biometric-vision/items/0b9cdd80c1007371e750",
+        "title": "リモート採用の本人確認フローに「ディープフェイク対策ライブネス」を組み込む設計メモ（配置・失敗設計・シャドーパイロット）",
+        "author": "biometric-vision",
+        "published_at": "2027-01-01T23:39:59+09:00",
+        "excerpt": "リモート面接の本人確認を担当していると、脅威モデル自体は一文で言えます。「ビデオ通話に映っている人が、提出書類の本人ではない」。偽造された映像ストリームのこともあれば、替え玉の面接者のこともあります。NIST SP 800-63A はこの映像ストリーム偽造の攻撃を名指しで扱っており、AI を独立した脅威カテゴリとはせず、AI ツールで実行・拡大できる具体的な脅威（申請者になりすますための偽造書類やメディアなど）として扱っています。 このメモでは、チェックを「どこに置くか」「何を証明すべきか」「どんな失敗を前提に設計するか」を、実装者の視点で整理します。 要点 ディープフェイク対策のライブネスチェックは、生きた人間がその場にいることを確認し、既知の生成 AI・ディープフェイクツールの痕跡をメディアから分析することで、申請者が提示した証拠の正当な持ち主であることを確かめる。 アルゴリズムによる分析と自動判定は手動レビューで補うべきで、チェックは「判決」ではなく「トリアージの信号」として扱う。 配置（非対面・ハイブリッド・対面）によって適用される要件が"
+      },
+      {
         "id": "qiita:51371d0edeb8d9fb5bed8093",
         "source": "qiita",
         "author_tags": [
@@ -162432,6 +162544,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:e7a487ef894d5d58a862d178",
+        "source": "medium",
+        "author_tags": [
+          "ssh",
+          "tryhackme",
+          "cybersecurity",
+          "log-analysis",
+          "soc"
+        ],
+        "url": "https://medium.com/@indrarisqiawan/advent-of-cyber-2026-day-16-footprints-in-the-snow-a8356ff83992",
+        "title": "Advent of Cyber 2026 Day 16 — Footprints in the Snow",
+        "author": "Indra Risqiawan",
+        "published_at": "2027-01-01T15:27:16+00:00",
+        "excerpt": "Finding an SSH brute-force attack in Linux authentication logs. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:a5d6d79400168563812c8991",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "os-command-injection",
+          "cybersecurity",
+          "web-security",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@majid.404.pk/blind-os-command-injection-explained-output-redirection-to-the-web-root-portswigger-lab-d6444f214c86",
+        "title": "Blind OS Command Injection Explained: Output Redirection to the Web Root — PortSwigger Lab…",
+        "author": "majid ali",
+        "published_at": "2027-01-01T15:16:00+00:00",
+        "excerpt": "Platform: PortSwigger Web Security Academy Category: OS Command Injection Difficulty: Practitioner Status: ✅ Solved Continue reading on Medium »"
+      },
       {
         "id": "medium:c7ca704520eee39c08920d9e",
         "source": "medium",
