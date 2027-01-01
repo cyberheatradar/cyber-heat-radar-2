@@ -1,9 +1,25 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T13:40:02.993077+00:00",
+  "source_snapshot_generated_at": "2027-01-01T14:40:02.868058+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:a9899129e9af5a0986ba6394",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "llama.cpp",
+          "Qwen",
+          "ローカル LLM"
+        ],
+        "url": "https://zenn.dev/zguo/articles/3e3c18f8dd6d00",
+        "title": "投機的デコーディングを4コアCPUで測ったら、コード修正は1.5〜2.1倍、日本語メールは0.64倍でした",
+        "author": "Ziyu",
+        "published_at": "2027-01-01T14:26:01.822000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:7bc047cd653ca5cde3f70085",
         "source": "zenn",
@@ -120260,6 +120276,38 @@
     ],
     "qiita": [
       {
+        "id": "qiita:51371d0edeb8d9fb5bed8093",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "AIエージェント",
+          "Security",
+          "Snowflake",
+          "BigQuery"
+        ],
+        "url": "https://qiita.com/datahashi/items/a65c09fc7e1bc8e709eb",
+        "title": "AIエージェントにSnowflake/BigQueryのパスワードを渡さない設計：SQLフリーMCP（8ツール）とVPC Query Runner",
+        "author": "datahashi",
+        "published_at": "2027-01-01T23:12:02+09:00",
+        "excerpt": "ClaudeやCursor、社内の業務コパイロットをModel Context Protocol（MCP）でSnowflakeやBigQuery、PostgreSQLにつなぐ構成は、検証段階なら数十分で動きます。 しかし、いざ本番のデータウェアハウス（DWH）につなごうとすると、情シス・セキュリティレビューでほぼ確実に次の2点で止まります。 エージェントに自由なSQLを書かせてよいのか？ （間接プロンプトインジェクション、JOINのファンアウトによる数値膨張、PIIカラム参照、意図しないフルスキャンによる課金暴走） 外部のホスト型エンジンやエージェント実行環境にDWHの認証情報を預けてよいのか？ （クレデンシャル漏洩時の影響範囲、暴走時の緊急停止手段、監査ログの分離） 本記事では、これら2つの課題を「 SQLフリーなMCPツール設計 」と「 コンパイルと実行の信頼境界分離（VPC Query Runner） 」でどう解くかを、具体的なYAML・JSON構造とあわせて解説します。 なぜ「読み取り専用アカウント＋ run_sql 」では不十分なのか "
+      },
+      {
+        "id": "qiita:bf5716d3fdbae43bb25569bc",
+        "source": "qiita",
+        "author_tags": [
+          "パスキー",
+          "Security",
+          "認証",
+          "パスワードレス",
+          "トラブルシューティング"
+        ],
+        "url": "https://qiita.com/handson-lab/items/70aa81c26f30a96bbfd9",
+        "title": "パスキーで機種変更したらログインできない原因と対処法",
+        "author": "handson-lab",
+        "published_at": "2027-01-01T23:07:49+09:00",
+        "excerpt": "こんにちは！ハンズオンラボ運営のえむです。 スマホを新しくしたら、いつものサービスにログインできない。そんなときに困りやすいのが「パスキー」です。パスワードを入力せず、指紋や顔認証でログインできる便利な仕組みですが、機種変更のときは「どの端末に、どうやって引き継がれるのか」がわかりにくいんです。 はじめに この記事では、パスキーで機種変更したあとにログインできなくなったときに、 原因を確認する順番と対処法 を解説します。 この記事を読むと、以下のことができるようになります。 パスキーが機種変更で引き継がれるかを判断できる ログインできないときの確認順を、上から順に試せる 古い端末を手放すときに、パスキーを安全に削除できる この記事は、Google・Microsoft・SBI証券の公式ヘルプの記載をもとに書いています。サービスや OS のバージョンによって画面の表示が変わることがあるため、手順の名前は各社の最新のヘルプで確認してください。 結論：まず「同じOSか」「画面ロックがあるか」を見る 先に結論を書きます。パスキーでログインできないときは、次"
+      },
+      {
         "id": "qiita:64983d3da2ec5c32759215e0",
         "source": "qiita",
         "author_tags": [
@@ -162384,6 +162432,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:c7ca704520eee39c08920d9e",
+        "source": "medium",
+        "author_tags": [
+          "rags",
+          "prompt-injection",
+          "cybersecurity",
+          "ai-agent",
+          "artificial-intelligence"
+        ],
+        "url": "https://medium.com/@mac_isac/my-prompt-injection-detector-scored-100-a-blind-test-dropped-it-to-30-f4d6455280b1",
+        "title": "My Prompt Injection Detector Scored 100%. A Blind Test Dropped It to 30%.",
+        "author": "Isaac Antunes",
+        "published_at": "2027-01-01T14:27:29+00:00",
+        "excerpt": "What 160 test cases and five runs with a local LLM taught me about indirect prompt injection and RAG security Continue reading on Medium »"
+      },
+      {
+        "id": "medium:7c2eb277b9d3c40d19653c8a",
+        "source": "medium",
+        "author_tags": [
+          "automation",
+          "cybersecurity",
+          "data-breach",
+          "zapier",
+          "api-security"
+        ],
+        "url": "https://medium.com/@chinmayshringi4/zapier-breach-credential-cleanup-tool-misses-deleted-zaps-and-old-versions-a441d3955d4f",
+        "title": "Zapier Breach: Credential Cleanup Tool Misses Deleted Zaps and Old Versions",
+        "author": "Chinmay Shringi",
+        "published_at": "2027-01-01T14:14:46+00:00",
+        "excerpt": "One Zapier guide still shows a secret written straight into code. Here is how to find which keys to replace and which to leave alone. Continue reading on Medium »"
+      },
       {
         "id": "medium:a0ff9b601d08a509dd158877",
         "source": "medium",
