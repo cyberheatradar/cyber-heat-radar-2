@@ -1,9 +1,57 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T04:40:02.526814+00:00",
+  "source_snapshot_generated_at": "2027-01-01T05:40:03.499899+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:b8389303dd5feb1d8add16df",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Productivity",
+          "ChatGPT",
+          "Claude",
+          "Gemini"
+        ],
+        "url": "https://zenn.dev/oe_shota/articles/ai-memory-new-year-cleanup",
+        "title": "正月の30分でやる「AIの記憶の棚卸し」：ChatGPT・Claude・Geminiに説明し直すのをやめる",
+        "author": "しょうた",
+        "published_at": "2027-01-01T04:56:33.796000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c9e77420ba80fbdd74bc62d4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "Anthropic",
+          "ai倫理",
+          "未来"
+        ],
+        "url": "https://zenn.dev/laiken/articles/20270101-can-humanity-brake-ai",
+        "title": "人類はAIの進化に、自分でブレーキをかけられるか",
+        "author": "らいけん",
+        "published_at": "2027-01-01T04:46:50.326000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1508b1ca9766d85b73db3f0c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Docker",
+          "インフラ",
+          "llm",
+          "panelai"
+        ],
+        "url": "https://zenn.dev/aiinfralab/articles/7580bd822094dd",
+        "title": "子ノード追加はアドレスだけ：企業AIを一つの制御面で運用する",
+        "author": "AI系统守门人 | Systems Gatekeeper",
+        "published_at": "2027-01-01T04:41:31.451000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f4911f07ca79f1d410ccf2e2",
         "source": "zenn",
@@ -119447,6 +119495,68 @@
     ],
     "qiita": [
       {
+        "id": "qiita:14e8b163e1286c85c76befa2",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "個人開発",
+          "評価"
+        ],
+        "url": "https://qiita.com/BSF/items/9931fba5fbb76ceb70f6",
+        "title": "探りが296件来て、200は0件だった｜「0件」の意味を検知プログラムに聞き直した話",
+        "author": "BSF",
+        "published_at": "2027-01-01T14:32:49+09:00",
+        "excerpt": "元日に、運用中のアプリから通知が来ました。 前日の探りアクセスが296件（直近の中央値は19件） 1つのIPアドレスへの集中も出ている サービス自体は正常 探りというのは、設定ファイルや管理画面の入口など、よく狙われるパスへのアクセスのことです。公開しているアプリでは日常的に来ます。ただ、中央値の15倍を超えると、さすがに「いつもと違う」と通知が上がります。 まず確認したのは「中身を返したか」 件数が多いこと自体は、あまり重要ではありません。無差別に叩いているだけなら、こちらが返すのは「ありません」という応答だけです。 本当に見るべきなのは、探りに対して中身を返してしまったものがあるかどうか。管理画面で確認したところ、200を返したパスは0件でした。 ここで終わりにすることもできました。でも、少し引っかかりました。 この「0件」は、何を数えた0件なのか。 検知プログラムを読み直した 探りの集計は、アクセスログを読んで、よく狙われるパスの形に当たったものを数え、その中で200を返したものを別枠に残す作りでした。核は合っています。実際の応答ステータス"
+      },
+      {
+        "id": "qiita:2bd690b1209f3bb92ccb93e7",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "サイバーセキュリティ",
+          "脆弱性",
+          "セキュリティニュース",
+          "VPN機器"
+        ],
+        "url": "https://qiita.com/Kerdy/items/aed14e6a1d3b82830598",
+        "title": "2026年12月のセキュリティニュースを振り返る ～パッチ適用に14日。攻撃者は待ってくれますか？～",
+        "author": "Kerdy",
+        "published_at": "2027-01-01T14:08:30+09:00",
+        "excerpt": "この記事は、 note掲載記事 の転載です。 第1章 パッチ適用に14日。攻撃者は待ってくれますか？ 「利用しているVPN機器に重大な脆弱性が見つかりました。早急にパッチを適用する必要があります。」 そう連絡を受けたとき、皆さんの会社ではすぐに対応できますか？ 業務時間中はシステムを止められない パッチ適用による業務への影響を検証したい 保守事業者との作業日程の調整が必要 次回の定期メンテナンスまで待ちたい 情シスとしては、どれも無視できない事情でしょう。 2026年12月、サプライチェーン強化に向けたセキュリティ対策評価制度（SCS評価制度）の関連ガイドが更新され、パッチ適用は原則14日以内と報じられました。 さて、皆さんの会社では14日以内に対応できますか？ そして何より、攻撃者はその14日間、待ってくれるのでしょうか？ 私は毎朝、複数のIT系メディアからセキュリティニュースを収集しています。12月分は全部で 445本 。1本あたり3分かけて読んだとして、全てを読むと**約22時間分（！）**にもなります。 しかも、一つひとつのニュースを読ん"
+      },
+      {
+        "id": "qiita:92aa6056bd7e49bb3ac7eace",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "Claude",
+          "AIエージェント",
+          "ClaudeCode",
+          "soc"
+        ],
+        "url": "https://qiita.com/01rabbit/items/7c7e48b517f43945182a",
+        "title": "セキュリティ系AIスキルの一覧本2冊をリンク先まで読んで、5本のスキルに作り直した",
+        "author": "01rabbit",
+        "published_at": "2027-01-01T13:51:12+09:00",
+        "excerpt": "Xのタイムラインを眺めていると、セキュリティ向けのAIスキルを大量にまとめた無料の本を紹介する投稿を、ちらほら見かけるようになりました。気になって調べてみると、同じ著者（ecapridev氏）の一覧本が2冊ありました。1冊目のThe Hacking Skills Book 1 には攻撃と診断のスキルが106件、2冊目のThe AI Blue Team Agents Book 2 には防御側のスキルやMCPサーバー、Sigmaルールが合わせて5,783件載っています。 これだけあるなら、自分の仕事で使えるスキルにできるものがあるかもしれません。Claudeと一緒にリンク先のリポジトリを取得し、中身を読んでみました。読んでいくうちに、そのまま使うより作り直したほうがよいと考え、5本のスキルにまとめました。 この記事では、リンク先で見つけたことと、それを5本にどう反映したかを書きます。数字は2027年1月1日時点のものです。全件に機械的な点検をかけ、本文を読んだのはその一部です。個別のスキル名は伏せています。 5,783件の内訳 2冊目の5,783件の"
+      },
+      {
+        "id": "qiita:5001ee05ade661bf61e231ab",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "sigma",
+          "SIEM",
+          "soc",
+          "検知エンジニアリング"
+        ],
+        "url": "https://qiita.com/01rabbit/items/3b5d6682e779fc05db74",
+        "title": "Sigmaルール3,779件の除外条件を調べたら、386件に名前やパスだけで外せるものがあった",
+        "author": "01rabbit",
+        "published_at": "2027-01-01T13:48:32+09:00",
+        "excerpt": "Sigmaルールには、誤検知を減らすための除外条件が付いていることがあります。正規のソフトウェアだと分かっている動きを外すためのものですが、外し方がファイル名だけだと、同じ名前を付けた別のプログラムも一緒に外れてしまいます。 こうした除外がどのくらいあるのか、SigmaHQが公開しているルールを全部調べました。対象は2026年12月31日時点の3,779件です（コミット a75d8c6 ）。 除外条件のあるルールは825件で、そのうち386件に、見直したほうがよいかもしれない除外がありました。386件は欠陥の数ではありません。50個を抜き出して読むと、外してはいけない除外も混じっていました。その内訳も後で示します。 例：Notion APIへの通信を見つけるルール ブラウザー以外のプログラムがNotionのAPIと通信したことを見つけるルールです 1 。NotionをC2の通信路に使う攻撃を想定しています。除外条件の一部を抜き出します。 detection : selection : DestinationHostname|contains : "
+      },
+      {
         "id": "qiita:fef36e7cdd2169d056443f19",
         "source": "qiita",
         "author_tags": [
@@ -161304,6 +161414,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:04c521bf7fa9e874e0b001c8",
+        "source": "medium",
+        "author_tags": [
+          "ciso",
+          "identity-security",
+          "cloud-security",
+          "microsoft",
+          "cybersecurity"
+        ],
+        "url": "https://amitspitzer.medium.com/the-ivanti-attackers-backdoor-doesn-t-expire-until-2028-your-audit-logs-expire-in-30-days-4bc060fa2b0a",
+        "title": "The Ivanti Attacker’s Backdoor Doesn’t Expire Until 2028. Your Audit Logs Expire in 30 Days.",
+        "author": "Amit Spitzer",
+        "published_at": "2027-01-01T05:20:34+00:00",
+        "excerpt": "Microsoft tracks the actor as Storm-3429. It broke into the database behind Ivanti’s cloud IT service management platform, stole the… Continue reading on Medium »"
+      },
       {
         "id": "medium:42aafcc23f44e806690d2dc9",
         "source": "medium",
