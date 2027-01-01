@@ -1,9 +1,101 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T10:40:02.779504+00:00",
+  "source_snapshot_generated_at": "2027-01-01T11:40:02.646418+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:1243b164cc8d80edbc478cbf",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "architecture",
+          "llm",
+          "Agent",
+          "softwareengineerin"
+        ],
+        "url": "https://zenn.dev/naoyoshinori/articles/b51b4a9e805209",
+        "title": "AIエージェントのためのソフトウェア開発スキル集「agent-skills」を公開しました",
+        "author": "naoyoshinori",
+        "published_at": "2027-01-01T11:34:44.937000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5c03c3c6364cfc067fb0981b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "math",
+          "Lean",
+          "OpenAI"
+        ],
+        "url": "https://zenn.dev/bartomo/articles/langlands-openai-math-55",
+        "title": "年末に辞書が検証され、元日に予想が降ってきた — ラングランズとOpenAI math 55本",
+        "author": "bartomo",
+        "published_at": "2027-01-01T11:30:02.024000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2bc75c25930660633e9d54a0",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "個人開発",
+          "Security",
+          "PDF",
+          "Test"
+        ],
+        "url": "https://zenn.dev/okinawasoftware/articles/d84a6c83572893",
+        "title": "PDFの作成者名を消した。プロパティも空。でもファイルの中には残っていた",
+        "author": "Okinawa Software Lab",
+        "published_at": "2027-01-01T11:28:35.742000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:5eb4ce41a2ebf86ef8f2f758",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "data",
+          "finance",
+          "investment",
+          "economy"
+        ],
+        "url": "https://zenn.dev/bambampurin/articles/2026-10-06-market-daily",
+        "title": "今日の市場ブリーフィング",
+        "author": "子供部屋大学院生",
+        "published_at": "2027-01-01T11:20:25.171000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:897d37b53cebada85e8c213f",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Observability",
+          "callcenter"
+        ],
+        "url": "https://zenn.dev/mokudesignworks/articles/ai-phone-support-metrics",
+        "title": "国内コールセンターのAI活用約一割を読み解く、電話対応の記録設計",
+        "author": "moku.designworks",
+        "published_at": "2027-01-01T11:10:59.606000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:12d0a9c1e89bee372cb228b7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "documentation",
+          "engineering",
+          "contextengineering"
+        ],
+        "url": "https://zenn.dev/bur/articles/ai-understanding-debt-dikuw",
+        "title": "AI時代の理解負債 — DIKUWモデルで考える開発の引き継ぎ",
+        "author": "au-aii",
+        "published_at": "2027-01-01T10:47:30+00:00",
+        "excerpt": "AIによってコードを書く速度は上がった。しかし、新しい開発メンバーやAIエージェントがプロジェクトの設計意図を理解する速度も、同じように上がっているだろうか。 仕様駆動開発（Spec-Driven Development）を前提としたプロジェクトでは、少なくとも次の3セットを整備したい。 これらによって、何を作り、どう開発を進めるかを共有できる。しかし、それだけでプロジェクトの文脈を十分に引き継げるとは限らない。 ラッセル・アコフは1989年の論文 From Data to Wisdom で、データ・情報・知識・理解・知恵を区別している。これをソフトウェア開発に当てはめて整理すると、次の..."
+      },
       {
         "id": "zenn:3ae561323397ae606fdb69a5",
         "source": "zenn",
@@ -120000,6 +120092,68 @@
     ],
     "qiita": [
       {
+        "id": "qiita:d0693c02407f8bac3c768eef",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Anthropic",
+          "AI",
+          "Security",
+          "サンドボックス"
+        ],
+        "url": "https://qiita.com/ai_lab_0358/items/26f71cc7f7237e86c9cb",
+        "title": "Claude Codeのサンドボックス仕様｜書き込み・通信の制限と承認の仕組みを公式ドキュメントで整理",
+        "author": "ai_lab_0358",
+        "published_at": "2027-01-01T20:26:23+09:00",
+        "excerpt": "動画版はYouTube「AIコーディング速報メモ」の動画38です： https://youtu.be/yWea4kof_iA こんな困りごとはありませんか。 Claude Codeが実行するシェルコマンドが、意図しない場所のファイルを書き換えないか心配 サンドボックスを入れると何が制限され、何が制限されないのか分からない 権限の承認とサンドボックスの関係が整理できていない 結論だけ先に Bashサンドボックスは、シェルコマンドをOSの制限で囲う仕組みです。既定はオフで、/sandbox で有効化します 制限の対象はシェル系のコマンドで、書き込みは起動フォルダと一時フォルダが中心になります。Read／Edit／Writeなどの組み込みツールは対象外です 公式は「セキュリティ境界ではない」と明記しています。誤操作を止める柵として使い、本格的な分離が必要ならコンテナや仮想マシンと組み合わせます AIコーディング速報メモです。この記事では、動画38「Claude Codeのサンドボックス仕様」の内容を、2027年1月1日時点の公式ドキュメントで確認した仕"
+      },
+      {
+        "id": "qiita:d77aaebc67adee14948e3a3f",
+        "source": "qiita",
+        "author_tags": [
+          "GitHub",
+          "Git",
+          "Security",
+          "個人情報",
+          "備忘録"
+        ],
+        "url": "https://qiita.com/lucky-mango/items/7a5910406aed802e667f",
+        "title": "公開リポジトリはファイルだけ見ても足りない、コミットメタデータ点検メモ🍅",
+        "author": "lucky-mango",
+        "published_at": "2027-01-01T20:19:12+09:00",
+        "excerpt": "年末に自分の公開リポジトリを点検したら、ファイルの中身は無事だったのに、コミットのメタデータに学校のメールアドレスが残っていました。セキュリティ専攻なのに足元がこれです。個人情報はファイルではなく履歴のほうに住んでいる、というのが今回の主題です ファイルは無事、履歴は別でした 点検したのは2026年12月17日で、私の依頼でGitHubの公開リポジトリの個人情報点検が行われました。対象は公開リポジトリ5つで、そのうち2つのコミットメタデータに学校ドメインのメールアドレスが含まれていました。リポジトリ名や実際のアドレスはここには書きません。 まず用語を整理します。コミットはファイルの変更内容だけでなく、誰が作ったかという作者名やメールアドレス、コミットメッセージ、日時といった情報も一緒に記録します。この付随情報がメタデータです。コードの中にメールアドレスを書いていなくても、gitはコミットするたびに作者情報を刻んでいくので、履歴を見れば外から確認できてしまいます。 自分の感覚では、公開前に確認するものといえば、ソースコードにパスワードや個人情報が混"
+      },
+      {
+        "id": "qiita:2206e43158487e4d4150bcea",
+        "source": "qiita",
+        "author_tags": [
+          "ClaudeCode",
+          "Security",
+          "CLI"
+        ],
+        "url": "https://qiita.com/kai_kou/items/a6565e9a70a759d6541c",
+        "title": "Claude Code の作業ディレクトリ外への書き込み禁止入門、Bash は素通り",
+        "author": "kai_kou",
+        "published_at": "2027-01-01T20:09:19+09:00",
+        "excerpt": "はじめに Claude Code に acceptEdits （ファイル編集を自動承認する権限モード）で作業を任せると、ファイルの書き込みは確認なしで進みます。手間が減る一方で、条件によっては作業しているリポジトリの外にも同じ調子で書き込めます（後述の実測 2）。権限モードはそのままにして、書き込み先だけをリポジトリの中に限定できないでしょうか。 Claude Code 2.1.314 で、そのための設定 permissions.blockWritesOutsideWorkingDirectories が追加されました。CHANGELOG の記載は次の 1 行です。 Added permissions.blockWritesOutsideWorkingDirectories : Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode 出典: Claude Code CHANGELOG （2.1.314 の項"
+      },
+      {
+        "id": "qiita:59eec22570317c760247fb3f",
+        "source": "qiita",
+        "author_tags": [
+          "Filament",
+          "Laravel",
+          "livewire",
+          "PHP",
+          "Security"
+        ],
+        "url": "https://qiita.com/sgrs38/items/c22ad347a73ad93c50c4",
+        "title": "【2026年】Laravel/PHP 1年のまとめ｜用途別の逆引き、13.50 までの注意点、年始に確認するバージョン",
+        "author": "sgrs38",
+        "published_at": "2027-01-01T19:48:49+09:00",
+        "excerpt": "2026年の Laravel と PHP を1年分まとめて調べられるようにした。元にしたのは Laravel News の記事から毎月書いてきた 月次まとめ12本 （素材は453本、うちコアは 12.44 から 13.50 までのリリース記事54本と、13.0 の記事）。 月次まとめは時系列なので、「キューで困ったとき、今年は何が入ったか」を探しにくい。そこで、 やりたいことから機能を引く表 と、 バージョンを上げるときに見る表 を中心に組み直した。上から読む必要はなく、目次から気になる表に飛べば足りる。 サポート期限と最新バージョンは、2027年1月1日に php.net、laravel.com、GitHub で確かめた。 年始に確認するバージョン 先に期限とセキュリティだけを確認する。ここは全員に関係する。 サポート期限 対象 バグ修正 セキュリティ修正 今の状態 PHP 8.2 終了 2026年12月31日で終了 期限切れ PHP 8.3 終了 2027年12月31日まで セキュリティ修正のみ PHP 8.4 2026年12月31日で終了 "
+      },
+      {
         "id": "qiita:5a9a3f032659b0237b776a9f",
         "source": "qiita",
         "author_tags": [
@@ -162031,6 +162185,54 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:b916efb9ccd9807306f2710d",
+        "source": "medium",
+        "author_tags": [
+          "bug-bounty",
+          "race-condition",
+          "web-security",
+          "cybersecurity",
+          "penetration-testing"
+        ],
+        "url": "https://medium.com/@shadyfarouk1986/advanced-race-condition-detection-finding-limit-overrun-bugs-with-the-single-packet-attack-02410ca6f2fb",
+        "title": "Advanced Race Condition Detection: Finding Limit-Overrun Bugs With the Single-Packet Attack",
+        "author": "Shady Farouk",
+        "published_at": "2027-01-01T11:23:12+00:00",
+        "excerpt": "A coupon that works twice, a gift card that pays out three times, a 2FA limit that never locks. How to find the bugs that only exist for a… Continue reading on Medium »"
+      },
+      {
+        "id": "medium:d2e4aef6cd86c4cc62f5bc62",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "web-security",
+          "splunk",
+          "red-team",
+          "detection-engineering"
+        ],
+        "url": "https://medium.com/@motaweak226/getting-the-post-body-into-splunk-modsecurity-crs-and-the-audit-log-9fdfc72622de",
+        "title": "Getting the POST body into Splunk: ModSecurity, CRS and the audit log",
+        "author": "Motaw3",
+        "published_at": "2027-01-01T11:10:35+00:00",
+        "excerpt": "ModSecurity writes the request body into an audit log, and the forwarder carries it to Splunk. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:af507931188d393b819383d1",
+        "source": "medium",
+        "author_tags": [
+          "idor-vulnerability",
+          "vulnerability",
+          "cybersecurity",
+          "bug-bounty",
+          "idor"
+        ],
+        "url": "https://santhosh-adiga-u.medium.com/mastering-idor-from-one-small-number-to-full-account-takeover-29-methods-explained-9ef387ae6949",
+        "title": "Mastering IDOR: From One Small Number to Full Account Takeover — 29 Methods Explained",
+        "author": "Santhosh Adiga U",
+        "published_at": "2027-01-01T11:08:09+00:00",
+        "excerpt": "In this article, I’m going to take you from one small number in a link all the way to a full account takeover. We’re going to open the… Continue reading on Medium »"
+      },
       {
         "id": "medium:3b7072da15c90ae6a3e9b65a",
         "source": "medium",
