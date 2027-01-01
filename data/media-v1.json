@@ -1,9 +1,116 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T08:40:03.659175+00:00",
+  "source_snapshot_generated_at": "2027-01-01T09:40:04.428564+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:458cf59696dc11a9ec38eff4",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/ryo_papa_eng/articles/6b90c0d56b7f06",
+        "title": "Claude Codeの権限モードを作業の種類で選ぶ：確認が残る操作の比較表",
+        "author": "Ryo｜5人家族のパパエンジニア",
+        "published_at": "2027-01-01T09:39:31.579000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6140421c88a19cb1d0bdb763",
+        "source": "zenn",
+        "author_tags": [
+          "初心者",
+          "Security",
+          "DNS",
+          "Cloudflare",
+          "CDN"
+        ],
+        "url": "https://zenn.dev/mika_and_coco/articles/cloudflare-overview-for-beginners",
+        "title": "Cloudflare 入門 ― 小さなケーキ屋さんのサイトで、「受付」の役目をつかむ",
+        "author": "みか あんど ここ",
+        "published_at": "2027-01-01T09:19:04.140000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:60ad9308c267108a3e23a7a7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "初心者",
+          "個人開発",
+          "automation",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/neuralalpha/articles/ai-first-step-2027",
+        "title": "2027年の AI 学習の最初の一歩：小さく任せる・記録する・止め方を先に決める",
+        "author": "NeuralAlpha",
+        "published_at": "2027-01-01T09:15:26.207000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:1a806d983e004f0cdbecc764",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "llm",
+          "生成 AI",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kei013144/articles/648fc54547c955",
+        "title": "Anthropicの新言語Rattleが気になったのでZip解凍ツールを作ったら、テスト3,000回でも見えない1行があった",
+        "author": "kei013144",
+        "published_at": "2027-01-01T09:00:17.148000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f37a62b8a92254a26aea3851",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "セキュリティ対策"
+        ],
+        "url": "https://zenn.dev/meirai/articles/05badbe92b0c39",
+        "title": "2026年の身近なセキュリティニュースを振り返る",
+        "author": "MIN",
+        "published_at": "2027-01-01T09:00:06.502000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:52ff416cbf2af483974fb4c3",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "芸術",
+          "ASI",
+          "rsi",
+          "学術"
+        ],
+        "url": "https://zenn.dev/pdfractal/articles/f3f7b97356d671",
+        "title": "なぜ、ASI登場まで人間の学者や芸術家がいなくなり得ないのか？",
+        "author": "pdfractal",
+        "published_at": "2027-01-01T08:46:31.376000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:2f3c2529ca759375a3c23919",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "Discord",
+          "AI駆動開発",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/tsumiki_works/articles/3d67f2eb4214f4",
+        "title": "AI に作らせた Discord Bot の仕組みを聞かれて、「わからない」と答えた",
+        "author": "つみき",
+        "published_at": "2027-01-01T08:42:38.638000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:dd628dac2dd88abb7a495130",
         "source": "zenn",
@@ -119817,6 +119924,54 @@
     ],
     "qiita": [
       {
+        "id": "qiita:5a9a3f032659b0237b776a9f",
+        "source": "qiita",
+        "author_tags": [
+          "運用",
+          "自動化",
+          "本番作業",
+          "設計",
+          "Security"
+        ],
+        "url": "https://qiita.com/azusa-toru/items/e9790a08b93e1e711c4a",
+        "title": "予約実行の本番作業を「承認ハッシュ」で縛る：承認した内容と違うものは実行させない仕組みと、定義1件の破損で全体が止まった教訓",
+        "author": "azusa-toru",
+        "published_at": "2027-01-01T18:34:50+09:00",
+        "excerpt": "はじめに 本番作業の中には、「深夜のこの時間帯に、この手順で実施する」と事前に決めて、予約実行に委ねたいものがあります。ただし無人実行である以上、 「承認された内容」と「実際に実行される内容」が一致している保証 が仕組みとして必要です。 そこで、本番作業の予約実行に「承認ハッシュ」で縛る仕組みを作りました。設計の要点と、運用で踏んだ教訓を整理します。 仕組みの全体像 予約項目（spec）は、1件の本番作業について次のような項目を構造化して保持します。 実施内容（何をするか）と対象 影響範囲 手順書への参照 承認元の記録（どの承認に基づくか） 実行ウィンドウ（開始可能な時間帯）と所要時間の上限 実施前後のチェック項目 中止条件 承認の流れはこうです。 作業内容を spec として起案する 人が内容を確認し、承認する。このとき spec 全体のハッシュを承認と紐づけて記録する 実行時刻が来たら、スキャナが spec を読み、 現在の spec のハッシュが承認済みハッシュと一致する場合だけ 実行に進む 一致しなければ実行しない（承認後に内容が書き換わ"
+      },
+      {
+        "id": "qiita:f3f5037746316ed53dda5075",
+        "source": "qiita",
+        "author_tags": [
+          "MCP",
+          "AI",
+          "自動化",
+          "Security",
+          "運用"
+        ],
+        "url": "https://qiita.com/azusa-toru/items/50b2f97189bc35673894",
+        "title": "MCPツールの承認で非対話実行が止まる問題：read-onlyでも「書き込み扱い」になる罠と、自動レビュアーへの委譲",
+        "author": "azusa-toru",
+        "published_at": "2027-01-01T18:32:57+09:00",
+        "excerpt": "はじめに AI コーディングエージェントを非対話（無人）実行で回し、MCP サーバー経由で外部データ（アクセス解析や広告レポートのような、参照系のクエリ）を取らせる構成を運用しています。 この構成で、 参照しかしないはずの MCP ツール呼び出しが、承認待ちになってキャンセルされ続ける 問題に当たりました。対話セッションでは承認ダイアログを押せるので通るのに、応答者のいない非対話実行では承認待ち＝詰みになります。 切り分けと対策を整理します。 罠1：read-only なツールでも「書き込み扱い」になる 最初に疑ったのは承認モードの設定です。MCP サーバー単位で「読み取りは承認なし、書き込みは承認あり」というモードを指定できる仕組みがあり、それを設定しました。しかし結果は変わらず、全ツールが承認待ちになりました。 原因はツール側のメタ情報です。 ツールに read-only を示すアノテーション（readOnlyHint）が付いていないと、承認側は安全側に倒して「書き込みの可能性があるツール」として扱います 。実態としては参照クエリしか投げない"
+      },
+      {
+        "id": "qiita:07ab8e6341522df671f5312b",
+        "source": "qiita",
+        "author_tags": [
+          "TLS",
+          "HTTPS",
+          "証明書",
+          "運用",
+          "Security"
+        ],
+        "url": "https://qiita.com/azusa-toru/items/0e05b5a23688e2f27e06",
+        "title": "証明書チェーンが「2枚」に切り詰められていた話：更新フックがチェーンを壊すパターンと、「検証してから置換する」直し方",
+        "author": "azusa-toru",
+        "published_at": "2027-01-01T18:31:50+09:00",
+        "excerpt": "はじめに ある環境の TLS 証明書で、 証明書チェーンの不備 が見つかりました。ブラウザでは問題なく表示されるのに、外部の検証ツールや一部のクライアントではエラーになる、という類の不備です。 原因は証明書そのものではなく、 自動更新のたびに動くデプロイフックが、チェーンを2枚に切り詰めて配置していた ことでした。更新のたびに壊れるので、手作業で直しても次の更新で再発します。 症状と検出 見つけたきっかけは、外部の SSL 検証サービスでのチェックです。 サーバー証明書自体は有効（期限・ドメインは正常） しかしチェーンが不完全で、クロス署名側のルート証明書が配信されていない 検証ツールではチェーン関連のエラーが複数件出る ブラウザは手元のキャッシュや AIA 拡張でチェーンを補完してくれることがあるため、 日常の目視確認では気づきにくい のがこの手の不備の厄介なところです。「ブラウザで鍵マークが出ている」は、チェーンが正しいことの証明にはなりません。 原因：フックが「証明書だけ」を配置していた 証明書の自動更新では、更新後に Web サーバーへ新"
+      },
+      {
         "id": "qiita:9762bdd271166b9648427601",
         "source": "qiita",
         "author_tags": [
@@ -161800,6 +161955,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:afc361a07932d10d0e283e39",
+        "source": "medium",
+        "author_tags": [
+          "web-development",
+          "programming",
+          "cryptography",
+          "cybersecurity",
+          "software-development"
+        ],
+        "url": "https://medium.com/@ratrakrishang/youve-run-openssl-rand-base64-32-in-every-project-do-you-know-why-ee86637b0c3d",
+        "title": "You’ve run openssl rand -base64 32 in every project. Do you know why?",
+        "author": "Krishang Ratra",
+        "published_at": "2027-01-01T09:25:20+00:00",
+        "excerpt": "A short story about 32 bytes, one equals sign, and a Minecraft seed. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:c0ff7386b89efb954f010ac4",
+        "source": "medium",
+        "author_tags": [
+          "cybersecurity",
+          "ai-agents-in-action",
+          "information-security",
+          "artificial-intelligence",
+          "careers"
+        ],
+        "url": "https://medium.com/@futuregtechnologies/ai-agents-in-cybersecurity-who-protects-the-protector-aaa5142486fc",
+        "title": "AI Agents in Cybersecurity: Who Protects the Protector?",
+        "author": "Future Gen",
+        "published_at": "2027-01-01T09:14:11+00:00",
+        "excerpt": "Raksha is a robot that works as a security guard at a college. Raksha never sleeps and guards all visitors. Continue reading on Medium »"
+      },
       {
         "id": "medium:04d8030f7e5d18d0132f83a7",
         "source": "medium",
