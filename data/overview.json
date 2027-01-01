@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2027-01-01T22:03:57.549426+00:00",
-  "as_of": "2027-01-01T22:00:00+00:00",
+  "generated_at": "2027-01-01T23:04:01.225490+00:00",
+  "as_of": "2027-01-01T23:00:00+00:00",
   "catalog_count": 35624,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -512,56 +512,6 @@
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories"
     },
     {
-      "ai_relevance": "primary",
-      "canonical_url": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2027-01-01T07:07:18.752187+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-7f23085b99af86bef6dd7a67",
-      "primary_category": "ai_security",
-      "public_article_id": "url:7f23085b99af86bef6dd7a67",
-      "public_tags": [
-        {
-          "color_family": "cyan",
-          "key": "ai_security",
-          "label": "AI Security"
-        }
-      ],
-      "published_at": "2027-01-01T07:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Nikkei XTECH IT",
-      "summary": "ARTEX（アルテックス）やCairn（ケルン）といった侵入テスト用AI（人工知能）エージェントをサイバー攻撃者が悪用し始めている。対抗策として思いつくのが、そういったAIエージェントで自社システムを診断することだ。まさに本来の使い方である。だが、診断の際には注意が必要だという。",
-      "summary_excerpt": "ARTEX（アルテックス）やCairn（ケルン）といった侵入テスト用AI（人工知能）エージェントをサイバー攻撃者が悪用し始めている。対抗策として思いつくのが、そういったAIエージェントで自社システムを診断することだ。まさに本来の使い方である。だが、診断の際には注意が必要だという。",
-      "threat_actors": [],
-      "title": "AIによる侵入テストに落とし穴　新たな脆弱性を招くおそれ"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://xtech.nikkei.com/atcl/nxt/mag/nnw/18/041800014/121600115/",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2027-01-01T07:07:17.924087+09:00",
-      "heat_score": 58.5,
-      "permalink_id": "article-url-057258d0fac474f2ddeb151a",
-      "primary_category": "other",
-      "public_article_id": "url:057258d0fac474f2ddeb151a",
-      "public_tags": [],
-      "published_at": "2027-01-01T07:00:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "topic_rss",
-      "source_name": "Nikkei XTECH IT",
-      "summary": "2026年10月にプログラミング言語のPHP（PHP：Hypertext Preprocessor）の脆弱性「PHP2Shell（ツーシェル）」が公開された際、数多くのWebサイトが停止しました。これはPHPが広く使われていたことに起因します。",
-      "summary_excerpt": "2026年10月にプログラミング言語のPHP（PHP：Hypertext Preprocessor）の脆弱性「PHP2Shell（ツーシェル）」が公開された際、数多くのWebサイトが停止しました。これはPHPが広く使われていたことに起因します。",
-      "threat_actors": [],
-      "title": "PHPの脆弱性、影響が広がったのはなぜ？"
-    },
-    {
       "ai_relevance": "none",
       "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-160777",
       "cves": [
@@ -595,6 +545,78 @@
       "summary_excerpt": "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login. This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.",
       "threat_actors": [],
       "title": "CVE-2026-160777: Halo Service Solutions HaloPSA"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-107105",
+      "cves": [
+        "CVE-2026-107101",
+        "CVE-2026-107105",
+        "CVE-2026-13403"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2026-12-31T01:22:08.759984+09:00",
+      "heat_score": 56.77,
+      "permalink_id": "article-url-bbfecfe124380f846ce0a3e2",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:bbfecfe124380f846ce0a3e2",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "orange",
+          "key": "kev",
+          "label": "KEV"
+        }
+      ],
+      "published_at": "2026-12-30T09:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": true,
+      "source_class": "enrichment_kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "summary": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "summary_excerpt": "Trellix HX Console contains an authentication bypass using an alternate path or channel vulnerability. An unauthenticated remote attacker with network access to an affected HX Console may send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. This vulnerability can be chained with CVE-2026-107101 and CVE-2026-13403.",
+      "threat_actors": [],
+      "title": "CVE-2026-107105: Trellix Trellix HX Console"
+    },
+    {
+      "ai_relevance": "none",
+      "canonical_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?field_cve=CVE-2026-149566",
+      "cves": [
+        "CVE-2026-149566"
+      ],
+      "document_form": "advisory",
+      "first_seen_at": "2026-12-31T01:22:08.751477+09:00",
+      "heat_score": 56.77,
+      "permalink_id": "article-url-8fde74e511280e9bf4d52765",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:8fde74e511280e9bf4d52765",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        },
+        {
+          "color_family": "orange",
+          "key": "kev",
+          "label": "KEV"
+        }
+      ],
+      "published_at": "2026-12-30T09:00:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": true,
+      "source_class": "enrichment_kev",
+      "source_name": "CISA Known Exploited Vulnerabilities",
+      "summary": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "summary_excerpt": "Broadcom VMware vCenter contains an OS command injection vulnerability in the sendmail workflow that allows an authenticated attacker with administrative privileges and network access to execute arbitrary commands on vCenter.",
+      "threat_actors": [],
+      "title": "CVE-2026-149566: Broadcom VMware vCenter"
     }
   ],
   "rising": [],
@@ -977,19 +999,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-29T22:00:00+00:00",
-    "last_as_of": "2027-01-01T22:00:00+00:00",
+    "first_as_of": "2026-12-29T23:00:00+00:00",
+    "last_as_of": "2027-01-01T23:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2027-01-01T22:00:00+00:00",
-  "heat_as_of": "2027-01-01T22:00:00+00:00",
+  "news_as_of": "2027-01-01T23:00:00+00:00",
+  "heat_as_of": "2027-01-01T23:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 35624,
-  "last_published_at": "2027-01-02T07:04:12.607296+09:00",
-  "publication_slot_jst": "2027-01-02T07:00:00+09:00"
+  "last_published_at": "2027-01-02T08:04:17.223490+09:00",
+  "publication_slot_jst": "2027-01-02T08:00:00+09:00"
 }
