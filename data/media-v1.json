@@ -1,9 +1,40 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T12:40:02.863186+00:00",
+  "source_snapshot_generated_at": "2027-01-01T13:40:02.993077+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:7bc047cd653ca5cde3f70085",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Ethereum",
+          "Web3",
+          "testing"
+        ],
+        "url": "https://zenn.dev/rinku/articles/ai-agent-order-transaction-match",
+        "title": "AIエージェントの送金前に、注文の「100」と取引の「101」を照合する",
+        "author": "tar",
+        "published_at": "2027-01-01T13:36:16.537000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7356d87706dccfc957c46cf6",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "iOS",
+          "Swift",
+          "個人開発",
+          "音声入力"
+        ],
+        "url": "https://zenn.dev/libart/articles/6053c5908edb69",
+        "title": "iPhoneで文字を打ちたくなくて、日本語キーボードを自作した",
+        "author": "fujitani",
+        "published_at": "2027-01-01T12:42:58.134000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:f59598c46ec5d1f1ebe05f01",
         "source": "zenn",
@@ -120229,6 +120260,37 @@
     ],
     "qiita": [
       {
+        "id": "qiita:64983d3da2ec5c32759215e0",
+        "source": "qiita",
+        "author_tags": [
+          "個人開発",
+          "生成AI",
+          "Security",
+          "JavaScript",
+          "Web開発"
+        ],
+        "url": "https://qiita.com/AI-Site-Inspector/items/9340b40ba153fd663e0b",
+        "title": "生成AIで作ったWebアプリの公開前セキュリティ検査を作ってみた：SQL・認証認可・依存関係",
+        "author": "AI-Site-Inspector",
+        "published_at": "2027-01-01T22:18:25+09:00",
+        "excerpt": "生成AIでWebアプリを作りやすくなりましたが、正常に動作することと、安全に公開できることは別です。そこで、ソースコードやHTTPレスポンスヘッダーの簡易チェック、依存ライブラリの既知脆弱性照会、修正の支援をまとめたツールを試作しました。 今回は検査の仕組み、具体例、実際のテスト結果、静的検査では分からないことを整理します。 1. 最初に確認したい基本項目 APIキー・パスワードの直書き // 架空のキーです const api_key = \" EXAMPLE_ONLY_NOT_A_REAL_KEY \" ; ブラウザーに配信されたコードに秘密情報を入れると閲覧される可能性があります。Node.jsならサーバー側の環境変数（process.env.API_KEYなど）や秘密管理を利用し、公開済みの秘密値は無効化・再発行します。 デバッグモード Laravelの本番設定例です。 APP_ENV=production APP_DEBUG=false 詳細なエラー情報は利用者向け画面に表示せず、適切にアクセスを制限したログに出力します。 HTMLの直接挿"
+      },
+      {
+        "id": "qiita:69bca95d442ffd12c875cb4b",
+        "source": "qiita",
+        "author_tags": [
+          "GoogleCloud",
+          "Terraform",
+          "Security",
+          "Devin"
+        ],
+        "url": "https://qiita.com/toyama0919/items/eaedf5e501474e34bf01",
+        "title": "Devin から GCP を叩く — Workload Identity Federation の設定と、ドキュメントに無い落とし穴",
+        "author": "toyama0919",
+        "published_at": "2027-01-01T21:54:29+09:00",
+        "excerpt": "AIエージェントにCloud Audit Logsを読ませたい。素直に考えるとサービスアカウントキーを発行してエージェント側のシークレットに貼ることになるが、これはやめたほうがいい。SAキーは無期限のbearer tokenで、それを置く先は「生成したコードを実行して出力をチャットに貼る」ことを仕事にしているシステムだ。 Devinはセッションごとに署名済みのOIDCトークンを発行する。つまりWorkload Identity Federationが使える。エージェント側に永続的な資格情報は一切置かれず、トークンのTTLは60秒。ローテーション対象も失効対象も存在しない。 仕組み自体はWIFそのままで面白みはない。面白くなかったのは、ドキュメントに書いていない部分で何度も止まったことなので、そっちを中心に書く。 全体像 Devin session --OIDC--> WIF pool --impersonate--> service account --> Cloud Logging GCP側に用意するのは3つ。WIF pool、Devinのis"
+      },
+      {
         "id": "qiita:d0693c02407f8bac3c768eef",
         "source": "qiita",
         "author_tags": [
@@ -162322,6 +162384,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:a0ff9b601d08a509dd158877",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "cybersecurity",
+          "technology",
+          "ethical-hacking",
+          "osint"
+        ],
+        "url": "https://medium.com/@engr.m.umar.farooq1010/re-track-2026-the-security-assembly-cybersecurity-insights-technical-lessons-and-my-key-dbb17d6f96c7",
+        "title": "RE-TRACK 2026 — The Security Assembly: Cybersecurity Insights, Technical Lessons, and My Key…",
+        "author": "Engr. M. Umar Farooq",
+        "published_at": "2027-01-01T13:19:12+00:00",
+        "excerpt": "RE-TRACK 2026 — The Security Assembly: Cybersecurity Insights, Technical Lessons, and My Key Takeaways Continue reading on Medium »"
+      },
       {
         "id": "medium:439f41aa3eef148ab105b103",
         "source": "medium",
