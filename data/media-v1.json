@@ -1,9 +1,88 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-02T10:40:04.750324+00:00",
+  "source_snapshot_generated_at": "2027-01-02T11:40:03.291009+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:2f014c7c7dd144ae7cc5bc69",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "API",
+          "Notion",
+          "automation",
+          "n8n"
+        ],
+        "url": "https://zenn.dev/safe_ai_lab/articles/n8n-invoice-tnumber-nta-api-guard",
+        "title": "取引先のインボイスT番号を国税庁公式API×n8nで自動点検する安全設計",
+        "author": "AI自動化レシピ検証ラボ",
+        "published_at": "2027-01-02T11:32:53.551000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:60c8e61d67a38689cf1a6eac",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "TypeScript",
+          "API",
+          "video",
+          "magi"
+        ],
+        "url": "https://zenn.dev/ai_mv_generator/articles/magi-2-5-hybrid-video-pipeline",
+        "title": "MAGI-2.5 と MAGI-2 のハイブリッド動画基盤設計：15秒分岐とWebhook退避",
+        "author": "Bizmuse AI",
+        "published_at": "2027-01-02T11:01:40.506000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:f8ca20479a4a397682680aa2",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "個人開発",
+          "KiCad",
+          "電子工作",
+          "Antigravity"
+        ],
+        "url": "https://zenn.dev/takuandy/articles/e3d7d5ee4c841a",
+        "title": "市販100万円超の計測器を19,800円で自作した話 — KiCad未経験の機械系がAntigravityと挑んだ4層基板開発",
+        "author": "ﾈｵｺﾀﾞｲﾗ",
+        "published_at": "2027-01-02T11:00:05.380000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:c5face5b3856d5b4e490630b",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "HTML",
+          "個人開発",
+          "Claude"
+        ],
+        "url": "https://zenn.dev/hitomi_mep/articles/daily-goods-price-checker",
+        "title": "日用品の最安チェッカーをClaudeに頼んだら、想像と違うものができた話",
+        "author": "h.suzuki",
+        "published_at": "2027-01-02T10:59:30.142000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:515745adfa5ebf5a51377e32",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "subscription",
+          "PM",
+          "cost",
+          "codereview"
+        ],
+        "url": "https://zenn.dev/hrn_dev_work/articles/ai-review-subscription-cost-meeting",
+        "title": "【図解】「AIレビューはサブスクに相乗りさせます」←これ何？AIレビュー代の話",
+        "author": "HRN",
+        "published_at": "2027-01-02T10:54:43+00:00",
+        "excerpt": "「PRが4倍に増えたので、AIレビューはサブスクに相乗りさせます」 「CIで全部回すと、従量課金で請求が膨らむので」 （あ、はい。サブスクに相乗り……？ それ、費用の話？ 品質の話？） AIレビューの費用の話で、置いていかれたことはありませんか？ 私も最初は、ただの節約の小技だと思っていました。 今回は、AIレビュー代の払い方を タクシーと定期券 に例えて通訳します。 明日の定例で「その費用、PRの数に比例しますか？」と聞けるようになります。 PR（プルリクエスト）は、コードの変更を「確認してください」と出す単位です。 CI（自動チェックの仕組み）でAIレビューを回す費用は、使った分だけ..."
+      },
       {
         "id": "zenn:5e44e57baa0efe42f7f5a719",
         "source": "zenn",
@@ -121929,6 +122008,22 @@
       }
     ],
     "qiita": [
+      {
+        "id": "qiita:328eff5e07e41d24164d62b4",
+        "source": "qiita",
+        "author_tags": [
+          "AIエージェント",
+          "Security",
+          "AI",
+          "TypeScript",
+          "AGENTS.md"
+        ],
+        "url": "https://qiita.com/r3dtuxedo/items/32924536ab8e15a685d6",
+        "title": "8,000 件以上の悪意あるスキルがリーダーボード上位に：AI コーディングエージェントを使うチームへの JFrog の教訓",
+        "author": "r3dtuxedo",
+        "published_at": "2027-01-02T19:54:31+09:00",
+        "excerpt": "翻訳について : この記事は、筆者自身の英語オリジナル記事（Medium公開）を日本語に翻訳したものです。 英語原文: 8,000 Malicious Skills Topped the Leaderboard: Lessons for Teams Using AI Coding Agents JFrog の LeaderboardCoup に関するレポートから、偽装された人気と更新されないセキュリティ監査によって悪意あるスキルがコーディングエージェントに届いた経緯と、エージェントが使うスキルをチームで承認し固定する方法を解説します。 要約（TL;DR） JFrog Security Research は 2026 年 12 月 21 日、LeaderboardCoup キャンペーンを公表しました。初報では skills.sh 上の悪意あるコーディングエージェント用スキルは 8,000 件以上とされ、更新後の数は約 10,000 件です。 攻撃者は人気スキルの名前を模倣し、人為的に見えるインストール数によって複製をディレクトリのランキング上位に押"
+      },
       {
         "id": "qiita:227bf87a473503eb8f60d69e",
         "source": "qiita",
