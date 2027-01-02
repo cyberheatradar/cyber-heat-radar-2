@@ -1,9 +1,51 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-01T22:40:03.326690+00:00",
+  "source_snapshot_generated_at": "2027-01-01T23:40:07.655747+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:df2ff3924c9a43cf9dbb3baa",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/hochikisu/articles/ca90cc15726057",
+        "title": "Claude Codeに毎朝の見守りを任せると、スマホに通知が来ないことがあるのはなぜか",
+        "author": "ほちきす",
+        "published_at": "2027-01-01T23:36:28.394000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:19645d95ef4b574c3b6abe8c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "Tailscale",
+          "DeepSeek",
+          "Muse",
+          "Grok Bot"
+        ],
+        "url": "https://zenn.dev/ktmage/articles/53ce0467f9e2d7",
+        "title": "Grok Bot（Muse）から、Rakazo＋Fireworks Nexus＋Tailscaleに移行した",
+        "author": "ktmage",
+        "published_at": "2027-01-01T23:29:11.191000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:e70bfdf7fcf396c230496d4c",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "デザイン",
+          "UI",
+          "Claude",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/kamatec/articles/caf7c14d7b85c8",
+        "title": "同じ依頼でトップページを6通り作らせた：デザイン系スキル5本で変わった画面と費用",
+        "author": "kamatec",
+        "published_at": "2027-01-01T23:06:14.629000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:2f2b156f676914c504efc6fd",
         "source": "zenn",
@@ -48,6 +90,16 @@
         "author": "bytekiln",
         "published_at": "2027-01-01T20:23:48.017000+00:00",
         "excerpt": ""
+      },
+      {
+        "id": "zenn:c7e050967d360fb892cd8b85",
+        "source": "zenn",
+        "author_tags": [],
+        "url": "https://zenn.dev/wireharbor/books/multi-agent-orchestration-guide",
+        "title": "AI 開発チームを統括する — マルチエージェント並列オーケストレーション実践設計",
+        "author": "WireHarbor",
+        "published_at": "2027-01-01T20:23:25+00:00",
+        "excerpt": "単一 AI へのルール記述を超え、複数の AI エージェントを安全に並列稼働させる実践設計ガイド。Coordinator/Worker/Monitor の 3 役分離、git worktree 隔離、暗黙 Memory 廃止と正本台帳化、ルール階層と予算管理、異系統二段レビュー、クォータ連動ルーティングまで、大規模改修を止めずに完走させる仕組みをテンプレート付きで解説します。"
       },
       {
         "id": "zenn:a56796bbde52902b3a5a75c9",
@@ -121452,6 +121504,22 @@
         "excerpt": "PHP で動くサイト(WordPress・EC-CUBE・Laravel など)の担当者と、サーバーを保守する制作会社の方に向けた記事です。 2026年12月17日に公開された PHP の更新は、脆弱性 15 件を修正しています。うち 5 件が Critical(最も高い深刻度)です。 5 件にはそれぞれ発動条件があるので、 自分のサーバーが該当するかをコマンドで確かめ、更新する ところまでを説明します。 先に結論 やること 対象 修正版へ更新して、PHP を再起動する 全員 更新を最優先で急ぐ 下の 5 件の条件に 1 つでも当てはまる環境 8.3 以降への移行日を決める PHP 8.2 を使っている環境( 2026年12月31日で公式サポート終了 ) PHP の開発元は事前告知で、Critical の問題は「既定ではない設定か、一般的でない構成」が必要だと説明しています。慌てる必要はありませんが、条件に当てはまるかどうかは調べないと分かりません。 悪用については、2026年12月31日に確認した時点で次の状況です。 CISA の KEV カタ"
       },
       {
+        "id": "qiita:8ec836072915b8852b32f242",
+        "source": "qiita",
+        "author_tags": [
+          "CORS",
+          "Security",
+          "Web",
+          "JavaScript",
+          "API"
+        ],
+        "url": "https://qiita.com/Maku-Inc/items/ab67114b806c50b1aef4",
+        "title": "CORS完全攻略：モダンWeb開発における脆弱性パターンと堅牢なアクセス制御の実装",
+        "author": "Maku-Inc",
+        "published_at": "2027-01-01T07:11:41+09:00",
+        "excerpt": "マイクロフロントエンドやBFF（Backend For Frontend）の採用が定着した現在、分散するドメイン間通信においてCORSは単なるブラウザ仕様を超え、インフラ・コスト・セキュリティの重大な境界領域となっています。実務で多くのチームが直面するのが、Preflight（OPTIONS）リクエストのスパイクに伴う往復レイテンシの増大と、API Gatewayの従量課金コストの肥大化という二重の負荷です。 現場ではこの課題を回避しようと、動的オリジン検証に不完全な正規表現を用いて実質的なワイルドカード反射を許してしまったり、 Access-Control-Max-Age を無批判に長期設定してキャッシュ不整合のリスクを抱え込んだりする判断が散見されます。認証情報（Credentials）を伴うAPIで安易にオリジン境界を緩めることは、CSRF耐性の形骸化やセッショントークン漏洩といった深刻な侵害に直結します。 本記事では、性能要件とインフラコスト、そして堅牢なアクセス制御を両立させる境界防御の設計判断を掘り下げます。脅威モデルに基づき、正規表"
+      },
+      {
         "id": "qiita:c2382f6357fbd8b01eee6d2f",
         "source": "qiita",
         "author_tags": [
@@ -121703,6 +121771,22 @@
         "author": "yamabiko222",
         "published_at": "2026-12-31T20:27:31+09:00",
         "excerpt": "はじめに Railsで、チーム開発のメンバーを募集する掲示板アプリを作っています。 Rails 8で rails new をすると、 brakeman（ブレーキマン） という道具が最初から入っていて、CIでも動くようになっています。 でも、「警告は0件でした」と出るだけだと、何を守ってくれているのかよく分かりません。 そこで、アプリのコピーに 危ないコードをわざと書いて 、何を見つけてくれるのか試しました。 この記事で分かること brakemanが何をする道具か 見つけてくれる危ない書き方と、起きること、直し方 brakemanが見つけてくれないもの 危ないコードは、自分のパソコンにあるアプリのコピーだけで試しています。他の人のサイトで試すことは、絶対にしないでください。 環境 Ruby 3.4.13 Rails 8.1.4 brakeman 8.1.1 brakemanとは Railsのコードを読んで、 攻撃されそうな書き方 を見つけてくれるgemです。 アプリを動かさずに、コードを読むだけで調べます。これを 静的解析 と言います。 Rails"
+      },
+      {
+        "id": "qiita:7fe049d26c8aa9bcc81508b0",
+        "source": "qiita",
+        "author_tags": [
+          "API",
+          "Security",
+          "Web",
+          "インフラ",
+          "DDoS"
+        ],
+        "url": "https://qiita.com/Maku-Inc/items/6e676afe0f23ab346634",
+        "title": "次世代APIアーキテクチャのためのレートリミット戦略：AI駆動型スロットリングとDDoS完全防御の実践",
+        "author": "Maku-Inc",
+        "published_at": "2026-12-31T20:01:06+09:00",
+        "excerpt": "次のような障害シナリオを想定してほしい。本番稼働から数ヶ月、トークンバケットによる静的レートリミットを敷設していたはずの決済連携APIが突如ダウンする。WAFのアラートは沈黙したまま、ログを精査して初めて、正規APIクライアントを精巧に模倣する分散Bot群の存在が浮かび上がる、というケースである。これは特定の実在障害の記録ではなく、本稿が扱う脅威モデルを具体化するための想定シナリオである。 このシナリオで攻撃者は、広範なIPローテーションを駆使し、設定閾値の「直下」を縫うリクエスト頻度を維持する。さらに高負荷なLLMパース処理を誘発する特定ペイロードを織り交ぜることで、ネットワーク帯域を圧迫することなく、バックエンドDBのコネクションプールと推論ワーカーをピンポイントで枯渇させる。単一IPや固定窓口を前提とした従来の静的スロットリングは、アプリケーション層のリソースを狙うセマンティックDDoS攻撃の前には通用しない。 本稿では、エッジの EnvoyDynamicFilter とアプリケーション層を連動させた多層防御アーキテクチャを解剖する。Red"
       },
       {
         "id": "qiita:b550b279fdc0df39c77017f9",
@@ -163024,6 +163108,22 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:28a2026db3f826235127fe65",
+        "source": "medium",
+        "author_tags": [
+          "privacy",
+          "cybersecurity",
+          "japan",
+          "security",
+          "data-breach"
+        ],
+        "url": "https://medium.com/@yrv00130/2-28-million-96-000-and-up-to-10-831-three-breaches-announced-at-year-end-f8c9e65d2254",
+        "title": "2.28 Million, 96,000, and Up to 10,831 — Three Breaches Announced at Year-End.",
+        "author": "Yrv",
+        "published_at": "2027-01-01T22:32:23+00:00",
+        "excerpt": "Editor’s note: This article was originally published in Japanese on note on January 2, 2027. Figures and service statuses are as of that… Continue reading on Medium »"
+      },
       {
         "id": "medium:5a58a613e816f3f32725a71d",
         "source": "medium",
