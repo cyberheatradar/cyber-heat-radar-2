@@ -1,7 +1,7 @@
 {
   "version": "cyberheatradar2-overview-v2-reconstructed",
-  "generated_at": "2027-01-02T09:04:11.158578+00:00",
-  "as_of": "2027-01-02T09:00:00+00:00",
+  "generated_at": "2027-01-02T10:04:05.325714+00:00",
+  "as_of": "2027-01-02T10:00:00+00:00",
   "catalog_count": 35628,
   "definitions": {
     "latest": "Publishedの新しい順。Published同値はFirst Seenの新しい順。",
@@ -38,7 +38,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2027-01-02T12:53:02.211883+09:00",
-      "heat_score": 45.0,
+      "heat_score": 40.5,
       "permalink_id": "article-url-ddf9d38f4441feebe61c5d31",
       "primary_category": "other",
       "public_article_id": "url:ddf9d38f4441feebe61c5d31",
@@ -60,7 +60,7 @@
       "cves": [],
       "document_form": "single_story",
       "first_seen_at": "2027-01-02T13:07:23.838526+09:00",
-      "heat_score": 45.0,
+      "heat_score": 40.5,
       "permalink_id": "article-url-4849a7b407365bf77c8e22d1",
       "primary_category": "ai_security",
       "public_article_id": "url:4849a7b407365bf77c8e22d1",
@@ -595,6 +595,36 @@
   "persistent_hot": [
     {
       "ai_relevance": "none",
+      "canonical_url": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "cves": [
+        "CVE-2026-107101"
+      ],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-31T18:37:35.756529+09:00",
+      "heat_score": 54.0,
+      "permalink_id": "article-url-31ef4a9a04c132ab2b2711db",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:31ef4a9a04c132ab2b2711db",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-31T17:48:35+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "topic_rss",
+      "source_name": "The Hacker News",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "summary_excerpt": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An",
+      "threat_actors": [],
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
       "cves": [
         "CVE-2026-19490"
@@ -736,6 +766,34 @@
     },
     {
       "ai_relevance": "none",
+      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050144.html",
+      "cves": [],
+      "document_form": "single_story",
+      "first_seen_at": "2026-12-31T18:07:06.398774+09:00",
+      "heat_score": 46.8,
+      "permalink_id": "article-url-03cbb9e9bd964db55bc25053",
+      "primary_category": "vulnerability",
+      "public_article_id": "url:03cbb9e9bd964db55bc25053",
+      "public_tags": [
+        {
+          "color_family": "neutral",
+          "key": "vulnerability",
+          "label": "Vulnerability"
+        }
+      ],
+      "published_at": "2026-12-31T12:13:00+09:00",
+      "published_at_future_suppressed": false,
+      "security_relevance": "primary",
+      "seen_in_kev": false,
+      "source_class": "enrichment_rss",
+      "source_name": "JVN iPedia New",
+      "summary": "パス処理の問題は、検証の強化によって対処されました。この問題は、iOS 27.3、iPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、visionOS 27.3で修正されています。この問題により、アプリがファイルシステムの保護された部分を変更できる可能性がありました。",
+      "summary_excerpt": "パス処理の問題は、検証の強化によって対処されました。この問題は、iOS 27.3、iPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、visionOS 27.3で修正されています。この問題により、アプリがファイルシステムの保護された部分を変更できる可能性がありました。",
+      "threat_actors": [],
+      "title": "アップルのiPadOS等の複数製品におけるパストラバーサルの脆弱性"
+    },
+    {
+      "ai_relevance": "none",
       "canonical_url": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
       "cves": [],
       "document_form": "single_story",
@@ -811,56 +869,6 @@
       "summary_excerpt": "境界外読み取りの問題は、境界チェックの改善により対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3ですでに修正されています。悪意のある細工が施されたWebコンテンツを処理すると、予期せぬプロセス終了が発生する可能性があります。",
       "threat_actors": [],
       "title": "アップルのHomeView Software等の複数製品における境界外読み取りに関する脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050090.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-31T13:07:13.337574+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-090f4549b9cc4fb98bc0d9d6",
-      "primary_category": "vulnerability",
-      "public_article_id": "url:090f4549b9cc4fb98bc0d9d6",
-      "public_tags": [
-        {
-          "color_family": "neutral",
-          "key": "vulnerability",
-          "label": "Vulnerability"
-        }
-      ],
-      "published_at": "2026-12-31T10:08:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "認証の問題は、改善された状態管理により対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正されています。アプリが機密ユーザーデータにアクセスできる可能性がありましたが、現在は問題が解消されています。",
-      "summary_excerpt": "認証の問題は、改善された状態管理により対処されました。この問題は、HomeViewソフトウェアバージョン27.3、iOS 27.3およびiPadOS 27.3、iPadOS 26.7.4、macOS Golden Gate 27.3、macOS Sequoia 15.8.4、macOS Tahoe 26.7.4、tvOS 27.3、visionOS 27.3、watchOS 27.3で修正されています。アプリが機密ユーザーデータにアクセスできる可能性がありましたが、現在は問題が解消されています。",
-      "threat_actors": [],
-      "title": "アップルのHomeView Software等の複数製品における不正な認証に関する脆弱性"
-    },
-    {
-      "ai_relevance": "none",
-      "canonical_url": "https://jvndb.jvn.jp/ja/contents/2026/JVNDB-2026-050041.html",
-      "cves": [],
-      "document_form": "single_story",
-      "first_seen_at": "2026-12-31T13:07:19.645896+09:00",
-      "heat_score": 46.8,
-      "permalink_id": "article-url-140a7f19f7a10aa072402ecd",
-      "primary_category": "other",
-      "public_article_id": "url:140a7f19f7a10aa072402ecd",
-      "public_tags": [],
-      "published_at": "2026-12-31T10:05:00+09:00",
-      "published_at_future_suppressed": false,
-      "security_relevance": "primary",
-      "seen_in_kev": false,
-      "source_class": "enrichment_rss",
-      "source_name": "JVN iPedia New",
-      "summary": "Microsoft Exchange Serverにおける不適切な証明書検証の問題により、権限のない攻撃者がネットワーク上で特権を昇格させることが可能になります。",
-      "summary_excerpt": "Microsoft Exchange Serverにおける不適切な証明書検証の問題により、権限のない攻撃者がネットワーク上で特権を昇格させることが可能になります。",
-      "threat_actors": [],
-      "title": "マイクロソフトのMicrosoft Exchange Server Subscription Edition (SE)における証明書検証に関する脆弱性"
     }
   ],
   "timeseries_status": {
@@ -894,19 +902,19 @@
   ],
   "heat_history_evidence": {
     "source": "observed_hourly_news_gui_snapshots",
-    "first_as_of": "2026-12-30T09:00:00+00:00",
-    "last_as_of": "2027-01-02T09:00:00+00:00",
+    "first_as_of": "2026-12-30T10:00:00+00:00",
+    "last_as_of": "2027-01-02T10:00:00+00:00",
     "unique_snapshots_used": 73,
     "span_hours": 72.0,
     "skipped_invalid_snapshots": 0,
     "history_db_modified": false
   },
   "news_gui_mode": "news_current_heat_readonly_v1",
-  "news_as_of": "2027-01-02T09:00:00+00:00",
-  "heat_as_of": "2027-01-02T09:00:00+00:00",
+  "news_as_of": "2027-01-02T10:00:00+00:00",
+  "heat_as_of": "2027-01-02T10:00:00+00:00",
   "heat_status": "CURRENT_READ_ONLY",
   "heat_history_status": "OBSERVED_SNAPSHOTS",
   "news_catalog_count": 35628,
-  "last_published_at": "2027-01-02T18:04:33.318144+09:00",
-  "publication_slot_jst": "2027-01-02T18:00:00+09:00"
+  "last_published_at": "2027-01-02T19:04:20.416610+09:00",
+  "publication_slot_jst": "2027-01-02T19:00:00+09:00"
 }
