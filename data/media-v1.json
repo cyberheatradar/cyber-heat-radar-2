@@ -1,9 +1,54 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-02T03:40:03.354636+00:00",
+  "source_snapshot_generated_at": "2027-01-02T04:40:03.200974+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:9989fe056d4f61981979b460",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "macOS",
+          "開発",
+          "Raycast"
+        ],
+        "url": "https://zenn.dev/studysun/articles/46b81558de026c",
+        "title": "【10%割引リンクあり】Raycast Agents登場：Claude/ChatGPTの契約で使う別アプリ",
+        "author": "StudySun",
+        "published_at": "2027-01-02T04:28:58.184000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:7eb4f1f594886003881301b7",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "ChatGPT",
+          "Claude Code",
+          "Codex",
+          "tenkacloud"
+        ],
+        "url": "https://zenn.dev/bull/articles/claude-dots-how-to-ask",
+        "title": "AIごとに頼み方を変えていたので、公式ガイドと答え合わせをした",
+        "author": "bull",
+        "published_at": "2027-01-02T04:06:54.827000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:6acfe7d714a11ed8bbfb6061",
+        "source": "zenn",
+        "author_tags": [
+          "AI",
+          "DevTools",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/minami0810sts/articles/claude-code-skills-call-count",
+        "title": "Claude Code のスキルが呼ばれないので呼び出しを数えたら、88% は hook か CLAUDE.md に名前を書いたスキルだった",
+        "author": "tomo3_dev",
+        "published_at": "2027-01-02T03:52:56.326000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:4869abd702fb3bcfdb318005",
         "source": "zenn",
@@ -121091,6 +121136,85 @@
     ],
     "qiita": [
       {
+        "id": "qiita:f40f6bab4a922613b7a12fdb",
+        "source": "qiita",
+        "author_tags": [
+          "PDF",
+          "電子署名",
+          "Python",
+          "電子契約",
+          "Security"
+        ],
+        "url": "https://qiita.com/tomneko_p/items/c4b0d73dbd88ebb3abab",
+        "title": "電子契約書に2人目が署名すると、1人目の署名は無効になる？ PDFのByteRangeを読んでみた",
+        "author": "tomneko_p",
+        "published_at": "2027-01-02T13:35:46+09:00",
+        "excerpt": "取引先から届いた契約書に自分も署名して、完成したPDFを開く。すると、取引先の署名に「署名後の更新」と表示された。 自分が署名したせいで、相手の署名を壊してしまったんでしょうか。 今回の作例では、2人目が署名したあとも、1人目の署名は元の署名対象データと一致しました。 ファイルは8,974バイトも増えています。増えた分は、いったい誰が署名したのでしょう。 前回は、署名後に画像を重ねて姓を隠したPDF を調べました。今回は、契約の相手が順番に署名する「逐次署名」を試します。 名前は2人、署名は1件 展示パネル3点の制作を12万円で委託する、架空の契約書を作りました。まず、発注側の青葉企画（Mio Aoba）が署名します。 下の欄にはもう「Ren Shiranami」とあります。でも、右上は 署名1件 です。下の名前は契約書にあらかじめ印字しておいた当事者名です。 続いて、受注側の白波制作室（Ren Shiranami）が同じPDFに署名します。今度は右上の件数と、署名1の下に増えた比較結果を見てください。 契約書の見た目はそのまま。 署名は2件 に"
+      },
+      {
+        "id": "qiita:2521cd404696541119382de2",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "SSH",
+          "OpenSSL",
+          "暗号"
+        ],
+        "url": "https://qiita.com/wasabi_loop7/items/c88fafde03b9385d5ef0",
+        "title": "P-256とEd25519の期限が2027年末に前倒し。自分の鍵を確認するコマンド",
+        "author": "wasabi_loop7",
+        "published_at": "2027-01-02T13:31:29+09:00",
+        "excerpt": "米NISTが、楕円曲線P-256とEd25519の終了時期を8年早めました。10月の文書では2035年だったものが、2027年12月31日です。それ以降は新しい署名と鍵交換に使えず、既存の署名の検証だけが認められます。 同じ日に、NSAやCISAなど米国の5機関が置き換えの順番も公表しました。 すぐに対応: DSA、Diffie-Hellmanグループ22・23・24、ペアリング暗号 早めに移行: P-384とP-521を除く素体上の曲線すべて 理由は新しい数学的発見とされ、内容は明かされていません。RSAはこの一覧にありません。NISTの基準ではP-256が128ビット、RSA-2048が112ビットなのに、RSA-2048のほうが5年長く残る形です。 移行先の推奨は、鍵交換がML-KEM-768、署名がML-DSA-65です。 手元を確認する 自分のSSH鍵の種類: for k in ~/.ssh/*.pub; do ssh-keygen -lf \"$k\"; done サーバーのホスト鍵: ssh-keyscan -q example.com"
+      },
+      {
+        "id": "qiita:ac09839ea2bcd05630cc1f61",
+        "source": "qiita",
+        "author_tags": [
+          "DMARC",
+          "Python",
+          "spf",
+          "Security",
+          "メールセキュリティ"
+        ],
+        "url": "https://qiita.com/job-and-it-lab/items/3aaa195e3c8c5729d87f",
+        "title": "なりすましメールへの送信者側の対策として、SPF・DKIM・DMARCを確認した（3）レポート編",
+        "author": "job-and-it-lab",
+        "published_at": "2027-01-02T13:19:29+09:00",
+        "excerpt": "連載「なりすましメールへの送信者側の対策」について 本記事は、自分のドメインを他人が名乗る「なりすまし」への対策として、SPF・DKIM・DMARCの確認を自動でやるようにした記録です。なりすましの代表例はフィッシングであり、SPF・DKIM・DMARCは送信者側の対策です。全4回の連載の第3回です。 基礎編 ― 3つの認証の役割と個別確認 自動チェック編 ― 差分検知スクリプトと定期実行 レポート編 ― DMARC集計レポートの自動集計 運用編 ― 導入手順と継続的な定期チェック 第1回と第2回では、DNSレコードの現状確認と、差分検知スクリプトによる定期チェックの仕組みを作りました。ただ、DNS側の設定が保たれていても、実際に自ドメインを名乗ってどの送信元からどれだけのメールが送られているかは、外部から届く集計を見ないと把握できません。そこで私は、DMARC集計レポートの自動集計を実装しました。 DMARC集計レポート（rua）の自動集計 rua に指定した宛先には、受信側（Googleなど）からXML形式の集計レポートが定期的に届きます。こ"
+      },
+      {
+        "id": "qiita:e73f4de93e2a5438f0f45a18",
+        "source": "qiita",
+        "author_tags": [
+          "Python",
+          "Security",
+          "数学",
+          "データ分析",
+          "ゲーム理論"
+        ],
+        "url": "https://qiita.com/etale_cohomology/items/6cbcee5115fc410292a3",
+        "title": "人は相手の考えを何段先まで読むのか？── ナッシュ均衡・レベルk・旧ソ連の反射理論をPythonで比較する",
+        "author": "etale_cohomology",
+        "published_at": "2027-01-02T12:55:45+09:00",
+        "excerpt": "TL;DR 「相手はどう出るか」を読むとき、人は何段先まで読むのでしょうか。 この問いを、 経済学・心理学・旧ソ連の軍事研究という３つの領域 が、 それぞれ別の方法で 扱ってきました。 ３つに共通するのは、「私は、あなたが私をどう考えるかを、こう考える」という入れ子になった信念です。 違いは、この入れ子を何段まで考えるか、そして何のために考えるか です。 古典的ゲーム理論は、入れ子が無限に続く場合を扱えるように作られています。 向かい合った２枚の鏡の間に立つと、像が無限に映り込みます。 ただし、注意が必要です。 ナッシュ均衡そのものは「互いに最適な状態」を指す定義であって、「人が無限に推し量る」という主張ではありません。 無限の入れ子が出てくるのは、その均衡がなぜ成り立つのかを説明しようとするときです。 行動ゲーム理論は、実際の人間が何段まで読むかを実験で測りました。 ナーゲル（1995 年）の推測ゲームの実験では、参加者の答えが 50・33・22 の付近に集まりました。 これは「0 段・1 段・2 段で止まっている」と読めます。 集団全体の平均"
+      },
+      {
+        "id": "qiita:3e3de74dbb92f9cc683e412d",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "セキュリティ対策",
+          "oci",
+          "oracle",
+          "oraclecloud"
+        ],
+        "url": "https://qiita.com/sql_hiyoko/items/7e53d09dd35e5128270b",
+        "title": "OCI 上のシステムに対する 1 か月間の攻撃の分析と OCI WAF の導入",
+        "author": "sql_hiyoko",
+        "published_at": "2027-01-02T12:52:02+09:00",
+        "excerpt": "はじめに OCI（Oracle Cloud Infrastructure）のロードバランサ（LB）の後ろで、個人の検証用に APEX のアプリを公開しています。 LB のログを見ると、知らないアクセスが毎日残っていました。 そこで、1 か月分のログを集計しました。そのうえで、LB に WAF（Web Application Firewall）を付けました。 先に結論です。 1 か月で 約 1.6 万件、2,128 個の IP、76 か国 からアクセスが来ました。うち 3,437 件 は、明らかに悪質なものでした。 一番多かったのは、 .env などの機密ファイルの探索 です。悪質なものの半分以上を占めました。 攻撃が成功した形跡はありませんでした。ただし、WAF を付けると、 攻撃だけでなく正常なアクセスも拒否されました 。この話は 2 本目の記事に書きます。 本記事の内容は、企業として実施した検証ではなく、筆者個人が実施した検証の結果です。 構成 部品 役割 ロードバランサ（LB） インターネットからのアクセスを最初に受ける WAF LB に届"
+      },
+      {
         "id": "qiita:6d83871e88100657abac48cc",
         "source": "qiita",
         "author_tags": [
@@ -163576,6 +163700,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:878124e174b9d27ae27d4fe5",
+        "source": "medium",
+        "author_tags": [
+          "threat-detection",
+          "siem",
+          "splunk",
+          "soc-analyst",
+          "cybersecurity"
+        ],
+        "url": "https://medium.com/@arize.onubiyi/exploring-splunk-siem-from-log-ingestion-and-indexing-to-security-event-analysis-19b2f814fb2b",
+        "title": "Exploring Splunk SIEM: From Log Ingestion and Indexing to Security Event Analysis.",
+        "author": "Arize Onubiyi",
+        "published_at": "2027-01-02T04:32:44+00:00",
+        "excerpt": "Introduction Continue reading on Medium »"
+      },
+      {
+        "id": "medium:0d234171ea5990e600512f84",
+        "source": "medium",
+        "author_tags": [
+          "information-security",
+          "cybersecurity",
+          "artificial-intelligence",
+          "red-team",
+          "hacking"
+        ],
+        "url": "https://rot-ig.medium.com/prompt-injection-attacks-on-ai-agents-indirect-prompt-injection-and-mcp-tool-poisoning-explained-61b656c76e83",
+        "title": "Prompt Injection Attacks on AI Agents: Indirect Prompt Injection and MCP Tool Poisoning Explained",
+        "author": "Ishant",
+        "published_at": "2027-01-02T04:23:38+00:00",
+        "excerpt": "Disclaimer (please read this first) Continue reading on Medium »"
+      },
       {
         "id": "medium:9ebee6dcf9dfaf1739641c83",
         "source": "medium",
