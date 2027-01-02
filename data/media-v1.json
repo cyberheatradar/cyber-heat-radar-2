@@ -1,9 +1,89 @@
 {
   "schema_version": "chr2-media-public-v1",
-  "source_snapshot_generated_at": "2027-01-02T13:40:03.138881+00:00",
+  "source_snapshot_generated_at": "2027-01-02T14:40:03.039652+00:00",
   "heat_enabled": false,
   "sources": {
     "zenn": [
+      {
+        "id": "zenn:0fe4012fd3327da995851548",
+        "source": "zenn",
+        "author_tags": [
+          "AWS",
+          "AWS Lambda",
+          "Security",
+          "IAM",
+          "AWS CDK"
+        ],
+        "url": "https://zenn.dev/necologiclabs/articles/cdk-iam-grant-check-before-deploy",
+        "title": "CDK の IAM 権限の付与漏れをデプロイ前に検出する ― 8つの手段を比較して検査方式を選んだ記録",
+        "author": "necologicLabs",
+        "published_at": "2027-01-02T14:13:55.138000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:75aa3077f757aad5a808aa7d",
+        "source": "zenn",
+        "author_tags": [
+          "AWS",
+          "Security",
+          "dev container",
+          "Bedrock",
+          "Claude Code"
+        ],
+        "url": "https://zenn.dev/necologiclabs/articles/claude-code-bedrock-enterprise-devcontainer",
+        "title": "Claude Codeを企業で安全に使う ── Bedrock × VPN × Dev Containerで実現するゼロトラスト開発環境",
+        "author": "necologicLabs",
+        "published_at": "2027-01-02T14:13:28.572000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:a110d8ff89164314d5e30184",
+        "source": "zenn",
+        "author_tags": [
+          "Python",
+          "Security",
+          "脆弱性",
+          "CVE",
+          "ゼロデイ"
+        ],
+        "url": "https://zenn.dev/k175/articles/zero-day-and-n-day",
+        "title": "0-day と n-day の違い：悪用が確認された399件を調べてみた",
+        "author": "k175",
+        "published_at": "2027-01-02T14:08:03.637000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:de4952c90355598a54ca76ea",
+        "source": "zenn",
+        "author_tags": [
+          "Security",
+          "脆弱性",
+          "CVE",
+          "JVN",
+          "NVD"
+        ],
+        "url": "https://zenn.dev/k175/articles/vulnerability-organizations",
+        "title": "脆弱性情報に関わる組織の役割：MITRE、NIST、CISA、FIRST、IPA、JPCERT/CC",
+        "author": "k175",
+        "published_at": "2027-01-02T14:08:03.054000+00:00",
+        "excerpt": ""
+      },
+      {
+        "id": "zenn:72f350684ab9f0597c4bb1f7",
+        "source": "zenn",
+        "author_tags": [
+          "GitHub",
+          "個人開発",
+          "Security",
+          "環境設定",
+          "ghtkn"
+        ],
+        "url": "https://zenn.dev/hsano/articles/afab9153dda3dd",
+        "title": "AI前提に開発環境を新調する (4/n) - GitHub CLI に ghtkn を導入する",
+        "author": "Hajime",
+        "published_at": "2027-01-02T14:00:08.805000+00:00",
+        "excerpt": ""
+      },
       {
         "id": "zenn:e956196ebb1f6bf81b91b3e6",
         "source": "zenn",
@@ -122289,6 +122369,22 @@
     ],
     "qiita": [
       {
+        "id": "qiita:e29ef4bb141ceb5a8bdc7ee2",
+        "source": "qiita",
+        "author_tags": [
+          "kozou",
+          "Security",
+          "MCP",
+          "PostgreSQL",
+          "DNSrebinding"
+        ],
+        "url": "https://qiita.com/takashi-matsuyama/items/e54811a904e95da97c83",
+        "title": "localhost だから安全、ではなかった — MCP に入れた検査が、隣の REST API と管理画面に無かった",
+        "author": "takashi-matsuyama",
+        "published_at": "2027-01-02T22:55:17+09:00",
+        "excerpt": "🔗 この記事は https://blog.tak3.jp/ja/blog/kozou-localhost-host-check/ からの転載です（一次情報源）。 Kozou は、筆者が作っているオープンソースのツールだ。PostgreSQL のスキーマから、管理画面と REST API と MCP サーバーを立てる。 kozou dev を既定の設定で動かすと、3 つとも手元のマシンの 127.0.0.1 で立ち上がる。 2027-01-01 に出した v1.24.0 で、脆弱性を 1 つ直した（ GHSA-h5j4-rcwv-hhfr 、深刻度は medium）。v1.23.1 までの REST API と管理画面は、 同じマシンのブラウザで開いた、よそのウェブページからの要求に答えてしまう ことがあった。 同じ問題を、MCP サーバーでは 2026 年 6 月に直していた。隣の 2 つが、そのまま残っていた。 本稿は、 127.0.0.1 に閉じたサーバーになぜよそのページが届くのか、直す前と後で何が変わったのか、そして自分の開発サーバーをど"
+      },
+      {
         "id": "qiita:6ad3c5b3db990b11ca0784a5",
         "source": "qiita",
         "author_tags": [
@@ -122319,6 +122415,22 @@
         "author": "peco_2282",
         "published_at": "2027-01-02T21:37:13+09:00",
         "excerpt": "忙しい人向け 2026年12月30日、NISTが Ed25519とP-256を含む384bit未満の楕円曲線を「非推奨」にしました。2028年からは、新しい署名や鍵共有に使うことが禁止 されます。 OpenSSH 9.5〜10.6の ssh-keygen を既定のまま実行して作ったSSH鍵は、Ed25519です。去年までに作った鍵は、一度確認してください。 迷ったら ECDSA P-384 、両端が対応済みなら ML-DSAとのハイブリッド鍵 に移ります。 古い鍵をいきなり消さず、 追加 → 確認 → 削除 の順で進めます。 2027年1月2日時点の情報です。次の環境で確認しました。 OS OpenSSH クライアント Windows 11 9.5p2（標準） サーバー Ubuntu 24.04 9.6p1（標準） Windowsでは、鍵の作成からP-384でのログインまでを確認しました。ssh-agentの操作とGitのコミット署名は、Linuxでのみ確認しています。macOSの手順、Gitホスティングへの登録、ハイブリッド鍵は、公開情報をもと"
+      },
+      {
+        "id": "qiita:5a7e1c38e78b5495b92941c8",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "サプライチェーン",
+          "オープンソース",
+          "npm",
+          "PyPI"
+        ],
+        "url": "https://qiita.com/Maku-Inc/items/7f9c3eae88f947585224",
+        "title": "AI駆動型依存関係管理の実戦：npm/PyPIサプライチェーン攻撃を完封するセキュリティ自動化パイプライン設計",
+        "author": "Maku-Inc",
+        "published_at": "2027-01-02T20:01:01+09:00",
+        "excerpt": "「全PRでAIエージェントによるAST差分解析とサンドボックス動的検証を走らせれば、サプライチェーン攻撃は防げる」――しかしそれはビルド時間の延伸、LLM推論APIコストの増大、そして誤検知トリアージによる開発停止の疲弊を現場に強いることになります。安全性を極限まで高めてデリバリー速度を犠牲にするのか、それともDependabotの自動マージを盲信して巧妙に難読化された悪意あるペイロードを見逃すのか。私たちが直面しているのは、CI実行時間・推論予算・攻撃検知精度のトレードオフをいかに調停するかという境界設計の問いです。 本稿では、このトレードオフを解消し、開発生産性を損なわずに依存関係の安全性を担保する実践解として、CIセキュリティ自動化ゲートウェイ「SupplyChainGuard」の設計と実装を提示します。SnykBrokerClient経由のCVEスコア、ASTBehaviorScannerによるライフサイクルスクリプトや難読化コードの高速な静的抽出、そして軽量ローカルLLM（SLM）を組み合わせ、リスクを DependencyRiskPr"
       },
       {
         "id": "qiita:328eff5e07e41d24164d62b4",
@@ -122973,6 +123085,21 @@
         "author": "kai_kou",
         "published_at": "2027-01-01T20:09:19+09:00",
         "excerpt": "はじめに Claude Code に acceptEdits （ファイル編集を自動承認する権限モード）で作業を任せると、ファイルの書き込みは確認なしで進みます。手間が減る一方で、条件によっては作業しているリポジトリの外にも同じ調子で書き込めます（後述の実測 2）。権限モードはそのままにして、書き込み先だけをリポジトリの中に限定できないでしょうか。 Claude Code 2.1.314 で、そのための設定 permissions.blockWritesOutsideWorkingDirectories が追加されました。CHANGELOG の記載は次の 1 行です。 Added permissions.blockWritesOutsideWorkingDirectories : Write, Edit and NotebookEdit refuse paths outside the working directories in every permission mode 出典: Claude Code CHANGELOG （2.1.314 の項"
+      },
+      {
+        "id": "qiita:d466c46a49505809acc24707",
+        "source": "qiita",
+        "author_tags": [
+          "Security",
+          "セキュアコーディング",
+          "脆弱性",
+          "Webセキュリティ"
+        ],
+        "url": "https://qiita.com/Maku-Inc/items/4fc8c9d021782b2bddc8",
+        "title": "「無害化」の罠：入力値バリデーションとサニタイズを混同するエンジニアが犯す致命的なセキュリティアンチパターン",
+        "author": "Maku-Inc",
+        "published_at": "2027-01-01T20:00:58+09:00",
+        "excerpt": "まず、想定シナリオとして次のような構成を考える。初期開発段階で良かれと思って導入された SanitizeOnIngressMiddleware が、全リクエストに対して一律に処理を行っているケースである。「とりあえずHTTPリクエスト受信時にHTMLエンティティ化して無害化すれば安全」という安易な共通処理は、データベース内の生データを不可逆的に汚染し得る。 汚染されたデータは、下流システムへのJSON連携時のパースエラーや意図しない二重エスケープを引き起こし、検索インデックスの肥大化とクエリ性能の劣化というDBレイヤーのボトルネックにもつながり得る。入力値バリデーション（Input Validation）とサニタイズ（Sanitization）の根本的な責務の違いを混同すると、そのツケは運用フェーズで大きな復旧コストとして跳ね返ってくる。 本稿では、このアンチパターンを解剖し、 ProfileUpdateRequestSchema による境界値検証と ContextAwareEscaper による文脈依存の処理を明確に分離した SecureDat"
       },
       {
         "id": "qiita:59eec22570317c760247fb3f",
@@ -165086,6 +165213,38 @@
       }
     ],
     "medium": [
+      {
+        "id": "medium:c7cee2348bee46e7c63dcbd7",
+        "source": "medium",
+        "author_tags": [
+          "phishing",
+          "social-engineering",
+          "cybersecurity",
+          "cyber-attacks-threats",
+          "online-security"
+        ],
+        "url": "https://medium.com/@parulvyas.232/your-password-is-not-the-weakest-link-your-trust-is-aa3983ce1b6d",
+        "title": "Your Password Is Not the Weakest Link. Your Trust Is.",
+        "author": "Parulvyas",
+        "published_at": "2027-01-02T14:24:43+00:00",
+        "excerpt": "Why phishing attacks still work, how hackers exploit human psychology, and why even two-factor authentication isn’t always enough. Continue reading on Medium »"
+      },
+      {
+        "id": "medium:5599436f2da32b4b626738a1",
+        "source": "medium",
+        "author_tags": [
+          "privacy",
+          "cybersecurity",
+          "ios",
+          "apple",
+          "iphone"
+        ],
+        "url": "https://medium.com/@chinmayshringi4/ios-27-update-check-your-iphone-for-cve-2026-132519-and-install-27-3-1-bdc0ef3232a4",
+        "title": "iOS 27 Update: Check Your iPhone for CVE-2026-132519 and Install 27.3.1",
+        "author": "Chinmay Shringi",
+        "published_at": "2027-01-02T14:02:18+00:00",
+        "excerpt": "Safari attacks reached live websites two weeks after Apple shipped a fix. Here is how to check your iPhone, iPad and signed in accounts. Continue reading on Medium »"
+      },
       {
         "id": "medium:1e558f4a0dec0d64e64400ae",
         "source": "medium",
